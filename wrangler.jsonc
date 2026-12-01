@@ -15,5 +15,12 @@
     "crons": [
       "*/5 * * * *"
     ]
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "w21-market-data",
+      "database_id": "24d9dd97-0cd4-4bd2-a60e-95646f8fe25a"
+    }
+  ]
 }

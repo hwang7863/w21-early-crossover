@@ -1,0 +1,23 @@
+# W21 research governance and independent validation
+
+Status: proposed protocol, not evidence of completed independent reviews.
+No strategy is production-approved until all gates pass.
+
+## Roles
+A: literature reviewer — primary sources, exact page/section, applicability and counterevidence.
+B: quantitative researcher — independently specify calculations, data provenance, reproducible experiments.
+C: skeptical reviewer — independently reproduce metrics from raw inputs, inspect bias, failed cases and costs.
+Lead: reconcile disagreements and submit evidence-based proposal. If independent agents are unavailable, label reviews as single-reviewer simulations; do not claim independence.
+
+## Required gates
+1. Register hypotheses, formulas, parameters, universe, holding periods and comparison groups before looking at holdout results. User's weekly SMA5/20 or 21 and recent 2–3 week sector attention are hypotheses, not established findings.
+2. Data audit: point-in-time universe and sector membership, delistings, corporate actions, trading calendar, missing/duplicate records, adjusted OHLC, raw-to-derived reconciliation. Distinguish industry proxies from news-driven themes.
+3. Independently calculate indicators and trade outcomes on common fixtures and randomly selected dates; reconcile disagreements, including partial weeks, crossover boundaries, ties, holidays and missing prices.
+4. Compare baseline crossover, early crossover, bottom reversal, sector filters, sector age/re-entry and turnover separately before combining. Include market benchmark and matched controls. No automatic exclusion of older leading sectors.
+5. Execute at next tradable session, model costs, gaps, suspensions, liquidity and overlapping positions; distinguish maximum favorable excursion from realizable return. Report portfolio MDD, CAGR, win rate, expectancy, payoff ratio, sample size and uncertainty.
+6. Development 2016–2022; validation 2023–2024; untouched holdout 2025–2026. Freeze conditions before holdout; use walk-forward and sensitivity checks, multiple-testing adjustment, clustered/block uncertainty estimates and regime comparisons. If holdout is reused, disclose it and obtain new prospective evidence.
+7. Independent replication and disagreement log. A failed gate blocks production recommendations; absence of data is not a negative result. Do not manufacture metrics.
+8. Final proposal: exact formulas, evidence citations, data coverage, experiment ID/code version, comparative results, uncertainty, counterarguments, accepted/rejected conditions, limitations, decision and prospective monitoring. Preserve failed experiments and reviewer signoffs.
+
+## Current status
+Actual KRX sample ingestion observed; full historical collection, adjustment, point-in-time sector data, independent replication, and live backtest are not verified. All signals are research-only.

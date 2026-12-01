@@ -1,29 +1,45 @@
 const endpoints={KOSPI:"stk_bydd_trd",KOSDAQ:"ksq_bydd_trd"};
-const log=x=>console.log(JSON.stringify({event:"w21_storage_test",...x}));
-export async function collect(env,date){
+const START="20261130", END="20150101", CAP=300000000;
+const log=x=>console.log(JSON.stringify({event:"w21_backfill",...x}));
+function previous(s){const d=new Date(s.slice(0,4)+"-"+s.slice(4,6)+"-"+s.slice(6,8)+"T00:00:00Z");do{d.setUTCDate(d.getUTCDate()-1)}while(d.getUTCDay()===0||d.getUTCDay()===6);return d.toISOString().slice(0,10).replace(/-/g,"");}
+async function init(db){
+ await db.batch([
+ db.prepare("CREATE TABLE IF NOT EXISTS raw_daily (market TEXT NOT NULL, trade_date TEXT NOT NULL, payload TEXT NOT NULL, row_count INTEGER NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID"),
+ db.prepare("CREATE TABLE IF NOT EXISTS packed_daily (market TEXT NOT NULL, trade_date TEXT NOT NULL, payload BLOB NOT NULL, row_count INTEGER NOT NULL, byte_count INTEGER NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID"),
+ db.prepare("CREATE TABLE IF NOT EXISTS backfill_cursor (market TEXT PRIMARY KEY, next_date TEXT NOT NULL) WITHOUT ROWID"),
+ db.prepare("CREATE TABLE IF NOT EXISTS review_dates (market TEXT NOT NULL, trade_date TEXT NOT NULL, reason TEXT NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID")]);
+}
+async function pack(rows){return await new Response(new Blob([JSON.stringify(rows)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();}
+export async function collect(env){
  if(!env.DB||!env.KRX_API_KEY){log({status:"missing_binding_or_secret"});return;}
- try{
- await env.DB.prepare("CREATE TABLE IF NOT EXISTS raw_daily (market TEXT NOT NULL, trade_date TEXT NOT NULL, payload TEXT NOT NULL, row_count INTEGER NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID").run();
+ const db=env.DB;
+ await init(db);
+ let used=Number((await db.prepare("SELECT COALESCE(SUM(byte_count),0) AS n FROM packed_daily").first()).n)+Number((await db.prepare("SELECT COALESCE(SUM(length(CAST(payload AS BLOB))),0) AS n FROM raw_daily").first()).n);
  for(const [market,endpoint] of Object.entries(endpoints)){
+  let date;
   try{
-   const old=await env.DB.prepare("SELECT row_count FROM raw_daily WHERE market=? AND trade_date=?").bind(market,date).first();
-   if(old){log({market,date,status:"already_saved",rows:old.row_count});continue;}
-   const url=new URL("https://data-dbg.krx.co.kr/svc/apis/sto/"+endpoint);
-   url.searchParams.set("basDd",date);
+   date=(await db.prepare("SELECT next_date FROM backfill_cursor WHERE market=?").bind(market).first())?.next_date||START;
+   if(date<END){log({market,status:"range_processed_review_required"});continue;}
+   if(used>=CAP){log({market,date,status:"storage_budget_stop",payloadBytes:used});continue;}
+   const advance=db.prepare("INSERT INTO backfill_cursor(market,next_date) VALUES(?,?) ON CONFLICT(market) DO UPDATE SET next_date=excluded.next_date").bind(market,previous(date));
+   const old=await db.prepare("SELECT row_count FROM raw_daily WHERE market=? AND trade_date=? UNION ALL SELECT row_count FROM packed_daily WHERE market=? AND trade_date=? LIMIT 1").bind(market,date,market,date).first();
+   if(old){await advance.run();log({market,date,status:"already_saved",rows:old.row_count});continue;}
+   const url=new URL("https://data-dbg.krx.co.kr/svc/apis/sto/"+endpoint);url.searchParams.set("basDd",date);
    const res=await fetch(url,{headers:{AUTH_KEY:env.KRX_API_KEY,Accept:"application/json"},redirect:"manual",signal:AbortSignal.timeout(20000)});
    if(!res.ok){log({market,date,status:"http_error",http:res.status});continue;}
    const rows=(await res.json())?.OutBlock_1;
-   if(!Array.isArray(rows)||!rows.length||!rows.every(x=>x&&typeof x==="object")){log({market,date,status:"empty_or_unexpected"});continue;}
-   const payload=JSON.stringify(rows);
-   if(new TextEncoder().encode(payload).length>1500000){log({market,date,status:"payload_limit"});continue;}
-   await env.DB.prepare("INSERT OR IGNORE INTO raw_daily(market,trade_date,payload,row_count) VALUES(?,?,?,?)").bind(market,date,payload,rows.length).run();
-   const saved=await env.DB.prepare("SELECT row_count FROM raw_daily WHERE market=? AND trade_date=?").bind(market,date).first();
-   log({market,date,status:saved?.row_count===rows.length?"saved":"verification_failed",rows:saved?.row_count??0});
+   if(!Array.isArray(rows)){log({market,date,status:"unexpected_schema"});continue;}
+   if(!rows.length){await db.batch([db.prepare("INSERT OR IGNORE INTO review_dates VALUES(?,?,?)").bind(market,date,"empty_response_check_trading_calendar"),advance]);log({market,date,status:"empty_needs_review"});continue;}
+   if(!rows.every(x=>x&&typeof x==="object"&&!Array.isArray(x))){log({market,date,status:"unexpected_rows"});continue;}
+   const payload=await pack(rows);
+   if(payload.byteLength>1500000||used+payload.byteLength>CAP){log({market,date,status:"storage_budget_stop",payloadBytes:used});continue;}
+   await db.batch([db.prepare("INSERT OR IGNORE INTO packed_daily VALUES(?,?,?,?,?)").bind(market,date,payload,rows.length,payload.byteLength),advance]);
+   used+=payload.byteLength;
+   log({market,date,status:"saved",rows:rows.length,bytes:payload.byteLength,totalPayloadBytes:used,next:previous(date)});
   }catch(e){log({market,date,status:"collection_error",errorType:e?.name||"Error"});}
  }
- }catch(e){log({status:"db_error",errorType:e?.name||"Error"});}
 }
 export default{
  async fetch(){return new Response("W21 private deployment is not enabled.",{status:403,headers:{"Cache-Control":"no-store","Content-Type":"text/plain; charset=utf-8"}});},
- async scheduled(event,env,ctx){ctx.waitUntil(collect(env,"20261130"));}
+ async scheduled(event,env,ctx){ctx.waitUntil(collect(env).catch(e=>log({status:"db_error",errorType:e?.name||"Error"})));}
 };

@@ -70,5 +70,5 @@ def scan(rows, calendar, asof, medium=20):
     for code,bars in weekly(rows,calendar,asof).items():
         if not bars or bars[-1]['week']!=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7)): continue
         s=signal(bars,medium)
-        if s and s['phase']!='none': result.append(dict(code=code,**s))
+        if s and s['phase']!='none': result.append(dict(code=code,medium=medium,**s))
     return result

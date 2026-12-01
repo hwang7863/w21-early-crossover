@@ -12,7 +12,8 @@ from .revival import revival_signals
 from .laggards import classify
 from .fundamentals import features
 from .event_returns import event_return,summary
-from .exits import compare_exits
+from .exits import compare_exits, POLICIES
+from statistics import mean
 
 PERIODS={"development":(date(2016,1,1),date(2022,12,31)),
          "validation":(date(2023,1,1),date(2024,12,31)),
@@ -48,7 +49,7 @@ def run(daily,calendar,peer_records,financials,membership,asof,period="developme
     comparisons=compare(signals,sector,membership)
     revival=revival_signals(signals,sector,membership)
     outcomes=defaultdict(list); unknown=Counter(); counts=Counter()
-    details=[]
+    details=[]; policy_results=defaultdict(list)
     for sig,a,b in zip(signals,comparisons,revival):
         w,c,n=sig["week"],sig["code"],sig["medium"]
         if any((z["week"],z["code"],z["medium"])!=(w,c,n) for z in (a,b)): raise ValueError("signal join mismatch")
@@ -80,8 +81,18 @@ def run(daily,calendar,peer_records,financials,membership,asof,period="developme
             key=(n,name)
             counts[key]+=1
             if v is None: unknown[key]+=1
-            elif v: outcomes[key].append(e)
+            elif v:
+                outcomes[key].append(e)
+                for policy in POLICIES:
+                    policy_results[n,name,policy].append(exits.get(policy,dict(status='incomplete_horizon')))
         details.append(dict(week=w,code=c,medium=n,flags=flags,event=e,exits=exits))
     report=[dict(medium=k[0],model=k[1],evaluated_signals=counts[k],unknown_condition=unknown[k],**summary(outcomes[k])) for k in sorted(counts)]
-    return dict(period=period,asof=end,report=report,details=details,research_only=True,
+    policy_report=[]
+    for (n,name,policy),events in sorted(policy_results.items()):
+        measured=[x for x in events if x['status']=='measured']
+        policy_report.append(dict(medium=n,model=name,policy=policy,total=len(events),measured=len(measured),
+            unresolved=len(events)-len(measured),mean_return=mean(x['net'] for x in measured) if measured else None,
+            win_rate=mean(x['net']>0 for x in measured) if measured else None,
+            ambiguous=sum(x['ambiguous'] for x in measured),exit_reasons=dict(Counter(x['reason'] for x in measured))))
+    return dict(period=period,asof=end,report=report,policy_report=policy_report,details=details,research_only=True,
                 limitations="Repeated and overlapping signals; no portfolio MDD or independent review.")

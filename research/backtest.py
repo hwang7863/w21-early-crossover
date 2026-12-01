@@ -66,6 +66,13 @@ def run(daily,calendar,peer_records,financials,membership,asof,period="developme
         flags["R4_revival_laggard"]=conjunction(flags["R2_early_revival"],emerging)
         flags["R5_revival_laggard_profit"]=conjunction(flags["R4_revival_laggard"],profit)
         flags["F1_cross_profit"]=conjunction(cross,profit)
+        # Factorial research groups: compare each preferred condition and their overlaps.
+        bottom=flags["A1_cross_base"]
+        revived=flags["R2_early_revival"]
+        flags["P1_bottom_profit"]=conjunction(bottom,profit)
+        flags["P2_revival_profit"]=conjunction(revived,profit)
+        yoy=f.get("turnaround_yoy")
+        flags["F2_cross_profit_yoy"]=conjunction(cross,yoy)
         e=event_return(sig,sessions,prices,cost=cost)
         # Avoid cross-boundary outcomes: all policies need full prospective observation.
         exits=compare_exits(sig,sessions,prices,cost=cost) if e["status"]!="incomplete_horizon" else {}

@@ -1,5 +1,7 @@
 const endpoints={KOSPI:"stk_bydd_trd",KOSDAQ:"ksq_bydd_trd"};
 const START="20261130", END="20150101", CAP=300000000;
+const DB_CAP=400000000, RESERVE=5000000;
+async function dbSize(db){const r=await db.prepare("SELECT 1").run();const n=r?.meta?.size_after;return Number.isSafeInteger(n)&&n>=0?n:null;}
 // Keep the conservative cap until actual D1 allocated size is measured.
 const log=x=>console.log(JSON.stringify({event:"w21_backfill",...x}));
 function previous(s){const d=new Date(s.slice(0,4)+"-"+s.slice(4,6)+"-"+s.slice(6,8)+"T00:00:00Z");do{d.setUTCDate(d.getUTCDate()-1)}while(d.getUTCDay()===0||d.getUTCDay()===6);return d.toISOString().slice(0,10).replace(/-/g,"");}
@@ -14,6 +16,8 @@ async function pack(rows){return await new Response(new Blob([JSON.stringify(row
 export async function collect(env, latestDate=null){
  if(!env.DB||!env.KRX_API_KEY){log({status:"missing_binding_or_secret"});return;}
  const db=env.DB;
+ const initialSize=await dbSize(db);
+ if(initialSize===null||initialSize>=DB_CAP-RESERVE){log({status:"database_size_guard",databaseBytes:initialSize});return;}
  await init(db);
  let used=Number((await db.prepare("SELECT COALESCE(SUM(byte_count),0) AS n FROM packed_daily").first()).n)+Number((await db.prepare("SELECT COALESCE(SUM(length(CAST(payload AS BLOB))),0) AS n FROM raw_daily").first()).n);
  for(const [market,endpoint] of Object.entries(endpoints)){
@@ -33,6 +37,8 @@ export async function collect(env, latestDate=null){
    if(!rows.length){await db.batch([db.prepare("INSERT OR IGNORE INTO review_dates VALUES(?,?,?)").bind(market,date,"empty_response_check_trading_calendar"),advance]);log({market,date,status:"empty_needs_review"});continue;}
    if(!rows.every(x=>x&&typeof x==="object"&&!Array.isArray(x)&&String(x.BAS_DD)===date&&typeof x.ISU_CD==="string"&&x.ISU_CD.length>0&&Object.hasOwn(x,"TDD_CLSPRC"))||new Set(rows.map(x=>x.ISU_CD)).size!==rows.length){log({market,date,status:"unexpected_rows"});continue;}
    const payload=await pack(rows);
+   const allocated=await dbSize(db);
+   if(allocated===null||allocated+payload.byteLength*2+RESERVE>=DB_CAP){log({market,date,status:"database_size_guard",databaseBytes:allocated});continue;}
    if(payload.byteLength>1500000||used+payload.byteLength>CAP){log({market,date,status:"storage_budget_stop",payloadBytes:used});continue;}
    await db.batch([db.prepare("INSERT OR IGNORE INTO packed_daily VALUES(?,?,?,?,?)").bind(market,date,payload,rows.length,payload.byteLength),advance]);
    used+=payload.byteLength;

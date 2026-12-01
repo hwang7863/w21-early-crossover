@@ -29,7 +29,7 @@ class TestResearchContracts(unittest.TestCase):
         self.assertIsNone(revival_features(w,"S",h))
     def test_future_restatement(self):
         w=date(2025,6,6)
-        common=dict(code="A",scope="CFS",verified=True,year=2025,quarter=1,revenue=100)
+        common=dict(code="A",scope="CFS",verified=True,year=2025,quarter=1,revenue=100,currency="KRW",period_basis="standalone_quarter")
         a=dict(common,receipt="1",available_on=w,operating_profit=10)
         b=dict(common,receipt="2",available_on=w+timedelta(days=1),operating_profit=-10)
         self.assertEqual(features([a,b],"A",w)["operating_profit"],10)

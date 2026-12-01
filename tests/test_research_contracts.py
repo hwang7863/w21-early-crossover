@@ -10,12 +10,13 @@ class TestResearchContracts(unittest.TestCase):
         start=date(2025,1,6)
         closes=[100]*5+[90]*5+[70]*5+[50]*6+[55,60,65,70,75]
         # Make final 5-week average cross upward this week.
-        closes[-1]=100
+        closes[-1]=130
         cal=[start+timedelta(weeks=i,days=j) for i in range(26) for j in range(5)]
         rows=[dict(date=d,code="A",open=closes[i//5],high=closes[i//5],low=closes[i//5],close=closes[i//5],turnover=100) for i,d in enumerate(cal)]
         signals=scan(rows,cal,cal[-1],20)
         self.assertEqual(len(signals),1)
         self.assertEqual(signals[0]["medium"],20)
+        self.assertEqual(signals[0]["phase"],"cross")
         result=compare(signals,[],{})
         self.assertEqual(len(result),1)
     def test_revival_missing_and_future(self):

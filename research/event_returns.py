@@ -3,7 +3,7 @@ Requires complete point-in-time trading calendar and adjusted daily prices.
 20-session holding is the primary one-month proxy. Exit at 20th session close.
 Missing/suspended/delisted outcomes are explicitly unresolved, never discarded silently.
 """
-from math import isfinite
+from math import isfinite, isclose
 from statistics import mean
 
 def event_return(signal, sessions, prices, hold=20, cost=.005):
@@ -24,7 +24,8 @@ def event_return(signal, sessions, prices, hold=20, cost=.005):
     mae=min(float(b["low"]) for b in bars)/entry*factor-1
     # Intraday target touch is not a proven fill.
     return dict(status="measured",entry_date=future[0],exit_date=future[-1],net=net,mfe=mfe,mae=mae,
-        hit20=mfe>=.20,hit30=mfe>=.30)
+        hit20=mfe>=.20 or isclose(mfe,.20,rel_tol=0,abs_tol=1e-12),
+        hit30=mfe>=.30 or isclose(mfe,.30,rel_tol=0,abs_tol=1e-12))
 
 def summary(events):
     events=list(events)

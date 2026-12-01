@@ -10,6 +10,7 @@ def features(records, code, asof, scope="CFS"):
     for x in records:
         if x["code"]!=code or x["scope"]!=scope or x["available_on"]>asof: continue
         if not x.get("receipt") or not x.get("verified"): continue
+        if x.get("period_basis")!="standalone_quarter" or not x.get("currency"): continue
         y,q=x["year"],x["quarter"]
         if q not in (1,2,3,4): raise ValueError("invalid quarter")
         k=y*4+q-1
@@ -20,11 +21,12 @@ def features(records, code, asof, scope="CFS"):
     if not known: return dict(status="unverified",research_only=True)
     k=max(known); cur=known[k]; prev=known.get(k-1); yoy=known.get(k-4)
     def num(x,key):
-        if x is None or x.get(key) is None: return None
-        v=float(x[key])
+        if x is None or x.get("currency")!=cur["currency"] or x.get(key) is None: return None
+        try: v=float(x[key])
+        except (ValueError,TypeError,OverflowError): return None
         return v if isfinite(v) else None
     def turn(a,b):
-        return None if a is None or b is None else a>0 and b<=0
+        return None if a is None or b is None else a>0 and b<0
     def growth(a,b):
         return None if a is None or b is None or b<=0 else a/b-1
     op=num(cur,"operating_profit"); sales=num(cur,"revenue")

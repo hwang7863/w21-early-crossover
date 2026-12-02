@@ -36,4 +36,5 @@ jobs:
           git add research/status/latest.json research/status/candidates.json research/status/financial_discovery.json research/status/financial_metrics.json research/status/combined.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Publish combined provisional W21 research [skip ci]'
+          git pull --rebase origin main
           git push origin HEAD:main

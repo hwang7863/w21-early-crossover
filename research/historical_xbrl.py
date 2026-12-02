@@ -1,0 +1,57 @@
+"""Bounded receipt-specific XBRL discovery pilot; never marks financial facts verified."""
+import os,json,io,zipfile,hashlib,re,urllib.request,urllib.parse
+from pathlib import Path
+from datetime import datetime,timezone
+import xml.etree.ElementTree as ET
+
+def main():
+    p=Path("research/status")
+    inv=json.loads((p/"historical_filings.json").read_text())
+    dest=p/"historical_xbrl_pilot.json"
+    old=json.loads(dest.read_text()) if dest.exists() else {"receipts":{}}
+    results=old["receipts"]
+    key=os.environ["DART_API_KEY"]
+    eligible=[]
+    for x in inv["receipts"].values():
+        match=re.search(r"(사업보고서|반기보고서|분기보고서)\s*\((\d{4})\.(\d{2})\)",x["report_nm"])
+        if not match:continue
+        kind,year,month=match.groups()
+        report={"사업보고서":"11011","반기보고서":"11012"}.get(kind)
+        if kind=="분기보고서":report={"03":"11013","09":"11014"}.get(month)
+        if not report:continue
+        eligible.append((x,report))
+    eligible.sort(key=lambda a:(a[0]["rcept_dt"],a[0]["rcept_no"]))
+    for x,report in [(x,r) for x,r in eligible if x["rcept_no"] not in results][:10]:
+        receipt=x["rcept_no"]
+        item=dict(receipt=receipt,corp_code=x["corp_code"],stock_code=x["stock_code"],received=x["rcept_dt"],report_name=x["report_nm"],report_code=report,verified=False,historical_eligible=False)
+        try:
+            params=urllib.parse.urlencode(dict(crtfc_key=key,rcept_no=receipt,reprt_code=report))
+            with urllib.request.urlopen("https://opendart.fss.or.kr/api/fnlttXbrl.xml?"+params,timeout=30) as response:
+                blob=response.read(12_000_001)
+            if len(blob)>12_000_000:raise ValueError("size_limit")
+            if not zipfile.is_zipfile(io.BytesIO(blob)):
+                root=ET.fromstring(blob)
+                item.update(status="api_no_archive",api_status=root.findtext("status"))
+            else:
+                facts=[]; members=[]
+                with zipfile.ZipFile(io.BytesIO(blob)) as z:
+                    if sum(a.file_size for a in z.infolist())>80_000_000:raise ValueError("expanded_size_limit")
+                    for a in z.infolist():
+                        if not a.filename.lower().endswith((".xbrl",".xml")):continue
+                        raw=z.read(a)
+                        root=ET.fromstring(raw)
+                        if root.tag!="{http://www.xbrl.org/2003/instance}xbrl":continue
+                        members.append(dict(name=a.filename,sha256=hashlib.sha256(raw).hexdigest()))
+                        contexts={v.get("id"):ET.tostring(v,encoding="unicode") for v in root.findall("{http://www.xbrl.org/2003/instance}context")}
+                        units={v.get("id"):ET.tostring(v,encoding="unicode") for v in root.findall("{http://www.xbrl.org/2003/instance}unit")}
+                        for v in root:
+                            if v.tag.rsplit("}",1)[-1] not in ("Revenue","OperatingIncomeLoss","ProfitLossFromOperatingActivities"):continue
+                            if v.get("contextRef") not in contexts or v.get("unitRef") not in units:continue
+                            if len(facts)>=1000:raise ValueError("fact_limit")
+                            facts.append(dict(member=a.filename,tag=v.tag,value=v.text,decimals=v.get("decimals"),context=contexts[v.get("contextRef")],unit=units[v.get("unitRef")]))
+                item.update(status="candidate_facts_extracted" if facts else "no_supported_facts",archive_sha256=hashlib.sha256(blob).hexdigest(),members=members,facts=facts)
+        except Exception as e:item.update(status="unresolved_"+type(e).__name__)
+        results[receipt]=item
+    old.update(checked_at_utc=datetime.now(timezone.utc).isoformat(),eligible_count=len(eligible),attempted_count=len(results),warning="Candidate XBRL facts only; archive bytes not retained, hashes permit later reconciliation. Entity, period, units, consolidation scope, restatement and first usable trading date require review. No historical financial signal or backtest allowed.")
+    dest.write_text(json.dumps(old,ensure_ascii=False,separators=(",",":"))+"\n")
+if __name__=="__main__":main()

@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-02T11:19:53.720773+00:00",
+  "markets": [
+    {
+      "market": "KOSDAQ",
+      "snapshots": 313,
+      "days": 313,
+      "records": 569263,
+      "payload_bytes": 33582131,
+      "oldest": "20250819",
+      "newest": "20261130",
+      "next_date": "20250818",
+      "review_days": 24
+    },
+    {
+      "market": "KOSPI",
+      "snapshots": 313,
+      "days": 313,
+      "records": 297262,
+      "payload_bytes": 17132832,
+      "oldest": "20250819",
+      "newest": "20261130",
+      "next_date": "20250818",
+      "review_days": 24
+    }
+  ],
+  "status": "query_succeeded",
+  "payload_limit_bytes": 300000000,
+  "database_allocated_bytes": 52133888
+}

@@ -6,6 +6,8 @@ from pathlib import Path
 from datetime import date,datetime,timezone
 from decimal import Decimal,InvalidOperation
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+from collections import Counter
 
 NS={"i":"http://www.xbrl.org/2003/instance","d":"http://xbrl.org/2006/xbrldi"}
 def normalize(item):
@@ -35,6 +37,49 @@ def normalize(item):
         except (ValueError,TypeError,KeyError,ET.ParseError,InvalidOperation):continue
     return dict(status="candidate_quarter_pair" if all(len(v)==1 for v in candidates.values()) else "missing_or_conflicting_quarter_facts",period_start=begin,period_end=end,scope="CFS",currency="KRW",values={k:next(iter(v)) if len(v)==1 else None for k,v in candidates.items()},counts={k:len(v) for k,v in candidates.items()},verified=False,historical_eligible=False)
 
+class TableReader(HTMLParser):
+    """Tolerant row reader for DART XML-like documents; no numeric interpretation."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tags=Counter();self.rows=[];self.row=None;self.cell=None
+    def handle_starttag(self,tag,attrs):
+        tag=tag.split(":")[-1].lower()
+        self.tags[tag]+=1
+        if tag=="tr":
+            self.finish_row()
+            self.row=[]
+        elif tag in ("td","th","te","tu") and self.row is not None:
+            self.finish_cell()
+            self.cell=[]
+    def handle_data(self,data):
+        if self.cell is not None:self.cell.append(data)
+    def finish_cell(self):
+        if self.cell is not None and self.row is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+        self.cell=None
+    def finish_row(self):
+        self.finish_cell()
+        if self.row:
+            if any(re.search(r"영업\s*이익|영업\s*손실|매출\s*액|영업\s*수익",v) for v in self.row):
+                if len(self.rows)<50:self.rows.append([v[:500] for v in self.row][:20])
+        self.row=None
+    def handle_endtag(self,tag):
+        tag=tag.split(":")[-1].lower()
+        if tag in ("td","th","te","tu"):self.finish_cell()
+        elif tag=="tr":self.finish_row()
+
+def document_rows(raw):
+    declared=re.search(br'encoding\s*=\s*["\']([^"\']+)["\']',raw[:200],re.I)
+    encodings=[declared.group(1).decode("ascii","ignore")] if declared else []
+    encodings+=["utf-8-sig","cp949","euc-kr"]
+    for encoding in encodings:
+        try:decoded=raw.decode(encoding);break
+        except (UnicodeError,LookupError):continue
+    else:return [],dict(status="decode_failed")
+    parser=TableReader()
+    parser.feed(decoded);parser.close();parser.finish_row()
+    return parser.rows,dict(status="parsed",encoding=encoding,tag_counts=dict(parser.tags.most_common(20)),row_tags=parser.tags["tr"],cell_tags=sum(parser.tags[t] for t in ("td","th","te","tu")))
+
 def fallback(receipt,key):
     try:
         params=urllib.parse.urlencode(dict(crtfc_key=key,rcept_no=receipt))
@@ -49,15 +94,11 @@ def fallback(receipt,key):
             for a in z.infolist():
                 if not a.filename.lower().endswith(".xml"):continue
                 raw=z.read(a)
-                members.append(dict(name=a.filename,sha256=hashlib.sha256(raw).hexdigest()))
-                try:root=ET.fromstring(raw)
-                except ET.ParseError:continue
-                for node in root.iter():
-                    if node.tag.rsplit("}",1)[-1].upper()!="TR":continue
-                    cells=[" ".join("".join(v.itertext()).split()) for v in node if v.tag.rsplit("}",1)[-1].upper() in ("TD","TH","TE")]
-                    if cells and any(re.search(r"영업\s*(이익|손실)|매출\s*액",v) for v in cells):
-                        if len(matches)<50:matches.append(dict(member=a.filename,cells=[v[:500] for v in cells][:20]))
-        return dict(status="document_rows_for_review" if matches else "document_no_matching_rows",archive_sha256=hashlib.sha256(blob).hexdigest(),members=members,rows=matches)
+                rows,diagnostic=document_rows(raw)
+                members.append(dict(name=a.filename,sha256=hashlib.sha256(raw).hexdigest(),diagnostic=diagnostic))
+                for cells in rows:
+                    if len(matches)<50:matches.append(dict(member=a.filename,cells=cells))
+        return dict(status="document_rows_for_review" if matches else "document_no_matching_rows",archive_sha256=hashlib.sha256(blob).hexdigest(),members=members,rows=matches,parser_version=2)
     except Exception as e:return dict(status="unresolved_"+type(e).__name__)
 
 def main():
@@ -66,7 +107,7 @@ def main():
     old=json.loads(out.read_text()) if out.exists() else {}
     docs=old.get("fallback",{})
     checks={k:normalize(v) for k,v in src["receipts"].items() if v.get("facts")}
-    missing=[k for k,v in src["receipts"].items() if not v.get("facts") and k not in docs]
+    missing=[k for k,v in src["receipts"].items() if not v.get("facts") and (k not in docs or (docs[k].get("status")=="document_no_matching_rows" and docs[k].get("parser_version",1)<2))]
     for k in sorted(missing)[:10]:docs[k]=fallback(k,os.environ["DART_API_KEY"])
     from collections import Counter
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),source_pilot=src["checked_at_utc"],checks=checks,fallback=docs,check_counts=dict(Counter(x["status"] for x in checks.values())),fallback_counts=dict(Counter(x["status"] for x in docs.values())),verified=False,historical_eligible=False,warning="Quarter candidates only. Table snippets omit full headers and are never interpreted as verified numbers. Original receipts, taxonomy namespaces, statement scope, adjustments, fiscal calendar and availability require review.")

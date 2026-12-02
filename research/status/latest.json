@@ -1,30 +1,30 @@
 {
-  "checked_at_utc": "2026-12-02T11:19:53.720773+00:00",
+  "checked_at_utc": "2026-12-02T11:38:00.319987+00:00",
   "markets": [
     {
       "market": "KOSDAQ",
-      "snapshots": 313,
-      "days": 313,
-      "records": 569263,
-      "payload_bytes": 33582131,
-      "oldest": "20250819",
+      "snapshots": 316,
+      "days": 316,
+      "records": 574665,
+      "payload_bytes": 33894790,
+      "oldest": "20250813",
       "newest": "20261130",
-      "next_date": "20250818",
-      "review_days": 24
+      "next_date": "20250812",
+      "review_days": 25
     },
     {
       "market": "KOSPI",
-      "snapshots": 313,
-      "days": 313,
-      "records": 297262,
-      "payload_bytes": 17132832,
-      "oldest": "20250819",
+      "snapshots": 316,
+      "days": 316,
+      "records": 300148,
+      "payload_bytes": 17296008,
+      "oldest": "20250813",
       "newest": "20261130",
-      "next_date": "20250818",
-      "review_days": 24
+      "next_date": "20250812",
+      "review_days": 25
     }
   ],
   "status": "query_succeeded",
   "payload_limit_bytes": 300000000,
-  "database_allocated_bytes": 52133888
+  "database_allocated_bytes": 52629504
 }

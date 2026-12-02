@@ -5,6 +5,7 @@ from pathlib import Path
 from collections import Counter
 from .ingest import decode_snapshot
 from .weekly import scan,week_end
+from .sector_proxy import analyze
 
 def query(sql,params=()):
     account=os.environ.get("CF_ACCOUNT_ID","")
@@ -56,6 +57,8 @@ def main():
             if s["base_reversal"]:
                 candidates.append(dict(**s,name=names.get(s["code"])))
     report=dict(status="provisional_raw_observations",checked_at_utc=datetime.now(timezone.utc).isoformat(),latest_paired_date=str(asof),latest_completed_week=str(week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))),observed_paired_sessions=len(calendar),unpaired_dates=sorted(set(counts)-common),quality=dict(quality),calendar_verified=False,adjusted_prices_verified=False,sector_verified=False,earnings_verified=False,recommendations=[],candidate_count=len(candidates),candidates=sorted(candidates,key=lambda s:(s["code"],s["medium"])),warning="Raw prices and observed calendar only; missing sessions and corporate actions may invalidate all candidates. No recommendation or performance claim.")
+    m=Path("research/status/industry_mapping.json")
+    report["industry_proxy"]=analyze(rows,calendar,asof,json.loads(m.read_text()) if m.exists() else {})
     p=Path("research/status/candidates.json")
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str)+"\n")

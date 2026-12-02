@@ -1,0 +1,1514 @@
+{
+  "observed_at": "2026-12-02T12:06:22.917432+00:00",
+  "universe_date": "20261130",
+  "universe_count": 2772,
+  "mapped_count": 150,
+  "remaining_unqueried": 2513,
+  "companies": {
+    "00100601": {
+      "industry_code": "289",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "114190"
+    },
+    "00100939": {
+      "industry_code": "20411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000860"
+    },
+    "00101044": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003060"
+    },
+    "00101220": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001390"
+    },
+    "00101433": {
+      "industry_code": "2032",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002100"
+    },
+    "00101488": {
+      "industry_code": "28520",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009450"
+    },
+    "00101549": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011040"
+    },
+    "00101628": {
+      "industry_code": "47119",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000050"
+    },
+    "00101664": {
+      "industry_code": "211",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "214390"
+    },
+    "00101752": {
+      "industry_code": "109",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "025880"
+    },
+    "00102113": {
+      "industry_code": "20132",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012610"
+    },
+    "00102140": {
+      "industry_code": "2629",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009140"
+    },
+    "00102353": {
+      "industry_code": "30331",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "024910"
+    },
+    "00102432": {
+      "industry_code": "412",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "013580"
+    },
+    "00102618": {
+      "industry_code": "291",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012200"
+    },
+    "00102751": {
+      "industry_code": "10520",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002140"
+    },
+    "00102858": {
+      "industry_code": "24213",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "010130"
+    },
+    "00103006": {
+      "industry_code": "2411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002240"
+    },
+    "00103015": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014570"
+    },
+    "00103042": {
+      "industry_code": "49301",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009070"
+    },
+    "00103130": {
+      "industry_code": "467",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009810"
+    },
+    "00103176": {
+      "industry_code": "65121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000540"
+    },
+    "00103510": {
+      "industry_code": "30310",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "023800"
+    },
+    "00103547": {
+      "industry_code": "21230",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "018620"
+    },
+    "00103592": {
+      "industry_code": "21220",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009290"
+    },
+    "00103644": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "042370"
+    },
+    "00103662": {
+      "industry_code": "28123",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "017040"
+    },
+    "00104120": {
+      "industry_code": "24121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "026910"
+    },
+    "00104388": {
+      "industry_code": "20111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007690"
+    },
+    "00104537": {
+      "industry_code": "231",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006050"
+    },
+    "00104573": {
+      "industry_code": "179",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "078130"
+    },
+    "00104698": {
+      "industry_code": "46800",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000680"
+    },
+    "00104722": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002720"
+    },
+    "00104768": {
+      "industry_code": "28302",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000500"
+    },
+    "00104786": {
+      "industry_code": "620",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007120"
+    },
+    "00104810": {
+      "industry_code": "468",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007720"
+    },
+    "00104856": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "016360"
+    },
+    "00104999": {
+      "industry_code": "46413",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008600"
+    },
+    "00105040": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012340"
+    },
+    "00105101": {
+      "industry_code": "715",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "015360"
+    },
+    "00105138": {
+      "industry_code": "292",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "033540"
+    },
+    "00105156": {
+      "industry_code": "19221",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014530"
+    },
+    "00105271": {
+      "industry_code": "20411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002380"
+    },
+    "00105280": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005440"
+    },
+    "00105299": {
+      "industry_code": "2413",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014280"
+    },
+    "00105466": {
+      "industry_code": "41112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "021320"
+    },
+    "00105475": {
+      "industry_code": "2419",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "053260"
+    },
+    "00105606": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "214330"
+    },
+    "00105855": {
+      "industry_code": "28121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "010120"
+    },
+    "00105873": {
+      "industry_code": "2621",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "034220"
+    },
+    "00105952": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006260"
+    },
+    "00105961": {
+      "industry_code": "262",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011070"
+    },
+    "00106119": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001570"
+    },
+    "00106313": {
+      "industry_code": "41112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002990"
+    },
+    "00106368": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011780"
+    },
+    "00106395": {
+      "industry_code": "28410",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001210"
+    },
+    "00106614": {
+      "industry_code": "29293",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "092440"
+    },
+    "00106623": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011210"
+    },
+    "00106641": {
+      "industry_code": "30121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000270"
+    },
+    "00106669": {
+      "industry_code": "2411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001430"
+    },
+    "00106881": {
+      "industry_code": "14112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014990"
+    },
+    "00107066": {
+      "industry_code": "41221",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001260"
+    },
+    "00107224": {
+      "industry_code": "24222",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008350"
+    },
+    "00107598": {
+      "industry_code": "104",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003920"
+    },
+    "00107613": {
+      "industry_code": "2622",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007660"
+    },
+    "00107677": {
+      "industry_code": "14120",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002070"
+    },
+    "00107987": {
+      "industry_code": "20312",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "025860"
+    },
+    "00108001": {
+      "industry_code": "411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "091590"
+    },
+    "00108038": {
+      "industry_code": "22232",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004250"
+    },
+    "00108135": {
+      "industry_code": "715",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005250"
+    },
+    "00108241": {
+      "industry_code": "108",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004370"
+    },
+    "00108490": {
+      "industry_code": "20202",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "048830"
+    },
+    "00108612": {
+      "industry_code": "204",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "017860"
+    },
+    "00108649": {
+      "industry_code": "29142",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "048770"
+    },
+    "00108746": {
+      "industry_code": "29176",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "015590"
+    },
+    "00108913": {
+      "industry_code": "851",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "019680"
+    },
+    "00108940": {
+      "industry_code": "715",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "016710"
+    },
+    "00108977": {
+      "industry_code": "47111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006370"
+    },
+    "00109037": {
+      "industry_code": "64209",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "027830"
+    },
+    "00109161": {
+      "industry_code": "20121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006890"
+    },
+    "00109189": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008060"
+    },
+    "00109268": {
+      "industry_code": "467",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "048470"
+    },
+    "00109286": {
+      "industry_code": "29210",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000490"
+    },
+    "00109310": {
+      "industry_code": "292",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008830"
+    },
+    "00109514": {
+      "industry_code": "23325",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004870"
+    },
+    "00109587": {
+      "industry_code": "25991",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004780"
+    },
+    "00109693": {
+      "industry_code": "20111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000210"
+    },
+    "00109718": {
+      "industry_code": "10211",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003960"
+    },
+    "00109754": {
+      "industry_code": "23222",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005750"
+    },
+    "00109781": {
+      "industry_code": "179",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "017650"
+    },
+    "00109806": {
+      "industry_code": "23325",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004440"
+    },
+    "00109824": {
+      "industry_code": "25993",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006570"
+    },
+    "00110431": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "067290"
+    },
+    "00110583": {
+      "industry_code": "265",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "025440"
+    },
+    "00110608": {
+      "industry_code": "242",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "155660"
+    },
+    "00110750": {
+      "industry_code": "64209",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "019570"
+    },
+    "00110875": {
+      "industry_code": "62021",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "020180"
+    },
+    "00110884": {
+      "industry_code": "46510",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "032790"
+    },
+    "00110893": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003540"
+    },
+    "00111111": {
+      "industry_code": "24122",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009190"
+    },
+    "00111193": {
+      "industry_code": "31114",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "108380"
+    },
+    "00111218": {
+      "industry_code": "411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "044180"
+    },
+    "00111421": {
+      "industry_code": "2642",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005870"
+    },
+    "00111458": {
+      "industry_code": "1721",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014160"
+    },
+    "00111689": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009320"
+    },
+    "00111704": {
+      "industry_code": "3111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "042660"
+    },
+    "00111722": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006800"
+    },
+    "00111810": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003090"
+    },
+    "00111838": {
+      "industry_code": "41112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007680"
+    },
+    "00111847": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000430"
+    },
+    "00111874": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005710"
+    },
+    "00111999": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003220"
+    },
+    "00112022": {
+      "industry_code": "22214",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "024890"
+    },
+    "00112059": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001290"
+    },
+    "00112165": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "092200"
+    },
+    "00112332": {
+      "industry_code": "65110",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "085620"
+    },
+    "00112378": {
+      "industry_code": "319",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000040"
+    },
+    "00112457": {
+      "industry_code": "109",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003310"
+    },
+    "00112651": {
+      "industry_code": "24221",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012800"
+    },
+    "00112679": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "015230"
+    },
+    "00112721": {
+      "industry_code": "24122",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "140520"
+    },
+    "00112970": {
+      "industry_code": "132",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001070"
+    },
+    "00112998": {
+      "industry_code": "65122",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "031210"
+    },
+    "00113058": {
+      "industry_code": "65110",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "088350"
+    },
+    "00113128": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "023910"
+    },
+    "00113191": {
+      "industry_code": "65200",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003690"
+    },
+    "00113207": {
+      "industry_code": "28302",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001440"
+    },
+    "00113225": {
+      "industry_code": "2411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "084010"
+    },
+    "00113234": {
+      "industry_code": "105",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001790"
+    },
+    "00113243": {
+      "industry_code": "105",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001130"
+    },
+    "00113261": {
+      "industry_code": "283",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "010170"
+    },
+    "00113359": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "030610"
+    },
+    "00113410": {
+      "industry_code": "493",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000120"
+    },
+    "00113492": {
+      "industry_code": "171",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004540"
+    },
+    "00113508": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000320"
+    },
+    "00113526": {
+      "industry_code": "511",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003490"
+    },
+    "00113535": {
+      "industry_code": "50112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005880"
+    },
+    "00113544": {
+      "industry_code": "20501",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003830"
+    },
+    "00113562": {
+      "industry_code": "65121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000400"
+    },
+    "00113614": {
+      "industry_code": "14112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "016090"
+    },
+    "00113997": {
+      "industry_code": "2629",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "020150"
+    },
+    "00114093": {
+      "industry_code": "22214",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004830"
+    },
+    "00114154": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "024900"
+    },
+    "00114552": {
+      "industry_code": "72121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002150"
+    },
+    "00114686": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006620"
+    },
+    "00114765": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001620"
+    },
+    "00114792": {
+      "industry_code": "649",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001230"
+    },
+    "00114808": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "086450"
+    },
+    "00115065": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "023450"
+    },
+    "00115287": {
+      "industry_code": "529",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004140"
+    }
+  },
+  "membership": {
+    "KOSDAQ:025440": {
+      "industry_code": "265",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "025440"
+    },
+    "KOSDAQ:019570": {
+      "industry_code": "64209",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "019570"
+    },
+    "KOSDAQ:067290": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "067290"
+    },
+    "KOSDAQ:021320": {
+      "industry_code": "41112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "021320"
+    },
+    "KOSDAQ:044180": {
+      "industry_code": "411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "044180"
+    },
+    "KOSDAQ:048770": {
+      "industry_code": "29142",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "048770"
+    },
+    "KOSDAQ:114190": {
+      "industry_code": "289",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "114190"
+    },
+    "KOSDAQ:011040": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011040"
+    },
+    "KOSDAQ:024910": {
+      "industry_code": "30331",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "024910"
+    },
+    "KOSDAQ:014570": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014570"
+    },
+    "KOSDAQ:026910": {
+      "industry_code": "24121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "026910"
+    },
+    "KOSDAQ:006050": {
+      "industry_code": "231",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006050"
+    },
+    "KOSDAQ:053260": {
+      "industry_code": "2419",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "053260"
+    },
+    "KOSDAQ:091590": {
+      "industry_code": "411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "091590"
+    },
+    "KOSDAQ:012340": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012340"
+    },
+    "KOSDAQ:008830": {
+      "industry_code": "292",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008830"
+    },
+    "KOSDAQ:048470": {
+      "industry_code": "467",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "048470"
+    },
+    "KOSDAQ:004780": {
+      "industry_code": "25991",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004780"
+    },
+    "KOSDAQ:017650": {
+      "industry_code": "179",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "017650"
+    },
+    "KOSDAQ:027830": {
+      "industry_code": "64209",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "027830"
+    },
+    "KOSDAQ:020180": {
+      "industry_code": "62021",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "020180"
+    },
+    "KOSDAQ:108380": {
+      "industry_code": "31114",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "108380"
+    },
+    "KOSDAQ:007680": {
+      "industry_code": "41112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007680"
+    },
+    "KOSDAQ:005710": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005710"
+    },
+    "KOSDAQ:003310": {
+      "industry_code": "109",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003310"
+    },
+    "KOSDAQ:140520": {
+      "industry_code": "24122",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "140520"
+    },
+    "KOSDAQ:010170": {
+      "industry_code": "283",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "010170"
+    },
+    "KOSDAQ:023910": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "023910"
+    },
+    "KOSDAQ:006620": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006620"
+    },
+    "KOSDAQ:086450": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "086450"
+    },
+    "KOSDAQ:042370": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "042370"
+    },
+    "KOSDAQ:007720": {
+      "industry_code": "468",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007720"
+    },
+    "KOSDAQ:078130": {
+      "industry_code": "179",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "078130"
+    },
+    "KOSDAQ:048830": {
+      "industry_code": "20202",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "048830"
+    },
+    "KOSDAQ:032790": {
+      "industry_code": "46510",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "032790"
+    },
+    "KOSDAQ:018620": {
+      "industry_code": "21230",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "018620"
+    },
+    "KOSDAQ:025880": {
+      "industry_code": "109",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "025880"
+    },
+    "KOSDAQ:033540": {
+      "industry_code": "292",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "033540"
+    },
+    "KOSPI:000120": {
+      "industry_code": "493",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000120"
+    },
+    "KOSPI:015590": {
+      "industry_code": "29176",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "015590"
+    },
+    "KOSPI:000210": {
+      "industry_code": "20111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000210"
+    },
+    "KOSPI:155660": {
+      "industry_code": "242",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "155660"
+    },
+    "KOSPI:017860": {
+      "industry_code": "204",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "017860"
+    },
+    "KOSPI:015360": {
+      "industry_code": "715",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "015360"
+    },
+    "KOSPI:002380": {
+      "industry_code": "20411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002380"
+    },
+    "KOSPI:009070": {
+      "industry_code": "49301",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009070"
+    },
+    "KOSPI:001390": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001390"
+    },
+    "KOSPI:034220": {
+      "industry_code": "2621",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "034220"
+    },
+    "KOSPI:011070": {
+      "industry_code": "262",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011070"
+    },
+    "KOSPI:006260": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006260"
+    },
+    "KOSPI:010120": {
+      "industry_code": "28121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "010120"
+    },
+    "KOSPI:000680": {
+      "industry_code": "46800",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000680"
+    },
+    "KOSPI:009810": {
+      "industry_code": "467",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009810"
+    },
+    "KOSPI:004250": {
+      "industry_code": "22232",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004250"
+    },
+    "KOSPI:000500": {
+      "industry_code": "28302",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000500"
+    },
+    "KOSPI:000860": {
+      "industry_code": "20411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000860"
+    },
+    "KOSPI:002100": {
+      "industry_code": "2032",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002100"
+    },
+    "KOSPI:009450": {
+      "industry_code": "28520",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009450"
+    },
+    "KOSPI:000050": {
+      "industry_code": "47119",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000050"
+    },
+    "KOSPI:214390": {
+      "industry_code": "211",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "214390"
+    },
+    "KOSPI:012610": {
+      "industry_code": "20132",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012610"
+    },
+    "KOSPI:013580": {
+      "industry_code": "412",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "013580"
+    },
+    "KOSPI:012200": {
+      "industry_code": "291",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012200"
+    },
+    "KOSPI:002140": {
+      "industry_code": "10520",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002140"
+    },
+    "KOSPI:010130": {
+      "industry_code": "24213",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "010130"
+    },
+    "KOSPI:002240": {
+      "industry_code": "2411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002240"
+    },
+    "KOSPI:009290": {
+      "industry_code": "21220",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009290"
+    },
+    "KOSPI:017040": {
+      "industry_code": "28123",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "017040"
+    },
+    "KOSPI:030610": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "030610"
+    },
+    "KOSPI:007690": {
+      "industry_code": "20111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007690"
+    },
+    "KOSPI:002720": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002720"
+    },
+    "KOSPI:014530": {
+      "industry_code": "19221",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014530"
+    },
+    "KOSPI:014280": {
+      "industry_code": "2413",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014280"
+    },
+    "KOSPI:001570": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001570"
+    },
+    "KOSPI:002990": {
+      "industry_code": "41112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002990"
+    },
+    "KOSPI:011780": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011780"
+    },
+    "KOSPI:214330": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "214330"
+    },
+    "KOSPI:001210": {
+      "industry_code": "28410",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001210"
+    },
+    "KOSPI:092440": {
+      "industry_code": "29293",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "092440"
+    },
+    "KOSPI:000270": {
+      "industry_code": "30121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000270"
+    },
+    "KOSPI:004540": {
+      "industry_code": "171",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004540"
+    },
+    "KOSPI:001260": {
+      "industry_code": "41221",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001260"
+    },
+    "KOSPI:008350": {
+      "industry_code": "24222",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008350"
+    },
+    "KOSPI:003920": {
+      "industry_code": "104",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003920"
+    },
+    "KOSPI:025860": {
+      "industry_code": "20312",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "025860"
+    },
+    "KOSPI:000320": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000320"
+    },
+    "KOSPI:005250": {
+      "industry_code": "715",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005250"
+    },
+    "KOSPI:004370": {
+      "industry_code": "108",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004370"
+    },
+    "KOSPI:000040": {
+      "industry_code": "319",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000040"
+    },
+    "KOSPI:019680": {
+      "industry_code": "851",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "019680"
+    },
+    "KOSPI:006370": {
+      "industry_code": "47111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006370"
+    },
+    "KOSPI:008060": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008060"
+    },
+    "KOSPI:000490": {
+      "industry_code": "29210",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000490"
+    },
+    "KOSPI:005750": {
+      "industry_code": "23222",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005750"
+    },
+    "KOSPI:006570": {
+      "industry_code": "25993",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006570"
+    },
+    "KOSPI:016710": {
+      "industry_code": "715",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "016710"
+    },
+    "KOSPI:003540": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003540"
+    },
+    "KOSPI:009190": {
+      "industry_code": "24122",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009190"
+    },
+    "KOSPI:014160": {
+      "industry_code": "1721",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014160"
+    },
+    "KOSPI:003090": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003090"
+    },
+    "KOSPI:000430": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000430"
+    },
+    "KOSPI:003220": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003220"
+    },
+    "KOSPI:024890": {
+      "industry_code": "22214",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "024890"
+    },
+    "KOSPI:012800": {
+      "industry_code": "24221",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "012800"
+    },
+    "KOSPI:015230": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "015230"
+    },
+    "KOSPI:001070": {
+      "industry_code": "132",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001070"
+    },
+    "KOSPI:001440": {
+      "industry_code": "28302",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001440"
+    },
+    "KOSPI:084010": {
+      "industry_code": "2411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "084010"
+    },
+    "KOSPI:001790": {
+      "industry_code": "105",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001790"
+    },
+    "KOSPI:001130": {
+      "industry_code": "105",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001130"
+    },
+    "KOSPI:003490": {
+      "industry_code": "511",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003490"
+    },
+    "KOSPI:005880": {
+      "industry_code": "50112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005880"
+    },
+    "KOSPI:003830": {
+      "industry_code": "20501",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003830"
+    },
+    "KOSPI:016090": {
+      "industry_code": "14112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "016090"
+    },
+    "KOSPI:004830": {
+      "industry_code": "22214",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004830"
+    },
+    "KOSPI:002150": {
+      "industry_code": "72121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002150"
+    },
+    "KOSPI:001230": {
+      "industry_code": "649",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001230"
+    },
+    "KOSPI:023450": {
+      "industry_code": "201",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "023450"
+    },
+    "KOSPI:004140": {
+      "industry_code": "529",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004140"
+    },
+    "KOSPI:092200": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "092200"
+    },
+    "KOSPI:024900": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "024900"
+    },
+    "KOSPI:000400": {
+      "industry_code": "65121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000400"
+    },
+    "KOSPI:020150": {
+      "industry_code": "2629",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "020150"
+    },
+    "KOSPI:007120": {
+      "industry_code": "620",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007120"
+    },
+    "KOSPI:085620": {
+      "industry_code": "65110",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "085620"
+    },
+    "KOSPI:006800": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006800"
+    },
+    "KOSPI:002070": {
+      "industry_code": "14120",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "002070"
+    },
+    "KOSPI:003960": {
+      "industry_code": "10211",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003960"
+    },
+    "KOSPI:016360": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "016360"
+    },
+    "KOSPI:004440": {
+      "industry_code": "23325",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004440"
+    },
+    "KOSPI:001290": {
+      "industry_code": "66121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001290"
+    },
+    "KOSPI:031210": {
+      "industry_code": "65122",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "031210"
+    },
+    "KOSPI:001430": {
+      "industry_code": "2411",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001430"
+    },
+    "KOSPI:009320": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009320"
+    },
+    "KOSPI:003060": {
+      "industry_code": "212",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003060"
+    },
+    "KOSPI:008600": {
+      "industry_code": "46413",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "008600"
+    },
+    "KOSPI:007660": {
+      "industry_code": "2622",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "007660"
+    },
+    "KOSPI:014990": {
+      "industry_code": "14112",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "014990"
+    },
+    "KOSPI:023800": {
+      "industry_code": "30310",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "023800"
+    },
+    "KOSPI:001620": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "001620"
+    },
+    "KOSPI:009140": {
+      "industry_code": "2629",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "009140"
+    },
+    "KOSPI:003690": {
+      "industry_code": "65200",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "003690"
+    },
+    "KOSPI:006890": {
+      "industry_code": "20121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "006890"
+    },
+    "KOSPI:004870": {
+      "industry_code": "23325",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "004870"
+    },
+    "KOSPI:088350": {
+      "industry_code": "65110",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "088350"
+    },
+    "KOSPI:042660": {
+      "industry_code": "3111",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "042660"
+    },
+    "KOSPI:011210": {
+      "industry_code": "303",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "011210"
+    },
+    "KOSPI:005440": {
+      "industry_code": "64992",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005440"
+    },
+    "KOSPI:005870": {
+      "industry_code": "2642",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "005870"
+    },
+    "KOSPI:000540": {
+      "industry_code": "65121",
+      "observed_at": "2026-12-02T12:06:22.917432+00:00",
+      "stock_code": "000540"
+    }
+  },
+  "historical_eligible": false,
+  "source": "OpenDART company.json",
+  "warning": "Current industry codes only, not historical membership or news themes. Missing mappings are unknown."
+}

@@ -1,0 +1,263 @@
+{
+  "checked_at_utc": "2026-12-02T13:09:49.673106+00:00",
+  "source_pilot": "2026-12-02T13:07:29.625557+00:00",
+  "checks": {
+    "20210106000409": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2020-07-01",
+      "period_end": "2020-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": -3234244265,
+        "revenue": 4894580286
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20210107000344": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2020-07-01",
+      "period_end": "2020-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 357880103,
+        "revenue": 14084251664
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20210108000778": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2020-07-01",
+      "period_end": "2020-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20210111000674": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2019-10-01",
+      "period_end": "2019-12-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20210114000180": {
+      "status": "nonstandard_period_review"
+    },
+    "20210120000065": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2019-10-01",
+      "period_end": "2019-12-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20210120000610": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2019-10-01",
+      "period_end": "2019-12-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20210121000029": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2017-10-01",
+      "period_end": "2017-12-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    }
+  },
+  "fallback": {
+    "20210108000631": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "04c6de54c6e02346332ca52e35bdc8c9ae8c928e12e5fce3b2451ecf9825101a",
+      "members": [
+        {
+          "name": "20210108000631.xml",
+          "sha256": "dac3e04378d41eef7a8aea122dfecae73551bbfe98c3e93d068defe51ffc17b6"
+        },
+        {
+          "name": "20210108000631_00760.xml",
+          "sha256": "170d2fd21966ca5dd0328cc2e117afab2a4804ca22d3ca51ec101f085ef767f5"
+        }
+      ],
+      "rows": []
+    },
+    "20210108000667": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "cc7bd69821a4797318c0ec3468708cc52aff5ad149f54d83a346cf12512faea2",
+      "members": [
+        {
+          "name": "20210108000667_00760.xml",
+          "sha256": "f89167a34a2705dac8592d7a0430189f337b7fc1e0ab28011de201ad57867b0c"
+        },
+        {
+          "name": "20210108000667_00761.xml",
+          "sha256": "8cb8e80bc580515b1298989e9dbb4111323d75639b03030073f0471de3760e8d"
+        },
+        {
+          "name": "20210108000667.xml",
+          "sha256": "dc35b69858d5c4512f0b7cc2c402df26429c4cb3d998f124d7fdd399972973f6"
+        }
+      ],
+      "rows": []
+    },
+    "20210113000662": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "e278dafa27066e15f564c7bd3de9f8cbfb53da00ea1d149c6bc1a84ad17d9a8f",
+      "members": [
+        {
+          "name": "20210113000662.xml",
+          "sha256": "d600481a1de557a8be499646ad7f094616e03423bbec522937d780ec548f5cab"
+        }
+      ],
+      "rows": []
+    },
+    "20210113000665": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "68aefc5112b46e506ea68afa4213e6af57bca92f0ce799e0ce063f3a7ab0927b",
+      "members": [
+        {
+          "name": "20210113000665.xml",
+          "sha256": "8115fa1c860f01fddbc8cbfa7faf9d9e1a307c78bd575f3ccf1f892421e1fc9b"
+        }
+      ],
+      "rows": []
+    },
+    "20210114000331": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "d5db361b63637e8b6d99dc62d0c214b534e0d6ab1f4681ce9151477298f2251b",
+      "members": [
+        {
+          "name": "20210114000331.xml",
+          "sha256": "c5682eec5f6a74807c07f7175b29d79a33314f047eccc4493995caffd7dd6a46"
+        }
+      ],
+      "rows": []
+    },
+    "20210114000350": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "0fcd866ec5c575312915b3d9bad0aaf52aabf04fd401c79385c1cb4d7f282d19",
+      "members": [
+        {
+          "name": "20210114000350.xml",
+          "sha256": "26a0edb8869c4aaa0608e7c139f7000d9f1f764f3f84b57bd00d5d8e237f0fea"
+        }
+      ],
+      "rows": []
+    },
+    "20210114000356": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "8e99cd7f432e594e4396ddb6825aef7d6167a6b1634ffad910346fd26c24672f",
+      "members": [
+        {
+          "name": "20210114000356.xml",
+          "sha256": "3e5a6288f27cb07e8c7021f815cdbf0be1447222ef14b2090d03a076e4fd047c"
+        }
+      ],
+      "rows": []
+    },
+    "20210114000374": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "ac704b5e1195fdcbe6ee665aa40e1ff894f1e56cffdc52b01271b3c42a38eecd",
+      "members": [
+        {
+          "name": "20210114000374.xml",
+          "sha256": "ab57dc4e329498b59d36fb135cfa89ad0679908d5a4ae730b62d8798f9906075"
+        }
+      ],
+      "rows": []
+    },
+    "20210115000283": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "38672acc83fc57e1c1659e98e51bd0e4444e2cb62fb46ff3477fe6730d108952",
+      "members": [
+        {
+          "name": "20210115000283.xml",
+          "sha256": "a5c6a8c27fb8e19294f0594941db8059bcb791b62ba552a0e5a957bdfe6ca2bc"
+        }
+      ],
+      "rows": []
+    },
+    "20210115000288": {
+      "status": "document_no_matching_rows",
+      "archive_sha256": "8598a2d40afc54cf816267c6d3410088d4e97f01cecbd92f680a8eebda820d39",
+      "members": [
+        {
+          "name": "20210115000288.xml",
+          "sha256": "fce729cfd9b9fdb8be97eb2c31683ee59973cde8adcdee5f39edc5728050fc69"
+        }
+      ],
+      "rows": []
+    }
+  },
+  "check_counts": {
+    "candidate_quarter_pair": 2,
+    "missing_or_conflicting_quarter_facts": 5,
+    "nonstandard_period_review": 1
+  },
+  "fallback_counts": {
+    "document_no_matching_rows": 10
+  },
+  "verified": false,
+  "historical_eligible": false,
+  "warning": "Quarter candidates only. Table snippets omit full headers and are never interpreted as verified numbers. Original receipts, taxonomy namespaces, statement scope, adjustments, fiscal calendar and availability require review."
+}

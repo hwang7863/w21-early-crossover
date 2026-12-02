@@ -1,0 +1,1232 @@
+{
+  "checked_at_utc": "2026-12-02T11:58:28.897174+00:00",
+  "source_scan": "2026-12-02T11:38:35.868061+00:00",
+  "historical_eligible": false,
+  "companies": [
+    {
+      "code": "KOSDAQ:020400",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -3688919145,
+        "receipt": "20261113001371"
+      },
+      "op_q2": null,
+      "op_yoy": {
+        "amount": -431791121,
+        "receipt": "20261113001371"
+      },
+      "sales_q3": {
+        "amount": 27882917656,
+        "receipt": "20261113001371"
+      },
+      "sales_yoy": {
+        "amount": 27539835280,
+        "receipt": "20261113001371"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": null,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.012457677125220723,
+      "operating_margin": -0.13230032776739195
+    },
+    {
+      "code": "KOSDAQ:023410",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 6388943212,
+        "receipt": "20261116001879"
+      },
+      "op_q2": {
+        "amount": 14248462458,
+        "receipt": "20260814003236"
+      },
+      "op_yoy": {
+        "amount": 7433780682,
+        "receipt": "20261116001879"
+      },
+      "sales_q3": {
+        "amount": 336525479084,
+        "receipt": "20261116001879"
+      },
+      "sales_yoy": {
+        "amount": 320239374477,
+        "receipt": "20261116001879"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.14055263595951217,
+      "revenue_growth_yoy": 0.05085603428247287,
+      "operating_margin": 0.018985020775812517
+    },
+    {
+      "code": "KOSDAQ:035900",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 47981301598,
+        "receipt": "20261113001566"
+      },
+      "op_q2": {
+        "amount": 30997855609,
+        "receipt": "20260814003204"
+      },
+      "op_yoy": {
+        "amount": 40791993344,
+        "receipt": "20261113001566"
+      },
+      "sales_q3": {
+        "amount": 267453456615,
+        "receipt": "20261113001566"
+      },
+      "sales_yoy": {
+        "amount": 232626102344,
+        "receipt": "20261113001566"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.1762431218639493,
+      "revenue_growth_yoy": 0.1497138709717898,
+      "operating_margin": 0.17940056638366508
+    },
+    {
+      "code": "KOSDAQ:036630",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 4722969658,
+        "receipt": "20261116001658"
+      },
+      "op_q2": {
+        "amount": 1378155715,
+        "receipt": "20260814003926"
+      },
+      "op_yoy": {
+        "amount": -3584262274,
+        "receipt": "20261116001658"
+      },
+      "sales_q3": {
+        "amount": 72821103826,
+        "receipt": "20261116001658"
+      },
+      "sales_yoy": {
+        "amount": 71894368795,
+        "receipt": "20261116001658"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": true,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.012890231133991792,
+      "operating_margin": 0.06485715554772618
+    },
+    {
+      "code": "KOSDAQ:043710",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 2733382602,
+        "receipt": "20261116000402"
+      },
+      "op_q2": {
+        "amount": -600054600,
+        "receipt": "20261007000219"
+      },
+      "op_yoy": {
+        "amount": -1971509933,
+        "receipt": "20261116000402"
+      },
+      "sales_q3": {
+        "amount": 48612301696,
+        "receipt": "20261116000402"
+      },
+      "sales_yoy": {
+        "amount": 9905295551,
+        "receipt": "20261116000402"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": true,
+      "turnaround_yoy": true,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 3.9077083511245956,
+      "operating_margin": 0.056228207812363526
+    },
+    {
+      "code": "KOSDAQ:053030",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 1455822278,
+        "receipt": "20261113001315"
+      },
+      "op_q2": {
+        "amount": -9154005878,
+        "receipt": "20261014000320"
+      },
+      "op_yoy": {
+        "amount": 241897913,
+        "receipt": "20261113001315"
+      },
+      "sales_q3": {
+        "amount": 51499724367,
+        "receipt": "20261113001315"
+      },
+      "sales_yoy": {
+        "amount": 45362734825,
+        "receipt": "20261113001315"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": true,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 5.018333353706941,
+      "revenue_growth_yoy": 0.13528702724108732,
+      "operating_margin": 0.028268545043570407
+    },
+    {
+      "code": "KOSDAQ:058630",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 2701765280,
+        "receipt": "20261113000740"
+      },
+      "op_q2": {
+        "amount": 2442698576,
+        "receipt": "20260814001737"
+      },
+      "op_yoy": {
+        "amount": 4136437764,
+        "receipt": "20261113000740"
+      },
+      "sales_q3": {
+        "amount": 20777803145,
+        "receipt": "20261113000740"
+      },
+      "sales_yoy": {
+        "amount": 21500747789,
+        "receipt": "20261113000740"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.3468376815641121,
+      "revenue_growth_yoy": -0.033624162800973134,
+      "operating_margin": 0.13003132531122072
+    },
+    {
+      "code": "KOSDAQ:073490",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 9347451583,
+        "receipt": "20261113001206"
+      },
+      "op_q2": {
+        "amount": 5643627045,
+        "receipt": "20260814002341"
+      },
+      "op_yoy": {
+        "amount": -2524891992,
+        "receipt": "20261113001206"
+      },
+      "sales_q3": {
+        "amount": 77363482094,
+        "receipt": "20261113001206"
+      },
+      "sales_yoy": {
+        "amount": 41590963583,
+        "receipt": "20261113001206"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": true,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.8601031433092776,
+      "operating_margin": 0.12082511451129409
+    },
+    {
+      "code": "KOSDAQ:086040",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 578953401,
+        "receipt": "20261116001445"
+      },
+      "op_q2": {
+        "amount": -182172291,
+        "receipt": "20260814003645"
+      },
+      "op_yoy": {
+        "amount": -1363580969,
+        "receipt": "20261116001445"
+      },
+      "sales_q3": {
+        "amount": 16061605913,
+        "receipt": "20261116001445"
+      },
+      "sales_yoy": {
+        "amount": 11901296763,
+        "receipt": "20261116001445"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": true,
+      "turnaround_yoy": true,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.34956771794263686,
+      "operating_margin": 0.03604579791933536
+    },
+    {
+      "code": "KOSDAQ:086900",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 15530675982,
+        "receipt": "20261113001390"
+      },
+      "op_q2": {
+        "amount": 4764632327,
+        "receipt": "20260813001719"
+      },
+      "op_yoy": {
+        "amount": 8898799758,
+        "receipt": "20261113001390"
+      },
+      "sales_q3": {
+        "amount": 59315344002,
+        "receipt": "20261113001390"
+      },
+      "sales_yoy": {
+        "amount": 61016714571,
+        "receipt": "20261113001390"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.7452551360129167,
+      "revenue_growth_yoy": -0.02788368041383571,
+      "operating_margin": 0.26183235119527143
+    },
+    {
+      "code": "KOSDAQ:108490",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -2611011108,
+        "receipt": "20261116000816"
+      },
+      "op_q2": {
+        "amount": 1981067351,
+        "receipt": "20260814003380"
+      },
+      "op_yoy": {
+        "amount": 224268003,
+        "receipt": "20261116000816"
+      },
+      "sales_q3": {
+        "amount": 13468759504,
+        "receipt": "20261116000816"
+      },
+      "sales_yoy": {
+        "amount": 9240449140,
+        "receipt": "20261116000816"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -12.642370169051713,
+      "revenue_growth_yoy": 0.45758710425627647,
+      "operating_margin": -0.1938568364239166
+    },
+    {
+      "code": "KOSDAQ:140410",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -4208946383,
+        "receipt": "20261116000781"
+      },
+      "op_q2": {
+        "amount": -4540625132,
+        "receipt": "20260814003105"
+      },
+      "op_yoy": {
+        "amount": -4651587291,
+        "receipt": "20261116000781"
+      },
+      "sales_q3": {
+        "amount": 2418886153,
+        "receipt": "20261116000781"
+      },
+      "sales_yoy": {
+        "amount": 2127744865,
+        "receipt": "20261116000781"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.13683092028047272,
+      "operating_margin": -1.7400349238346315
+    },
+    {
+      "code": "KOSDAQ:173940",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -615393236,
+        "receipt": "20261113001359"
+      },
+      "op_q2": {
+        "amount": -3386662972,
+        "receipt": "20260814003159"
+      },
+      "op_yoy": {
+        "amount": 1775695691,
+        "receipt": "20261113001359"
+      },
+      "sales_q3": {
+        "amount": 29027703238,
+        "receipt": "20261113001359"
+      },
+      "sales_yoy": {
+        "amount": 29536287265,
+        "receipt": "20261113001359"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -1.3465645826134969,
+      "revenue_growth_yoy": -0.017218955870688002,
+      "operating_margin": -0.021200204196465403
+    },
+    {
+      "code": "KOSDAQ:187270",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 2003749742,
+        "receipt": "20261116000725"
+      },
+      "op_q2": {
+        "amount": 684273625,
+        "receipt": "20260814002176"
+      },
+      "op_yoy": {
+        "amount": 487932062,
+        "receipt": "20261116000725"
+      },
+      "sales_q3": {
+        "amount": 15768585231,
+        "receipt": "20261116000725"
+      },
+      "sales_yoy": {
+        "amount": 14038737582,
+        "receipt": "20261116000725"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 3.1066162649504268,
+      "revenue_growth_yoy": 0.12321960139905697,
+      "operating_margin": 0.1270722587122629
+    },
+    {
+      "code": "KOSDAQ:199430",
+      "status": "unresolved_account_or_receipt",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": null,
+      "op_q2": null,
+      "op_yoy": null,
+      "sales_q3": null,
+      "sales_yoy": null,
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": null,
+      "operating_margin": null
+    },
+    {
+      "code": "KOSDAQ:206650",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 21851617391,
+        "receipt": "20261113000054"
+      },
+      "op_q2": null,
+      "op_yoy": {
+        "amount": 18907297050,
+        "receipt": "20261113000054"
+      },
+      "sales_q3": {
+        "amount": 49579566733,
+        "receipt": "20261113000054"
+      },
+      "sales_yoy": {
+        "amount": 41115380764,
+        "receipt": "20261113000054"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": null,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.15572402195902457,
+      "revenue_growth_yoy": 0.20586422432967266,
+      "operating_margin": 0.4407383692696861
+    },
+    {
+      "code": "KOSDAQ:218410",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 21670941545,
+        "receipt": "20261116000174"
+      },
+      "op_q2": {
+        "amount": 11186415355,
+        "receipt": "20260814001022"
+      },
+      "op_yoy": {
+        "amount": 7362813800,
+        "receipt": "20261116000174"
+      },
+      "sales_q3": {
+        "amount": 71079392691,
+        "receipt": "20261116000174"
+      },
+      "sales_yoy": {
+        "amount": 40496598375,
+        "receipt": "20261116000174"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 1.9432961546576122,
+      "revenue_growth_yoy": 0.7551941531681796,
+      "operating_margin": 0.3048836058463391
+    },
+    {
+      "code": "KOSDAQ:220180",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -430388773,
+        "receipt": "20261116001910"
+      },
+      "op_q2": {
+        "amount": -779075166,
+        "receipt": "20260814003834"
+      },
+      "op_yoy": {
+        "amount": 39401481,
+        "receipt": "20261116001910"
+      },
+      "sales_q3": {
+        "amount": 14695387349,
+        "receipt": "20261116001910"
+      },
+      "sales_yoy": {
+        "amount": 10216255717,
+        "receipt": "20261116001910"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -11.923162329862677,
+      "revenue_growth_yoy": 0.43843182434702177,
+      "operating_margin": -0.029287337773324318
+    },
+    {
+      "code": "KOSDAQ:222980",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 1299890674,
+        "receipt": "20261116000104"
+      },
+      "op_q2": {
+        "amount": 276094545,
+        "receipt": "20260814000537"
+      },
+      "op_yoy": {
+        "amount": -937699151,
+        "receipt": "20261116000104"
+      },
+      "sales_q3": {
+        "amount": 28566100585,
+        "receipt": "20261116000104"
+      },
+      "sales_yoy": {
+        "amount": 24766914568,
+        "receipt": "20261116000104"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": true,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.15339763080172797,
+      "operating_margin": 0.04550465927724731
+    },
+    {
+      "code": "KOSDAQ:227950",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 13283538211,
+        "receipt": "20261113001062"
+      },
+      "op_q2": {
+        "amount": 12908660391,
+        "receipt": "20260814002772"
+      },
+      "op_yoy": {
+        "amount": -530169719,
+        "receipt": "20261113001062"
+      },
+      "sales_q3": {
+        "amount": 22079626998,
+        "receipt": "20261113001062"
+      },
+      "sales_yoy": {
+        "amount": 3987123234,
+        "receipt": "20261113001062"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": true,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 4.537733774997736,
+      "operating_margin": 0.6016196837112892
+    },
+    {
+      "code": "KOSDAQ:238120",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 280940793,
+        "receipt": "20261116001248"
+      },
+      "op_q2": {
+        "amount": 644312418,
+        "receipt": "20260814002717"
+      },
+      "op_yoy": {
+        "amount": 544986681,
+        "receipt": "20261116001248"
+      },
+      "sales_q3": {
+        "amount": 3971843171,
+        "receipt": "20261116001248"
+      },
+      "sales_yoy": {
+        "amount": 3891740409,
+        "receipt": "20261116001248"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.4844997083515882,
+      "revenue_growth_yoy": 0.020582760816922674,
+      "operating_margin": 0.0707331032230225
+    },
+    {
+      "code": "KOSDAQ:356860",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 16594625748,
+        "receipt": "20261113000045"
+      },
+      "op_q2": {
+        "amount": 12772973583,
+        "receipt": "20260814000485"
+      },
+      "op_yoy": {
+        "amount": 8652412088,
+        "receipt": "20261113000045"
+      },
+      "sales_q3": {
+        "amount": 93965019309,
+        "receipt": "20261113000045"
+      },
+      "sales_yoy": {
+        "amount": 68887950289,
+        "receipt": "20261113000045"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.917919024108321,
+      "revenue_growth_yoy": 0.3640269294527738,
+      "operating_margin": 0.1766042924274753
+    },
+    {
+      "code": "KOSDAQ:362990",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -398190100,
+        "receipt": "20261116001650"
+      },
+      "op_q2": {
+        "amount": -248791120,
+        "receipt": "20260814004124"
+      },
+      "op_yoy": {
+        "amount": -68680809,
+        "receipt": "20261116001650"
+      },
+      "sales_q3": {
+        "amount": 4825566082,
+        "receipt": "20261116001650"
+      },
+      "sales_yoy": {
+        "amount": 5347017198,
+        "receipt": "20261116001650"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": -0.0975218699866991,
+      "operating_margin": -0.08251676450671803
+    },
+    {
+      "code": "KOSDAQ:381620",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -2173696072,
+        "receipt": "20261113000127"
+      },
+      "op_q2": {
+        "amount": -2530427985,
+        "receipt": "20260814000083"
+      },
+      "op_yoy": {
+        "amount": -3789657326,
+        "receipt": "20261113000127"
+      },
+      "sales_q3": {
+        "amount": 6164210932,
+        "receipt": "20261113000127"
+      },
+      "sales_yoy": {
+        "amount": 8204056495,
+        "receipt": "20261113000127"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": -0.2486386538468126,
+      "operating_margin": -0.3526316824617059
+    },
+    {
+      "code": "KOSDAQ:394800",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -1234554285,
+        "receipt": "20261113000438"
+      },
+      "op_q2": {
+        "amount": -1666940061,
+        "receipt": "20260813000733"
+      },
+      "op_yoy": {
+        "amount": -1268918961,
+        "receipt": "20261113000438"
+      },
+      "sales_q3": {
+        "amount": 4200155481,
+        "receipt": "20261113000438"
+      },
+      "sales_yoy": {
+        "amount": 3230229564,
+        "receipt": "20261113000438"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.30026532101914727,
+      "operating_margin": -0.29393061532714243
+    },
+    {
+      "code": "KOSDAQ:419540",
+      "status": "unresolved_account_or_receipt",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": null,
+      "op_q2": null,
+      "op_yoy": null,
+      "sales_q3": null,
+      "sales_yoy": null,
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": null,
+      "operating_margin": null
+    },
+    {
+      "code": "KOSDAQ:460940",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 387854279,
+        "receipt": "20261116001061"
+      },
+      "op_q2": {
+        "amount": -457578937,
+        "receipt": "20260814002213"
+      },
+      "op_yoy": {
+        "amount": -817597206,
+        "receipt": "20261116001061"
+      },
+      "sales_q3": {
+        "amount": 2288946565,
+        "receipt": "20261116001061"
+      },
+      "sales_yoy": {
+        "amount": 784153518,
+        "receipt": "20261116001061"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": true,
+      "turnaround_yoy": true,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 1.919003119233599,
+      "operating_margin": 0.16944662882508138
+    },
+    {
+      "code": "KOSDAQ:473980",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 5007888929,
+        "receipt": "20261116001035"
+      },
+      "op_q2": {
+        "amount": 3548362732,
+        "receipt": "20260814002565"
+      },
+      "op_yoy": {
+        "amount": 5430748628,
+        "receipt": "20261116001035"
+      },
+      "sales_q3": {
+        "amount": 21962313567,
+        "receipt": "20261116001035"
+      },
+      "sales_yoy": {
+        "amount": 27644632373,
+        "receipt": "20261116001035"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.07786397934528011,
+      "revenue_growth_yoy": -0.20554872024812365,
+      "operating_margin": 0.22802192099309262
+    },
+    {
+      "code": "KOSDAQ:494120",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": -2751195110,
+        "receipt": "20261116000942"
+      },
+      "op_q2": {
+        "amount": -1869245491,
+        "receipt": "20260804000366"
+      },
+      "op_yoy": {
+        "amount": -2079889397,
+        "receipt": "20261116000942"
+      },
+      "sales_q3": {
+        "amount": 1324504741,
+        "receipt": "20261116000942"
+      },
+      "sales_yoy": {
+        "amount": 1150974066,
+        "receipt": "20261116000942"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": null,
+      "revenue_growth_yoy": 0.15076853608272356,
+      "operating_margin": -2.0771500658599757
+    },
+    {
+      "code": "KOSPI:003230",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 196176543707,
+        "receipt": "20261116001082"
+      },
+      "op_q2": {
+        "amount": 176180637399,
+        "receipt": "20260814003053"
+      },
+      "op_yoy": {
+        "amount": 130899734461,
+        "receipt": "20261116001082"
+      },
+      "sales_q3": {
+        "amount": 791845162805,
+        "receipt": "20261116001082"
+      },
+      "sales_yoy": {
+        "amount": 632015696590,
+        "receipt": "20261116001082"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.4986779347932784,
+      "revenue_growth_yoy": 0.252888444191101,
+      "operating_margin": 0.24774609093029276
+    },
+    {
+      "code": "KOSPI:022100",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 16861135931,
+        "receipt": "20261113000526"
+      },
+      "op_q2": {
+        "amount": 9860765255,
+        "receipt": "20260814000366"
+      },
+      "op_yoy": {
+        "amount": 21659261676,
+        "receipt": "20261113000526"
+      },
+      "sales_q3": {
+        "amount": 265224693458,
+        "receipt": "20261113000526"
+      },
+      "sales_yoy": {
+        "amount": 244723536287,
+        "receipt": "20261113000526"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.22152766870703922,
+      "revenue_growth_yoy": 0.08377272362948052,
+      "operating_margin": 0.06357302448412507
+    },
+    {
+      "code": "KOSPI:034230",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 64121348429,
+        "receipt": "20261113001151"
+      },
+      "op_q2": {
+        "amount": 35550352992,
+        "receipt": "20260814002485"
+      },
+      "op_yoy": {
+        "amount": 39511532076,
+        "receipt": "20261113001151"
+      },
+      "sales_q3": {
+        "amount": 351655486887,
+        "receipt": "20261113001151"
+      },
+      "sales_yoy": {
+        "amount": 288247272465,
+        "receipt": "20261113001151"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.6228514830977268,
+      "revenue_growth_yoy": 0.21997854092339852,
+      "operating_margin": 0.1823413847360345
+    },
+    {
+      "code": "KOSPI:03473K",
+      "status": "unavailable",
+      "verified": false,
+      "historical_eligible": false
+    },
+    {
+      "code": "KOSPI:037270",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 3679194860,
+        "receipt": "20261116000643"
+      },
+      "op_q2": {
+        "amount": 4759710482,
+        "receipt": "20260814003232"
+      },
+      "op_yoy": {
+        "amount": 14068191099,
+        "receipt": "20261116000643"
+      },
+      "sales_q3": {
+        "amount": 63947758063,
+        "receipt": "20261116000643"
+      },
+      "sales_yoy": {
+        "amount": 69888918674,
+        "receipt": "20261116000643"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.7384742050979443,
+      "revenue_growth_yoy": -0.08500862116228769,
+      "operating_margin": 0.05753438386964769
+    },
+    {
+      "code": "KOSPI:039130",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 5131966005,
+        "receipt": "20261116000897"
+      },
+      "op_q2": {
+        "amount": 5440143063,
+        "receipt": "20260814004029"
+      },
+      "op_yoy": {
+        "amount": 8280688000,
+        "receipt": "20261116000897"
+      },
+      "sales_q3": {
+        "amount": 111697860247,
+        "receipt": "20261116000897"
+      },
+      "sales_yoy": {
+        "amount": 123286607356,
+        "receipt": "20261116000897"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.3802488386230709,
+      "revenue_growth_yoy": -0.09399842657310342,
+      "operating_margin": 0.045945069974049346
+    },
+    {
+      "code": "KOSPI:086280",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 566527899760,
+        "receipt": "20261116000562"
+      },
+      "op_q2": {
+        "amount": 495063379908,
+        "receipt": "20260814002854"
+      },
+      "op_yoy": {
+        "amount": 523988453875,
+        "receipt": "20261116000562"
+      },
+      "sales_q3": {
+        "amount": 9053643874200,
+        "receipt": "20261116000562"
+      },
+      "sales_yoy": {
+        "amount": 7355054260527,
+        "receipt": "20261116000562"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.08118393749024855,
+      "revenue_growth_yoy": 0.23094181953068205,
+      "operating_margin": 0.06257457302627333
+    },
+    {
+      "code": "KOSPI:128940",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 37809182554,
+        "receipt": "20261113001605"
+      },
+      "op_q2": {
+        "amount": 131093421067,
+        "receipt": "20260814004181"
+      },
+      "op_yoy": {
+        "amount": 55068868499,
+        "receipt": "20261113001605"
+      },
+      "sales_q3": {
+        "amount": 377416315908,
+        "receipt": "20261113001605"
+      },
+      "sales_yoy": {
+        "amount": 362345363924,
+        "receipt": "20261113001605"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.3134200214285031,
+      "revenue_growth_yoy": 0.041592782699880315,
+      "operating_margin": 0.10017898262569143
+    },
+    {
+      "code": "KOSPI:192080",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 63545908727,
+        "receipt": "20261116001237"
+      },
+      "op_q2": {
+        "amount": 70071579603,
+        "receipt": "20260814003909"
+      },
+      "op_yoy": {
+        "amount": 59152283808,
+        "receipt": "20261116001237"
+      },
+      "sales_q3": {
+        "amount": 195412606447,
+        "receipt": "20261116001237"
+      },
+      "sales_yoy": {
+        "amount": 186153548331,
+        "receipt": "20261116001237"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": 0.07427650525313756,
+      "revenue_growth_yoy": 0.04973882152134146,
+      "operating_margin": 0.32518837900171493
+    },
+    {
+      "code": "KOSPI:248170",
+      "status": "reported_provisional",
+      "verified": false,
+      "historical_eligible": false,
+      "op_q3": {
+        "amount": 6310371958,
+        "receipt": "20261116000601"
+      },
+      "op_q2": {
+        "amount": 4662432856,
+        "receipt": "20261001000289"
+      },
+      "op_yoy": {
+        "amount": 12786476643,
+        "receipt": "20261116000601"
+      },
+      "sales_q3": {
+        "amount": 110366431032,
+        "receipt": "20261116000601"
+      },
+      "sales_yoy": {
+        "amount": 108757155212,
+        "receipt": "20261116000601"
+      },
+      "scope": "CFS",
+      "currency": "KRW",
+      "turnaround_qoq": false,
+      "turnaround_yoy": false,
+      "operating_growth_yoy": -0.5064807816737666,
+      "revenue_growth_yoy": 0.014796965007617624,
+      "operating_margin": 0.05717655177388449
+    }
+  ],
+  "warning": "Current API statement values only. Receipt-specific original and restatements require independent verification; missing values are not zero."
+}

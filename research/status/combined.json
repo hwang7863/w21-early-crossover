@@ -1,0 +1,4578 @@
+{
+  "checked_at_utc": "2026-12-02T12:24:10.952005+00:00",
+  "source_scan": "2026-12-02T12:13:46.427213+00:00",
+  "latest_paired_date": "2026-11-30",
+  "latest_completed_week": "2026-11-27",
+  "sector_status": "insufficient_mapping_coverage",
+  "sector_coverage": 0.05411255411255411,
+  "unique_stock_count": 39,
+  "signal_count": 70,
+  "observations": [
+    {
+      "code": "KOSDAQ:020400",
+      "name": "대동금속",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:020400",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 2836.0,
+        "sma_medium": 2744.5,
+        "gap": 0.03333940608489705,
+        "prior_gap": -0.012822828246342732,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5404306220095694,
+        "rebound": 0.3768870380010412,
+        "base_reversal": true,
+        "turnover_ratio": 0.20527838139611485,
+        "medium_slope": -0.008668954307386678,
+        "research_only": true,
+        "name": "대동금속"
+      },
+      "financial": {
+        "code": "KOSDAQ:020400",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -3688919145,
+          "receipt": "20261113001371"
+        },
+        "op_q2": null,
+        "op_yoy": {
+          "amount": -431791121,
+          "receipt": "20261113001371"
+        },
+        "sales_q3": {
+          "amount": 27882917656,
+          "receipt": "20261113001371"
+        },
+        "sales_yoy": {
+          "amount": 27539835280,
+          "receipt": "20261113001371"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.012457677125220723,
+        "operating_margin": -0.13230032776739195
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": null,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:020400",
+      "name": "대동금속",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:020400",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 2836.0,
+        "sma_medium": 2762.6190476190477,
+        "gap": 0.026562096009652647,
+        "prior_gap": -0.01976088812980359,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5404306220095694,
+        "rebound": 0.3768870380010412,
+        "base_reversal": true,
+        "turnover_ratio": 0.20527838139611485,
+        "medium_slope": -0.009137489325362846,
+        "research_only": true,
+        "name": "대동금속"
+      },
+      "financial": {
+        "code": "KOSDAQ:020400",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -3688919145,
+          "receipt": "20261113001371"
+        },
+        "op_q2": null,
+        "op_yoy": {
+          "amount": -431791121,
+          "receipt": "20261113001371"
+        },
+        "sales_q3": {
+          "amount": 27882917656,
+          "receipt": "20261113001371"
+        },
+        "sales_yoy": {
+          "amount": 27539835280,
+          "receipt": "20261113001371"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.012457677125220723,
+        "operating_margin": -0.13230032776739195
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": null,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:023410",
+      "name": "유진기업",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:023410",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 3305.0,
+        "sma_medium": 3271.5,
+        "gap": 0.010239951092770871,
+        "prior_gap": -0.009113001215066863,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.36285097192224625,
+        "rebound": 0.12372881355932197,
+        "base_reversal": true,
+        "turnover_ratio": 0.6494228163184395,
+        "medium_slope": -0.006227217496962312,
+        "research_only": true,
+        "name": "유진기업"
+      },
+      "financial": {
+        "code": "KOSDAQ:023410",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 6388943212,
+          "receipt": "20261116001879"
+        },
+        "op_q2": {
+          "amount": 14248462458,
+          "receipt": "20260814003236"
+        },
+        "op_yoy": {
+          "amount": 7433780682,
+          "receipt": "20261116001879"
+        },
+        "sales_q3": {
+          "amount": 336525479084,
+          "receipt": "20261116001879"
+        },
+        "sales_yoy": {
+          "amount": 320239374477,
+          "receipt": "20261116001879"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.14055263595951217,
+        "revenue_growth_yoy": 0.05085603428247287,
+        "operating_margin": 0.018985020775812517
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:023410",
+      "name": "유진기업",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:023410",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 3305.0,
+        "sma_medium": 3293.095238095238,
+        "gap": 0.0036150676017641103,
+        "prior_gap": -0.014288797755234173,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.36285097192224625,
+        "rebound": 0.12372881355932197,
+        "base_reversal": true,
+        "turnover_ratio": 0.6494228163184395,
+        "medium_slope": -0.004892438304914037,
+        "research_only": true,
+        "name": "유진기업"
+      },
+      "financial": {
+        "code": "KOSDAQ:023410",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 6388943212,
+          "receipt": "20261116001879"
+        },
+        "op_q2": {
+          "amount": 14248462458,
+          "receipt": "20260814003236"
+        },
+        "op_yoy": {
+          "amount": 7433780682,
+          "receipt": "20261116001879"
+        },
+        "sales_q3": {
+          "amount": 336525479084,
+          "receipt": "20261116001879"
+        },
+        "sales_yoy": {
+          "amount": 320239374477,
+          "receipt": "20261116001879"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.14055263595951217,
+        "revenue_growth_yoy": 0.05085603428247287,
+        "operating_margin": 0.018985020775812517
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:035900",
+      "name": "JYP Ent.",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:035900",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 44260.0,
+        "sma_medium": 41959.52380952381,
+        "gap": 0.05482607955512675,
+        "prior_gap": -0.01180661577608133,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.38189655172413794,
+        "rebound": 0.39748953974895396,
+        "base_reversal": true,
+        "turnover_ratio": 1.5603543865272993,
+        "medium_slope": -0.0035057958722080063,
+        "research_only": true,
+        "name": "JYP Ent."
+      },
+      "financial": {
+        "code": "KOSDAQ:035900",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 47981301598,
+          "receipt": "20261113001566"
+        },
+        "op_q2": {
+          "amount": 30997855609,
+          "receipt": "20260814003204"
+        },
+        "op_yoy": {
+          "amount": 40791993344,
+          "receipt": "20261113001566"
+        },
+        "sales_q3": {
+          "amount": 267453456615,
+          "receipt": "20261113001566"
+        },
+        "sales_yoy": {
+          "amount": 232626102344,
+          "receipt": "20261113001566"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.1762431218639493,
+        "revenue_growth_yoy": 0.1497138709717898,
+        "operating_margin": 0.17940056638366508
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:036630",
+      "name": "세종텔레콤",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:036630",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 8180.0,
+        "sma_medium": 7779.0,
+        "gap": 0.051549042293354,
+        "prior_gap": -0.010046367851622828,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5896296296296296,
+        "rebound": 0.7075812274368232,
+        "base_reversal": true,
+        "turnover_ratio": 10.193307597818436,
+        "medium_slope": 0.0019319938176198814,
+        "research_only": true,
+        "name": "세종텔레콤"
+      },
+      "financial": {
+        "code": "KOSDAQ:036630",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 4722969658,
+          "receipt": "20261116001658"
+        },
+        "op_q2": {
+          "amount": 1378155715,
+          "receipt": "20260814003926"
+        },
+        "op_yoy": {
+          "amount": -3584262274,
+          "receipt": "20261116001658"
+        },
+        "sales_q3": {
+          "amount": 72821103826,
+          "receipt": "20261116001658"
+        },
+        "sales_yoy": {
+          "amount": 71894368795,
+          "receipt": "20261116001658"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.012890231133991792,
+        "operating_margin": 0.06485715554772618
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:036630",
+      "name": "세종텔레콤",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:036630",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 8180.0,
+        "sma_medium": 7844.761904761905,
+        "gap": 0.04273400509894376,
+        "prior_gap": -0.0007676592583421016,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5896296296296296,
+        "rebound": 0.7075812274368232,
+        "base_reversal": true,
+        "turnover_ratio": 10.193307597818436,
+        "medium_slope": 0.019872469510307633,
+        "research_only": true,
+        "name": "세종텔레콤"
+      },
+      "financial": {
+        "code": "KOSDAQ:036630",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 4722969658,
+          "receipt": "20261116001658"
+        },
+        "op_q2": {
+          "amount": 1378155715,
+          "receipt": "20260814003926"
+        },
+        "op_yoy": {
+          "amount": -3584262274,
+          "receipt": "20261116001658"
+        },
+        "sales_q3": {
+          "amount": 72821103826,
+          "receipt": "20261116001658"
+        },
+        "sales_yoy": {
+          "amount": 71894368795,
+          "receipt": "20261116001658"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.012890231133991792,
+        "operating_margin": 0.06485715554772618
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:043710",
+      "name": "코스리거글로벌",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:043710",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 3409.0,
+        "sma_medium": 3208.75,
+        "gap": 0.062407479548110656,
+        "prior_gap": -0.03541583764424994,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.4193181818181818,
+        "rebound": 0.8434442270058709,
+        "base_reversal": true,
+        "turnover_ratio": 17.686515123950546,
+        "medium_slope": 0.021488261042578616,
+        "research_only": true,
+        "name": "코스리거글로벌"
+      },
+      "financial": {
+        "code": "KOSDAQ:043710",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 2733382602,
+          "receipt": "20261116000402"
+        },
+        "op_q2": {
+          "amount": -600054600,
+          "receipt": "20261007000219"
+        },
+        "op_yoy": {
+          "amount": -1971509933,
+          "receipt": "20261116000402"
+        },
+        "sales_q3": {
+          "amount": 48612301696,
+          "receipt": "20261116000402"
+        },
+        "sales_yoy": {
+          "amount": 9905295551,
+          "receipt": "20261116000402"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 3.9077083511245956,
+        "operating_margin": 0.056228207812363526
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": true,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:043710",
+      "name": "코스리거글로벌",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:043710",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 3409.0,
+        "sma_medium": 3215.9523809523807,
+        "gap": 0.06002813356037606,
+        "prior_gap": -0.04387678437265219,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.4193181818181818,
+        "rebound": 0.8434442270058709,
+        "base_reversal": true,
+        "turnover_ratio": 17.686515123950546,
+        "medium_slope": 0.014800901577761039,
+        "research_only": true,
+        "name": "코스리거글로벌"
+      },
+      "financial": {
+        "code": "KOSDAQ:043710",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 2733382602,
+          "receipt": "20261116000402"
+        },
+        "op_q2": {
+          "amount": -600054600,
+          "receipt": "20261007000219"
+        },
+        "op_yoy": {
+          "amount": -1971509933,
+          "receipt": "20261116000402"
+        },
+        "sales_q3": {
+          "amount": 48612301696,
+          "receipt": "20261116000402"
+        },
+        "sales_yoy": {
+          "amount": 9905295551,
+          "receipt": "20261116000402"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 3.9077083511245956,
+        "operating_margin": 0.056228207812363526
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": true,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:053030",
+      "name": "바이넥스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:053030",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 6626.0,
+        "sma_medium": 6560.0,
+        "gap": 0.010060975609756051,
+        "prior_gap": -0.03454615090003832,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.3902439024390244,
+        "rebound": 0.4181818181818182,
+        "base_reversal": true,
+        "turnover_ratio": 2.6542630752545504,
+        "medium_slope": 0.004978935273841412,
+        "research_only": true,
+        "name": "바이넥스"
+      },
+      "financial": {
+        "code": "KOSDAQ:053030",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 1455822278,
+          "receipt": "20261113001315"
+        },
+        "op_q2": {
+          "amount": -9154005878,
+          "receipt": "20261014000320"
+        },
+        "op_yoy": {
+          "amount": 241897913,
+          "receipt": "20261113001315"
+        },
+        "sales_q3": {
+          "amount": 51499724367,
+          "receipt": "20261113001315"
+        },
+        "sales_yoy": {
+          "amount": 45362734825,
+          "receipt": "20261113001315"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 5.018333353706941,
+        "revenue_growth_yoy": 0.13528702724108732,
+        "operating_margin": 0.028268545043570407
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": true,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:053030",
+      "name": "바이넥스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:053030",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 6626.0,
+        "sma_medium": 6588.0952380952385,
+        "gap": 0.005753523671846672,
+        "prior_gap": -0.04086099434700685,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.3902439024390244,
+        "rebound": 0.4181818181818182,
+        "base_reversal": true,
+        "turnover_ratio": 2.6542630752545504,
+        "medium_slope": 0.002681548050442073,
+        "research_only": true,
+        "name": "바이넥스"
+      },
+      "financial": {
+        "code": "KOSDAQ:053030",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 1455822278,
+          "receipt": "20261113001315"
+        },
+        "op_q2": {
+          "amount": -9154005878,
+          "receipt": "20261014000320"
+        },
+        "op_yoy": {
+          "amount": 241897913,
+          "receipt": "20261113001315"
+        },
+        "sales_q3": {
+          "amount": 51499724367,
+          "receipt": "20261113001315"
+        },
+        "sales_yoy": {
+          "amount": 45362734825,
+          "receipt": "20261113001315"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 5.018333353706941,
+        "revenue_growth_yoy": 0.13528702724108732,
+        "operating_margin": 0.028268545043570407
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": true,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:058630",
+      "name": "엠게임",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:058630",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 3968.0,
+        "sma_medium": 4080.5,
+        "gap": -0.027570150716823894,
+        "prior_gap": -0.06076610210647726,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3382642998027613,
+        "rebound": 0.2488822652757079,
+        "base_reversal": true,
+        "turnover_ratio": 0.9473060529361077,
+        "medium_slope": -0.009166514903174883,
+        "research_only": true,
+        "name": "엠게임"
+      },
+      "financial": {
+        "code": "KOSDAQ:058630",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 2701765280,
+          "receipt": "20261113000740"
+        },
+        "op_q2": {
+          "amount": 2442698576,
+          "receipt": "20260814001737"
+        },
+        "op_yoy": {
+          "amount": 4136437764,
+          "receipt": "20261113000740"
+        },
+        "sales_q3": {
+          "amount": 20777803145,
+          "receipt": "20261113000740"
+        },
+        "sales_yoy": {
+          "amount": 21500747789,
+          "receipt": "20261113000740"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.3468376815641121,
+        "revenue_growth_yoy": -0.033624162800973134,
+        "operating_margin": 0.13003132531122072
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:073490",
+      "name": "LIG아큐버",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:073490",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 31670.0,
+        "sma_medium": 30560.0,
+        "gap": 0.03632198952879584,
+        "prior_gap": -0.057908529884182935,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.4761350407450524,
+        "rebound": 1.008888888888889,
+        "base_reversal": true,
+        "turnover_ratio": 6.330176837921495,
+        "medium_slope": 0.033392509933215075,
+        "research_only": true,
+        "name": "LIG아큐버"
+      },
+      "financial": {
+        "code": "KOSDAQ:073490",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 9347451583,
+          "receipt": "20261113001206"
+        },
+        "op_q2": {
+          "amount": 5643627045,
+          "receipt": "20260814002341"
+        },
+        "op_yoy": {
+          "amount": -2524891992,
+          "receipt": "20261113001206"
+        },
+        "sales_q3": {
+          "amount": 77363482094,
+          "receipt": "20261113001206"
+        },
+        "sales_yoy": {
+          "amount": 41590963583,
+          "receipt": "20261113001206"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.8601031433092776,
+        "operating_margin": 0.12082511451129409
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:073490",
+      "name": "LIG아큐버",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:073490",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 31670.0,
+        "sma_medium": 30316.666666666668,
+        "gap": 0.044639912039582175,
+        "prior_gap": -0.051536029828969765,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.4761350407450524,
+        "rebound": 1.008888888888889,
+        "base_reversal": true,
+        "turnover_ratio": 6.330176837921495,
+        "medium_slope": 0.03209856529139987,
+        "research_only": true,
+        "name": "LIG아큐버"
+      },
+      "financial": {
+        "code": "KOSDAQ:073490",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 9347451583,
+          "receipt": "20261113001206"
+        },
+        "op_q2": {
+          "amount": 5643627045,
+          "receipt": "20260814002341"
+        },
+        "op_yoy": {
+          "amount": -2524891992,
+          "receipt": "20261113001206"
+        },
+        "sales_q3": {
+          "amount": 77363482094,
+          "receipt": "20261113001206"
+        },
+        "sales_yoy": {
+          "amount": 41590963583,
+          "receipt": "20261113001206"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.8601031433092776,
+        "operating_margin": 0.12082511451129409
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:086040",
+      "name": "바이오톡스텍",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:086040",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 2211.8,
+        "sma_medium": 2234.45,
+        "gap": -0.01013672268343424,
+        "prior_gap": -0.024907832029493537,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.35728813559322037,
+        "rebound": 0.1946202531645569,
+        "base_reversal": true,
+        "turnover_ratio": 1.6394695523611549,
+        "medium_slope": 0.004608398525312474,
+        "research_only": true,
+        "name": "바이오톡스텍"
+      },
+      "financial": {
+        "code": "KOSDAQ:086040",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 578953401,
+          "receipt": "20261116001445"
+        },
+        "op_q2": {
+          "amount": -182172291,
+          "receipt": "20260814003645"
+        },
+        "op_yoy": {
+          "amount": -1363580969,
+          "receipt": "20261116001445"
+        },
+        "sales_q3": {
+          "amount": 16061605913,
+          "receipt": "20261116001445"
+        },
+        "sales_yoy": {
+          "amount": 11901296763,
+          "receipt": "20261116001445"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.34956771794263686,
+        "operating_margin": 0.03604579791933536
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:086040",
+      "name": "바이오톡스텍",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:086040",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 2211.8,
+        "sma_medium": 2226.1428571428573,
+        "gap": -0.00644291856510304,
+        "prior_gap": -0.024193341046406802,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.35728813559322037,
+        "rebound": 0.1946202531645569,
+        "base_reversal": true,
+        "turnover_ratio": 1.6394695523611549,
+        "medium_slope": 0.0016068903458028583,
+        "research_only": true,
+        "name": "바이오톡스텍"
+      },
+      "financial": {
+        "code": "KOSDAQ:086040",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 578953401,
+          "receipt": "20261116001445"
+        },
+        "op_q2": {
+          "amount": -182172291,
+          "receipt": "20260814003645"
+        },
+        "op_yoy": {
+          "amount": -1363580969,
+          "receipt": "20261116001445"
+        },
+        "sales_q3": {
+          "amount": 16061605913,
+          "receipt": "20261116001445"
+        },
+        "sales_yoy": {
+          "amount": 11901296763,
+          "receipt": "20261116001445"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.34956771794263686,
+        "operating_margin": 0.03604579791933536
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:086900",
+      "name": "메디톡스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:086900",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 68100.0,
+        "sma_medium": 69600.0,
+        "gap": -0.02155172413793105,
+        "prior_gap": -0.03503733486502014,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3618352450469239,
+        "rebound": 0.1748366013071896,
+        "base_reversal": true,
+        "turnover_ratio": 0.9082046892964799,
+        "medium_slope": -0.0005743825387708457,
+        "research_only": true,
+        "name": "메디톡스"
+      },
+      "financial": {
+        "code": "KOSDAQ:086900",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 15530675982,
+          "receipt": "20261113001390"
+        },
+        "op_q2": {
+          "amount": 4764632327,
+          "receipt": "20260813001719"
+        },
+        "op_yoy": {
+          "amount": 8898799758,
+          "receipt": "20261113001390"
+        },
+        "sales_q3": {
+          "amount": 59315344002,
+          "receipt": "20261113001390"
+        },
+        "sales_yoy": {
+          "amount": 61016714571,
+          "receipt": "20261113001390"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.7452551360129167,
+        "revenue_growth_yoy": -0.02788368041383571,
+        "operating_margin": 0.26183235119527143
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:086900",
+      "name": "메디톡스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:086900",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 68100.0,
+        "sma_medium": 69747.61904761905,
+        "gap": -0.023622584829658066,
+        "prior_gap": -0.04123921462055835,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3618352450469239,
+        "rebound": 0.1748366013071896,
+        "base_reversal": true,
+        "turnover_ratio": 0.9082046892964799,
+        "medium_slope": -0.0048916366600990635,
+        "research_only": true,
+        "name": "메디톡스"
+      },
+      "financial": {
+        "code": "KOSDAQ:086900",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 15530675982,
+          "receipt": "20261113001390"
+        },
+        "op_q2": {
+          "amount": 4764632327,
+          "receipt": "20260813001719"
+        },
+        "op_yoy": {
+          "amount": 8898799758,
+          "receipt": "20261113001390"
+        },
+        "sales_q3": {
+          "amount": 59315344002,
+          "receipt": "20261113001390"
+        },
+        "sales_yoy": {
+          "amount": 61016714571,
+          "receipt": "20261113001390"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.7452551360129167,
+        "revenue_growth_yoy": -0.02788368041383571,
+        "operating_margin": 0.26183235119527143
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:108490",
+      "name": "로보티즈",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:108490",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 251400.0,
+        "sma_medium": 256830.0,
+        "gap": -0.021142389907721104,
+        "prior_gap": -0.06613091585677244,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.665948275862069,
+        "rebound": 0.9516129032258065,
+        "base_reversal": true,
+        "turnover_ratio": 2.3191732328010257,
+        "medium_slope": 0.016725718018249847,
+        "research_only": true,
+        "name": "로보티즈"
+      },
+      "financial": {
+        "code": "KOSDAQ:108490",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -2611011108,
+          "receipt": "20261116000816"
+        },
+        "op_q2": {
+          "amount": 1981067351,
+          "receipt": "20260814003380"
+        },
+        "op_yoy": {
+          "amount": 224268003,
+          "receipt": "20261116000816"
+        },
+        "sales_q3": {
+          "amount": 13468759504,
+          "receipt": "20261116000816"
+        },
+        "sales_yoy": {
+          "amount": 9240449140,
+          "receipt": "20261116000816"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -12.642370169051713,
+        "revenue_growth_yoy": 0.45758710425627647,
+        "operating_margin": -0.1938568364239166
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:108490",
+      "name": "로보티즈",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:108490",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 251400.0,
+        "sma_medium": 254980.95238095237,
+        "gap": -0.014043999551787145,
+        "prior_gap": -0.061690279566633865,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.665948275862069,
+        "rebound": 0.9516129032258065,
+        "base_reversal": true,
+        "turnover_ratio": 2.3191732328010257,
+        "medium_slope": 0.014205621638002874,
+        "research_only": true,
+        "name": "로보티즈"
+      },
+      "financial": {
+        "code": "KOSDAQ:108490",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -2611011108,
+          "receipt": "20261116000816"
+        },
+        "op_q2": {
+          "amount": 1981067351,
+          "receipt": "20260814003380"
+        },
+        "op_yoy": {
+          "amount": 224268003,
+          "receipt": "20261116000816"
+        },
+        "sales_q3": {
+          "amount": 13468759504,
+          "receipt": "20261116000816"
+        },
+        "sales_yoy": {
+          "amount": 9240449140,
+          "receipt": "20261116000816"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -12.642370169051713,
+        "revenue_growth_yoy": 0.45758710425627647,
+        "operating_margin": -0.1938568364239166
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:140410",
+      "name": "메지온",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:140410",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 61840.0,
+        "sma_medium": 63590.47619047619,
+        "gap": -0.027527332634416646,
+        "prior_gap": -0.05401129943502825,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4294187425860023,
+        "rebound": 0.47873500545256276,
+        "base_reversal": true,
+        "turnover_ratio": 0.8496478892963355,
+        "medium_slope": 0.005951035781544212,
+        "research_only": true,
+        "name": "메지온"
+      },
+      "financial": {
+        "code": "KOSDAQ:140410",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -4208946383,
+          "receipt": "20261116000781"
+        },
+        "op_q2": {
+          "amount": -4540625132,
+          "receipt": "20260814003105"
+        },
+        "op_yoy": {
+          "amount": -4651587291,
+          "receipt": "20261116000781"
+        },
+        "sales_q3": {
+          "amount": 2418886153,
+          "receipt": "20261116000781"
+        },
+        "sales_yoy": {
+          "amount": 2127744865,
+          "receipt": "20261116000781"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.13683092028047272,
+        "operating_margin": -1.7400349238346315
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:173940",
+      "name": "에프엔씨엔터",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:173940",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 2141.4,
+        "sma_medium": 2158.05,
+        "gap": -0.0077152985333982516,
+        "prior_gap": -0.027515286270150097,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.43609022556390975,
+        "rebound": 0.17599999999999993,
+        "base_reversal": true,
+        "turnover_ratio": 1.3672699448975714,
+        "medium_slope": -0.00034741523068371194,
+        "research_only": true,
+        "name": "에프엔씨엔터"
+      },
+      "financial": {
+        "code": "KOSDAQ:173940",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -615393236,
+          "receipt": "20261113001359"
+        },
+        "op_q2": {
+          "amount": -3386662972,
+          "receipt": "20260814003159"
+        },
+        "op_yoy": {
+          "amount": 1775695691,
+          "receipt": "20261113001359"
+        },
+        "sales_q3": {
+          "amount": 29027703238,
+          "receipt": "20261113001359"
+        },
+        "sales_yoy": {
+          "amount": 29536287265,
+          "receipt": "20261113001359"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -1.3465645826134969,
+        "revenue_growth_yoy": -0.017218955870688002,
+        "operating_margin": -0.021200204196465403
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:173940",
+      "name": "에프엔씨엔터",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:173940",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 2141.4,
+        "sma_medium": 2161.0,
+        "gap": -0.009069875057843513,
+        "prior_gap": -0.027004480148308252,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.43609022556390975,
+        "rebound": 0.17599999999999993,
+        "base_reversal": true,
+        "turnover_ratio": 1.3672699448975714,
+        "medium_slope": 0.001544878727020027,
+        "research_only": true,
+        "name": "에프엔씨엔터"
+      },
+      "financial": {
+        "code": "KOSDAQ:173940",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -615393236,
+          "receipt": "20261113001359"
+        },
+        "op_q2": {
+          "amount": -3386662972,
+          "receipt": "20260814003159"
+        },
+        "op_yoy": {
+          "amount": 1775695691,
+          "receipt": "20261113001359"
+        },
+        "sales_q3": {
+          "amount": 29027703238,
+          "receipt": "20261113001359"
+        },
+        "sales_yoy": {
+          "amount": 29536287265,
+          "receipt": "20261113001359"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -1.3465645826134969,
+        "revenue_growth_yoy": -0.017218955870688002,
+        "operating_margin": -0.021200204196465403
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:187270",
+      "name": "신화콘텍",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:187270",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 2937.0,
+        "sma_medium": 2897.25,
+        "gap": 0.013719906808180138,
+        "prior_gap": -0.01723988564497969,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.34246575342465757,
+        "rebound": 0.3208333333333333,
+        "base_reversal": true,
+        "turnover_ratio": 1.972712680428917,
+        "medium_slope": 0.003985099194316888,
+        "research_only": true,
+        "name": "신화콘텍"
+      },
+      "financial": {
+        "code": "KOSDAQ:187270",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 2003749742,
+          "receipt": "20261116000725"
+        },
+        "op_q2": {
+          "amount": 684273625,
+          "receipt": "20260814002176"
+        },
+        "op_yoy": {
+          "amount": 487932062,
+          "receipt": "20261116000725"
+        },
+        "sales_q3": {
+          "amount": 15768585231,
+          "receipt": "20261116000725"
+        },
+        "sales_yoy": {
+          "amount": 14038737582,
+          "receipt": "20261116000725"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 3.1066162649504268,
+        "revenue_growth_yoy": 0.12321960139905697,
+        "operating_margin": 0.1270722587122629
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:187270",
+      "name": "신화콘텍",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:187270",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 2937.0,
+        "sma_medium": 2899.285714285714,
+        "gap": 0.01300813008130075,
+        "prior_gap": -0.019250720461094994,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.34246575342465757,
+        "rebound": 0.3208333333333333,
+        "base_reversal": true,
+        "turnover_ratio": 1.972712680428917,
+        "medium_slope": 0.002634829147797557,
+        "research_only": true,
+        "name": "신화콘텍"
+      },
+      "financial": {
+        "code": "KOSDAQ:187270",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 2003749742,
+          "receipt": "20261116000725"
+        },
+        "op_q2": {
+          "amount": 684273625,
+          "receipt": "20260814002176"
+        },
+        "op_yoy": {
+          "amount": 487932062,
+          "receipt": "20261116000725"
+        },
+        "sales_q3": {
+          "amount": 15768585231,
+          "receipt": "20261116000725"
+        },
+        "sales_yoy": {
+          "amount": 14038737582,
+          "receipt": "20261116000725"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 3.1066162649504268,
+        "revenue_growth_yoy": 0.12321960139905697,
+        "operating_margin": 0.1270722587122629
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:199430",
+      "name": "케이엔알시스템",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:199430",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 15280.0,
+        "sma_medium": 15180.5,
+        "gap": 0.006554461315503524,
+        "prior_gap": -0.026124427686506912,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5444325481798715,
+        "rebound": 1.0211515863689775,
+        "base_reversal": true,
+        "turnover_ratio": 1.1502400406558622,
+        "medium_slope": 0.022118233234581286,
+        "research_only": true,
+        "name": "케이엔알시스템"
+      },
+      "financial": {
+        "code": "KOSDAQ:199430",
+        "status": "unresolved_account_or_receipt",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": null,
+        "op_q2": null,
+        "op_yoy": null,
+        "sales_q3": null,
+        "sales_yoy": null,
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": null,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": null,
+        "operating_margin": null
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": null,
+        "F2_cross_profit_yoy": null,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:199430",
+      "name": "케이엔알시스템",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:199430",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 15280.0,
+        "sma_medium": 14963.809523809523,
+        "gap": 0.021130346232179242,
+        "prior_gap": -0.015320776736797659,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5444325481798715,
+        "rebound": 1.0211515863689775,
+        "base_reversal": true,
+        "turnover_ratio": 1.1502400406558622,
+        "medium_slope": 0.01870522255000484,
+        "research_only": true,
+        "name": "케이엔알시스템"
+      },
+      "financial": {
+        "code": "KOSDAQ:199430",
+        "status": "unresolved_account_or_receipt",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": null,
+        "op_q2": null,
+        "op_yoy": null,
+        "sales_q3": null,
+        "sales_yoy": null,
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": null,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": null,
+        "operating_margin": null
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": null,
+        "F2_cross_profit_yoy": null,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:206650",
+      "name": "유바이오로직스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:206650",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 8302.0,
+        "sma_medium": 8377.0,
+        "gap": -0.008953085830249452,
+        "prior_gap": -0.04843065474404373,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4069965870307167,
+        "rebound": 0.3237410071942446,
+        "base_reversal": true,
+        "turnover_ratio": 1.434801704271837,
+        "medium_slope": 0.005461201464322052,
+        "research_only": true,
+        "name": "유바이오로직스"
+      },
+      "financial": {
+        "code": "KOSDAQ:206650",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 21851617391,
+          "receipt": "20261113000054"
+        },
+        "op_q2": null,
+        "op_yoy": {
+          "amount": 18907297050,
+          "receipt": "20261113000054"
+        },
+        "sales_q3": {
+          "amount": 49579566733,
+          "receipt": "20261113000054"
+        },
+        "sales_yoy": {
+          "amount": 41115380764,
+          "receipt": "20261113000054"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.15572402195902457,
+        "revenue_growth_yoy": 0.20586422432967266,
+        "operating_margin": 0.4407383692696861
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:206650",
+      "name": "유바이오로직스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:206650",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 8302.0,
+        "sma_medium": 8372.857142857143,
+        "gap": -0.008462719672410857,
+        "prior_gap": -0.05048477244211247,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4069965870307167,
+        "rebound": 0.3237410071942446,
+        "base_reversal": true,
+        "turnover_ratio": 1.434801704271837,
+        "medium_slope": 0.0027945705486485117,
+        "research_only": true,
+        "name": "유바이오로직스"
+      },
+      "financial": {
+        "code": "KOSDAQ:206650",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 21851617391,
+          "receipt": "20261113000054"
+        },
+        "op_q2": null,
+        "op_yoy": {
+          "amount": 18907297050,
+          "receipt": "20261113000054"
+        },
+        "sales_q3": {
+          "amount": 49579566733,
+          "receipt": "20261113000054"
+        },
+        "sales_yoy": {
+          "amount": 41115380764,
+          "receipt": "20261113000054"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.15572402195902457,
+        "revenue_growth_yoy": 0.20586422432967266,
+        "operating_margin": 0.4407383692696861
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:218410",
+      "name": "RFHIC",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:218410",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 51940.0,
+        "sma_medium": 51062.5,
+        "gap": 0.01718482252141973,
+        "prior_gap": -0.05138261430769997,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.6409185803757829,
+        "rebound": 0.9244186046511629,
+        "base_reversal": true,
+        "turnover_ratio": 2.0073422424072804,
+        "medium_slope": 0.013999900709924074,
+        "research_only": true,
+        "name": "RFHIC"
+      },
+      "financial": {
+        "code": "KOSDAQ:218410",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 21670941545,
+          "receipt": "20261116000174"
+        },
+        "op_q2": {
+          "amount": 11186415355,
+          "receipt": "20260814001022"
+        },
+        "op_yoy": {
+          "amount": 7362813800,
+          "receipt": "20261116000174"
+        },
+        "sales_q3": {
+          "amount": 71079392691,
+          "receipt": "20261116000174"
+        },
+        "sales_yoy": {
+          "amount": 40496598375,
+          "receipt": "20261116000174"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 1.9432961546576122,
+        "revenue_growth_yoy": 0.7551941531681796,
+        "operating_margin": 0.3048836058463391
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:218410",
+      "name": "RFHIC",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:218410",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 51940.0,
+        "sma_medium": 51111.90476190476,
+        "gap": 0.01620161177621471,
+        "prior_gap": -0.058012113244753305,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.6409185803757829,
+        "rebound": 0.9244186046511629,
+        "base_reversal": true,
+        "turnover_ratio": 2.0073422424072804,
+        "medium_slope": 0.007887694257946443,
+        "research_only": true,
+        "name": "RFHIC"
+      },
+      "financial": {
+        "code": "KOSDAQ:218410",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 21670941545,
+          "receipt": "20261116000174"
+        },
+        "op_q2": {
+          "amount": 11186415355,
+          "receipt": "20260814001022"
+        },
+        "op_yoy": {
+          "amount": 7362813800,
+          "receipt": "20261116000174"
+        },
+        "sales_q3": {
+          "amount": 71079392691,
+          "receipt": "20261116000174"
+        },
+        "sales_yoy": {
+          "amount": 40496598375,
+          "receipt": "20261116000174"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 1.9432961546576122,
+        "revenue_growth_yoy": 0.7551941531681796,
+        "operating_margin": 0.3048836058463391
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:220180",
+      "name": "폴라리스AI핸디",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:220180",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 1383.8,
+        "sma_medium": 1395.2,
+        "gap": -0.008170871559633142,
+        "prior_gap": -0.02363447261772411,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.31555051078320095,
+        "rebound": 0.165837479270315,
+        "base_reversal": true,
+        "turnover_ratio": 1.6908999283517223,
+        "medium_slope": 0.0007531470788653127,
+        "research_only": true,
+        "name": "폴라리스AI핸디"
+      },
+      "financial": {
+        "code": "KOSDAQ:220180",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -430388773,
+          "receipt": "20261116001910"
+        },
+        "op_q2": {
+          "amount": -779075166,
+          "receipt": "20260814003834"
+        },
+        "op_yoy": {
+          "amount": 39401481,
+          "receipt": "20261116001910"
+        },
+        "sales_q3": {
+          "amount": 14695387349,
+          "receipt": "20261116001910"
+        },
+        "sales_yoy": {
+          "amount": 10216255717,
+          "receipt": "20261116001910"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -11.923162329862677,
+        "revenue_growth_yoy": 0.43843182434702177,
+        "operating_margin": -0.029287337773324318
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:220180",
+      "name": "폴라리스AI핸디",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:220180",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 1383.8,
+        "sma_medium": 1394.7142857142858,
+        "gap": -0.007825463484584683,
+        "prior_gap": -0.026489118959234337,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.31555051078320095,
+        "rebound": 0.165837479270315,
+        "base_reversal": true,
+        "turnover_ratio": 1.6908999283517223,
+        "medium_slope": -0.002520178455879818,
+        "research_only": true,
+        "name": "폴라리스AI핸디"
+      },
+      "financial": {
+        "code": "KOSDAQ:220180",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -430388773,
+          "receipt": "20261116001910"
+        },
+        "op_q2": {
+          "amount": -779075166,
+          "receipt": "20260814003834"
+        },
+        "op_yoy": {
+          "amount": 39401481,
+          "receipt": "20261116001910"
+        },
+        "sales_q3": {
+          "amount": 14695387349,
+          "receipt": "20261116001910"
+        },
+        "sales_yoy": {
+          "amount": 10216255717,
+          "receipt": "20261116001910"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -11.923162329862677,
+        "revenue_growth_yoy": 0.43843182434702177,
+        "operating_margin": -0.029287337773324318
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:222980",
+      "name": "한국맥널티",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:222980",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 2039.6,
+        "sma_medium": 2087.8,
+        "gap": -0.023086502538557485,
+        "prior_gap": -0.07027962780409225,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.34471544715447155,
+        "rebound": 0.40818858560794036,
+        "base_reversal": true,
+        "turnover_ratio": 3.447722622113156,
+        "medium_slope": 0.0039672044432690345,
+        "research_only": true,
+        "name": "한국맥널티"
+      },
+      "financial": {
+        "code": "KOSDAQ:222980",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 1299890674,
+          "receipt": "20261116000104"
+        },
+        "op_q2": {
+          "amount": 276094545,
+          "receipt": "20260814000537"
+        },
+        "op_yoy": {
+          "amount": -937699151,
+          "receipt": "20261116000104"
+        },
+        "sales_q3": {
+          "amount": 28566100585,
+          "receipt": "20261116000104"
+        },
+        "sales_yoy": {
+          "amount": 24766914568,
+          "receipt": "20261116000104"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.15339763080172797,
+        "operating_margin": 0.04550465927724731
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:222980",
+      "name": "한국맥널티",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:222980",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 2039.6,
+        "sma_medium": 2088.6190476190477,
+        "gap": -0.023469597136408282,
+        "prior_gap": -0.07050204894576595,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.34471544715447155,
+        "rebound": 0.40818858560794036,
+        "base_reversal": true,
+        "turnover_ratio": 3.447722622113156,
+        "medium_slope": 0.00412078478056821,
+        "research_only": true,
+        "name": "한국맥널티"
+      },
+      "financial": {
+        "code": "KOSDAQ:222980",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 1299890674,
+          "receipt": "20261116000104"
+        },
+        "op_q2": {
+          "amount": 276094545,
+          "receipt": "20260814000537"
+        },
+        "op_yoy": {
+          "amount": -937699151,
+          "receipt": "20261116000104"
+        },
+        "sales_q3": {
+          "amount": 28566100585,
+          "receipt": "20261116000104"
+        },
+        "sales_yoy": {
+          "amount": 24766914568,
+          "receipt": "20261116000104"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.15339763080172797,
+        "operating_margin": 0.04550465927724731
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:227950",
+      "name": "엔투텍",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:227950",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 1253.0,
+        "sma_medium": 1263.2,
+        "gap": -0.008074730842305256,
+        "prior_gap": -0.03124751530571679,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4851129363449692,
+        "rebound": 0.5316184351554127,
+        "base_reversal": true,
+        "turnover_ratio": 0.6820817880669922,
+        "medium_slope": 0.004373061938458989,
+        "research_only": true,
+        "name": "엔투텍"
+      },
+      "financial": {
+        "code": "KOSDAQ:227950",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 13283538211,
+          "receipt": "20261113001062"
+        },
+        "op_q2": {
+          "amount": 12908660391,
+          "receipt": "20260814002772"
+        },
+        "op_yoy": {
+          "amount": -530169719,
+          "receipt": "20261113001062"
+        },
+        "sales_q3": {
+          "amount": 22079626998,
+          "receipt": "20261113001062"
+        },
+        "sales_yoy": {
+          "amount": 3987123234,
+          "receipt": "20261113001062"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 4.537733774997736,
+        "operating_margin": 0.6016196837112892
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:227950",
+      "name": "엔투텍",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:227950",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 1253.0,
+        "sma_medium": 1265.857142857143,
+        "gap": -0.010156867170748263,
+        "prior_gap": -0.029089667210564163,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4851129363449692,
+        "rebound": 0.5316184351554127,
+        "base_reversal": true,
+        "turnover_ratio": 0.6820817880669922,
+        "medium_slope": 0.008727659090046691,
+        "research_only": true,
+        "name": "엔투텍"
+      },
+      "financial": {
+        "code": "KOSDAQ:227950",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 13283538211,
+          "receipt": "20261113001062"
+        },
+        "op_q2": {
+          "amount": 12908660391,
+          "receipt": "20260814002772"
+        },
+        "op_yoy": {
+          "amount": -530169719,
+          "receipt": "20261113001062"
+        },
+        "sales_q3": {
+          "amount": 22079626998,
+          "receipt": "20261113001062"
+        },
+        "sales_yoy": {
+          "amount": 3987123234,
+          "receipt": "20261113001062"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 4.537733774997736,
+        "operating_margin": 0.6016196837112892
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:238120",
+      "name": "얼라인드",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:238120",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 2806.0,
+        "sma_medium": 2877.5,
+        "gap": -0.024847958297132933,
+        "prior_gap": -0.06395499783643444,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.36707152496626183,
+        "rebound": 0.3113006396588487,
+        "base_reversal": true,
+        "turnover_ratio": 1.4246396095969243,
+        "medium_slope": -0.0038944180008654294,
+        "research_only": true,
+        "name": "얼라인드"
+      },
+      "financial": {
+        "code": "KOSDAQ:238120",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 280940793,
+          "receipt": "20261116001248"
+        },
+        "op_q2": {
+          "amount": 644312418,
+          "receipt": "20260814002717"
+        },
+        "op_yoy": {
+          "amount": 544986681,
+          "receipt": "20261116001248"
+        },
+        "sales_q3": {
+          "amount": 3971843171,
+          "receipt": "20261116001248"
+        },
+        "sales_yoy": {
+          "amount": 3891740409,
+          "receipt": "20261116001248"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.4844997083515882,
+        "revenue_growth_yoy": 0.020582760816922674,
+        "operating_margin": 0.0707331032230225
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:356860",
+      "name": "티엘비",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:356860",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 37890.0,
+        "sma_medium": 37420.0,
+        "gap": 0.012560128273650495,
+        "prior_gap": -0.05002552322613574,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.8432,
+        "rebound": 1.0408163265306123,
+        "base_reversal": true,
+        "turnover_ratio": 1.5274872178805834,
+        "medium_slope": -0.044920877998979036,
+        "research_only": true,
+        "name": "티엘비"
+      },
+      "financial": {
+        "code": "KOSDAQ:356860",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 16594625748,
+          "receipt": "20261113000045"
+        },
+        "op_q2": {
+          "amount": 12772973583,
+          "receipt": "20260814000485"
+        },
+        "op_yoy": {
+          "amount": 8652412088,
+          "receipt": "20261113000045"
+        },
+        "sales_q3": {
+          "amount": 93965019309,
+          "receipt": "20261113000045"
+        },
+        "sales_yoy": {
+          "amount": 68887950289,
+          "receipt": "20261113000045"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.917919024108321,
+        "revenue_growth_yoy": 0.3640269294527738,
+        "operating_margin": 0.1766042924274753
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:362990",
+      "name": "드림인사이트",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:362990",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 1266.0,
+        "sma_medium": 1228.9,
+        "gap": 0.03018960045569208,
+        "prior_gap": -0.02780638516992795,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.3560551124002901,
+        "rebound": 0.7353603603603605,
+        "base_reversal": true,
+        "turnover_ratio": 10.226414312365515,
+        "medium_slope": 0.012481977342945427,
+        "research_only": true,
+        "name": "드림인사이트"
+      },
+      "financial": {
+        "code": "KOSDAQ:362990",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -398190100,
+          "receipt": "20261116001650"
+        },
+        "op_q2": {
+          "amount": -248791120,
+          "receipt": "20260814004124"
+        },
+        "op_yoy": {
+          "amount": -68680809,
+          "receipt": "20261116001650"
+        },
+        "sales_q3": {
+          "amount": 4825566082,
+          "receipt": "20261116001650"
+        },
+        "sales_yoy": {
+          "amount": 5347017198,
+          "receipt": "20261116001650"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": -0.0975218699866991,
+        "operating_margin": -0.08251676450671803
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:362990",
+      "name": "드림인사이트",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:362990",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 1266.0,
+        "sma_medium": 1229.3333333333333,
+        "gap": 0.029826464208243086,
+        "prior_gap": -0.027205276174773307,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.3560551124002901,
+        "rebound": 0.7353603603603605,
+        "base_reversal": true,
+        "turnover_ratio": 10.226414312365515,
+        "medium_slope": 0.013465237702665611,
+        "research_only": true,
+        "name": "드림인사이트"
+      },
+      "financial": {
+        "code": "KOSDAQ:362990",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -398190100,
+          "receipt": "20261116001650"
+        },
+        "op_q2": {
+          "amount": -248791120,
+          "receipt": "20260814004124"
+        },
+        "op_yoy": {
+          "amount": -68680809,
+          "receipt": "20261116001650"
+        },
+        "sales_q3": {
+          "amount": 4825566082,
+          "receipt": "20261116001650"
+        },
+        "sales_yoy": {
+          "amount": 5347017198,
+          "receipt": "20261116001650"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": -0.0975218699866991,
+        "operating_margin": -0.08251676450671803
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:381620",
+      "name": "제닉스로보틱스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:381620",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 5814.0,
+        "sma_medium": 5861.75,
+        "gap": -0.008146031475242066,
+        "prior_gap": -0.09851551956815119,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.670631970260223,
+        "rebound": 0.8103837471783295,
+        "base_reversal": true,
+        "turnover_ratio": 8.405634510528495,
+        "medium_slope": 0.020721779635192172,
+        "research_only": true,
+        "name": "제닉스로보틱스"
+      },
+      "financial": {
+        "code": "KOSDAQ:381620",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -2173696072,
+          "receipt": "20261113000127"
+        },
+        "op_q2": {
+          "amount": -2530427985,
+          "receipt": "20260814000083"
+        },
+        "op_yoy": {
+          "amount": -3789657326,
+          "receipt": "20261113000127"
+        },
+        "sales_q3": {
+          "amount": 6164210932,
+          "receipt": "20261113000127"
+        },
+        "sales_yoy": {
+          "amount": 8204056495,
+          "receipt": "20261113000127"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": -0.2486386538468126,
+        "operating_margin": -0.3526316824617059
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:381620",
+      "name": "제닉스로보틱스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:381620",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 5814.0,
+        "sma_medium": 5851.190476190476,
+        "gap": -0.006356052899287867,
+        "prior_gap": -0.10102947864555345,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.670631970260223,
+        "rebound": 0.8103837471783295,
+        "base_reversal": true,
+        "turnover_ratio": 8.405634510528495,
+        "medium_slope": 0.016041675280109136,
+        "research_only": true,
+        "name": "제닉스로보틱스"
+      },
+      "financial": {
+        "code": "KOSDAQ:381620",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -2173696072,
+          "receipt": "20261113000127"
+        },
+        "op_q2": {
+          "amount": -2530427985,
+          "receipt": "20260814000083"
+        },
+        "op_yoy": {
+          "amount": -3789657326,
+          "receipt": "20261113000127"
+        },
+        "sales_q3": {
+          "amount": 6164210932,
+          "receipt": "20261113000127"
+        },
+        "sales_yoy": {
+          "amount": 8204056495,
+          "receipt": "20261113000127"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": -0.2486386538468126,
+        "operating_margin": -0.3526316824617059
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:394800",
+      "name": "쓰리빌리언",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:394800",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 6046.0,
+        "sma_medium": 5606.9047619047615,
+        "gap": 0.07831330417427496,
+        "prior_gap": -0.001741218853197335,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.564935064935065,
+        "rebound": 0.8706467661691542,
+        "base_reversal": true,
+        "turnover_ratio": 1.6072120240091006,
+        "medium_slope": 0.009949822018269883,
+        "research_only": true,
+        "name": "쓰리빌리언"
+      },
+      "financial": {
+        "code": "KOSDAQ:394800",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -1234554285,
+          "receipt": "20261113000438"
+        },
+        "op_q2": {
+          "amount": -1666940061,
+          "receipt": "20260813000733"
+        },
+        "op_yoy": {
+          "amount": -1268918961,
+          "receipt": "20261113000438"
+        },
+        "sales_q3": {
+          "amount": 4200155481,
+          "receipt": "20261113000438"
+        },
+        "sales_yoy": {
+          "amount": 3230229564,
+          "receipt": "20261113000438"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.30026532101914727,
+        "operating_margin": -0.29393061532714243
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:419540",
+      "name": "비스토스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:419540",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 3029.0,
+        "sma_medium": 3084.0,
+        "gap": -0.01783398184176399,
+        "prior_gap": -0.06370515010983646,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3880983182406209,
+        "rebound": 0.48464912280701755,
+        "base_reversal": true,
+        "turnover_ratio": 1.666762473102984,
+        "medium_slope": 0.003661215523553807,
+        "research_only": true,
+        "name": "비스토스"
+      },
+      "financial": {
+        "code": "KOSDAQ:419540",
+        "status": "unresolved_account_or_receipt",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": null,
+        "op_q2": null,
+        "op_yoy": null,
+        "sales_q3": null,
+        "sales_yoy": null,
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": null,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": null,
+        "operating_margin": null
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:419540",
+      "name": "비스토스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:419540",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 3029.0,
+        "sma_medium": 3087.6190476190477,
+        "gap": -0.018985194324491084,
+        "prior_gap": -0.06706300185299574,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3880983182406209,
+        "rebound": 0.48464912280701755,
+        "base_reversal": true,
+        "turnover_ratio": 1.666762473102984,
+        "medium_slope": 0.001235330450895633,
+        "research_only": true,
+        "name": "비스토스"
+      },
+      "financial": {
+        "code": "KOSDAQ:419540",
+        "status": "unresolved_account_or_receipt",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": null,
+        "op_q2": null,
+        "op_yoy": null,
+        "sales_q3": null,
+        "sales_yoy": null,
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": null,
+        "turnaround_yoy": null,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": null,
+        "operating_margin": null
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:460940",
+      "name": "피앤에스로보틱스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:460940",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 5085.0,
+        "sma_medium": 4932.75,
+        "gap": 0.030865136080279854,
+        "prior_gap": -0.04739263011008321,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5027586206896552,
+        "rebound": 0.7558945908460473,
+        "base_reversal": true,
+        "turnover_ratio": 3.0293583768538976,
+        "medium_slope": 0.0197426223577446,
+        "research_only": true,
+        "name": "피앤에스로보틱스"
+      },
+      "financial": {
+        "code": "KOSDAQ:460940",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 387854279,
+          "receipt": "20261116001061"
+        },
+        "op_q2": {
+          "amount": -457578937,
+          "receipt": "20260814002213"
+        },
+        "op_yoy": {
+          "amount": -817597206,
+          "receipt": "20261116001061"
+        },
+        "sales_q3": {
+          "amount": 2288946565,
+          "receipt": "20261116001061"
+        },
+        "sales_yoy": {
+          "amount": 784153518,
+          "receipt": "20261116001061"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 1.919003119233599,
+        "operating_margin": 0.16944662882508138
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": true,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:460940",
+      "name": "피앤에스로보틱스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:460940",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 5085.0,
+        "sma_medium": 4908.333333333333,
+        "gap": 0.03599320882852308,
+        "prior_gap": -0.04553928095872173,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5027586206896552,
+        "rebound": 0.7558945908460473,
+        "base_reversal": true,
+        "turnover_ratio": 3.0293583768538976,
+        "medium_slope": 0.016669132514671725,
+        "research_only": true,
+        "name": "피앤에스로보틱스"
+      },
+      "financial": {
+        "code": "KOSDAQ:460940",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 387854279,
+          "receipt": "20261116001061"
+        },
+        "op_q2": {
+          "amount": -457578937,
+          "receipt": "20260814002213"
+        },
+        "op_yoy": {
+          "amount": -817597206,
+          "receipt": "20261116001061"
+        },
+        "sales_q3": {
+          "amount": 2288946565,
+          "receipt": "20261116001061"
+        },
+        "sales_yoy": {
+          "amount": 784153518,
+          "receipt": "20261116001061"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": true,
+        "turnaround_yoy": true,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 1.919003119233599,
+        "operating_margin": 0.16944662882508138
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": true,
+        "F2_cross_profit_yoy": true,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": null
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:473980",
+      "name": "노머스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:473980",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 11160.0,
+        "sma_medium": 11065.5,
+        "gap": 0.008540056933712847,
+        "prior_gap": -0.027345698607772917,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.40300546448087426,
+        "rebound": 0.4244851258581235,
+        "base_reversal": true,
+        "turnover_ratio": 1.9233618033520203,
+        "medium_slope": 0.0036279533807990205,
+        "research_only": true,
+        "name": "노머스"
+      },
+      "financial": {
+        "code": "KOSDAQ:473980",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 5007888929,
+          "receipt": "20261116001035"
+        },
+        "op_q2": {
+          "amount": 3548362732,
+          "receipt": "20260814002565"
+        },
+        "op_yoy": {
+          "amount": 5430748628,
+          "receipt": "20261116001035"
+        },
+        "sales_q3": {
+          "amount": 21962313567,
+          "receipt": "20261116001035"
+        },
+        "sales_yoy": {
+          "amount": 27644632373,
+          "receipt": "20261116001035"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.07786397934528011,
+        "revenue_growth_yoy": -0.20554872024812365,
+        "operating_margin": 0.22802192099309262
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:473980",
+      "name": "노머스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:473980",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 11160.0,
+        "sma_medium": 11093.333333333334,
+        "gap": 0.006009615384615419,
+        "prior_gap": -0.026776145203111446,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.40300546448087426,
+        "rebound": 0.4244851258581235,
+        "base_reversal": true,
+        "turnover_ratio": 1.9233618033520203,
+        "medium_slope": 0.006741573033707926,
+        "research_only": true,
+        "name": "노머스"
+      },
+      "financial": {
+        "code": "KOSDAQ:473980",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 5007888929,
+          "receipt": "20261116001035"
+        },
+        "op_q2": {
+          "amount": 3548362732,
+          "receipt": "20260814002565"
+        },
+        "op_yoy": {
+          "amount": 5430748628,
+          "receipt": "20261116001035"
+        },
+        "sales_q3": {
+          "amount": 21962313567,
+          "receipt": "20261116001035"
+        },
+        "sales_yoy": {
+          "amount": 27644632373,
+          "receipt": "20261116001035"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.07786397934528011,
+        "revenue_growth_yoy": -0.20554872024812365,
+        "operating_margin": 0.22802192099309262
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:494120",
+      "name": "큐리오시스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:494120",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 11094.0,
+        "sma_medium": 9967.0,
+        "gap": 0.11307314136650959,
+        "prior_gap": -0.04052016584998119,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.7997097242380261,
+        "rebound": 0.8478260869565217,
+        "base_reversal": true,
+        "turnover_ratio": 1.9286223342444448,
+        "medium_slope": -0.06078024877497168,
+        "research_only": true,
+        "name": "큐리오시스"
+      },
+      "financial": {
+        "code": "KOSDAQ:494120",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -2751195110,
+          "receipt": "20261116000942"
+        },
+        "op_q2": {
+          "amount": -1869245491,
+          "receipt": "20260804000366"
+        },
+        "op_yoy": {
+          "amount": -2079889397,
+          "receipt": "20261116000942"
+        },
+        "sales_q3": {
+          "amount": 1324504741,
+          "receipt": "20261116000942"
+        },
+        "sales_yoy": {
+          "amount": 1150974066,
+          "receipt": "20261116000942"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.15076853608272356,
+        "operating_margin": -2.0771500658599757
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSDAQ:494120",
+      "name": "큐리오시스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSDAQ:494120",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 11094.0,
+        "sma_medium": 10713.809523809523,
+        "gap": 0.03548602160096004,
+        "prior_gap": -0.09794971312858591,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.7997097242380261,
+        "rebound": 0.8478260869565217,
+        "base_reversal": true,
+        "turnover_ratio": 1.9286223342444448,
+        "medium_slope": -0.05083530205872433,
+        "research_only": true,
+        "name": "큐리오시스"
+      },
+      "financial": {
+        "code": "KOSDAQ:494120",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": -2751195110,
+          "receipt": "20261116000942"
+        },
+        "op_q2": {
+          "amount": -1869245491,
+          "receipt": "20260804000366"
+        },
+        "op_yoy": {
+          "amount": -2079889397,
+          "receipt": "20261116000942"
+        },
+        "sales_q3": {
+          "amount": 1324504741,
+          "receipt": "20261116000942"
+        },
+        "sales_yoy": {
+          "amount": 1150974066,
+          "receipt": "20261116000942"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": null,
+        "revenue_growth_yoy": 0.15076853608272356,
+        "operating_margin": -2.0771500658599757
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:003230",
+      "name": "삼양식품",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:003230",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 1220800.0,
+        "sma_medium": 1251400.0,
+        "gap": -0.024452613073357887,
+        "prior_gap": -0.030566280566280524,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3076429030186255,
+        "rebound": 0.28882294757665683,
+        "base_reversal": true,
+        "turnover_ratio": 1.1879153792609822,
+        "medium_slope": 0.0065958815958815364,
+        "research_only": true,
+        "name": "삼양식품"
+      },
+      "financial": {
+        "code": "KOSPI:003230",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 196176543707,
+          "receipt": "20261116001082"
+        },
+        "op_q2": {
+          "amount": 176180637399,
+          "receipt": "20260814003053"
+        },
+        "op_yoy": {
+          "amount": 130899734461,
+          "receipt": "20261116001082"
+        },
+        "sales_q3": {
+          "amount": 791845162805,
+          "receipt": "20261116001082"
+        },
+        "sales_yoy": {
+          "amount": 632015696590,
+          "receipt": "20261116001082"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.4986779347932784,
+        "revenue_growth_yoy": 0.252888444191101,
+        "operating_margin": 0.24774609093029276
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:003230",
+      "name": "삼양식품",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:003230",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 1220800.0,
+        "sma_medium": 1246047.619047619,
+        "gap": -0.020262162265448747,
+        "prior_gap": -0.025632338787295428,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3076429030186255,
+        "rebound": 0.28882294757665683,
+        "base_reversal": true,
+        "turnover_ratio": 1.1879153792609822,
+        "medium_slope": 0.007391722810394574,
+        "research_only": true,
+        "name": "삼양식품"
+      },
+      "financial": {
+        "code": "KOSPI:003230",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 196176543707,
+          "receipt": "20261116001082"
+        },
+        "op_q2": {
+          "amount": 176180637399,
+          "receipt": "20260814003053"
+        },
+        "op_yoy": {
+          "amount": 130899734461,
+          "receipt": "20261116001082"
+        },
+        "sales_q3": {
+          "amount": 791845162805,
+          "receipt": "20261116001082"
+        },
+        "sales_yoy": {
+          "amount": 632015696590,
+          "receipt": "20261116001082"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.4986779347932784,
+        "revenue_growth_yoy": 0.252888444191101,
+        "operating_margin": 0.24774609093029276
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:022100",
+      "name": "포스코DX",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:022100",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 20516.0,
+        "sma_medium": 20422.5,
+        "gap": 0.004578283755661605,
+        "prior_gap": -0.01835606339845186,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5923456790123457,
+        "rebound": 0.3143549364021805,
+        "base_reversal": true,
+        "turnover_ratio": 1.0521722200261663,
+        "medium_slope": 0.0036859565057132393,
+        "research_only": true,
+        "name": "포스코DX"
+      },
+      "financial": {
+        "code": "KOSPI:022100",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 16861135931,
+          "receipt": "20261113000526"
+        },
+        "op_q2": {
+          "amount": 9860765255,
+          "receipt": "20260814000366"
+        },
+        "op_yoy": {
+          "amount": 21659261676,
+          "receipt": "20261113000526"
+        },
+        "sales_q3": {
+          "amount": 265224693458,
+          "receipt": "20261113000526"
+        },
+        "sales_yoy": {
+          "amount": 244723536287,
+          "receipt": "20261113000526"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.22152766870703922,
+        "revenue_growth_yoy": 0.08377272362948052,
+        "operating_margin": 0.06357302448412507
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:022100",
+      "name": "포스코DX",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:022100",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 20516.0,
+        "sma_medium": 20411.904761904763,
+        "gap": 0.005099731715852096,
+        "prior_gap": -0.020653747373336473,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.5923456790123457,
+        "rebound": 0.3143549364021805,
+        "base_reversal": true,
+        "turnover_ratio": 1.0521722200261663,
+        "medium_slope": 0.0008171842166706522,
+        "research_only": true,
+        "name": "포스코DX"
+      },
+      "financial": {
+        "code": "KOSPI:022100",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 16861135931,
+          "receipt": "20261113000526"
+        },
+        "op_q2": {
+          "amount": 9860765255,
+          "receipt": "20260814000366"
+        },
+        "op_yoy": {
+          "amount": 21659261676,
+          "receipt": "20261113000526"
+        },
+        "sales_q3": {
+          "amount": 265224693458,
+          "receipt": "20261113000526"
+        },
+        "sales_yoy": {
+          "amount": 244723536287,
+          "receipt": "20261113000526"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.22152766870703922,
+        "revenue_growth_yoy": 0.08377272362948052,
+        "operating_margin": 0.06357302448412507
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:034230",
+      "name": "파라다이스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:034230",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 10496.0,
+        "sma_medium": 10096.666666666666,
+        "gap": 0.03955100693298119,
+        "prior_gap": -0.008344283837056432,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.4275,
+        "rebound": 0.28493449781659397,
+        "base_reversal": true,
+        "turnover_ratio": 2.154061512894017,
+        "medium_slope": -0.004927726675427069,
+        "research_only": true,
+        "name": "파라다이스"
+      },
+      "financial": {
+        "code": "KOSPI:034230",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 64121348429,
+          "receipt": "20261113001151"
+        },
+        "op_q2": {
+          "amount": 35550352992,
+          "receipt": "20260814002485"
+        },
+        "op_yoy": {
+          "amount": 39511532076,
+          "receipt": "20261113001151"
+        },
+        "sales_q3": {
+          "amount": 351655486887,
+          "receipt": "20261113001151"
+        },
+        "sales_yoy": {
+          "amount": 288247272465,
+          "receipt": "20261113001151"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.6228514830977268,
+        "revenue_growth_yoy": 0.21997854092339852,
+        "operating_margin": 0.1823413847360345
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:03473K",
+      "name": "SK우",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:03473K",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 358200.0,
+        "sma_medium": 363425.0,
+        "gap": -0.014377106693265418,
+        "prior_gap": -0.023660928605719778,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4599609375,
+        "rebound": 0.26943942133815546,
+        "base_reversal": true,
+        "turnover_ratio": 1.228631541275941,
+        "medium_slope": -0.003017625677251168,
+        "research_only": true,
+        "name": "SK우"
+      },
+      "financial": {
+        "code": "KOSPI:03473K",
+        "status": "unavailable",
+        "verified": false,
+        "historical_eligible": false
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:03473K",
+      "name": "SK우",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:03473K",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 358200.0,
+        "sma_medium": 363880.95238095237,
+        "gap": -0.015612118039651901,
+        "prior_gap": -0.02898531895543721,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4599609375,
+        "rebound": 0.26943942133815546,
+        "base_reversal": true,
+        "turnover_ratio": 1.228631541275941,
+        "medium_slope": -0.007210601533064853,
+        "research_only": true,
+        "name": "SK우"
+      },
+      "financial": {
+        "code": "KOSPI:03473K",
+        "status": "unavailable",
+        "verified": false,
+        "historical_eligible": false
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:037270",
+      "name": "YG PLUS",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:037270",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 3064.0,
+        "sma_medium": 3154.5,
+        "gap": -0.02868917419559358,
+        "prior_gap": -0.05323945890356774,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3403205918618989,
+        "rebound": 0.2429906542056075,
+        "base_reversal": true,
+        "turnover_ratio": 2.731380055967509,
+        "medium_slope": -0.0018194763072542086,
+        "research_only": true,
+        "name": "YG PLUS"
+      },
+      "financial": {
+        "code": "KOSPI:037270",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 3679194860,
+          "receipt": "20261116000643"
+        },
+        "op_q2": {
+          "amount": 4759710482,
+          "receipt": "20260814003232"
+        },
+        "op_yoy": {
+          "amount": 14068191099,
+          "receipt": "20261116000643"
+        },
+        "sales_q3": {
+          "amount": 63947758063,
+          "receipt": "20261116000643"
+        },
+        "sales_yoy": {
+          "amount": 69888918674,
+          "receipt": "20261116000643"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.7384742050979443,
+        "revenue_growth_yoy": -0.08500862116228769,
+        "operating_margin": 0.05753438386964769
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:039130",
+      "name": "하나투어",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:039130",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 30750.0,
+        "sma_medium": 30822.5,
+        "gap": -0.0023521777921972076,
+        "prior_gap": -0.03328462412729338,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.30569948186528495,
+        "rebound": 0.2201492537313432,
+        "base_reversal": true,
+        "turnover_ratio": 1.9014410989917792,
+        "medium_slope": 0.0008930021107322883,
+        "research_only": true,
+        "name": "하나투어"
+      },
+      "financial": {
+        "code": "KOSPI:039130",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 5131966005,
+          "receipt": "20261116000897"
+        },
+        "op_q2": {
+          "amount": 5440143063,
+          "receipt": "20260814004029"
+        },
+        "op_yoy": {
+          "amount": 8280688000,
+          "receipt": "20261116000897"
+        },
+        "sales_q3": {
+          "amount": 111697860247,
+          "receipt": "20261116000897"
+        },
+        "sales_yoy": {
+          "amount": 123286607356,
+          "receipt": "20261116000897"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.3802488386230709,
+        "revenue_growth_yoy": -0.09399842657310342,
+        "operating_margin": 0.045945069974049346
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:039130",
+      "name": "하나투어",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:039130",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 30750.0,
+        "sma_medium": 30885.714285714286,
+        "gap": -0.004394079555966712,
+        "prior_gap": -0.03634682080924856,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.30569948186528495,
+        "rebound": 0.2201492537313432,
+        "base_reversal": true,
+        "turnover_ratio": 1.9014410989917792,
+        "medium_slope": -0.00023121387283231432,
+        "research_only": true,
+        "name": "하나투어"
+      },
+      "financial": {
+        "code": "KOSPI:039130",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 5131966005,
+          "receipt": "20261116000897"
+        },
+        "op_q2": {
+          "amount": 5440143063,
+          "receipt": "20260814004029"
+        },
+        "op_yoy": {
+          "amount": 8280688000,
+          "receipt": "20261116000897"
+        },
+        "sales_q3": {
+          "amount": 111697860247,
+          "receipt": "20261116000897"
+        },
+        "sales_yoy": {
+          "amount": 123286607356,
+          "receipt": "20261116000897"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.3802488386230709,
+        "revenue_growth_yoy": -0.09399842657310342,
+        "operating_margin": 0.045945069974049346
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:086280",
+      "name": "현대글로비스",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:086280",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 198520.0,
+        "sma_medium": 198535.0,
+        "gap": -7.555342886644834e-05,
+        "prior_gap": -0.02419314106773074,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.3016194331983806,
+        "rebound": 0.17391304347826098,
+        "base_reversal": true,
+        "turnover_ratio": 0.825075856069567,
+        "medium_slope": 0.0027526642759734266,
+        "research_only": true,
+        "name": "현대글로비스"
+      },
+      "financial": {
+        "code": "KOSPI:086280",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 566527899760,
+          "receipt": "20261116000562"
+        },
+        "op_q2": {
+          "amount": 495063379908,
+          "receipt": "20260814002854"
+        },
+        "op_yoy": {
+          "amount": 523988453875,
+          "receipt": "20261116000562"
+        },
+        "sales_q3": {
+          "amount": 9053643874200,
+          "receipt": "20261116000562"
+        },
+        "sales_yoy": {
+          "amount": 7355054260527,
+          "receipt": "20261116000562"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.08118393749024855,
+        "revenue_growth_yoy": 0.23094181953068205,
+        "operating_margin": 0.06257457302627333
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:086280",
+      "name": "현대글로비스",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:086280",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 198520.0,
+        "sma_medium": 198204.7619047619,
+        "gap": 0.0015904668092161511,
+        "prior_gap": -0.02396073903002305,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.3016194331983806,
+        "rebound": 0.17391304347826098,
+        "base_reversal": true,
+        "turnover_ratio": 0.825075856069567,
+        "medium_slope": 0.0013231331793688295,
+        "research_only": true,
+        "name": "현대글로비스"
+      },
+      "financial": {
+        "code": "KOSPI:086280",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 566527899760,
+          "receipt": "20261116000562"
+        },
+        "op_q2": {
+          "amount": 495063379908,
+          "receipt": "20260814002854"
+        },
+        "op_yoy": {
+          "amount": 523988453875,
+          "receipt": "20261116000562"
+        },
+        "sales_q3": {
+          "amount": 9053643874200,
+          "receipt": "20261116000562"
+        },
+        "sales_yoy": {
+          "amount": 7355054260527,
+          "receipt": "20261116000562"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.08118393749024855,
+        "revenue_growth_yoy": 0.23094181953068205,
+        "operating_margin": 0.06257457302627333
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:128940",
+      "name": "한미약품",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:128940",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 457600.0,
+        "sma_medium": 441050.0,
+        "gap": 0.037524090239202,
+        "prior_gap": -0.009748824406468626,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.47750865051903113,
+        "rebound": 0.6258278145695364,
+        "base_reversal": true,
+        "turnover_ratio": 0.8320792782248811,
+        "medium_slope": 0.011698589287762351,
+        "research_only": true,
+        "name": "한미약품"
+      },
+      "financial": {
+        "code": "KOSPI:128940",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 37809182554,
+          "receipt": "20261113001605"
+        },
+        "op_q2": {
+          "amount": 131093421067,
+          "receipt": "20260814004181"
+        },
+        "op_yoy": {
+          "amount": 55068868499,
+          "receipt": "20261113001605"
+        },
+        "sales_q3": {
+          "amount": 377416315908,
+          "receipt": "20261113001605"
+        },
+        "sales_yoy": {
+          "amount": 362345363924,
+          "receipt": "20261113001605"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.3134200214285031,
+        "revenue_growth_yoy": 0.041592782699880315,
+        "operating_margin": 0.10017898262569143
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:128940",
+      "name": "한미약품",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:128940",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 457600.0,
+        "sma_medium": 438571.4285714286,
+        "gap": 0.043387622149837046,
+        "prior_gap": -0.012504765535646278,
+        "phase": "cross",
+        "rising": true,
+        "drawdown": 0.47750865051903113,
+        "rebound": 0.6258278145695364,
+        "base_reversal": true,
+        "turnover_ratio": 0.8320792782248811,
+        "medium_slope": 0.003213332607156394,
+        "research_only": true,
+        "name": "한미약품"
+      },
+      "financial": {
+        "code": "KOSPI:128940",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 37809182554,
+          "receipt": "20261113001605"
+        },
+        "op_q2": {
+          "amount": 131093421067,
+          "receipt": "20260814004181"
+        },
+        "op_yoy": {
+          "amount": 55068868499,
+          "receipt": "20261113001605"
+        },
+        "sales_q3": {
+          "amount": 377416315908,
+          "receipt": "20261113001605"
+        },
+        "sales_yoy": {
+          "amount": 362345363924,
+          "receipt": "20261113001605"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.3134200214285031,
+        "revenue_growth_yoy": 0.041592782699880315,
+        "operating_margin": 0.10017898262569143
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": true,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": null,
+        "R3_confirmed_revival": null,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:192080",
+      "name": "더블유게임즈",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:192080",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 56840.0,
+        "sma_medium": 58295.0,
+        "gap": -0.024959258941590234,
+        "prior_gap": -0.044883303411131115,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.326797385620915,
+        "rebound": 0.12621359223300965,
+        "base_reversal": true,
+        "turnover_ratio": 0.7866969646088449,
+        "medium_slope": -0.0032486962469009395,
+        "research_only": true,
+        "name": "더블유게임즈"
+      },
+      "financial": {
+        "code": "KOSPI:192080",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 63545908727,
+          "receipt": "20261116001237"
+        },
+        "op_q2": {
+          "amount": 70071579603,
+          "receipt": "20260814003909"
+        },
+        "op_yoy": {
+          "amount": 59152283808,
+          "receipt": "20261116001237"
+        },
+        "sales_q3": {
+          "amount": 195412606447,
+          "receipt": "20261116001237"
+        },
+        "sales_yoy": {
+          "amount": 186153548331,
+          "receipt": "20261116001237"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.07427650525313756,
+        "revenue_growth_yoy": 0.04973882152134146,
+        "operating_margin": 0.32518837900171493
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:192080",
+      "name": "더블유게임즈",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:192080",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 56840.0,
+        "sma_medium": 58461.90476190476,
+        "gap": -0.027742933941516723,
+        "prior_gap": -0.050076929306016704,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.326797385620915,
+        "rebound": 0.12621359223300965,
+        "base_reversal": true,
+        "turnover_ratio": 0.7866969646088449,
+        "medium_slope": -0.005830431613895848,
+        "research_only": true,
+        "name": "더블유게임즈"
+      },
+      "financial": {
+        "code": "KOSPI:192080",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 63545908727,
+          "receipt": "20261116001237"
+        },
+        "op_q2": {
+          "amount": 70071579603,
+          "receipt": "20260814003909"
+        },
+        "op_yoy": {
+          "amount": 59152283808,
+          "receipt": "20261116001237"
+        },
+        "sales_q3": {
+          "amount": 195412606447,
+          "receipt": "20261116001237"
+        },
+        "sales_yoy": {
+          "amount": 186153548331,
+          "receipt": "20261116001237"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": 0.07427650525313756,
+        "revenue_growth_yoy": 0.04973882152134146,
+        "operating_margin": 0.32518837900171493
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:248170",
+      "name": "샘표식품",
+      "medium": 20,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:248170",
+        "medium": 20,
+        "week": "2026-11-27",
+        "sma5": 22380.0,
+        "sma_medium": 22750.0,
+        "gap": -0.016263736263736228,
+        "prior_gap": -0.031023102310230977,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4337016574585635,
+        "rebound": 0.11491442542787289,
+        "base_reversal": true,
+        "turnover_ratio": 0.17648234474160177,
+        "medium_slope": 0.0011001100110010764,
+        "research_only": true,
+        "name": "샘표식품"
+      },
+      "financial": {
+        "code": "KOSPI:248170",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 6310371958,
+          "receipt": "20261116000601"
+        },
+        "op_q2": {
+          "amount": 4662432856,
+          "receipt": "20261001000289"
+        },
+        "op_yoy": {
+          "amount": 12786476643,
+          "receipt": "20261116000601"
+        },
+        "sales_q3": {
+          "amount": 110366431032,
+          "receipt": "20261116000601"
+        },
+        "sales_yoy": {
+          "amount": 108757155212,
+          "receipt": "20261116000601"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.5064807816737666,
+        "revenue_growth_yoy": 0.014796965007617624,
+        "operating_margin": 0.05717655177388449
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    },
+    {
+      "code": "KOSPI:248170",
+      "name": "샘표식품",
+      "medium": 21,
+      "week": "2026-11-27",
+      "technical": {
+        "code": "KOSPI:248170",
+        "medium": 21,
+        "week": "2026-11-27",
+        "sma5": 22380.0,
+        "sma_medium": 22728.571428571428,
+        "gap": -0.015336266499057172,
+        "prior_gap": -0.02975241292488462,
+        "phase": "pre_cross",
+        "rising": true,
+        "drawdown": 0.4337016574585635,
+        "rebound": 0.11491442542787289,
+        "base_reversal": true,
+        "turnover_ratio": 0.17648234474160177,
+        "medium_slope": 0.0014687368862777994,
+        "research_only": true,
+        "name": "샘표식품"
+      },
+      "financial": {
+        "code": "KOSPI:248170",
+        "status": "reported_provisional",
+        "verified": false,
+        "historical_eligible": false,
+        "op_q3": {
+          "amount": 6310371958,
+          "receipt": "20261116000601"
+        },
+        "op_q2": {
+          "amount": 4662432856,
+          "receipt": "20261001000289"
+        },
+        "op_yoy": {
+          "amount": 12786476643,
+          "receipt": "20261116000601"
+        },
+        "sales_q3": {
+          "amount": 110366431032,
+          "receipt": "20261116000601"
+        },
+        "sales_yoy": {
+          "amount": 108757155212,
+          "receipt": "20261116000601"
+        },
+        "scope": "CFS",
+        "currency": "KRW",
+        "turnaround_qoq": false,
+        "turnaround_yoy": false,
+        "operating_growth_yoy": -0.5064807816737666,
+        "revenue_growth_yoy": 0.014796965007617624,
+        "operating_margin": 0.05717655177388449
+      },
+      "industry_proxy": {},
+      "flags": {
+        "A1_cross_base": false,
+        "P1_bottom_profit": false,
+        "F2_cross_profit_yoy": false,
+        "R2_early_revival": false,
+        "R3_confirmed_revival": false,
+        "R5_revival_laggard_profit": false
+      },
+      "verified": false
+    }
+  ],
+  "recommendations": [],
+  "warning": "Exploratory raw-price and current API data only. No validated calendar, adjusted prices, historical memberships or independent validation. Unknown flags remain null."
+}

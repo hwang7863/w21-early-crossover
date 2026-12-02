@@ -1,6 +1,6 @@
 {
   "status": "provisional_raw_observations",
-  "checked_at_utc": "2026-12-02T11:38:35.868061+00:00",
+  "checked_at_utc": "2026-12-02T12:13:46.427213+00:00",
   "latest_paired_date": "2026-11-30",
   "latest_completed_week": "2026-11-27",
   "observed_paired_sessions": 141,
@@ -1277,5 +1277,16 @@
       "name": "샘표식품"
     }
   ],
-  "warning": "Raw prices and observed calendar only; missing sessions and corporate actions may invalidate all candidates. No recommendation or performance claim."
+  "warning": "Raw prices and observed calendar only; missing sessions and corporate actions may invalidate all candidates. No recommendation or performance claim.",
+  "industry_proxy": {
+    "coverage": 0.05411255411255411,
+    "mapped_count": 150,
+    "universe_count": 2772,
+    "verified": false,
+    "historical_eligible": false,
+    "kind": "current_industry_raw_price_proxy",
+    "sectors": [],
+    "stocks": {},
+    "status": "insufficient_mapping_coverage"
+  }
 }

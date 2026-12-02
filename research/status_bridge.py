@@ -1,6 +1,6 @@
 """Read-only D1 status bridge. Stdlib only; no secrets or raw rows in output."""
 import os,json,urllib.request,re
-from datetime import datetime,timezone
+from datetime import datetime,timezone,timedelta
 from pathlib import Path
 SQL="""WITH s AS (
 SELECT market,trade_date,row_count,length(CAST(payload AS BLOB)) bytes FROM raw_daily
@@ -26,6 +26,21 @@ def main():
         report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"markets":rows,"status":"query_succeeded","payload_limit_bytes":300000000,"database_allocated_bytes":data["result"][0].get("meta",{}).get("size_after")}
     except Exception:
         raise SystemExit("D1 query failed; previous report retained")
+    def extra(sql,params=()):
+        request=urllib.request.Request(url,data=json.dumps({"sql":sql,"params":list(params)}).encode(),headers={"Authorization":"Bearer "+token,"Content-Type":"application/json"},method="POST")
+        with urllib.request.urlopen(request,timeout=30) as res: result=json.load(res)
+        if not result.get("success") or not all(x.get("success") for x in result["result"]): raise ValueError("query failed")
+        return result["result"][0]["results"]
+    try:
+        today=(datetime.now(timezone.utc)+timedelta(hours=9)).date()
+        cutoff=(today-timedelta(days=14)).strftime("%Y%m%d")
+        report["recent_snapshots"]=extra("SELECT market,trade_date,row_count FROM packed_daily WHERE trade_date>=? UNION ALL SELECT market,trade_date,row_count FROM raw_daily WHERE trade_date>=? ORDER BY trade_date,market",(cutoff,cutoff))
+        report["recent_review_dates"]=extra("SELECT market,trade_date,reason FROM review_dates WHERE trade_date>=? ORDER BY trade_date,market",(cutoff,))
+        tables=extra("SELECT name FROM sqlite_master WHERE type=\'table\' AND name=\'recent_collection_status\'")
+        report["recent_attempts"]=extra("SELECT market,trade_date,checked_at,status,http,row_count FROM recent_collection_status WHERE trade_date>=? ORDER BY trade_date,market",(cutoff,)) if tables else []
+        report["diagnostic_status"]="available" if tables else "awaiting_worker_schema"
+    except Exception:
+        report["diagnostic_status"]="query_failed"
     p=Path("research/status/latest.json");p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(report,indent=2)+"\n")
 if __name__=="__main__": main()

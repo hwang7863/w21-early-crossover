@@ -10,6 +10,7 @@ async function init(db){
  db.prepare("CREATE TABLE IF NOT EXISTS raw_daily (market TEXT NOT NULL, trade_date TEXT NOT NULL, payload TEXT NOT NULL, row_count INTEGER NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID"),
  db.prepare("CREATE TABLE IF NOT EXISTS packed_daily (market TEXT NOT NULL, trade_date TEXT NOT NULL, payload BLOB NOT NULL, row_count INTEGER NOT NULL, byte_count INTEGER NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID"),
  db.prepare("CREATE TABLE IF NOT EXISTS backfill_cursor (market TEXT PRIMARY KEY, next_date TEXT NOT NULL) WITHOUT ROWID"),
+ db.prepare("CREATE TABLE IF NOT EXISTS recent_collection_status (market TEXT NOT NULL, trade_date TEXT NOT NULL, checked_at TEXT NOT NULL, status TEXT NOT NULL, http INTEGER, row_count INTEGER, PRIMARY KEY(market,trade_date)) WITHOUT ROWID"),
  db.prepare("CREATE TABLE IF NOT EXISTS review_dates (market TEXT NOT NULL, trade_date TEXT NOT NULL, reason TEXT NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID")]);
 }
 async function pack(rows){return await new Response(new Blob([JSON.stringify(rows)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();}
@@ -21,29 +22,35 @@ export async function collect(env, latestDate=null){
  await init(db);
  let used=Number((await db.prepare("SELECT COALESCE(SUM(byte_count),0) AS n FROM packed_daily").first()).n)+Number((await db.prepare("SELECT COALESCE(SUM(length(CAST(payload AS BLOB))),0) AS n FROM raw_daily").first()).n);
  for(const [market,endpoint] of Object.entries(endpoints)){
-  let date;
+  let date, outcome;
+  const emit=x=>{outcome=x;log(x);};
   try{
    date=latestDate||((await db.prepare("SELECT next_date FROM backfill_cursor WHERE market=?").bind(market).first())?.next_date||START);
-   if(date<END){log({market,status:"range_processed_review_required"});continue;}
-   if(used>=CAP){log({market,date,status:"storage_budget_stop",payloadBytes:used});continue;}
+   if(date<END){emit({market,status:"range_processed_review_required"});continue;}
+   if(used>=CAP){emit({market,date,status:"storage_budget_stop",payloadBytes:used});continue;}
    const advance=latestDate?db.prepare("SELECT 1"):db.prepare("INSERT INTO backfill_cursor(market,next_date) VALUES(?,?) ON CONFLICT(market) DO UPDATE SET next_date=MIN(backfill_cursor.next_date,excluded.next_date)").bind(market,previous(date));
    const old=await db.prepare("SELECT row_count FROM raw_daily WHERE market=? AND trade_date=? UNION ALL SELECT row_count FROM packed_daily WHERE market=? AND trade_date=? LIMIT 1").bind(market,date,market,date).first();
-   if(old){await advance.run();log({market,date,status:"already_saved",rows:old.row_count});continue;}
+   if(old){await advance.run();emit({market,date,status:"already_saved",rows:old.row_count});continue;}
    const url=new URL("https://data-dbg.krx.co.kr/svc/apis/sto/"+endpoint);url.searchParams.set("basDd",date);
    const res=await fetch(url,{headers:{AUTH_KEY:env.KRX_API_KEY,Accept:"application/json"},redirect:"manual",signal:AbortSignal.timeout(20000)});
-   if(!res.ok){log({market,date,status:"http_error",http:res.status});continue;}
+   if(!res.ok){emit({market,date,status:"http_error",http:res.status});continue;}
    const rows=(await res.json())?.OutBlock_1;
-   if(!Array.isArray(rows)){log({market,date,status:"unexpected_schema"});continue;}
-   if(!rows.length){await db.batch([db.prepare("INSERT OR IGNORE INTO review_dates VALUES(?,?,?)").bind(market,date,"empty_response_check_trading_calendar"),advance]);log({market,date,status:"empty_needs_review"});continue;}
-   if(!rows.every(x=>x&&typeof x==="object"&&!Array.isArray(x)&&String(x.BAS_DD)===date&&typeof x.ISU_CD==="string"&&x.ISU_CD.length>0&&Object.hasOwn(x,"TDD_CLSPRC"))||new Set(rows.map(x=>x.ISU_CD)).size!==rows.length){log({market,date,status:"unexpected_rows"});continue;}
+   if(!Array.isArray(rows)){emit({market,date,status:"unexpected_schema"});continue;}
+   if(!rows.length){await db.batch([db.prepare("INSERT OR IGNORE INTO review_dates VALUES(?,?,?)").bind(market,date,"empty_response_check_trading_calendar"),advance]);emit({market,date,status:"empty_needs_review"});continue;}
+   if(!rows.every(x=>x&&typeof x==="object"&&!Array.isArray(x)&&String(x.BAS_DD)===date&&typeof x.ISU_CD==="string"&&x.ISU_CD.length>0&&Object.hasOwn(x,"TDD_CLSPRC"))||new Set(rows.map(x=>x.ISU_CD)).size!==rows.length){emit({market,date,status:"unexpected_rows"});continue;}
    const payload=await pack(rows);
    const allocated=await dbSize(db);
-   if(allocated===null||allocated+payload.byteLength*2+RESERVE>=DB_CAP){log({market,date,status:"database_size_guard",databaseBytes:allocated});continue;}
-   if(payload.byteLength>1500000||used+payload.byteLength>CAP){log({market,date,status:"storage_budget_stop",payloadBytes:used});continue;}
-   await db.batch([db.prepare("INSERT OR IGNORE INTO packed_daily VALUES(?,?,?,?,?)").bind(market,date,payload,rows.length,payload.byteLength),advance]);
+   if(allocated===null||allocated+payload.byteLength*2+RESERVE>=DB_CAP){emit({market,date,status:"database_size_guard",databaseBytes:allocated});continue;}
+   if(payload.byteLength>1500000||used+payload.byteLength>CAP){emit({market,date,status:"storage_budget_stop",payloadBytes:used});continue;}
+   await db.batch([db.prepare("INSERT OR IGNORE INTO packed_daily VALUES(?,?,?,?,?)").bind(market,date,payload,rows.length,payload.byteLength),db.prepare("DELETE FROM review_dates WHERE market=? AND trade_date=?").bind(market,date),advance]);
    used+=payload.byteLength;
-   log({market,date,status:"saved",rows:rows.length,bytes:payload.byteLength,totalPayloadBytes:used,next:previous(date)});
-  }catch(e){log({market,date,status:"collection_error",errorType:e?.name||"Error"});}
+   emit({market,date,status:"saved",rows:rows.length,bytes:payload.byteLength,totalPayloadBytes:used,next:previous(date)});
+  }catch(e){emit({market,date,status:"collection_error",errorType:e?.name||"Error"});}
+  finally{
+   if(latestDate&&date&&outcome){
+    try{await db.prepare("INSERT INTO recent_collection_status VALUES(?,?,?,?,?,?) ON CONFLICT(market,trade_date) DO UPDATE SET checked_at=excluded.checked_at,status=excluded.status,http=excluded.http,row_count=excluded.row_count").bind(market,date,new Date().toISOString(),outcome.status,outcome.http??null,outcome.rows??null).run();}catch(e){log({market,date,status:"diagnostic_write_failed",errorType:e?.name||"Error"});}
+   }
+  }
  }
 }
 export default{

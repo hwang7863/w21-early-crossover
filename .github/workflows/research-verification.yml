@@ -1,0 +1,41 @@
+name: W21 research verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Refresh D1 status
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+        run: python3 research/status_bridge.py
+      - name: Generate readiness report
+        run: python3 -m research.readiness
+      - name: Run existing research unit tests
+        id: tests
+        continue-on-error: true
+        run: |
+          python3 -m unittest discover -s tests -v > /tmp/w21-tests.log 2>&1 || { cat /tmp/w21-tests.log; exit 1; }
+          cat /tmp/w21-tests.log
+      - name: Publish test outcome and readiness
+        env:
+          TEST_OUTCOME: ${{ steps.tests.outcome }}
+        run: |
+          python3 -c 'import json,os; from pathlib import Path; p=Path("research/status/research_readiness.json"); d=json.loads(p.read_text()); d["unit_tests"]=os.environ["TEST_OUTCOME"]; p.write_text(json.dumps(d,indent=2)+"\n")'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/latest.json research/status/research_readiness.json
+          git commit -m 'Publish research readiness [skip ci]'
+          git push origin HEAD:main
+      - name: Enforce test result
+        if: steps.tests.outcome != 'success'
+        run: exit 1

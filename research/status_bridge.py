@@ -1,0 +1,31 @@
+"""Read-only D1 status bridge. Stdlib only; no secrets or raw rows in output."""
+import os,json,urllib.request,re
+from datetime import datetime,timezone
+from pathlib import Path
+SQL="""WITH s AS (
+SELECT market,trade_date,row_count,length(CAST(payload AS BLOB)) bytes FROM raw_daily
+UNION ALL SELECT market,trade_date,row_count,byte_count FROM packed_daily
+) SELECT market,COUNT(*) snapshots,COUNT(DISTINCT trade_date) days,
+SUM(row_count) records,SUM(bytes) payload_bytes,MIN(trade_date) oldest,MAX(trade_date) newest,
+(SELECT next_date FROM backfill_cursor c WHERE c.market=s.market) next_date,
+(SELECT COUNT(*) FROM review_dates r WHERE r.market=s.market) review_days
+FROM s GROUP BY market"""
+def main():
+    account=os.environ.get("CF_ACCOUNT_ID","")
+    token=os.environ.get("CF_D1_READ_TOKEN","")
+    if not re.fullmatch("[a-fA-F0-9]{32}",account) or not token:
+        raise SystemExit("Missing read-only D1 credentials")
+    url=f"https://api.cloudflare.com/client/v4/accounts/{account}/d1/database/24d9dd97-0cd4-4bd2-a60e-95646f8fe25a/query"
+    req=urllib.request.Request(url,data=json.dumps({"sql":SQL}).encode(),headers={"Authorization":"Bearer "+token,"Content-Type":"application/json"},method="POST")
+    try:
+        with urllib.request.urlopen(req,timeout=30) as res: data=json.load(res)
+        if not data.get("success") or not all(x.get("success") for x in data["result"]): raise ValueError()
+        rows=data["result"][0]["results"]
+        allowed={"market","snapshots","days","records","payload_bytes","oldest","newest","next_date","review_days"}
+        if any(set(x)!=allowed or x["market"] not in ("KOSPI","KOSDAQ") for x in rows): raise ValueError()
+        report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"markets":rows,"status":"query_succeeded","payload_limit_bytes":300000000,"database_allocated_bytes":data["result"][0].get("meta",{}).get("size_after")}
+    except Exception:
+        raise SystemExit("D1 query failed; previous report retained")
+    p=Path("research/status/latest.json");p.parent.mkdir(parents=True,exist_ok=True)
+    p.write_text(json.dumps(report,indent=2)+"\n")
+if __name__=="__main__": main()

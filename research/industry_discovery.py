@@ -36,13 +36,15 @@ def main():
             if d.get("status")!="000" or d.get("corp_code")!=corp or not re.fullmatch(r"[0-9]{2,6}",code):return corp,None
             return corp,dict(industry_code=code,observed_at=now,stock_code=d.get("stock_code"))
         except Exception:return corp,None
-    needed=sorted({v for v in universe.values() if v and v not in cache})
+    attempts=old.get("attempts",{})
+    needed=sorted({v for v in universe.values() if v and v not in cache and attempts.get(v,0)<3},key=lambda v:(attempts.get(v,0),v))
     # Bound each manual execution; continue from the saved cache.
     with ThreadPoolExecutor(max_workers=3) as pool:
         for corp,item in pool.map(get,needed[:150]):
+            attempts[corp]=attempts.get(corp,0)+1
             if item:cache[corp]=item
     mapped={stock:cache[corp] for stock,corp in universe.items() if corp in cache and cache[corp].get("stock_code")==stock.split(":")[-1]}
-    report=dict(observed_at=now,universe_date=day,universe_count=len(universe),mapped_count=len(mapped),remaining_unqueried=len([v for v in set(universe.values()) if v and v not in cache]),companies=cache,membership=mapped,historical_eligible=False,source="OpenDART company.json",warning="Current industry codes only, not historical membership or news themes. Missing mappings are unknown.")
+    report=dict(observed_at=now,universe_date=day,universe_count=len(universe),mapped_count=len(mapped),remaining_unqueried=len([v for v in set(universe.values()) if v and v not in cache]),retryable_count=sum(1 for v in set(universe.values()) if v and v not in cache and attempts.get(v,0)<3),exhausted_count=sum(1 for v in set(universe.values()) if v and v not in cache and attempts.get(v,0)>=3),attempts=attempts,companies=cache,membership=mapped,historical_eligible=False,source="OpenDART company.json",warning="Current industry codes only, not historical membership or news themes. Missing mappings are unknown.")
     path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
 if __name__=="__main__":
     try:main()

@@ -4,7 +4,7 @@ from research.backtest import run
 
 class Integration(unittest.TestCase):
     def fixture(self):
-        start=date(2020,1,6)
+        start=date(2022,1,3)
         closes=[100]*5+[90]*5+[70]*5+[50]*6+[55,60,65,70,130]+[130]*4
         cal=[start+timedelta(weeks=i,days=j) for i in range(len(closes)) for j in range(5)]
         rows=[dict(date=d,code="A",open=closes[i//5],high=closes[i//5],low=closes[i//5],close=closes[i//5],turnover=100,tradable=True,price_basis="verified_adjusted",adjustment_source="synthetic fixture only",quality="ok_adjusted") for i,d in enumerate(cal)]

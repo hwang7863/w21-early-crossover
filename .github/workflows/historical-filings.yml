@@ -1,6 +1,8 @@
 name: W21 historical filing discovery
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '47 1,5,9,13 * * *'
 permissions:
   contents: read
 concurrency:

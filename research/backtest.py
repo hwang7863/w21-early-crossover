@@ -15,9 +15,9 @@ from .event_returns import event_return,summary
 from .exits import compare_exits, POLICIES
 from statistics import mean
 
-PERIODS={"development":(date(2016,1,1),date(2022,12,31)),
-         "validation":(date(2023,1,1),date(2024,12,31)),
-         "holdout":(date(2025,1,1),date(2026,12,31))}
+PERIODS={"development":(date(2021,12,1),date(2023,12,31)),
+         "validation":(date(2024,1,1),date(2024,12,31)),
+         "holdout":(date(2025,1,1),date(2026,11,30))}
 def conjunction(*values):
     if any(v is False for v in values): return False
     if any(v is None for v in values): return None

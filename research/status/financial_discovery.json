@@ -1,0 +1,812 @@
+{
+  "checked_at_utc": "2026-12-02T11:53:08.223680+00:00",
+  "source_scan": "2026-12-02T11:38:35.868061+00:00",
+  "verified": false,
+  "historical_eligible": false,
+  "companies": [
+    {
+      "code": "KOSDAQ:020400",
+      "corp_code": "00191287",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001371",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002867",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:023410",
+      "corp_code": "00184667",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001879",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003236",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:035900",
+      "corp_code": "00258689",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001566",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003204",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:036630",
+      "corp_code": "00268002",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001658",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003926",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:043710",
+      "corp_code": "00305570",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000402",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814000888",
+          "rcept_dt": "20260814",
+          "report_nm": "[첨부추가]반기보고서 (2026.06)"
+        },
+        {
+          "rcept_no": "20261007000219",
+          "rcept_dt": "20261007",
+          "report_nm": "[기재정정]반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:053030",
+      "corp_code": "00216027",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001315",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003304",
+          "rcept_dt": "20260814",
+          "report_nm": "[첨부추가]반기보고서 (2026.06)"
+        },
+        {
+          "rcept_no": "20261014000320",
+          "rcept_dt": "20261014",
+          "report_nm": "[기재정정]반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:058630",
+      "corp_code": "00397058",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113000740",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814001737",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:073490",
+      "corp_code": "00462121",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001206",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002341",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:086040",
+      "corp_code": "00447502",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001445",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003645",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:086900",
+      "corp_code": "00580199",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001390",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260813001719",
+          "rcept_dt": "20260813",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:108490",
+      "corp_code": "00946030",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000816",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003380",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        },
+        {
+          "rcept_no": "20260708000478",
+          "rcept_dt": "20260708",
+          "report_nm": "[기재정정]사업보고서 (2025.12)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:140410",
+      "corp_code": "00808022",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000781",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003105",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:173940",
+      "corp_code": "00925295",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001359",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003159",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        },
+        {
+          "rcept_no": "20260721001149",
+          "rcept_dt": "20260721",
+          "report_nm": "[기재정정]사업보고서 (2025.12)"
+        },
+        {
+          "rcept_no": "20260721001105",
+          "rcept_dt": "20260721",
+          "report_nm": "[기재정정]사업보고서 (2025.12)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:187270",
+      "corp_code": "00925189",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000725",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002176",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:199430",
+      "corp_code": "00672603",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001308",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003627",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:206650",
+      "corp_code": "00927558",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113000054",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260813001113",
+          "rcept_dt": "20260813",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:218410",
+      "corp_code": "01078178",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000174",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814001022",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:220180",
+      "corp_code": "00793155",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001910",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003834",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:222980",
+      "corp_code": "00579139",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000104",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814000537",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:227950",
+      "corp_code": "01105621",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001062",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002772",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:238120",
+      "corp_code": "01073678",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001248",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002717",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:356860",
+      "corp_code": "00920379",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113000045",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814000485",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:362990",
+      "corp_code": "01492688",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001650",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814004124",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:381620",
+      "corp_code": "01293485",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113000127",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814000083",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:394800",
+      "corp_code": "01506617",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113000438",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260813000733",
+          "rcept_dt": "20260813",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:419540",
+      "corp_code": "01506848",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001704",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003832",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:460940",
+      "corp_code": "01419205",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001061",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002213",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:473980",
+      "corp_code": "01703849",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001035",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002565",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSDAQ:494120",
+      "corp_code": "01786958",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000942",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260804000366",
+          "rcept_dt": "20260804",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:003230",
+      "corp_code": "00126955",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001082",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003053",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:022100",
+      "corp_code": "00155212",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113000526",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814000366",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:034230",
+      "corp_code": "00171265",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001151",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002485",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:03473K",
+      "corp_code": null,
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "status": "mapping_missing"
+    },
+    {
+      "code": "KOSPI:037270",
+      "corp_code": "00249247",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000643",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003232",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:039130",
+      "corp_code": "00269940",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000897",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814004029",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:086280",
+      "corp_code": "00360595",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000562",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814002854",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:128940",
+      "corp_code": "00828497",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261113001605",
+          "rcept_dt": "20261113",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814004181",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:192080",
+      "corp_code": "01010110",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116001237",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814003909",
+          "rcept_dt": "20260814",
+          "report_nm": "반기보고서 (2026.06)"
+        },
+        {
+          "rcept_no": "20260724000595",
+          "rcept_dt": "20260724",
+          "report_nm": "[기재정정]사업보고서 (2025.12)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    },
+    {
+      "code": "KOSPI:248170",
+      "corp_code": "01167056",
+      "verified": false,
+      "turnaround_qoq": null,
+      "turnaround_yoy": null,
+      "filings": [
+        {
+          "rcept_no": "20261116000601",
+          "rcept_dt": "20261116",
+          "report_nm": "분기보고서 (2026.09)"
+        },
+        {
+          "rcept_no": "20260814001863",
+          "rcept_dt": "20260814",
+          "report_nm": "[첨부추가]반기보고서 (2026.06)"
+        },
+        {
+          "rcept_no": "20261001000289",
+          "rcept_dt": "20261001",
+          "report_nm": "[기재정정]반기보고서 (2026.06)"
+        }
+      ],
+      "status": "filings_discovered_not_verified"
+    }
+  ],
+  "status": "discovery_only"
+}

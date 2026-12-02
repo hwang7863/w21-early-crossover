@@ -50,7 +50,18 @@ export default{
  async fetch(){return new Response("W21 private deployment is not enabled.",{status:403,headers:{"Cache-Control":"no-store","Content-Type":"text/plain; charset=utf-8"}});},
  async scheduled(event,env,ctx){
   const kst=new Date(event.scheduledTime+9*3600000);
-  const latest=event.cron==="30 10 * * 1-5"?kst.toISOString().slice(0,10).replace(/-/g,""):null;
+  // Reserve three existing five-minute slots per hour for recent-date recovery.
+  // No extra scheduled invocations; other slots continue historical backfill.
+  let latest=null;
+  const minute=kst.getUTCMinutes(), hour=kst.getUTCHours();
+  let eligible=kst.toISOString().slice(0,10).replace(/-/g,"");
+  if(kst.getUTCDay()===0||kst.getUTCDay()===6||hour*60+minute<1170) eligible=previous(eligible);
+  if(event.cron==="30 10 * * 1-5"||minute===0) latest=eligible;
+  else if(event.cron==="*/5 * * * *"&&(minute===20||minute===40)){
+   latest=eligible;
+   const lag=minute===20?1:2+(Math.floor(event.scheduledTime/3600000)%3);
+   for(let i=0;i<lag;i++) latest=previous(latest);
+  }
   ctx.waitUntil(collect(env,latest).catch(e=>log({status:"db_error",errorType:e?.name||"Error"})));
  }
 };

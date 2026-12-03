@@ -79,6 +79,7 @@ def collection_progress(status):
             "checked_at_utc": financials.get("checked_at_utc"),
             "consolidated_check_counts": financials.get("check_counts"),
             "separate_check_counts": financials.get("separate_check_counts"),
+            "comparative_check_counts": financials.get("comparative_check_counts"),
             "historical_eligible": financials.get("historical_eligible"),
         },
     }

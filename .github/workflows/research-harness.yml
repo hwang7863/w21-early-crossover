@@ -7,6 +7,8 @@ on:
     paths:
       - 'research/harness.py'
       - 'tests/test_harness.py'
+      - 'research/historical_fact_review.py'
+      - 'tests/test_comparative_quarters.py'
       - '.github/workflows/research-harness.yml'
 permissions:
   contents: read

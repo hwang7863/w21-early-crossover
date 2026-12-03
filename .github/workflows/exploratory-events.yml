@@ -9,14 +9,14 @@ concurrency:
 jobs:
   explore:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Run fixed-window exploratory study
+      - name: Run full-coverage exploratory study
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add research/status/exploratory_events.json
+          git add research/status/exploratory_full*.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Publish exploratory event study [skip ci]'
           git pull --rebase origin main

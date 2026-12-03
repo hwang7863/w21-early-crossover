@@ -1,0 +1,31 @@
+name: W21 bounded research harness
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 22 * * *'
+  pull_request:
+    paths:
+      - 'research/harness.py'
+      - 'tests/test_harness.py'
+      - '.github/workflows/research-harness.yml'
+permissions:
+  contents: read
+concurrency:
+  group: w21-harness-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run bounded controller
+        run: python3 -m research.harness
+      - name: Preserve evidence and next task
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: w21-harness-${{ github.run_id }}
+          path: research/status/harness.json
+          retention-days: 30
+          if-no-files-found: error

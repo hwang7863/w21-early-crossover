@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from collections import Counter
 
 NS={"i":"http://www.xbrl.org/2003/instance","d":"http://xbrl.org/2006/xbrldi"}
-def normalize(item,scope="CFS"):
+def normalize(item,scope="CFS", *, prior_year=False):
     if scope not in ("CFS","OFS"):raise ValueError("statement scope")
     member="ConsolidatedMember" if scope=="CFS" else "SeparateMember"
     match=re.search(r"(분기보고서|반기보고서|사업보고서)\s*\((\d{4})\.(\d{2})\)",item["report_name"])
@@ -18,6 +18,8 @@ def normalize(item,scope="CFS"):
     kind,y,m=match.groups();y,m=int(y),int(m)
     if (kind,m) not in (("분기보고서",3),("반기보고서",6),("분기보고서",9),("사업보고서",12)):
         return dict(status="nonstandard_period_review")
+    if prior_year:
+        y-=1
     begin=date(y,m-2,1).isoformat()
     end=date(y,m,calendar.monthrange(y,m)[1]).isoformat()
     candidates={"operating_profit":set(),"revenue":set()}
@@ -42,6 +44,31 @@ def normalize(item,scope="CFS"):
             if v.is_finite() and v==v.to_integral_value():candidates[k].add(int(v))
         except (ValueError,TypeError,KeyError,ET.ParseError,InvalidOperation):continue
     return dict(status="candidate_quarter_pair" if all(len(v)==1 for v in candidates.values()) else "missing_or_conflicting_quarter_facts",period_start=begin,period_end=end,scope=scope,currency="KRW",values={k:next(iter(v)) if len(v)==1 else None for k,v in candidates.items()},counts={k:len(v) for k,v in candidates.items()},verified=False,historical_eligible=False)
+
+def comparative_quarters(receipts, checks, scope):
+    """Find same-receipt comparative facts, available as of that receipt only."""
+    comparisons = {}
+    for receipt, current in checks.items():
+        if current["status"] != "candidate_quarter_pair":
+            continue
+        item = receipts[receipt]
+        previous = normalize(item, scope, prior_year=True)
+        comparisons[receipt] = {
+            "status": (
+                "candidate_same_receipt_yoy"
+                if previous["status"] == "candidate_quarter_pair"
+                else "missing_or_conflicting_prior_year_facts"
+            ),
+            "corp_code": item["corp_code"],
+            "received": item["received"],
+            "report_name": item["report_name"],
+            "current": current,
+            "previous": previous,
+            "verified": False,
+            "historical_eligible": False,
+        }
+    return comparisons
+
 
 class TableReader(HTMLParser):
     """Tolerant row reader for DART XML-like documents; no numeric interpretation."""
@@ -118,5 +145,14 @@ def main():
     for k in sorted(missing)[:10]:docs[k]=fallback(k,os.environ["DART_API_KEY"])
     from collections import Counter
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),source_pilot=src["checked_at_utc"],checks=checks,separate_checks=separate_checks,separate_check_counts=dict(Counter(x["status"] for x in separate_checks.values())),fallback=docs,check_counts=dict(Counter(x["status"] for x in checks.values())),fallback_counts=dict(Counter(x["status"] for x in docs.values())),verified=False,historical_eligible=False,warning="Quarter candidates only. Table snippets omit full headers and are never interpreted as verified numbers. Original receipts, taxonomy namespaces, statement scope, adjustments, fiscal calendar and availability require review.")
+    if os.environ.get("W21_RECENT_PILOT") == "1":
+        report["comparative_checks"] = {
+            scope: comparative_quarters(src["receipts"], scope_checks, scope)
+            for scope, scope_checks in (("CFS", checks), ("OFS", separate_checks))
+        }
+        report["comparative_check_counts"] = {
+            scope: dict(Counter(row["status"] for row in scope_checks.values()))
+            for scope, scope_checks in report["comparative_checks"].items()
+        }
     out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
 if __name__=="__main__":main()

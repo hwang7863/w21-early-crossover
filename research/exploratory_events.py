@@ -73,7 +73,7 @@ def evaluate(rows,calendar,names):
                 models=["cross" if sig["phase"]=="cross" else "pre_cross"]
                 if sig["base_reversal"]:models.append(models[0]+"_base")
                 name=names.get(code)
-                d=dict(code=code,name=name,medium=medium,week=w,phase=sig["phase"],base=sig["base_reversal"],drawdown=sig["drawdown"],rebound=sig["rebound"],sma5=sig["sma5"],sma_medium=sig["sma_medium"],flags=flags,event=e)
+                d=dict(code=code,name=name,turnover_ratio=sig["turnover_ratio"],medium=medium,week=w,phase=sig["phase"],base=sig["base_reversal"],drawdown=sig["drawdown"],rebound=sig["rebound"],sma5=sig["sma5"],sma_medium=sig["sma_medium"],flags=flags,event=e)
                 if e["status"]=="measured":
                     d["entry_open"]=float(prices[code,e["entry_date"]]["open"])
                     d["exit_close"]=float(prices[code,e["exit_date"]]["close"])
@@ -127,7 +127,23 @@ def main():
             months[d["week"].strftime("%Y-%m")].append(d)
     for month,ds in sorted(months.items()):
         monthly.append(dict(month=month,**summary(d["event"] for d in ds)))
-    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,min(LAST,max(calendar))],first_signal=min((d["week"] for d in details),default=None),last_signal=max((d["week"] for d in details),default=None),monthly_21_base=monthly,event_count=len(details),observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. All analyzed dates are exposed and must not be represented as untouched holdout in future research. Display names are latest observed labels only. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
+    turnover_groups=defaultdict(list)
+    for d in details:
+        if d["phase"]!="cross" or not d["base"]:continue
+        ratio=d["turnover_ratio"]
+        bucket="unknown" if ratio is None else "under_1" if ratio<1 else "1_to_1_5" if ratio<1.5 else "1_5_to_2" if ratio<2 else "2_or_more"
+        turnover_groups[d["medium"],bucket].append(d)
+    turnover_comparison=[]
+    for (medium,bucket),ds in sorted(turnover_groups.items()):
+        for cohort,items in (("all_raw",ds),("no_detected_flags",[d for d in ds if not d["flags"]])):
+            matched=[d for d in items if all(x["status"]=="measured" for x in d["exits"].values())]
+            by_month=defaultdict(list)
+            for d in items:by_month[d["week"].strftime("%Y-%m")].append(d)
+            turnover_comparison.append(dict(medium=medium,bucket=bucket,cohort=cohort,
+                unique_stocks=len({d["code"] for d in items}),**summary(d["event"] for d in items),
+                comparable=len(matched),exit_mean={k:mean(d["exits"][k]["net"] for d in matched) if matched else None for k in POLICIES},
+                monthly=[dict(month=m,**summary(d["event"] for d in md)) for m,md in sorted(by_month.items())]))
+    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,min(LAST,max(calendar))],first_signal=min((d["week"] for d in details),default=None),last_signal=max((d["week"] for d in details),default=None),monthly_21_base=monthly,turnover_comparison=turnover_comparison,turnover_definition="Signal-week traded value divided by previous ten completed weeks mean; buckets fixed for descriptive exploration only, not a new selection rule.",event_count=len(details),observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. All analyzed dates are exposed and must not be represented as untouched holdout in future research. Display names are latest observed labels only. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
     p=Path("research/status/exploratory_full.json")
     p.write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
     by_year=defaultdict(list)

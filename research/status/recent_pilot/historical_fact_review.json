@@ -1,0 +1,172 @@
+{
+  "checked_at_utc": "2026-12-03T02:42:29.583103+00:00",
+  "source_pilot": "2026-12-03T02:42:29.450587+00:00",
+  "checks": {
+    "20250103000130": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-04-01",
+      "period_end": "2024-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250106000359": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2023-10-01",
+      "period_end": "2023-12-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250108000136": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-04-01",
+      "period_end": "2024-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250108000357": {
+      "status": "nonstandard_period_review"
+    },
+    "20250109000107": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-04-01",
+      "period_end": "2024-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250109000166": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2021-10-01",
+      "period_end": "2021-12-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250109000169": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2022-01-01",
+      "period_end": "2022-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250109000173": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2022-04-01",
+      "period_end": "2022-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": -661884436,
+        "revenue": 6581236867
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250109000195": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2022-07-01",
+      "period_end": "2022-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": -1670484041,
+        "revenue": 6971846886
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250109000291": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-04-01",
+      "period_end": "2024-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    }
+  },
+  "fallback": {},
+  "check_counts": {
+    "missing_or_conflicting_quarter_facts": 7,
+    "nonstandard_period_review": 1,
+    "candidate_quarter_pair": 2
+  },
+  "fallback_counts": {},
+  "verified": false,
+  "historical_eligible": false,
+  "warning": "Quarter candidates only. Table snippets omit full headers and are never interpreted as verified numbers. Original receipts, taxonomy namespaces, statement scope, adjustments, fiscal calendar and availability require review."
+}

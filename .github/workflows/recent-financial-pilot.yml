@@ -1,0 +1,36 @@
+name: W21 recent financial evidence pilot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: w21-recent-financial-pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      W21_RECENT_PILOT: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Collect bounded recent disclosure evidence
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: |
+          python3 -m research.historical_filings
+          python3 -m research.historical_xbrl
+          python3 -m research.historical_fact_review
+      - name: Publish separate private pilot evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/recent_pilot/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish recent financial evidence pilot [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main

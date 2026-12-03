@@ -1,5 +1,5 @@
 """Exploratory raw-price event study, NOT the locked confirmatory backtest.
-Fixed May-August 2026 signal window; all events, no parameter optimization.
+All available paired observations in the research span; no parameter optimization.
 """
 from collections import Counter,defaultdict
 from datetime import date,datetime,timezone,timedelta
@@ -13,10 +13,10 @@ from .price_audit import audit
 from .exits import compare_exits, POLICIES
 from statistics import mean
 
-START=date(2025,10,1)
-FIRST=date(2026,5,1)
-LAST=date(2026,8,31)
+START=date(2021,6,1)
+FIRST=date(2021,12,1)
 END=date(2026,11,30)
+LAST=END
 
 def load():
     bounds=(START.strftime("%Y%m%d"),END.strftime("%Y%m%d"))
@@ -46,9 +46,10 @@ def load():
                     quality[row["quality"]]+=1
                     if row["quality"]!="ok_raw":continue
                     row["code"]=row["market"]+":"+row["code"]
-                    names[row["code"],row["date"]]=row["name"]
-                    row["tradable"]=row["turnover"]>0
-                    if row["tradable"]:rows.append(row)
+                    if row["turnover"]>0:
+                        code=row["code"]
+                        names[code]=row["name"]
+                        rows.append(dict(code=code,date=row["date"],tradable=True,**{k:float(row[k]) for k in ("open","high","low","close","turnover")}))
     return rows,calendar,names,quality,sorted(set(counts)-common)
 
 def evaluate(rows,calendar,names):
@@ -71,7 +72,7 @@ def evaluate(rows,calendar,names):
                 flags=[x for x in issues.get(code,[]) if str(lo)<=x["date"]<=str(hi)]
                 models=["cross" if sig["phase"]=="cross" else "pre_cross"]
                 if sig["base_reversal"]:models.append(models[0]+"_base")
-                name=next((names.get((code,w-timedelta(days=k))) for k in range(5) if (code,w-timedelta(days=k)) in names),None)
+                name=names.get(code)
                 d=dict(code=code,name=name,medium=medium,week=w,phase=sig["phase"],base=sig["base_reversal"],drawdown=sig["drawdown"],rebound=sig["rebound"],sma5=sig["sma5"],sma_medium=sig["sma_medium"],flags=flags,event=e)
                 if e["status"]=="measured":
                     d["entry_open"]=float(prices[code,e["entry_date"]]["open"])
@@ -119,7 +120,18 @@ def evaluate(rows,calendar,names):
 def main():
     rows,calendar,names,quality,unpaired=load()
     stats,details,wins,losses,exit_stats=evaluate(rows,calendar,names)
-    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,LAST],observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,events=details,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. May-August 2026 is exposed and must not be represented as untouched holdout in future research. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
-    p=Path("research/status/exploratory_events.json")
+    monthly=[]
+    months=defaultdict(list)
+    for d in details:
+        if d["medium"]==21 and d["phase"]=="cross" and d["base"]:
+            months[d["week"].strftime("%Y-%m")].append(d)
+    for month,ds in sorted(months.items()):
+        monthly.append(dict(month=month,**summary(d["event"] for d in ds)))
+    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,min(LAST,max(calendar))],first_signal=min((d["week"] for d in details),default=None),last_signal=max((d["week"] for d in details),default=None),monthly_21_base=monthly,event_count=len(details),observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. All analyzed dates are exposed and must not be represented as untouched holdout in future research. Display names are latest observed labels only. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
+    p=Path("research/status/exploratory_full.json")
     p.write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
+    by_year=defaultdict(list)
+    for d in details:by_year[d["week"].year].append(d)
+    for year,items in sorted(by_year.items()):
+        (p.parent/f"exploratory_full_{year}.json").write_text(json.dumps(items,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
 if __name__=="__main__":main()

@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-03T02:42:29.583103+00:00",
-  "source_pilot": "2026-12-03T02:42:29.450587+00:00",
+  "checked_at_utc": "2026-12-03T02:51:02.415012+00:00",
+  "source_pilot": "2026-12-03T02:50:57.466859+00:00",
   "checks": {
     "20250103000130": {
       "status": "missing_or_conflicting_quarter_facts",
@@ -157,15 +157,263 @@
       },
       "verified": false,
       "historical_eligible": false
+    },
+    "20250109000296": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-07-01",
+      "period_end": "2024-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250110000545": {
+      "status": "nonstandard_period_review"
+    },
+    "20250114000252": {
+      "status": "nonstandard_period_review"
+    },
+    "20250114000369": {
+      "status": "nonstandard_period_review"
+    },
+    "20250206000551": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250211000671": {
+      "status": "nonstandard_period_review"
+    },
+    "20250213001596": {
+      "status": "nonstandard_period_review"
+    },
+    "20250214001313": {
+      "status": "nonstandard_period_review"
+    },
+    "20250214001496": {
+      "status": "nonstandard_period_review"
     }
   },
-  "fallback": {},
+  "fallback": {
+    "20250116000296": {
+      "status": "document_rows_for_review",
+      "archive_sha256": "cc672a21c44b64fc89f196d308c02311bbff605af0fb4b2cbefb1b6f884aa0b2",
+      "members": [
+        {
+          "name": "20250116000296.xml",
+          "sha256": "6ca9e0ffc554e0bae80f57e1468204b746ba73c5e0413da265a12b3f48f6252e",
+          "diagnostic": {
+            "status": "parsed",
+            "encoding": "utf-8",
+            "tag_counts": {
+              "td": 5370,
+              "tr": 1560,
+              "col": 1100,
+              "te": 904,
+              "th": 798,
+              "p": 479,
+              "table": 296,
+              "colgroup": 296,
+              "tbody": 296,
+              "tu": 177,
+              "span": 159,
+              "thead": 132,
+              "title": 62,
+              "table-group": 50,
+              "library": 41,
+              "section-2": 36,
+              "pgbrk": 24,
+              "section-1": 15,
+              "a": 6,
+              "extraction": 3
+            },
+            "row_tags": 1560,
+            "cell_tags": 7249
+          }
+        }
+      ],
+      "rows": [
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "I. 매출액",
+            "11,405,683,190",
+            "36,011,873,347",
+            "11,405,683,190",
+            "36,011,873,347"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "V. 영업이익(손실)",
+            "1,868,113,519",
+            "3,198,542,211",
+            "1,446,152,499",
+            "2,776,581,191"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "매출액",
+            "36,011,873",
+            "9,850,673",
+            "10,115,906"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "영업이익",
+            "2,776,581",
+            "(4,739,109)",
+            "(1,282,566)"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "I. 매출액",
+            "17,26",
+            "11,405,683,190",
+            "36,011,873,347",
+            "539,239,800",
+            "2,210,580,978"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "V. 영업이익(손실)",
+            "",
+            "1,446,152,499",
+            "2,776,581,191",
+            "(2,620,729,638)",
+            "(6,372,033,096)"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "세전영업이익(손실)",
+            "-",
+            "-",
+            "-",
+            "-"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "세후중단영업이익(손실)",
+            "-",
+            "-",
+            "-",
+            "-"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "중단영업손실",
+            "-",
+            "-",
+            "3,172,858",
+            "(1,752,355,346)"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "I. 매출액",
+            "9,850,672,827",
+            "9,850,672,827",
+            "10,115,905,911",
+            "10,115,905,911"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "V. 영업이익(손실)",
+            "(4,690,888,143)",
+            "(4,739,109,156)",
+            "(1,252,359,362)",
+            "(1,282,566,042)"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "매출액",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "( )",
+            ""
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "내부 매출액",
+            "( )",
+            "( )",
+            "( )",
+            "( )",
+            "( )",
+            "",
+            "-"
+          ]
+        },
+        {
+          "member": "20250116000296.xml",
+          "cells": [
+            "순 매출액",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "-",
+            ""
+          ]
+        }
+      ],
+      "parser_version": 2
+    }
+  },
   "check_counts": {
-    "missing_or_conflicting_quarter_facts": 7,
-    "nonstandard_period_review": 1,
+    "missing_or_conflicting_quarter_facts": 9,
+    "nonstandard_period_review": 8,
     "candidate_quarter_pair": 2
   },
-  "fallback_counts": {},
+  "fallback_counts": {
+    "document_rows_for_review": 1
+  },
   "verified": false,
   "historical_eligible": false,
   "warning": "Quarter candidates only. Table snippets omit full headers and are never interpreted as verified numbers. Original receipts, taxonomy namespaces, statement scope, adjustments, fiscal calendar and availability require review."

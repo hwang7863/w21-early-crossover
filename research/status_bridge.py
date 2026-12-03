@@ -2,13 +2,19 @@
 import os,json,urllib.request,re
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
-SQL="""WITH s AS (
+# Saved snapshots can coexist with older empty-response records.
+MISSING_REVIEW = """NOT EXISTS (
+    SELECT 1 FROM raw_daily p WHERE p.market=r.market AND p.trade_date=r.trade_date
+) AND NOT EXISTS (
+    SELECT 1 FROM packed_daily p WHERE p.market=r.market AND p.trade_date=r.trade_date
+)"""
+SQL=f"""WITH s AS (
 SELECT market,trade_date,row_count,length(CAST(payload AS BLOB)) bytes FROM raw_daily
 UNION ALL SELECT market,trade_date,row_count,byte_count FROM packed_daily
 ) SELECT market,COUNT(*) snapshots,COUNT(DISTINCT trade_date) days,
 SUM(row_count) records,SUM(bytes) payload_bytes,MIN(trade_date) oldest,MAX(trade_date) newest,
 (SELECT next_date FROM backfill_cursor c WHERE c.market=s.market) next_date,
-(SELECT COUNT(*) FROM review_dates r WHERE r.market=s.market) review_days
+(SELECT COUNT(*) FROM review_dates r WHERE r.market=s.market AND {MISSING_REVIEW}) review_days
 FROM s GROUP BY market"""
 def main():
     account=os.environ.get("CF_ACCOUNT_ID","")
@@ -35,7 +41,7 @@ def main():
         today=(datetime.now(timezone.utc)+timedelta(hours=9)).date()
         cutoff=(today-timedelta(days=14)).strftime("%Y%m%d")
         report["recent_snapshots"]=extra("SELECT market,trade_date,row_count FROM packed_daily WHERE trade_date>=? UNION ALL SELECT market,trade_date,row_count FROM raw_daily WHERE trade_date>=? ORDER BY trade_date,market",(cutoff,cutoff))
-        report["recent_review_dates"]=extra("SELECT market,trade_date,reason FROM review_dates WHERE trade_date>=? ORDER BY trade_date,market",(cutoff,))
+        report["recent_review_dates"]=extra(f"SELECT market,trade_date,reason FROM review_dates r WHERE trade_date>=? AND {MISSING_REVIEW} ORDER BY trade_date,market",(cutoff,))
         tables=extra("SELECT name FROM sqlite_master WHERE type=\'table\' AND name=\'recent_collection_status\'")
         report["recent_attempts"]=extra("SELECT market,trade_date,checked_at,status,http,row_count FROM recent_collection_status WHERE trade_date>=? ORDER BY trade_date,market",(cutoff,)) if tables else []
         report["diagnostic_status"]="available" if tables else "awaiting_worker_schema"

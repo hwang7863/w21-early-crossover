@@ -1,8 +1,16 @@
 name: W21 combined research
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'research/status_bridge.py'
+      - '.github/workflows/combined.yml'
   schedule:
+    # 21:35 KST weekdays: status and research after the close.
     - cron: '35 12 * * 1-5'
+    # 08:15 KST Tuesday–Saturday: refresh status after overnight collection retries.
+    - cron: '15 23 * * 1-5'
 permissions:
   contents: read
 concurrency:
@@ -26,6 +34,7 @@ jobs:
         run: python3 research/status_bridge.py
       - name: Run complete provisional research pipeline
         id: analysis
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '35 12 * * 1-5' }}
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}

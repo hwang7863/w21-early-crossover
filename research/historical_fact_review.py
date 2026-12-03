@@ -102,7 +102,7 @@ def fallback(receipt,key):
     except Exception as e:return dict(status="unresolved_"+type(e).__name__)
 
 def main():
-    p=Path("research/status");src=json.loads((p/"historical_xbrl_pilot.json").read_text())
+    p=Path("research/status/recent_pilot" if os.environ.get("W21_RECENT_PILOT")=="1" else "research/status");src=json.loads((p/"historical_xbrl_pilot.json").read_text())
     out=p/"historical_fact_review.json"
     old=json.loads(out.read_text()) if out.exists() else {}
     docs=old.get("fallback",{})

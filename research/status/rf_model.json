@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-03T04:15:30.394517+00:00",
+  "checked_at_utc": "2026-12-03T04:30:36.117276+00:00",
   "source_checked_at": "2026-12-03T03:17:40.841207+00:00",
   "event_count": 19401,
   "status": "exploratory_only",
@@ -28,6 +28,7 @@
   "regularization_C": 1.0,
   "comparisons": [
     {
+      "market_proxy": false,
       "hold": 15,
       "target": 20,
       "eligible_measured": 1933,
@@ -934,6 +935,7 @@
       }
     },
     {
+      "market_proxy": false,
       "hold": 15,
       "target": 30,
       "eligible_measured": 1929,
@@ -1840,6 +1842,7 @@
       }
     },
     {
+      "market_proxy": false,
       "hold": 20,
       "target": 20,
       "eligible_measured": 1931,
@@ -2752,6 +2755,7 @@
       }
     },
     {
+      "market_proxy": false,
       "hold": 20,
       "target": 30,
       "eligible_measured": 1923,
@@ -3670,6 +3674,7 @@
       }
     },
     {
+      "market_proxy": false,
       "hold": 30,
       "target": 20,
       "eligible_measured": 1891,
@@ -4509,6 +4514,7 @@
       }
     },
     {
+      "market_proxy": false,
       "hold": 30,
       "target": 30,
       "eligible_measured": 1878,
@@ -5348,5 +5354,72 @@
       }
     }
   ],
-  "warning": "Measured complete-feature cohort only; unresolved outcomes and missing features can bias results. Raw prices, overlapping events, hypothetical fills; no verified sectors or earnings. Positive EV subset is descriptive, not portfolio returns. All inspected history is exploratory. No live recommendations."
+  "warning": "Measured complete-feature cohort only; unresolved outcomes and missing features can bias results. Raw prices, overlapping events, hypothetical fills; no verified sectors or earnings. Positive EV subset is descriptive, not portfolio returns. All inspected history is exploratory. No live recommendations.",
+  "market_comparisons": [
+    {
+      "market_proxy": true,
+      "hold": 15,
+      "target": 20,
+      "eligible_measured": 0,
+      "missing_features": 2000,
+      "unresolved_outcomes": 0,
+      "folds": [],
+      "scores": {}
+    },
+    {
+      "market_proxy": true,
+      "hold": 15,
+      "target": 30,
+      "eligible_measured": 0,
+      "missing_features": 2000,
+      "unresolved_outcomes": 0,
+      "folds": [],
+      "scores": {}
+    },
+    {
+      "market_proxy": true,
+      "hold": 20,
+      "target": 20,
+      "eligible_measured": 0,
+      "missing_features": 2000,
+      "unresolved_outcomes": 0,
+      "folds": [],
+      "scores": {}
+    },
+    {
+      "market_proxy": true,
+      "hold": 20,
+      "target": 30,
+      "eligible_measured": 0,
+      "missing_features": 2000,
+      "unresolved_outcomes": 0,
+      "folds": [],
+      "scores": {}
+    },
+    {
+      "market_proxy": true,
+      "hold": 30,
+      "target": 20,
+      "eligible_measured": 0,
+      "missing_features": 2000,
+      "unresolved_outcomes": 0,
+      "folds": [],
+      "scores": {}
+    },
+    {
+      "market_proxy": true,
+      "hold": 30,
+      "target": 30,
+      "eligible_measured": 0,
+      "missing_features": 2000,
+      "unresolved_outcomes": 0,
+      "folds": [],
+      "scores": {}
+    }
+  ],
+  "market_features": [
+    "four-week compounded equal-weight raw weekly return",
+    "current weekly fraction rising"
+  ],
+  "market_warning": "Not official index returns; observed tradable universe only. RF00-03 repeated on matched complete market cohort. Unknown market context excluded and counted; no hard market filter."
 }

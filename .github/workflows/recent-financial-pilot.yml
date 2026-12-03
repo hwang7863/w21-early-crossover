@@ -25,6 +25,7 @@ jobs:
           python3 -m research.historical_filings
           python3 -m research.historical_xbrl
           python3 -m research.historical_fact_review
+          python3 -m research.financial_evidence_audit
       - name: Publish separate private pilot evidence
         run: |
           git config user.name 'github-actions[bot]'

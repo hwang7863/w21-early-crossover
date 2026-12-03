@@ -1,0 +1,1282 @@
+{
+  "source_review_utc": "2026-12-03T12:58:08.966069+00:00",
+  "source_xbrl_utc": "2026-12-03T10:47:47.059898+00:00",
+  "reviewed_calendar_days": 0,
+  "counts": {
+    "receipts": 86,
+    "receipt_metadata_matched": 86,
+    "archive_hashes_recorded": 86,
+    "correction_receipts": 20,
+    "withdrawal_flags": 0,
+    "next_sessions_evidenced": 0,
+    "historical_eligible": 0
+  },
+  "receipts": {
+    "20250103000130": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250103",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250103000130",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250108000136": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250108",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250108000136",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250109000107": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250109",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250109000107",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250109000169": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250109",
+      "report_name": "[기재정정]분기보고서 (2022.03)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250109000169",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250109000173": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250109",
+      "report_name": "[기재정정]반기보고서 (2022.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250109000173",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250109000195": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250109",
+      "report_name": "[기재정정]분기보고서 (2022.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250109000195",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250109000291": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250109",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250109000291",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250109000296": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250109",
+      "report_name": "[기재정정]분기보고서 (2024.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250109000296",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250206000551": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250206",
+      "report_name": "[기재정정]분기보고서 (2024.03)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250206000551",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250218001501": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250218",
+      "report_name": "[기재정정]분기보고서 (2024.03)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250218001501",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250307000963": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250307",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250307000963",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250307000970": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250307",
+      "report_name": "[기재정정]분기보고서 (2024.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250307000970",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250317000741": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250317",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250317000741",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250319001112": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250319",
+      "report_name": "[기재정정]분기보고서 (2024.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250319001112",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250324000010": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250324",
+      "report_name": "[기재정정]분기보고서 (2024.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250324000010",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250326000616": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250326",
+      "report_name": "[기재정정]분기보고서 (2024.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250326000616",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250326000945": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250326",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250326000945",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250326000953": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250326",
+      "report_name": "[기재정정]분기보고서 (2024.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250326000953",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250402002696": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250402",
+      "report_name": "[기재정정]분기보고서 (2024.09)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250402002696",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250402003012": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250402",
+      "report_name": "[기재정정]반기보고서 (2024.06)",
+      "correction": true,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250402003012",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250421000405": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250421",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250421000405",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250428000582": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250428",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250428000582",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250430000233": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250430",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250430000233",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250430000334": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250430",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250430000334",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250430000991": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250430",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250430000991",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250507000151": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250507",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250507000151",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250507000407": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250507",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250507000407",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250507000442": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250507",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250507000442",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250508000013": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250508",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000013",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250508000055": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250508",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000055",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250508000338": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250508",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000338",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250508000370": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250508",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000370",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250508000557": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250508",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000557",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250508000615": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250508",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000615",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250508000702": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250508",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000702",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000007": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000007",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000035": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000035",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000038": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000038",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000082": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000082",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000089": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000089",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000134": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000134",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000224": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000224",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000422": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000422",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000466": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000466",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000558": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000558",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000573": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000573",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000587": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000587",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000609": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000609",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000617": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000617",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000623": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000623",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250509000728": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250509",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250509000728",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000015": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000015",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000032": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000032",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000037": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000037",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000052": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000052",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000076": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000076",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000080": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000080",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000090": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000090",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000093": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000093",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000107": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000107",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000108": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000108",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000128": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000128",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000133": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000133",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000181": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000181",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000193": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000193",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000198": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000198",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000226": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000226",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000227": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000227",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000235": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000235",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000272": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000272",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000292": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000292",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000304": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000304",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000351": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000351",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000422": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000422",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000461": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000461",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000471": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000471",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000509": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000509",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000516": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000516",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000521": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000521",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000527": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000527",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000562": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000562",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000591": {
+      "scopes": [
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000591",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000597": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000597",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000604": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000604",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000605": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000605",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    },
+    "20250512000652": {
+      "scopes": [
+        "CFS",
+        "OFS"
+      ],
+      "received": "20250512",
+      "report_name": "분기보고서 (2025.03)",
+      "correction": false,
+      "viewer_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250512000652",
+      "metadata_matches": true,
+      "archive_sha256_recorded": true,
+      "withdrawal_flag": false,
+      "calendar_next_session": null,
+      "historical_eligible": false
+    }
+  },
+  "warning": "Recorded hashes identify previously fetched archives. Source document values still require review. Calendar dates exclude receipt day and require evidence for each intervening date. No historical eligibility is granted."
+}

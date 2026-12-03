@@ -9,6 +9,8 @@ on:
       - 'tests/test_harness.py'
       - 'research/historical_fact_review.py'
       - 'tests/test_comparative_quarters.py'
+      - 'research/financial_evidence_audit.py'
+      - 'tests/test_financial_evidence_audit.py'
       - '.github/workflows/research-harness.yml'
 permissions:
   contents: read

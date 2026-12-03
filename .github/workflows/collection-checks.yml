@@ -1,0 +1,19 @@
+name: W21 collection checks
+on:
+  pull_request:
+    paths:
+      - 'src/index.js'
+      - '.github/workflows/combined.yml'
+      - '.github/workflows/collection-checks.yml'
+      - 'tests/test_collection_schedule.mjs'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tests/test_collection_schedule.mjs

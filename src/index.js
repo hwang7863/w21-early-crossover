@@ -53,22 +53,64 @@ export async function collect(env, latestDate=null){
   }
  }
 }
+// Use an existing retry slot for failures outside the rotating recent-date window.
+export async function retryDate(db, eligible, scheduledTime) {
+  const retryBefore = new Date(scheduledTime - 60 * 60 * 1000).toISOString();
+  const emptyCutoff = new Date(scheduledTime - 14 * 24 * 60 * 60 * 1000)
+    .toISOString().slice(0, 10).replace(/-/g, "");
+  const row = await db.prepare(`
+    SELECT a.trade_date FROM recent_collection_status a
+    WHERE a.trade_date < ? AND a.checked_at <= ?
+      AND (
+        a.status IN ('collection_error', 'http_error', 'unexpected_schema', 'unexpected_rows')
+        OR (a.status = 'empty_needs_review' AND a.trade_date >= ?)
+      )
+      AND NOT EXISTS (
+        SELECT 1 FROM packed_daily p WHERE p.market=a.market AND p.trade_date=a.trade_date
+      )
+      AND NOT EXISTS (
+        SELECT 1 FROM raw_daily r WHERE r.market=a.market AND r.trade_date=a.trade_date
+      )
+    ORDER BY a.checked_at, a.trade_date
+    LIMIT 1
+  `).bind(eligible, retryBefore, emptyCutoff).first();
+  return row?.trade_date ?? null;
+}
+
+export async function selectCollectionDate(event, db) {
+  const kst = new Date(event.scheduledTime + 9 * 3600000);
+  const minute = kst.getUTCMinutes();
+  const hour = kst.getUTCHours();
+  const weekday = kst.getUTCDay();
+  let eligible = kst.toISOString().slice(0, 10).replace(/-/g, "");
+  if (weekday === 0 || weekday === 6 || hour * 60 + minute < 1170) {
+    eligible = previous(eligible);
+  }
+
+  if (event.cron === "30 10 * * 1-5" || minute === 0) return eligible;
+  if (event.cron !== "*/5 * * * *") return null;
+  if (minute === 20) return previous(eligible);
+  if (minute !== 40) return null;
+
+  if (db) {
+    try {
+      const pending = await retryDate(db, eligible, event.scheduledTime);
+      if (pending) return pending;
+    } catch (error) {
+      log({status: "retry_queue_unavailable", errorType: error?.name || "Error"});
+    }
+  }
+  let recent = eligible;
+  const lag = 2 + Math.floor(event.scheduledTime / 3600000) % 3;
+  for (let i = 0; i < lag; i++) recent = previous(recent);
+  return recent;
+}
+
 export default{
  async fetch(){return new Response("W21 private deployment is not enabled.",{status:403,headers:{"Cache-Control":"no-store","Content-Type":"text/plain; charset=utf-8"}});},
  async scheduled(event,env,ctx){
-  const kst=new Date(event.scheduledTime+9*3600000);
-  // Reserve three existing five-minute slots per hour for recent-date recovery.
-  // No extra scheduled invocations; other slots continue historical backfill.
-  let latest=null;
-  const minute=kst.getUTCMinutes(), hour=kst.getUTCHours();
-  let eligible=kst.toISOString().slice(0,10).replace(/-/g,"");
-  if(kst.getUTCDay()===0||kst.getUTCDay()===6||hour*60+minute<1170) eligible=previous(eligible);
-  if(event.cron==="30 10 * * 1-5"||minute===0) latest=eligible;
-  else if(event.cron==="*/5 * * * *"&&(minute===20||minute===40)){
-   latest=eligible;
-   const lag=minute===20?1:2+(Math.floor(event.scheduledTime/3600000)%3);
-   for(let i=0;i<lag;i++) latest=previous(latest);
-  }
-  ctx.waitUntil(collect(env,latest).catch(e=>log({status:"db_error",errorType:e?.name||"Error"})));
+  ctx.waitUntil(selectCollectionDate(event,env.DB)
+    .then(latest=>collect(env,latest))
+    .catch(e=>log({status:"db_error",errorType:e?.name||"Error"})));
  }
 };

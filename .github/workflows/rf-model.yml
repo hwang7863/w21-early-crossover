@@ -1,0 +1,31 @@
+name: W21 RF probability research
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: w21-rf-model
+  cancel-in-progress: false
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scikit-learn==1.5.2
+      - run: python -m research.rf_model
+      - name: Publish private research report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/rf_model.json
+          git commit -m 'Publish W21 RF exploratory model [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main

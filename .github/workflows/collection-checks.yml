@@ -17,3 +17,40 @@ jobs:
         with:
           node-version: 24
       - run: node --test tests/test_collection_schedule.mjs
+      - name: Check live collection and refresh the provisional scan if current
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+        run: |
+          python3 research/status_bridge.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          import subprocess
+
+          report = json.loads(Path("research/status/latest.json").read_text())
+          print("W21_D1_STATUS", json.dumps({
+              "checked_at_utc": report["checked_at_utc"],
+              "markets": report["markets"],
+              "recent_snapshots": [row for row in report.get("recent_snapshots", []) if row["trade_date"] >= "20261202"],
+              "recent_attempts": [row for row in report.get("recent_attempts", []) if row["trade_date"] >= "20261202"],
+              "diagnostic_status": report.get("diagnostic_status"),
+          }, ensure_ascii=False), flush=True)
+          markets = {row["market"] for row in report.get("recent_snapshots", []) if row["trade_date"] == "20261203"}
+          if markets == {"KOSPI", "KOSDAQ"}:
+              subprocess.run(["python3", "-m", "research.live_scan"], check=True)
+              scan = json.loads(Path("research/status/candidates.json").read_text())
+              print("W21_SCAN", json.dumps({key: scan[key] for key in (
+                  "latest_paired_date", "latest_completed_week", "candidate_count",
+              )}), flush=True)
+          PY
+      - name: Preserve private diagnostics
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/upload-artifact@v4
+        with:
+          name: w21-live-collection-diagnostics
+          path: |
+            research/status/latest.json
+            research/status/candidates.json
+          retention-days: 7

@@ -10,7 +10,9 @@ from html.parser import HTMLParser
 from collections import Counter
 
 NS={"i":"http://www.xbrl.org/2003/instance","d":"http://xbrl.org/2006/xbrldi"}
-def normalize(item):
+def normalize(item,scope="CFS"):
+    if scope not in ("CFS","OFS"):raise ValueError("statement scope")
+    member="ConsolidatedMember" if scope=="CFS" else "SeparateMember"
     match=re.search(r"(분기보고서|반기보고서|사업보고서)\s*\((\d{4})\.(\d{2})\)",item["report_name"])
     if not match:return dict(status="unknown_period")
     kind,y,m=match.groups();y,m=int(y),int(m)
@@ -25,8 +27,12 @@ def normalize(item):
             if c.findtext("i:entity/i:identifier",namespaces=NS)!=item["corp_code"]:continue
             if c.findtext("i:period/i:startDate",namespaces=NS)!=begin or c.findtext("i:period/i:endDate",namespaces=NS)!=end:continue
             dims=c.findall(".//d:explicitMember",NS)
-            if len(dims)!=1 or dims[0].get("dimension","").split(":")[-1]!="ConsolidatedAndSeparateFinancialStatementsAxis" or (dims[0].text or "").split(":")[-1]!="ConsolidatedMember":continue
-            if c.findall(".//d:typedMember",NS) or c.findall(".//i:segment",NS):continue
+            if len(dims)!=1 or dims[0].get("dimension","").split(":")[-1]!="ConsolidatedAndSeparateFinancialStatementsAxis" or (dims[0].text or "").split(":")[-1]!=member:continue
+            # DART may place the single statement-scope dimension in entity/segment.
+            # Reject additional dimensions and any non-dimensional segment/scenario content.
+            if c.findall(".//d:typedMember",NS):continue
+            containers=c.findall(".//i:segment",NS)+c.findall(".//i:scenario",NS)
+            if len(containers)!=1 or list(containers[0])!=dims:continue
             measures=u.findall("i:measure",NS)
             if len(measures)!=1 or measures[0].text!="iso4217:KRW" or len(u)!=1:continue
             name=f["tag"].rsplit("}",1)[-1]
@@ -35,7 +41,7 @@ def normalize(item):
             v=Decimal(f["value"])
             if v.is_finite() and v==v.to_integral_value():candidates[k].add(int(v))
         except (ValueError,TypeError,KeyError,ET.ParseError,InvalidOperation):continue
-    return dict(status="candidate_quarter_pair" if all(len(v)==1 for v in candidates.values()) else "missing_or_conflicting_quarter_facts",period_start=begin,period_end=end,scope="CFS",currency="KRW",values={k:next(iter(v)) if len(v)==1 else None for k,v in candidates.items()},counts={k:len(v) for k,v in candidates.items()},verified=False,historical_eligible=False)
+    return dict(status="candidate_quarter_pair" if all(len(v)==1 for v in candidates.values()) else "missing_or_conflicting_quarter_facts",period_start=begin,period_end=end,scope=scope,currency="KRW",values={k:next(iter(v)) if len(v)==1 else None for k,v in candidates.items()},counts={k:len(v) for k,v in candidates.items()},verified=False,historical_eligible=False)
 
 class TableReader(HTMLParser):
     """Tolerant row reader for DART XML-like documents; no numeric interpretation."""
@@ -107,9 +113,10 @@ def main():
     old=json.loads(out.read_text()) if out.exists() else {}
     docs=old.get("fallback",{})
     checks={k:normalize(v) for k,v in src["receipts"].items() if v.get("facts")}
+    separate_checks={k:normalize(v,"OFS") for k,v in src["receipts"].items() if v.get("facts")}
     missing=[k for k,v in src["receipts"].items() if not v.get("facts") and (k not in docs or (docs[k].get("status")=="document_no_matching_rows" and docs[k].get("parser_version",1)<2))]
     for k in sorted(missing)[:10]:docs[k]=fallback(k,os.environ["DART_API_KEY"])
     from collections import Counter
-    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),source_pilot=src["checked_at_utc"],checks=checks,fallback=docs,check_counts=dict(Counter(x["status"] for x in checks.values())),fallback_counts=dict(Counter(x["status"] for x in docs.values())),verified=False,historical_eligible=False,warning="Quarter candidates only. Table snippets omit full headers and are never interpreted as verified numbers. Original receipts, taxonomy namespaces, statement scope, adjustments, fiscal calendar and availability require review.")
+    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),source_pilot=src["checked_at_utc"],checks=checks,separate_checks=separate_checks,separate_check_counts=dict(Counter(x["status"] for x in separate_checks.values())),fallback=docs,check_counts=dict(Counter(x["status"] for x in checks.values())),fallback_counts=dict(Counter(x["status"] for x in docs.values())),verified=False,historical_eligible=False,warning="Quarter candidates only. Table snippets omit full headers and are never interpreted as verified numbers. Original receipts, taxonomy namespaces, statement scope, adjustments, fiscal calendar and availability require review.")
     out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
 if __name__=="__main__":main()

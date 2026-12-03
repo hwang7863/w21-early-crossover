@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-03T02:51:02.415012+00:00",
-  "source_pilot": "2026-12-03T02:50:57.466859+00:00",
+  "checked_at_utc": "2026-12-03T02:57:51.566374+00:00",
+  "source_pilot": "2026-12-03T02:57:51.472011+00:00",
   "checks": {
     "20250103000130": {
       "status": "missing_or_conflicting_quarter_facts",
@@ -212,6 +212,176 @@
     },
     "20250214001496": {
       "status": "nonstandard_period_review"
+    },
+    "20250218001501": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250307000963": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-04-01",
+      "period_end": "2024-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250307000970": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-07-01",
+      "period_end": "2024-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250317000741": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-04-01",
+      "period_end": "2024-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250319001112": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-07-01",
+      "period_end": "2024-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250324000010": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-07-01",
+      "period_end": "2024-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250326000616": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-07-01",
+      "period_end": "2024-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250326000945": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-04-01",
+      "period_end": "2024-06-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250326000953": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-07-01",
+      "period_end": "2024-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250402002696": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2024-07-01",
+      "period_end": "2024-09-30",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
     }
   },
   "fallback": {
@@ -407,7 +577,7 @@
     }
   },
   "check_counts": {
-    "missing_or_conflicting_quarter_facts": 9,
+    "missing_or_conflicting_quarter_facts": 19,
     "nonstandard_period_review": 8,
     "candidate_quarter_pair": 2
   },

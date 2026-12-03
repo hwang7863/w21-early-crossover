@@ -5,7 +5,7 @@ from datetime import datetime,timezone
 import xml.etree.ElementTree as ET
 
 def main():
-    p=Path("research/status")
+    p=Path("research/status/recent_pilot" if os.environ.get("W21_RECENT_PILOT")=="1" else "research/status")
     inv=json.loads((p/"historical_filings.json").read_text())
     dest=p/"historical_xbrl_pilot.json"
     old=json.loads(dest.read_text()) if dest.exists() else {"receipts":{}}

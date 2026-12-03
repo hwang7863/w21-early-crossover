@@ -23,7 +23,14 @@ def main():
         if kind=="분기보고서":report={"03":"11013","09":"11014"}.get(month)
         if not report:continue
         eligible.append((x,report))
-    eligible.sort(key=lambda a:(a[0]["rcept_dt"],a[0]["rcept_no"]))
+    def priority(a):
+        x,_=a
+        if os.environ.get("W21_RECENT_PILOT")!="1":return (x["rcept_dt"],x["rcept_no"])
+        kind,year,month=re.search(r"(사업보고서|반기보고서|분기보고서)\s*\((\d{4})\.(\d{2})\)",x["report_nm"]).groups()
+        standard=(kind,month) in (("사업보고서","12"),("반기보고서","06"),("분기보고서","03"),("분기보고서","09"))
+        # Prefer directly usable standalone quarters before annual cumulative statements.
+        return (not standard,kind=="사업보고서",x["rcept_dt"],x["rcept_no"])
+    eligible.sort(key=priority)
     for x,report in [(x,r) for x,r in eligible if x["rcept_no"] not in results][:10]:
         receipt=x["rcept_no"]
         item=dict(receipt=receipt,corp_code=x["corp_code"],stock_code=x["stock_code"],received=x["rcept_dt"],report_name=x["report_nm"],report_code=report,verified=False,historical_eligible=False)

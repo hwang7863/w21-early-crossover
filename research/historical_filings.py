@@ -5,11 +5,14 @@ import os,json,urllib.request,urllib.parse
 from pathlib import Path
 from datetime import date,datetime,timezone,timedelta
 
-START=date(2021,1,1)
+RECENT_PILOT=os.environ.get("W21_RECENT_PILOT")=="1"
+START=date(2025,1,1) if RECENT_PILOT else date(2021,1,1)
 END=date(2026,11,30)
 def main():
     key=os.environ["DART_API_KEY"]
-    p=Path("research/status/historical_filings.json")
+    folder=Path("research/status/recent_pilot" if RECENT_PILOT else "research/status")
+    folder.mkdir(parents=True,exist_ok=True)
+    p=folder/"historical_filings.json"
     state=json.loads(p.read_text()) if p.exists() else dict(cursor=dict(day=str(START),market=0,page=1),receipts={},complete=False)
     if state["complete"]:return
     classes=("Y","K")

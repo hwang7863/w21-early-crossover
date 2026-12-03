@@ -16,6 +16,9 @@ def main():
         match=re.search(r"(사업보고서|반기보고서|분기보고서)\s*\((\d{4})\.(\d{2})\)",x["report_nm"])
         if not match:continue
         kind,year,month=match.groups()
+        # Recent exploratory pilot prioritizes relevant fiscal periods, not merely recent receipt dates.
+        # Preserve the complete inventory and all previously extracted evidence.
+        if os.environ.get("W21_RECENT_PILOT")=="1" and int(year)<2024:continue
         report={"사업보고서":"11011","반기보고서":"11012"}.get(kind)
         if kind=="분기보고서":report={"03":"11013","09":"11014"}.get(month)
         if not report:continue

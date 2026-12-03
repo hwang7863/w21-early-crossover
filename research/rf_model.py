@@ -9,7 +9,9 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 
 MODELS={"RF00":[],"RF01":[0,1],"RF02":[2],"RF03":[0,1,2]}
-def evaluate(events,hold,target):
+def evaluate(events,hold,target,market=False):
+    models=dict(MODELS)
+    if market:models.update(RF04=[3,4],RF05=[2,3,4],RF06=[0,1,2,3,4])
     key=f"{hold}_{target}"
     pool=[];missing=0;unresolved=0
     for d in events:
@@ -17,6 +19,9 @@ def evaluate(events,hold,target):
         e=d.get("target_horizons",{}).get(key,{})
         try:
             x=[float(d["drawdown"]),float(d["rebound"]),math.log(float(d["turnover_ratio"]))]
+            if market:
+                m=d.get("market_context") or {}
+                x.extend([float(m["return4"]),float(m["breadth"])])
             if not all(math.isfinite(v) for v in x):raise ValueError()
         except (ValueError,TypeError,KeyError):missing+=1;continue
         if e.get("status")!="measured":unresolved+=1;continue
@@ -33,7 +38,7 @@ def evaluate(events,hold,target):
         g=mean(d["net"] for d in train if d["y"])
         f=mean(d["net"] for d in train if not d["y"])
         fold=dict(month=month,train=len(train),test=len(test),models={})
-        for name,cols in MODELS.items():
+        for name,cols in models.items():
             if cols:
                 a=np.array([d["x"] for d in train])[:,cols]
                 b=np.array([d["x"] for d in test])[:,cols]
@@ -58,7 +63,7 @@ def evaluate(events,hold,target):
             a=[d for d in ps if min(9,int(d["p"]*10))==i]
             if a:bins.append(dict(bin=i,count=len(a),predicted=mean(d["p"] for d in a),observed=mean(d["y"] for d in a)))
         scores[name]=dict(n=len(ps),brier=mean((d["p"]-d["y"])**2 for d in ps),log_loss=mean(loss(d) for d in ps),mean_probability=mean(d["p"] for d in ps),actual_hit_rate=mean(d["y"] for d in ps),calibration=bins,positive_ev_count=len(selected),positive_ev_realized_mean=mean(d["net"] for d in selected) if selected else None,positive_ev_hit_rate=mean(d["y"] for d in selected) if selected else None)
-    return dict(hold=hold,target=target,eligible_measured=len(pool),missing_features=missing,unresolved_outcomes=unresolved,folds=folds,scores=scores)
+    return dict(market_proxy=market,hold=hold,target=target,eligible_measured=len(pool),missing_features=missing,unresolved_outcomes=unresolved,folds=folds,scores=scores)
 def main():
     p=Path("research/status")
     src=json.loads((p/"exploratory_full.json").read_text())
@@ -68,5 +73,8 @@ def main():
     keys=[(d["code"],d["week"],d["medium"]) for d in events]
     if len(keys)!=len(set(keys)) or len(events)!=src["event_count"]:raise ValueError("Event source mismatch; rerun full study")
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),source_checked_at=src["checked_at_utc"],event_count=len(events),status="exploratory_only",models=MODELS,features=["drawdown","rebound","log_turnover_ratio"],min_train=100,min_each_class=10,regularization_C=1.0,comparisons=[evaluate(events,h,t) for h in (15,20,30) for t in (20,30)],warning="Measured complete-feature cohort only; unresolved outcomes and missing features can bias results. Raw prices, overlapping events, hypothetical fills; no verified sectors or earnings. Positive EV subset is descriptive, not portfolio returns. All inspected history is exploratory. No live recommendations.")
+    report["market_comparisons"]=[evaluate(events,h,t,market=True) for h in (15,20,30) for t in (20,30)]
+    report["market_features"]=["four-week compounded equal-weight raw weekly return","current weekly fraction rising"]
+    report["market_warning"]="Not official index returns; observed tradable universe only. RF00-03 repeated on matched complete market cohort. Unknown market context excluded and counted; no hard market filter."
     (p/"rf_model.json").write_text(json.dumps(report,ensure_ascii=False,indent=2,allow_nan=False)+"\n")
 if __name__=="__main__":main()

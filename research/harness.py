@@ -35,6 +35,55 @@ def plan(report, tests_ok):
             "holdout_authorized": False, "production_authorized": False,
             "recommendations": [], "independent_agents_executed": False}
 
+def collection_progress(status):
+    """Summarize published evidence without changing readiness decisions."""
+    def read(relative_path):
+        try:
+            data = json.loads((status / relative_path).read_text())
+        except (OSError, ValueError):
+            return {}
+        return data if isinstance(data, dict) else {}
+
+    prices = read("latest.json")
+    markets = prices.get("markets")
+    if not isinstance(markets, list):
+        markets = []
+    industries = read("industry_mapping.json")
+    financials = read("recent_pilot/historical_fact_review.json")
+    membership = industries.get("membership")
+    mapped = len(membership) if isinstance(membership, dict) else None
+    universe = industries.get("universe_count")
+    coverage = (
+        mapped / universe
+        if mapped is not None and type(universe) is int and 0 < universe >= mapped
+        else None
+    )
+    return {
+        "prices": {
+            "checked_at_utc": prices.get("checked_at_utc"),
+            "markets": {
+                row["market"]: {k: row.get(k) for k in ("oldest", "newest", "days", "next_date")}
+                for row in markets
+                if isinstance(row, dict) and row.get("market") in ("KOSPI", "KOSDAQ")
+            },
+        },
+        "current_industries": {
+            "observed_at": industries.get("observed_at"),
+            "universe_date": industries.get("universe_date"),
+            "universe_count": universe,
+            "mapped_count": mapped,
+            "coverage": coverage,
+            "retryable_count": industries.get("retryable_count"),
+        },
+        "financial_pilot": {
+            "checked_at_utc": financials.get("checked_at_utc"),
+            "consolidated_check_counts": financials.get("check_counts"),
+            "separate_check_counts": financials.get("separate_check_counts"),
+            "historical_eligible": financials.get("historical_eligible"),
+        },
+    }
+
+
 def execute(args, attempts=2, timeout=180):
     records = []
     for i in range(attempts):
@@ -59,13 +108,21 @@ def main():
     report = {}
     try:
         if steps[0]["ok"]:
-            report = json.loads((STATUS / "research_readiness.json").read_text())
+            data = json.loads((STATUS / "research_readiness.json").read_text())
+            if isinstance(data, dict) and isinstance(data.get("gates"), dict):
+                report = data
     except (OSError, ValueError):
         pass
-    result = plan(report, all(s["ok"] for s in steps))
+    result = plan(report, steps[1]["ok"])
+    if not report:
+        result["pending"].insert(0, {"gate": "readiness_report", "role": "data",
+                                     "task": "Restore the readiness report",
+                                     "reason": "No usable report was generated"})
+        result["state"] = "blocked"
+        result["next_task"] = result["pending"][0]
     result.update(checked_at_utc=datetime.now(timezone.utc).isoformat(),
                   evidence_sha256=hashlib.sha256(json.dumps(report, sort_keys=True).encode()).hexdigest(),
-                  steps=steps, mode="bounded deterministic orchestration; reviewer tasks only")
+                  steps=steps, collection_progress=collection_progress(STATUS), mode="bounded deterministic orchestration; reviewer tasks only")
     out = ROOT / args.output
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(result, indent=2)+"\n")

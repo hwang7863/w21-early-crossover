@@ -10,6 +10,8 @@ from .ingest import decode_snapshot
 from .weekly import weekly,signal
 from .event_returns import event_return,summary
 from .price_audit import audit
+from .exits import compare_exits, POLICIES
+from statistics import mean
 
 START=date(2025,10,1)
 FIRST=date(2026,5,1)
@@ -74,6 +76,7 @@ def evaluate(rows,calendar,names):
                 if e["status"]=="measured":
                     d["entry_open"]=float(prices[code,e["entry_date"]]["open"])
                     d["exit_close"]=float(prices[code,e["exit_date"]]["close"])
+                d['exits']=compare_exits(dict(code=code,week=w),calendar,prices,cost=.005)
                 details.append(d)
                 for model in models:groups[medium,model].append(d)
     stats=[]
@@ -90,12 +93,33 @@ def evaluate(rows,calendar,names):
         return out
     wins=examples(sorted((d for d in pool if d["event"]["net"]>=.20),key=lambda d:(d["week"],d["code"])))
     losses=examples(sorted((d for d in pool if d["event"]["net"]<0),key=lambda d:(d["week"],d["code"])))
-    return stats,details,wins,losses
+    exit_stats=[]
+    for (m,model),ds in sorted(groups.items()):
+        for cohort,items in (("all_raw",ds),("no_detected_flags",[d for d in ds if not d["flags"]])):
+            common=[d for d in items if all(d["exits"][k]["status"]=="measured" for k in POLICIES)]
+            for k in POLICIES:
+                all_e=[d["exits"][k] for d in items]
+                es=[d["exits"][k] for d in common]
+                valid=[e for e in all_e if e["status"]=="measured"]
+                wins_r=[e["net"] for e in es if e["net"]>0]
+                losses_r=[-e["net"] for e in es if e["net"]<0]
+                exit_stats.append(dict(medium=m,model=model,cohort=cohort,policy=k,total=len(items),
+                    policy_measured=len(valid),policy_unresolved=len(items)-len(valid),
+                    comparable=len(es),excluded_from_comparison=len(items)-len(es),
+                    mean_return=mean(e["net"] for e in es) if es else None,
+                    median_return=__import__("statistics").median(e["net"] for e in es) if es else None,
+                    win_rate=mean(e["net"]>0 for e in es) if es else None,
+                    payoff=mean(wins_r)/mean(losses_r) if wins_r and losses_r else None,
+                    mean_holding_sessions=mean(e["sessions"] for e in es) if es else None,
+                    ambiguous=sum(e["ambiguous"] for e in es),
+                    exit_reasons=dict(Counter(e["reason"] for e in es)),
+                    worst_return=min((e["net"] for e in es),default=None)))
+    return stats,details,wins,losses,exit_stats
 
 def main():
     rows,calendar,names,quality,unpaired=load()
-    stats,details,wins,losses=evaluate(rows,calendar,names)
-    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,LAST],observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,success_examples=wins,failure_examples=losses,events=details,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. May-August 2026 is exposed and must not be represented as untouched holdout in future research. No recommendations.")
+    stats,details,wins,losses,exit_stats=evaluate(rows,calendar,names)
+    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,LAST],observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,events=details,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. May-August 2026 is exposed and must not be represented as untouched holdout in future research. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
     p=Path("research/status/exploratory_events.json")
     p.write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
 if __name__=="__main__":main()

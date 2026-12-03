@@ -52,12 +52,31 @@ def load():
                         rows.append(dict(code=code,date=row["date"],tradable=True,**{k:float(row[k]) for k in ("open","high","low","close","turnover")}))
     return rows,calendar,names,quality,sorted(set(counts)-common)
 
+def market_features(bars):
+    """Equal-weight raw-price market proxy, using only completed weeks."""
+    weekly_returns=defaultdict(list)
+    for code,series in bars.items():
+        market=code.split(":")[0]
+        for a,b in zip(series,series[1:]):
+            if b["week"]-a["week"]!=timedelta(days=7):continue
+            weekly_returns[market,b["week"]].append(b["close"]/a["close"]-1)
+    out={}
+    for (market,w),rs in sorted(weekly_returns.items()):
+        prior=[weekly_returns.get((market,w-timedelta(weeks=i)),[]) for i in range(4)]
+        if any(len(p)<100 for p in prior):continue
+        cumulative=1
+        for p in prior:cumulative*=1+mean(p)
+        out[market,w]=dict(return4=cumulative-1,breadth=mean(v>0 for v in rs),members=len(rs))
+    return out
+
 def evaluate(rows,calendar,names):
     prices={(x["code"],x["date"]):x for x in rows}
     if len(prices)!=len(rows):raise ValueError("duplicate prices")
     issues=audit(rows,calendar)["findings"]
     groups=defaultdict(list);details=[]
-    for code,bars in weekly(rows,calendar,min(END,max(calendar))).items():
+    weekly_bars=weekly(rows,calendar,min(END,max(calendar)))
+    market=market_features(weekly_bars)
+    for code,bars in weekly_bars.items():
         for i,b in enumerate(bars):
             w=b["week"]
             if not FIRST<=w<=LAST:continue
@@ -73,7 +92,7 @@ def evaluate(rows,calendar,names):
                 models=["cross" if sig["phase"]=="cross" else "pre_cross"]
                 if sig["base_reversal"]:models.append(models[0]+"_base")
                 name=names.get(code)
-                d=dict(code=code,name=name,turnover_ratio=sig["turnover_ratio"],medium=medium,week=w,phase=sig["phase"],base=sig["base_reversal"],drawdown=sig["drawdown"],rebound=sig["rebound"],sma5=sig["sma5"],sma_medium=sig["sma_medium"],flags=flags,event=e)
+                d=dict(code=code,name=name,market_context=market.get((code.split(":")[0],w)),turnover_ratio=sig["turnover_ratio"],medium=medium,week=w,phase=sig["phase"],base=sig["base_reversal"],drawdown=sig["drawdown"],rebound=sig["rebound"],sma5=sig["sma5"],sma_medium=sig["sma_medium"],flags=flags,event=e)
                 if e["status"]=="measured":
                     d["entry_open"]=float(prices[code,e["entry_date"]]["open"])
                     d["exit_close"]=float(prices[code,e["exit_date"]]["close"])

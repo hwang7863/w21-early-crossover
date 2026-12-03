@@ -1,0 +1,43 @@
+name: W21 bounded industry collection
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/one-off-industry-batch.yml'
+permissions:
+  contents: read
+concurrency:
+  group: w21-industry-discovery
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/industry-recovery-batch-20261203'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Fetch one bounded OpenDART batch
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+        run: python3 -m research.industry_discovery
+      - name: Store private batch output
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("research/status/industry_mapping.json").read_text())
+          keys = ("observed_at", "universe_date", "universe_count", "mapped_count", "retryable_count", "exhausted_count")
+          print("W21_INDUSTRY", json.dumps({key: data[key] for key in keys}))
+          assert len(data["membership"]) == data["mapped_count"]
+          assert data["historical_eligible"] is False
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/industry_mapping.json
+          git commit -m 'Save one bounded current industry batch [skip ci]'
+          git push origin HEAD:refs/heads/research/industry-recovery-batch-20261203

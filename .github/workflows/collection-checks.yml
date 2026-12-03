@@ -25,6 +25,8 @@ jobs:
         run: |
           python3 research/status_bridge.py
           python3 - <<'PY'
+          import base64
+          import gzip
           import json
           from pathlib import Path
           import subprocess
@@ -37,13 +39,23 @@ jobs:
               "recent_attempts": [row for row in report.get("recent_attempts", []) if row["trade_date"] >= "20261202"],
               "diagnostic_status": report.get("diagnostic_status"),
           }, ensure_ascii=False), flush=True)
-          markets = {row["market"] for row in report.get("recent_snapshots", []) if row["trade_date"] == "20261203"}
-          if markets == {"KOSPI", "KOSDAQ"}:
+          by_date = {}
+          for row in report.get("recent_snapshots", []):
+              by_date.setdefault(row["trade_date"], set()).add(row["market"])
+          paired = sorted(date for date, markets in by_date.items() if markets == {"KOSPI", "KOSDAQ"})
+          def emit(name):
+              path = Path("research/status") / name
+              payload = base64.b64encode(gzip.compress(path.read_bytes())).decode("ascii")
+              print("W21_REPORT", name, payload, flush=True)
+          emit("latest.json")
+          if paired and paired[-1] >= "20261202":
               subprocess.run(["python3", "-m", "research.live_scan"], check=True)
               scan = json.loads(Path("research/status/candidates.json").read_text())
               print("W21_SCAN", json.dumps({key: scan[key] for key in (
                   "latest_paired_date", "latest_completed_week", "candidate_count",
               )}), flush=True)
+              assert scan["latest_paired_date"].replace("-", "") == paired[-1]
+              emit("candidates.json")
           PY
       - name: Preserve private diagnostics
         if: github.event.pull_request.head.repo.full_name == github.repository

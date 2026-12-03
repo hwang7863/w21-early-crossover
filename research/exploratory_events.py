@@ -10,7 +10,7 @@ from .ingest import decode_snapshot
 from .weekly import weekly,signal
 from .event_returns import event_return,summary
 from .price_audit import audit
-from .exits import compare_exits, POLICIES
+from .exits import compare_exits, POLICIES, simulate
 from statistics import mean
 
 START=date(2021,6,1)
@@ -67,7 +67,7 @@ def evaluate(rows,calendar,names):
                 e=event_return(dict(code=code,**sig),calendar,prices,hold=20,cost=.005)
                 # Preserve all raw outcomes, including unresolved events; flag potential discontinuities.
                 lo=bars[max(0,i-25)]["week"]-timedelta(days=4)
-                future=[d for d in calendar if d>w][:20]
+                future=[d for d in calendar if d>w][:30]
                 hi=future[-1] if future else w
                 flags=[x for x in issues.get(code,[]) if str(lo)<=x["date"]<=str(hi)]
                 models=["cross" if sig["phase"]=="cross" else "pre_cross"]
@@ -78,6 +78,8 @@ def evaluate(rows,calendar,names):
                     d["entry_open"]=float(prices[code,e["entry_date"]]["open"])
                     d["exit_close"]=float(prices[code,e["exit_date"]]["close"])
                 d['exits']=compare_exits(dict(code=code,week=w),calendar,prices,cost=.005)
+                if d["phase"]=="cross" and d["base"]:
+                    d["target_horizons"]={f"{hold}_{target}":simulate(dict(code=code,week=w),calendar,prices,hold=hold,target=target/100,cost=.005) for hold in (15,20,30) for target in (20,30)}
                 details.append(d)
                 for model in models:groups[medium,model].append(d)
     stats=[]
@@ -143,7 +145,22 @@ def main():
                 unique_stocks=len({d["code"] for d in items}),**summary(d["event"] for d in items),
                 comparable=len(matched),exit_mean={k:mean(d["exits"][k]["net"] for d in matched) if matched else None for k in POLICIES},
                 monthly=[dict(month=m,**summary(d["event"] for d in md)) for m,md in sorted(by_month.items())]))
-    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,min(LAST,max(calendar))],first_signal=min((d["week"] for d in details),default=None),last_signal=max((d["week"] for d in details),default=None),monthly_21_base=monthly,turnover_comparison=turnover_comparison,turnover_definition="Signal-week traded value divided by previous ten completed weeks mean; buckets fixed for descriptive exploration only, not a new selection rule.",event_count=len(details),observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. All analyzed dates are exposed and must not be represented as untouched holdout in future research. Display names are latest observed labels only. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
+    horizon_comparison=[]
+    for medium in (20,21):
+        ds=[d for d in details if d["medium"]==medium and "target_horizons" in d]
+        for target in (20,30):
+            keys=[f"{h}_{target}" for h in (15,20,30)]
+            common=[d for d in ds if all(d["target_horizons"][k]["status"]=="measured" for k in keys)]
+            for hold,k in zip((15,20,30),keys):
+                all_measured=[d["target_horizons"][k] for d in ds if d["target_horizons"][k]["status"]=="measured"]
+                es=[d["target_horizons"][k] for d in common]
+                hits=[e for e in es if e["reason"] in ("target","target_gap")]
+                horizon_comparison.append(dict(medium=medium,target=target,max_sessions=hold,total=len(ds),measured=len(all_measured),comparable=len(es),unresolved=len(ds)-len(all_measured),
+                    target_hit_rate=len(hits)/len(es) if es else None,mean_return=mean(e["net"] for e in es) if es else None,
+                    win_rate=mean(e["net"]>0 for e in es) if es else None,mean_sessions=mean(e["sessions"] for e in es) if es else None,
+                    median_target_sessions=__import__("statistics").median(e["sessions"] for e in hits) if hits else None,
+                    target_timing=dict(Counter("1-5" if e["sessions"]<=5 else "6-10" if e["sessions"]<=10 else "11-15" if e["sessions"]<=15 else "16-20" if e["sessions"]<=20 else "21-30" for e in hits))))
+    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,min(LAST,max(calendar))],first_signal=min((d["week"] for d in details),default=None),last_signal=max((d["week"] for d in details),default=None),monthly_21_base=monthly,target_horizon_comparison=horizon_comparison,target_horizon_definition="Immediate hypothetical net 20/30 percent target exit, otherwise close on 15/20/30th observed session. 30 trading sessions approximates six weeks. No stop in this comparison; existing stop tests retained. Common measurable cohort per target, not a portfolio.",turnover_comparison=turnover_comparison,turnover_definition="Signal-week traded value divided by previous ten completed weeks mean; buckets fixed for descriptive exploration only, not a new selection rule.",event_count=len(details),observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. All analyzed dates are exposed and must not be represented as untouched holdout in future research. Display names are latest observed labels only. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
     p=Path("research/status/exploratory_full.json")
     p.write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
     by_year=defaultdict(list)

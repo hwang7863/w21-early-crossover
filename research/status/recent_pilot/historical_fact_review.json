@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-03T04:07:02.992191+00:00",
-  "source_pilot": "2026-12-03T04:07:02.862576+00:00",
+  "checked_at_utc": "2026-12-03T04:35:34.966114+00:00",
+  "source_pilot": "2026-12-03T04:35:34.795558+00:00",
   "checks": {
     "20250103000130": {
       "status": "candidate_quarter_pair",
@@ -1059,6 +1059,176 @@
       "counts": {
         "operating_profit": 1,
         "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000093": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 47729228743,
+        "revenue": 245676632694
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000107": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000108": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 3997091761,
+        "revenue": 68144305906
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000128": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 8385626821,
+        "revenue": 60916029320
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000133": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 14551634197,
+        "revenue": 37415206043
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000181": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000193": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 16270467965,
+        "revenue": 84496221173
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000198": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 7239830530,
+        "revenue": 58357516442
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000226": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": -11985539502,
+        "revenue": 19218938606
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000227": {
+      "status": "missing_or_conflicting_quarter_facts",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "CFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": null,
+        "revenue": null
+      },
+      "counts": {
+        "operating_profit": 0,
+        "revenue": 0
       },
       "verified": false,
       "historical_eligible": false
@@ -2125,10 +2295,180 @@
       },
       "verified": false,
       "historical_eligible": false
+    },
+    "20250512000093": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 36805257540,
+        "revenue": 235233860682
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000107": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": -588030133,
+        "revenue": 4067928038
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000108": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 5636938844,
+        "revenue": 66763885869
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000128": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 17165164338,
+        "revenue": 45397423898
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000133": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 15279506300,
+        "revenue": 35134470089
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000181": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 443083974,
+        "revenue": 1885587026
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000193": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 16330522711,
+        "revenue": 83713678680
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000198": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 7103212739,
+        "revenue": 56933747366
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000226": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": -10837330004,
+        "revenue": 19212552859
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
+    },
+    "20250512000227": {
+      "status": "candidate_quarter_pair",
+      "period_start": "2025-01-01",
+      "period_end": "2025-03-31",
+      "scope": "OFS",
+      "currency": "KRW",
+      "values": {
+        "operating_profit": 4478775098,
+        "revenue": 30613093708
+      },
+      "counts": {
+        "operating_profit": 1,
+        "revenue": 1
+      },
+      "verified": false,
+      "historical_eligible": false
     }
   },
   "separate_check_counts": {
-    "candidate_quarter_pair": 58,
+    "candidate_quarter_pair": 68,
     "missing_or_conflicting_quarter_facts": 3,
     "nonstandard_period_review": 8
   },
@@ -2325,8 +2665,8 @@
     }
   },
   "check_counts": {
-    "candidate_quarter_pair": 43,
-    "missing_or_conflicting_quarter_facts": 18,
+    "candidate_quarter_pair": 50,
+    "missing_or_conflicting_quarter_facts": 21,
     "nonstandard_period_review": 8
   },
   "fallback_counts": {

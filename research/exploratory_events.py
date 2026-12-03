@@ -1,0 +1,101 @@
+"""Exploratory raw-price event study, NOT the locked confirmatory backtest.
+Fixed May-August 2026 signal window; all events, no parameter optimization.
+"""
+from collections import Counter,defaultdict
+from datetime import date,datetime,timezone,timedelta
+from pathlib import Path
+import json
+from .live_scan import query
+from .ingest import decode_snapshot
+from .weekly import weekly,signal
+from .event_returns import event_return,summary
+from .price_audit import audit
+
+START=date(2025,10,1)
+FIRST=date(2026,5,1)
+LAST=date(2026,8,31)
+END=date(2026,11,30)
+
+def load():
+    bounds=(START.strftime("%Y%m%d"),END.strftime("%Y%m%d"))
+    manifest=query("""SELECT market,trade_date,row_count,1 packed FROM packed_daily WHERE trade_date BETWEEN ? AND ?
+    UNION ALL SELECT market,trade_date,row_count,0 packed FROM raw_daily WHERE trade_date BETWEEN ? AND ?
+    ORDER BY trade_date,market""",bounds*2)
+    keys=[(x["market"],x["trade_date"]) for x in manifest]
+    if len(set(keys))!=len(keys):raise ValueError("duplicate snapshots")
+    counts=Counter(d for m,d in keys)
+    common={d for d,n in counts.items() if n==2}
+    calendar=[datetime.strptime(d,"%Y%m%d").date() for d in sorted(common)]
+    if not calendar:raise ValueError("no sessions")
+    rows=[];names={};quality=Counter()
+    for offset in range(0,len(manifest),8):
+        for packed in (0,1):
+            batch=[x for x in manifest[offset:offset+8] if x["packed"]==packed and x["trade_date"] in common]
+            if not batch:continue
+            table="packed_daily" if packed else "raw_daily"
+            field="hex(payload)" if packed else "payload"
+            where=" OR ".join("(market=? AND trade_date=?)" for x in batch)
+            params=[v for x in batch for v in (x["market"],x["trade_date"])]
+            got=query(f"SELECT market,trade_date,row_count,{field} AS payload FROM {table} WHERE "+where,params)
+            if {(x["market"],x["trade_date"],x["row_count"]) for x in got}!={(x["market"],x["trade_date"],x["row_count"]) for x in batch}:raise ValueError("snapshot changed")
+            for x in got:
+                payload=bytes.fromhex(x["payload"]) if packed else x["payload"]
+                for row in decode_snapshot(x["market"],x["trade_date"],payload,x["row_count"],bool(packed)):
+                    quality[row["quality"]]+=1
+                    if row["quality"]!="ok_raw":continue
+                    row["code"]=row["market"]+":"+row["code"]
+                    names[row["code"],row["date"]]=row["name"]
+                    row["tradable"]=row["turnover"]>0
+                    if row["tradable"]:rows.append(row)
+    return rows,calendar,names,quality,sorted(set(counts)-common)
+
+def evaluate(rows,calendar,names):
+    prices={(x["code"],x["date"]):x for x in rows}
+    if len(prices)!=len(rows):raise ValueError("duplicate prices")
+    issues=audit(rows,calendar)["findings"]
+    groups=defaultdict(list);details=[]
+    for code,bars in weekly(rows,calendar,min(END,max(calendar))).items():
+        for i,b in enumerate(bars):
+            w=b["week"]
+            if not FIRST<=w<=LAST:continue
+            for medium in (20,21):
+                sig=signal(bars[max(0,i-25):i+1],medium)
+                if not sig or sig["phase"] not in ("cross","pre_cross"):continue
+                e=event_return(dict(code=code,**sig),calendar,prices,hold=20,cost=.005)
+                # Preserve all raw outcomes, including unresolved events; flag potential discontinuities.
+                lo=bars[max(0,i-25)]["week"]-timedelta(days=4)
+                future=[d for d in calendar if d>w][:20]
+                hi=future[-1] if future else w
+                flags=[x for x in issues.get(code,[]) if str(lo)<=x["date"]<=str(hi)]
+                models=["cross" if sig["phase"]=="cross" else "pre_cross"]
+                if sig["base_reversal"]:models.append(models[0]+"_base")
+                name=next((names.get((code,w-timedelta(days=k))) for k in range(5) if (code,w-timedelta(days=k)) in names),None)
+                d=dict(code=code,name=name,medium=medium,week=w,phase=sig["phase"],base=sig["base_reversal"],drawdown=sig["drawdown"],rebound=sig["rebound"],sma5=sig["sma5"],sma_medium=sig["sma_medium"],flags=flags,event=e)
+                if e["status"]=="measured":
+                    d["entry_open"]=float(prices[code,e["entry_date"]]["open"])
+                    d["exit_close"]=float(prices[code,e["exit_date"]]["close"])
+                details.append(d)
+                for model in models:groups[medium,model].append(d)
+    stats=[]
+    for (m,model),ds in sorted(groups.items()):
+        clean=[d for d in ds if not d["flags"]]
+        stats.append(dict(medium=m,model=model,raw=summary(d["event"] for d in ds),without_detected_flags=summary(d["event"] for d in clean),flagged=len(ds)-len(clean),unique_stocks=len({d["code"] for d in ds})))
+    pool=[d for d in details if d["medium"]==21 and d["phase"]=="cross" and d["base"] and not d["flags"] and d["event"]["status"]=="measured"]
+    def examples(items):
+        seen=set();out=[]
+        for d in items:
+            if d["code"] in seen:continue
+            seen.add(d["code"]);out.append(d)
+            if len(out)==10:break
+        return out
+    wins=examples(sorted((d for d in pool if d["event"]["net"]>=.20),key=lambda d:(d["week"],d["code"])))
+    losses=examples(sorted((d for d in pool if d["event"]["net"]<0),key=lambda d:(d["week"],d["code"])))
+    return stats,details,wins,losses
+
+def main():
+    rows,calendar,names,quality,unpaired=load()
+    stats,details,wins,losses=evaluate(rows,calendar,names)
+    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,LAST],observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,success_examples=wins,failure_examples=losses,events=details,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. May-August 2026 is exposed and must not be represented as untouched holdout in future research. No recommendations.")
+    p=Path("research/status/exploratory_events.json")
+    p.write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
+if __name__=="__main__":main()

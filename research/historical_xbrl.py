@@ -31,7 +31,13 @@ def main():
         # Prefer directly usable standalone quarters before annual cumulative statements.
         return (not standard,kind=="사업보고서",x["rcept_dt"],x["rcept_no"])
     eligible.sort(key=priority)
-    for x,report in [(x,r) for x,r in eligible if x["rcept_no"] not in results][:10]:
+    batch = max(1, min(50, int(os.environ.get("W21_XBRL_BATCH", "10"))))
+    def retryable(item):
+        return (item.get("status") in ("unresolved_TimeoutError", "unresolved_URLError", "unresolved_HTTPError")
+                or item.get("api_status") in ("020", "800", "900")) and item.get("attempts", 1) < 3
+    pending = [(x,r) for x,r in eligible if x["rcept_no"] not in results]
+    pending += [(x,r) for x,r in eligible if retryable(results.get(x["rcept_no"], {}))]
+    for x,report in pending[:batch]:
         receipt=x["rcept_no"]
         item=dict(receipt=receipt,corp_code=x["corp_code"],stock_code=x["stock_code"],received=x["rcept_dt"],report_name=x["report_nm"],report_code=report,verified=False,historical_eligible=False)
         try:
@@ -61,7 +67,9 @@ def main():
                             facts.append(dict(member=a.filename,tag=v.tag,value=v.text,decimals=v.get("decimals"),context=contexts[v.get("contextRef")],unit=units[v.get("unitRef")]))
                 item.update(status="candidate_facts_extracted" if facts else "no_supported_facts",archive_sha256=hashlib.sha256(blob).hexdigest(),members=members,facts=facts)
         except Exception as e:item.update(status="unresolved_"+type(e).__name__)
+        item["attempts"] = results.get(receipt, {}).get("attempts", 0 if receipt not in results else 1) + 1
         results[receipt]=item
+        if item.get("api_status") in ("010", "011", "012", "020", "901"):break
     old.update(checked_at_utc=datetime.now(timezone.utc).isoformat(),eligible_count=len(eligible),attempted_count=len(results),warning="Candidate XBRL facts only; archive bytes not retained, hashes permit later reconciliation. Entity, period, units, consolidation scope, restatement and first usable trading date require review. No historical financial signal or backtest allowed.")
     dest.write_text(json.dumps(old,ensure_ascii=False,separators=(",",":"))+"\n")
 if __name__=="__main__":main()

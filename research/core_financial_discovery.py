@@ -10,17 +10,24 @@ def main():
     dest=root/"core_financial_discovery.json"
     old=json.loads(dest.read_text()) if dest.exists() else {"batches":{}}
     groups=defaultdict(set)
+    versions={}
     import re
     for x in inventory["receipts"].values():
         m=re.search(r"(사업보고서|반기보고서|분기보고서)\s*\((\d{4})\.(\d{2})\)",x["report_nm"])
         if not m: continue
         kind,year,month=m.groups()
         report={("사업보고서","12"):"11011",("반기보고서","06"):"11012",("분기보고서","03"):"11013",("분기보고서","09"):"11014"}.get((kind,month))
-        if report and 2021<=int(year)<=2026: groups[(year,report)].add(x["corp_code"])
-    done={tuple(v) for b in old["batches"].values() for v in b.get("complete",[])}
+        if report and 2021<=int(year)<=2026:
+            c=x["corp_code"]
+            groups[(year,report)].add(c)
+            k=(year,report,c)
+            versions[k]=max(versions.get(k,""),x["rcept_no"])
+    done={tuple(v) for b in old["batches"].values() for v in b.get("complete",[]) if b.get("versions",{}).get(v[2])==versions.get(tuple(v))}
     attempts=defaultdict(int)
     for b in old["batches"].values():
-        for v in b.get("requested",[]): attempts[tuple(v)]+=1
+        if b.get("status") not in ("000","013"): continue
+        for v in b.get("requested",[]):
+            if b.get("versions",{}).get(v[2])==versions.get(tuple(v)): attempts[tuple(v)]+=1
     old.pop("last_error",None)
     calls=0
     for (year,report),corps in sorted(groups.items(),reverse=True):
@@ -49,7 +56,7 @@ def main():
                         complete.append([year,report,c]); break
             import hashlib
             key=hashlib.sha256((year+report+",".join(chunk)+datetime.now(timezone.utc).isoformat()).encode()).hexdigest()
-            old["batches"][key]=dict(status=status,requested=[[year,report,c] for c in chunk],rows=rows,complete=complete,missing=[c for c in chunk if [year,report,c] not in complete],observed_at=datetime.now(timezone.utc).isoformat())
+            old["batches"][key]=dict(status=status,requested=[[year,report,c] for c in chunk],rows=rows,versions={c:versions[(year,report,c)] for c in chunk},complete=complete,missing=[c for c in chunk if [year,report,c] not in complete],observed_at=datetime.now(timezone.utc).isoformat())
             if status not in ("000","013"):
                 old["last_error"]="DART_"+str(status)
                 break

@@ -1,0 +1,18 @@
+name: W21 core financial smoke test
+on:
+  pull_request:
+    paths:
+      - 'research/core_*.py'
+      - 'research/test_core_quarter.py'
+      - '.github/workflows/core-financial-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m compileall -q research
+      - run: python3 -m unittest -v research.test_core_quarter

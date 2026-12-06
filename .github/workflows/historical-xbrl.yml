@@ -1,6 +1,8 @@
 name: W21 historical XBRL pilot
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "25 1,7,13,19 * * *"
 permissions:
   contents: read
 concurrency:
@@ -9,7 +11,7 @@ concurrency:
 jobs:
   pilot:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
@@ -19,6 +21,7 @@ jobs:
       - name: Extract receipt-specific candidate facts
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          W21_XBRL_BATCH: "30"
         run: python3 -m research.historical_xbrl
       - name: Review candidate facts and document fallback
         env:

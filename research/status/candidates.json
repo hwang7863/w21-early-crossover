@@ -1,13 +1,13 @@
 {
   "status": "provisional_raw_observations",
-  "checked_at_utc": "2026-12-08T02:31:46.970636+00:00",
+  "checked_at_utc": "2026-12-08T23:44:56.551460+00:00",
   "latest_paired_date": "2026-12-07",
   "latest_completed_week": "2026-12-04",
-  "observed_paired_sessions": 142,
+  "observed_paired_sessions": 141,
   "unpaired_dates": [],
   "quality": {
-    "ok_raw": 375899,
-    "invalid_or_nontrading": 16940
+    "ok_raw": 373318,
+    "invalid_or_nontrading": 16752
   },
   "calendar_verified": false,
   "adjusted_prices_verified": false,
@@ -2707,8 +2707,8 @@
     "status": "screening_only",
     "adjusted_prices_verified": false,
     "calendar_verified": false,
-    "stocks_checked": 2758,
-    "stocks_flagged": 291,
+    "stocks_checked": 2757,
+    "stocks_flagged": 290,
     "warning": "A discontinuity may reflect corporate actions, price-limit exceptions or data defects. Absence of flags does not verify adjusted prices. No adjustment applied."
   },
   "industry_proxy": {

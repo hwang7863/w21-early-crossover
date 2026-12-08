@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-12-08T02:38:50.425337+00:00",
+  "source_scan": "2026-12-08T02:31:46.970636+00:00",
+  "flagged_candidates": 1,
+  "queried_candidates": 1,
+  "remaining": 0,
+  "results": [
+    {
+      "code": "KOSDAQ:356860",
+      "corp_code": "00920379",
+      "notices": [
+        {
+          "rcept_no": "20260715900773",
+          "rcept_dt": "20260715",
+          "report_nm": "권리락              (무상증자)"
+        },
+        {
+          "rcept_no": "20260713900208",
+          "rcept_dt": "20260713",
+          "report_nm": "유상증자또는주식관련사채등의청약결과(자율공시)              "
+        },
+        {
+          "rcept_no": "20260708900174",
+          "rcept_dt": "20260708",
+          "report_nm": "유상증자또는주식관련사채등의청약결과(자율공시)              "
+        },
+        {
+          "rcept_no": "20260702900273",
+          "rcept_dt": "20260702",
+          "report_nm": "유상증자최종발행가액확정              "
+        },
+        {
+          "rcept_no": "20260702000142",
+          "rcept_dt": "20260702",
+          "report_nm": "[기재정정]주요사항보고서(유무상증자결정)"
+        },
+        {
+          "rcept_no": "20260528900983",
+          "rcept_dt": "20260528",
+          "report_nm": "권리락              (유상증자)"
+        },
+        {
+          "rcept_no": "20260528000773",
+          "rcept_dt": "20260528",
+          "report_nm": "[기재정정]주요사항보고서(유무상증자결정)"
+        },
+        {
+          "rcept_no": "20260528900812",
+          "rcept_dt": "20260528",
+          "report_nm": "유상증자1차발행가액결정              "
+        }
+      ],
+      "status": "notice_search_complete",
+      "adjustment_verified": false
+    }
+  ],
+  "adjusted_prices_verified": false,
+  "warning": "Title search only; notices may be irrelevant, incomplete or earlier than the scan window. No effective dates, adjustment ratios or verified prices inferred."
+}

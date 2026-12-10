@@ -15,5 +15,5 @@ SELECT totals.*, (SELECT COUNT(*) FROM days) AS paired_packed_days,
  (SELECT ROUND(AVG(bytes)) FROM days) AS mean_packed_day_bytes,
  (SELECT MAX(bytes) FROM days) AS max_packed_day_bytes,
  (SELECT ROUND(AVG(bytes)*1380) FROM days) AS illustrative_1380_day_bytes,
- (SELECT CAST(MAX(0,300000000-used_bytes)/AVG(bytes) AS INTEGER) FROM days) AS additional_days_at_sample_mean
+ (SELECT CAST(MAX(0,340000000-used_bytes)/AVG(bytes) AS INTEGER) FROM days) AS additional_days_at_sample_mean
 FROM totals;

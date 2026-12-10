@@ -1,5 +1,5 @@
 const endpoints={KOSPI:"stk_bydd_trd",KOSDAQ:"ksq_bydd_trd"};
-const START="20261130", END="20210601", CAP=300000000;
+const START="20261130", END="20190102", CAP=340000000;
 const DB_CAP=400000000, RESERVE=5000000;
 async function dbSize(db){const r=await db.prepare("SELECT 1").run();const n=r?.meta?.size_after;return Number.isSafeInteger(n)&&n>=0?n:null;}
 // Keep the conservative cap until actual D1 allocated size is measured.

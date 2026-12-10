@@ -29,7 +29,7 @@ def main():
         rows=data["result"][0]["results"]
         allowed={"market","snapshots","days","records","payload_bytes","oldest","newest","next_date","review_days"}
         if any(set(x)!=allowed or x["market"] not in ("KOSPI","KOSDAQ") for x in rows): raise ValueError()
-        report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"markets":rows,"status":"query_succeeded","payload_limit_bytes":300000000,"database_allocated_bytes":data["result"][0].get("meta",{}).get("size_after")}
+        report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"markets":rows,"status":"query_succeeded","payload_limit_bytes":340000000,"database_allocated_bytes":data["result"][0].get("meta",{}).get("size_after")}
     except Exception:
         raise SystemExit("D1 query failed; previous report retained")
     def extra(sql,params=()):

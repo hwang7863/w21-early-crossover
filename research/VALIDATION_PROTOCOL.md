@@ -21,3 +21,6 @@ Lead: reconcile disagreements and submit evidence-based proposal. If independent
 
 ## Current status
 Actual KRX sample ingestion observed; full historical collection, adjustment, point-in-time sector data, independent replication, and live backtest are not verified. All signals are research-only.
+
+## Scope change log
+2026-12-10 — Collection extended backward to 2019-01-02 (collector END, payload cap 340 MB, D1 allocation guard unchanged at 400 MB). Reason: the full-philosophy subgroup (early sector revival + emerging laggard) has only ~21 signals in 2021-12..2026-11, too few to evaluate. Recorded before any analysis of 2019-2021 data. The fixed windows above stay as they are until the backfill is complete and checked; any new development window (e.g. 2019-07..2023-12) must be registered here before results are inspected. 2025-2026 remains an already-exposed holdout.

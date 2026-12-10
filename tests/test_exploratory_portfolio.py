@@ -12,9 +12,19 @@ class TestExploratoryPortfolio(unittest.TestCase):
     def test_target_and_stop_paths(self):
         days, p = bars("A", [100, 110, 125, 130])
         i, net, why = trade_path("A", 0, days, p, .20, None, 30, cost=0)
+        self.assertEqual((i, why), (2, "target_gap"))  # opens at 125, above the 120 target
+        self.assertAlmostEqual(net, .25)
+        days, p = bars("A", [100, 110, 119, 130])
+        p["A", days[2]]["high"] = 121
+        i, net, why = trade_path("A", 0, days, p, .20, None, 30, cost=0)
         self.assertEqual((i, why), (2, "target"))
         self.assertAlmostEqual(net, .20)
         days, p = bars("B", [100, 95, 90, 80])
+        i, net, why = trade_path("B", 0, days, p, .20, .07, 30, cost=0)
+        self.assertEqual((i, why), (2, "stop_gap"))  # opens at 90, below the 93 stop
+        self.assertAlmostEqual(net, -.10)
+        days, p = bars("B", [100, 95, 94, 80])
+        p["B", days[2]]["low"] = 92
         i, net, why = trade_path("B", 0, days, p, .20, .07, 30, cost=0)
         self.assertEqual((i, why), (2, "stop"))
         self.assertAlmostEqual(net, -.07)

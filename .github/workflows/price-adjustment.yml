@@ -1,0 +1,32 @@
+name: W21 price adjustment audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: w21-price-adjustment
+  cancel-in-progress: false
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Derive KRX adjustment factors
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+        run: python3 -m research.price_adjustment
+      - name: Publish private report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/price_adjustment.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish price adjustment audit [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main

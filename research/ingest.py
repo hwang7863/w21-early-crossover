@@ -7,6 +7,7 @@ from datetime import datetime
 from decimal import Decimal,InvalidOperation
 
 FIELDS={"open":"TDD_OPNPRC","high":"TDD_HGPRC","low":"TDD_LWPRC","close":"TDD_CLSPRC","turnover":"ACC_TRDVAL"}
+EXTRA_FIELDS={"krx_change":"CMPPREVDD_PRC","krx_change_rate":"FLUC_RT","listed_shares":"LIST_SHRS"}
 
 def number(v):
     try:
@@ -34,6 +35,10 @@ def decode_snapshot(market, trade_date, payload, row_count, packed=False):
             result["quality"]="ok_raw" if min(o,h,l,c)>0 and h>=max(o,c) and l<=min(o,c) and t>=0 else "invalid_or_nontrading"
         except (KeyError,ValueError):
             result["quality"]="missing_or_invalid_fields"
+        # Optional KRX evidence for corporate-action adjustment; absent or malformed values stay None.
+        for key,field in EXTRA_FIELDS.items():
+            try: result[key]=number(x[field]) if field in x and x[field] not in (None,"","-") else None
+            except ValueError: result[key]=None
         yield result
 
 def iter_export(path):

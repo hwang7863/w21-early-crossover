@@ -18,7 +18,8 @@ FIRST=date(2021,12,1)
 END=date(2026,11,30)
 LAST=END
 
-def load():
+def load(keep=()):
+    """keep: optional extra decoded fields (e.g. krx_change) copied into rows; default output unchanged."""
     bounds=(START.strftime("%Y%m%d"),END.strftime("%Y%m%d"))
     manifest=query("""SELECT market,trade_date,row_count,1 packed FROM packed_daily WHERE trade_date BETWEEN ? AND ?
     UNION ALL SELECT market,trade_date,row_count,0 packed FROM raw_daily WHERE trade_date BETWEEN ? AND ?
@@ -49,7 +50,9 @@ def load():
                     if row["turnover"]>0:
                         code=row["code"]
                         names[code]=row["name"]
-                        rows.append(dict(code=code,date=row["date"],tradable=True,**{k:float(row[k]) for k in ("open","high","low","close","turnover")}))
+                        item=dict(code=code,date=row["date"],tradable=True,**{k:float(row[k]) for k in ("open","high","low","close","turnover")})
+                        for k in keep:item[k]=None if row.get(k) is None else float(row[k])
+                        rows.append(item)
     return rows,calendar,names,quality,sorted(set(counts)-common)
 
 def market_features(bars):

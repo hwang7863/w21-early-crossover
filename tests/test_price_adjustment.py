@@ -1,0 +1,64 @@
+import unittest
+from datetime import date, timedelta
+from research.ingest import decode_snapshot
+from research.price_adjustment import events_for, adjusted_closes, discontinuities, analyze, signed_change
+
+
+def day(i):
+    return date(2024, 1, 1) + timedelta(days=i)
+
+
+def row(i, close, change, shares, rate=None):
+    return dict(code="A", date=day(i), close=close, krx_change=change, krx_change_rate=rate, listed_shares=shares)
+
+
+class TestPriceAdjustment(unittest.TestCase):
+    def test_split_verified_and_adjusted(self):
+        # 1:5 split on day 2: previous close 10000, base 2000, close 2100.
+        s = [row(0, 10000, 0, 100), row(1, 10000, 0, 100), row(2, 2100, 100, 500), row(3, 2000, -100, 500)]
+        ev, stats = events_for(s)
+        self.assertEqual(len(ev), 1)
+        self.assertAlmostEqual(ev[0]["factor"], .2)
+        self.assertEqual(ev[0]["kind"], "verified_base_and_shares")
+        self.assertEqual(stats, dict(checked=3, normal=2, missing_fields=0))
+        adj = adjusted_closes(s, ev)
+        self.assertEqual(adj, [2000, 2000, 2100, 2000])
+        self.assertEqual(discontinuities(s, [x["close"] for x in s]), [str(day(2))])
+        self.assertEqual(discontinuities(s, adj), [])
+
+    def test_rights_issue_base_only(self):
+        s = [row(0, 10000, 0, 100), row(1, 9300, 0, 100)]  # base reset to 9300 without share change yet
+        ev, _ = events_for(s)
+        self.assertEqual(ev[0]["kind"], "base_only_shares_unchanged")
+
+    def test_genuine_crash_not_explained(self):
+        s = [row(0, 10000, 0, 100), row(1, 6000, -4000, 100)]
+        ev, _ = events_for(s)
+        self.assertEqual(ev, [])
+        r = analyze([dict(x) for x in s])
+        self.assertEqual(r["raw_flagged_stocks"], 1)
+        self.assertEqual(r["adjusted_flagged_stocks"], 1)
+        self.assertEqual(r["raw_discontinuities_explained"], 0)
+
+    def test_missing_fields_and_unsigned_change(self):
+        s = [row(0, 10000, 0, 100), row(1, 9000, None, 100)]
+        _, stats = events_for(s)
+        self.assertEqual(stats["missing_fields"], 1)
+        self.assertEqual(signed_change(dict(krx_change=500, krx_change_rate=-5.0)), -500)
+
+    def test_decode_keeps_optional_fields(self):
+        import json
+        payload = json.dumps([dict(BAS_DD="20240102", ISU_CD="005930", ISU_NM="X", TDD_OPNPRC="1,000", TDD_HGPRC="1,100",
+                                   TDD_LWPRC="900", TDD_CLSPRC="1,050", ACC_TRDVAL="10", CMPPREVDD_PRC="-50",
+                                   FLUC_RT="-4.55", LIST_SHRS="1,000")])
+        r = list(decode_snapshot("KOSPI", "20240102", payload, 1))[0]
+        self.assertEqual((float(r["krx_change"]), float(r["listed_shares"])), (-50.0, 1000.0))
+        payload = json.dumps([dict(BAS_DD="20240102", ISU_CD="005930", TDD_OPNPRC="1", TDD_HGPRC="1",
+                                   TDD_LWPRC="1", TDD_CLSPRC="1", ACC_TRDVAL="1")])
+        r = list(decode_snapshot("KOSPI", "20240102", payload, 1))[0]
+        self.assertIsNone(r["krx_change"])
+        self.assertEqual(r["quality"], "ok_raw")
+
+
+if __name__ == "__main__":
+    unittest.main()

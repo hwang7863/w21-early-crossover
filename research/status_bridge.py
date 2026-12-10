@@ -45,6 +45,8 @@ def main():
         tables=extra("SELECT name FROM sqlite_master WHERE type=\'table\' AND name=\'recent_collection_status\'")
         report["recent_attempts"]=extra("SELECT market,trade_date,checked_at,status,http,row_count FROM recent_collection_status WHERE trade_date>=? ORDER BY trade_date,market",(cutoff,)) if tables else []
         report["diagnostic_status"]="available" if tables else "awaiting_worker_schema"
+        backfill=extra("SELECT name FROM sqlite_master WHERE type=\'table\' AND name=\'backfill_status\'")
+        report["backfill_last_attempt"]=extra("SELECT market,trade_date,checked_at,status,http,row_count FROM backfill_status ORDER BY market") if backfill else []
     except Exception:
         report["diagnostic_status"]="query_failed"
     p=Path("research/status/latest.json");p.parent.mkdir(parents=True,exist_ok=True)

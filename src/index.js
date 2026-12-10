@@ -11,6 +11,7 @@ async function init(db){
  db.prepare("CREATE TABLE IF NOT EXISTS packed_daily (market TEXT NOT NULL, trade_date TEXT NOT NULL, payload BLOB NOT NULL, row_count INTEGER NOT NULL, byte_count INTEGER NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID"),
  db.prepare("CREATE TABLE IF NOT EXISTS backfill_cursor (market TEXT PRIMARY KEY, next_date TEXT NOT NULL) WITHOUT ROWID"),
  db.prepare("CREATE TABLE IF NOT EXISTS recent_collection_status (market TEXT NOT NULL, trade_date TEXT NOT NULL, checked_at TEXT NOT NULL, status TEXT NOT NULL, http INTEGER, row_count INTEGER, PRIMARY KEY(market,trade_date)) WITHOUT ROWID"),
+ db.prepare("CREATE TABLE IF NOT EXISTS backfill_status (market TEXT PRIMARY KEY, trade_date TEXT NOT NULL, checked_at TEXT NOT NULL, status TEXT NOT NULL, http INTEGER, row_count INTEGER) WITHOUT ROWID"),
  db.prepare("CREATE TABLE IF NOT EXISTS review_dates (market TEXT NOT NULL, trade_date TEXT NOT NULL, reason TEXT NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID")]);
 }
 async function pack(rows){return await new Response(new Blob([JSON.stringify(rows)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();}
@@ -47,6 +48,9 @@ export async function collect(env, latestDate=null){
    emit({market,date,status:"saved",rows:rows.length,bytes:payload.byteLength,totalPayloadBytes:used,next:previous(date)});
   }catch(e){emit({market,date,status:"collection_error",errorType:e?.name||"Error"});}
   finally{
+   if(!latestDate&&date&&outcome){
+    try{await db.prepare("INSERT INTO backfill_status VALUES(?,?,?,?,?,?) ON CONFLICT(market) DO UPDATE SET trade_date=excluded.trade_date,checked_at=excluded.checked_at,status=excluded.status,http=excluded.http,row_count=excluded.row_count").bind(market,date,new Date().toISOString(),outcome.status,outcome.http??null,outcome.rows??null).run();}catch(e){log({market,date,status:"diagnostic_write_failed",errorType:e?.name||"Error"});}
+   }
    if(latestDate&&date&&outcome){
     try{await db.prepare("INSERT INTO recent_collection_status VALUES(?,?,?,?,?,?) ON CONFLICT(market,trade_date) DO UPDATE SET checked_at=excluded.checked_at,status=excluded.status,http=excluded.http,row_count=excluded.row_count").bind(market,date,new Date().toISOString(),outcome.status,outcome.http??null,outcome.rows??null).run();}catch(e){log({market,date,status:"diagnostic_write_failed",errorType:e?.name||"Error"});}
    }

@@ -21,3 +21,20 @@ class TestLaggards(unittest.TestCase):
         rows=[dict(week=w-timedelta(weeks=i),code=str(j),sector="S",ret=.01) for i in range(4) for j in range(5)]
         self.assertEqual(classify(rows[1:],w),[])
 if __name__=="__main__":unittest.main()
+
+
+class TestExtendedRevival(unittest.TestCase):
+    def test_older_leader_and_no_future_use(self):
+        from datetime import date, timedelta
+        from research.revival import extended_revival_features, revival_features
+        w = date(2025, 6, 6)
+        h = {(w - timedelta(weeks=i), "S"): dict(leading=(i == 8), rs3=.1 if i == 0 else .01) for i in range(13)}
+        x = extended_revival_features(w, "S", h)
+        self.assertTrue(x["older_former_leader"])
+        self.assertTrue(x["older_early_revival"])
+        self.assertTrue(x["any_former_early_revival"])
+        self.assertFalse(revival_features(w, "S", h)["former_leader"])  # original definition unchanged
+        h[w + timedelta(weeks=1), "S"] = dict(leading=True, rs3=9)
+        self.assertEqual(extended_revival_features(w, "S", h), x)
+        del h[w - timedelta(weeks=1), "S"]
+        self.assertIsNone(extended_revival_features(w, "S", h))

@@ -2,7 +2,7 @@
 import json,re
 from pathlib import Path
 from datetime import datetime,timezone
-from .dart_client import current_statement
+from .dart_client import current_statement,Budget
 
 def amount(s):
     s=str(s or "").replace(",","").strip()
@@ -28,10 +28,14 @@ def main():
     scan=json.loads((folder/"candidates.json").read_text())
     if d["source_scan"]!=scan["checked_at_utc"]: raise ValueError("stale filing inventory")
     output=[]
-    for company in d["companies"]:
+    budget=Budget("W21_DART_METRICS_SECONDS",360)
+    for n,company in enumerate(d["companies"],1):
         corp=company.get("corp_code")
         item=dict(code=company["code"],status="unavailable",verified=False,historical_eligible=False)
-        if corp:
+        budget.progress("financial_metrics",n,len(d["companies"]))
+        if corp and budget.exhausted():item["status"]="not_queried_time_budget"
+        elif corp and company.get("status")=="not_queried_time_budget":item["status"]="not_queried_time_budget"
+        elif corp:
             try:
                 receipts={x["rcept_no"] for x in company.get("filings",[]) if "(2026.09)" in x.get("report_nm","") or "(2026.06)" in x.get("report_nm","")}
                 a=current_statement(corp,2026,"11014")["rows"]

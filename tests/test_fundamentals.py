@@ -25,3 +25,16 @@ class TestFundamentals(unittest.TestCase):
         x=features([row(3,10),row(3,-5,year=2025,receipt='old')],'A',W)
         self.assertTrue(x['turnaround_yoy']);self.assertIsNone(x['operating_growth_yoy'])
 if __name__=='__main__':unittest.main()
+
+
+class TestDartBudget(unittest.TestCase):
+    def test_budget_exhaustion(self):
+        import os
+        from research.dart_client import Budget
+        os.environ["W21_TEST_BUDGET"] = "0"
+        try:
+            self.assertTrue(Budget("W21_TEST_BUDGET", 300).exhausted())
+            del os.environ["W21_TEST_BUDGET"]
+            self.assertFalse(Budget("W21_TEST_BUDGET", 300).exhausted())
+        finally:
+            os.environ.pop("W21_TEST_BUDGET", None)

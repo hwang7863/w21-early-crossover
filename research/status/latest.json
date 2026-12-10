@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T23:26:25.969981+00:00",
+  "checked_at_utc": "2026-12-10T23:42:44.343895+00:00",
   "markets": [
     {
       "market": "KOSDAQ",
@@ -215,7 +215,7 @@
     {
       "market": "KOSDAQ",
       "trade_date": "20261204",
-      "checked_at": "2026-12-10T20:40:40.674Z",
+      "checked_at": "2026-12-10T23:40:39.351Z",
       "status": "already_saved",
       "http": null,
       "row_count": 1837
@@ -223,7 +223,7 @@
     {
       "market": "KOSPI",
       "trade_date": "20261204",
-      "checked_at": "2026-12-10T20:40:39.741Z",
+      "checked_at": "2026-12-10T23:40:38.809Z",
       "status": "already_saved",
       "http": null,
       "row_count": 935

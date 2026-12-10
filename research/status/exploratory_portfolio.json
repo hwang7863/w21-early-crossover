@@ -1,0 +1,618 @@
+{
+ "checked_at_utc": "2026-12-10T15:15:38.834818+00:00",
+ "status": "exploratory_only",
+ "price_basis": "krx_base_adjusted",
+ "initial": 20000000,
+ "cost": 0.005,
+ "policies": {
+  "t20_nostop_h30": {
+   "target": 0.2,
+   "stop": null,
+   "max_sessions": 30
+  },
+  "t20_s7_h15": {
+   "target": 0.2,
+   "stop": 0.07,
+   "max_sessions": 15
+  },
+  "t20_s10_h20": {
+   "target": 0.2,
+   "stop": 0.1,
+   "max_sessions": 20
+  }
+ },
+ "calendar_start": "2021-12-03",
+ "calendar_end": "2026-11-30",
+ "results": [
+  {
+   "signals": "all_base_21",
+   "signal_count": 9023,
+   "policy": "t20_nostop_h30",
+   "slots": 5,
+   "code_order": {
+    "final_value": 14405682,
+    "total_return": -0.27971591061690537,
+    "cagr": -0.06362342015101896,
+    "mdd": 0.5895259273408368,
+    "trades": 234,
+    "win_rate": 0.452991452991453,
+    "payoff": 1.1632359311082072,
+    "mean_trade": -0.0028784394394389674,
+    "max_consecutive_losses": 10,
+    "mean_exposure": 0.869594762740585,
+    "min_equity": 12636463.456428576,
+    "exit_reasons": {
+     "target": 66,
+     "target_gap": 12,
+     "time": 155,
+     "forced_missing_bar": 1
+    },
+    "yearly_return": {
+     "2021": 0.06947406276244394,
+     "2022": 0.20107647974815035,
+     "2023": -0.08040385632297165,
+     "2024": -0.37780541682241475,
+     "2025": 0.2357370964247001,
+     "2026": -0.20692647652121943
+    },
+    "period_return": {
+     "development": 0.18123976950436838,
+     "validation": -0.37780541682241475,
+     "holdout_exposed": -0.019969626845025568
+    },
+    "skipped": {
+     "capacity": 8748,
+     "unresolved_entry_or_horizon": 41
+    }
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 6433154,
+    "final_median": 11402886,
+    "final_max": 21474359,
+    "mdd_median": 0.6641454282899979,
+    "cagr_median": -0.10646625357597628
+   }
+  },
+  {
+   "signals": "all_base_21",
+   "signal_count": 9023,
+   "policy": "t20_nostop_h30",
+   "slots": 10,
+   "code_order": {
+    "final_value": 19824221,
+    "total_return": -0.008788939174912636,
+    "cagr": -0.0017671060426165397,
+    "mdd": 0.43991364336789773,
+    "trades": 470,
+    "win_rate": 0.46808510638297873,
+    "payoff": 1.1731240054444412,
+    "mean_trade": 0.0024644476611672727,
+    "max_consecutive_losses": 10,
+    "mean_exposure": 0.8694787378341178,
+    "min_equity": 17902355.746311907,
+    "exit_reasons": {
+     "target": 136,
+     "target_gap": 22,
+     "time": 311,
+     "forced_missing_bar": 1
+    },
+    "yearly_return": {
+     "2021": 0.04892392005922175,
+     "2022": 0.06762129886209345,
+     "2023": 0.12189118280864175,
+     "2024": -0.17667634344225003,
+     "2025": 0.14500346681304577,
+     "2026": -0.16309379006238822
+    },
+    "period_return": {
+     "development": 0.25635378781540963,
+     "validation": -0.17667634344225003,
+     "holdout_exposed": -0.04173948822406792
+    },
+    "skipped": {
+     "capacity": 8511,
+     "already_held": 1,
+     "unresolved_entry_or_horizon": 41
+    }
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 7799272,
+    "final_median": 9428329,
+    "final_max": 19598914,
+    "mdd_median": 0.6071852061993191,
+    "cagr_median": -0.13986654093629258
+   }
+  },
+  {
+   "signals": "all_base_21",
+   "signal_count": 9023,
+   "policy": "t20_s7_h15",
+   "slots": 5,
+   "code_order": {
+    "final_value": 5674765,
+    "total_return": -0.7162617680273295,
+    "cagr": -0.22305413895242165,
+    "mdd": 0.7397377893935986,
+    "trades": 631,
+    "win_rate": 0.2900158478605388,
+    "payoff": 2.0073454144920677,
+    "mean_trade": -0.008376141490733293,
+    "max_consecutive_losses": 20,
+    "mean_exposure": 0.6788314728776532,
+    "min_equity": 5423934.920787473,
+    "exit_reasons": {
+     "stop": 363,
+     "target": 82,
+     "time": 141,
+     "stop_gap": 35,
+     "target_gap": 10
+    },
+    "yearly_return": {
+     "2021": 0.01888745022285576,
+     "2022": -0.3949792202428344,
+     "2023": -0.003737348518485728,
+     "2024": -0.2731991849375329,
+     "2025": -0.29402782078762457,
+     "2026": -0.09958128685169787
+    },
+    "period_return": {
+     "development": -0.38585580169846356,
+     "validation": -0.2731991849375329,
+     "holdout_exposed": -0.3643294388750904
+    },
+    "skipped": {
+     "capacity": 8365,
+     "unresolved_entry_or_horizon": 27
+    }
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 1588062,
+    "final_median": 3128302,
+    "final_max": 3868505,
+    "mdd_median": 0.860104431006826,
+    "cagr_median": -0.3104404717410866
+   }
+  },
+  {
+   "signals": "all_base_21",
+   "signal_count": 9023,
+   "policy": "t20_s7_h15",
+   "slots": 10,
+   "code_order": {
+    "final_value": 4024903,
+    "total_return": -0.7987548579999396,
+    "cagr": -0.2747300473759323,
+    "mdd": 0.8109105754127228,
+    "trades": 1258,
+    "win_rate": 0.27344992050874406,
+    "payoff": 2.002393846645498,
+    "mean_trade": -0.01180815919018289,
+    "max_consecutive_losses": 21,
+    "mean_exposure": 0.6540283165034673,
+    "min_equity": 3907406.29779854,
+    "exit_reasons": {
+     "stop": 754,
+     "target": 154,
+     "stop_gap": 61,
+     "time": 269,
+     "target_gap": 20
+    },
+    "yearly_return": {
+     "2021": 0.013576033941786081,
+     "2022": -0.4156949835729662,
+     "2023": -0.2488688407731945,
+     "2024": -0.40548174119712177,
+     "2025": -0.21681067007893495,
+     "2026": -0.028412944581460264
+    },
+    "period_return": {
+     "development": -0.5551519141464281,
+     "validation": -0.40548174119712177,
+     "holdout_exposed": -0.23906338510677327
+    },
+    "skipped": {
+     "capacity": 7736,
+     "unresolved_entry_or_horizon": 29
+    }
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 2011345,
+    "final_median": 3723170,
+    "final_max": 5345960,
+    "mdd_median": 0.823017486082193,
+    "cagr_median": -0.28596542881793585
+   }
+  },
+  {
+   "signals": "all_base_21",
+   "signal_count": 9023,
+   "policy": "t20_s10_h20",
+   "slots": 5,
+   "code_order": {
+    "final_value": 7518926,
+    "total_return": -0.6240536899018954,
+    "cagr": -0.17799317729042186,
+    "mdd": 0.7084370188453238,
+    "trades": 466,
+    "win_rate": 0.351931330472103,
+    "payoff": 1.5597414644515948,
+    "mean_trade": -0.008806011755150266,
+    "max_consecutive_losses": 21,
+    "mean_exposure": 0.7707089331042744,
+    "min_equity": 7414414.43115173,
+    "exit_reasons": {
+     "stop": 219,
+     "target": 81,
+     "time": 130,
+     "stop_gap": 26,
+     "target_gap": 10
+    },
+    "yearly_return": {
+     "2021": 0.030697458270257272,
+     "2022": -0.2031810816569516,
+     "2023": 0.08262684828491151,
+     "2024": -0.1053512816771881,
+     "2025": -0.2606595646394422,
+     "2026": -0.3607669974692368
+    },
+    "period_return": {
+     "development": -0.11086105150829706,
+     "validation": -0.1053512816771881,
+     "holdout_exposed": -0.5273891936120689
+    },
+    "skipped": {
+     "capacity": 8526,
+     "unresolved_entry_or_horizon": 31
+    }
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 2324574,
+    "final_median": 4223228,
+    "final_max": 16333169,
+    "mdd_median": 0.8188880852319859,
+    "cagr_median": -0.26770703351665615
+   }
+  },
+  {
+   "signals": "all_base_21",
+   "signal_count": 9023,
+   "policy": "t20_s10_h20",
+   "slots": 10,
+   "code_order": {
+    "final_value": 7518155,
+    "total_return": -0.6240922632706196,
+    "cagr": -0.17801007584736017,
+    "mdd": 0.6587559353032111,
+    "trades": 934,
+    "win_rate": 0.3468950749464668,
+    "payoff": 1.5914056231755325,
+    "mean_trade": -0.009070813543019536,
+    "max_consecutive_losses": 28,
+    "mean_exposure": 0.7523299245920931,
+    "min_equity": 7515003.5994231235,
+    "exit_reasons": {
+     "stop": 452,
+     "target": 168,
+     "time": 242,
+     "stop_gap": 50,
+     "target_gap": 22
+    },
+    "yearly_return": {
+     "2021": -0.009297327141374545,
+     "2022": -0.2486916877635984,
+     "2023": -0.005761455133542426,
+     "2024": -0.19702866853690548,
+     "2025": -0.07823480312777742,
+     "2026": -0.3137082258901658
+    },
+    "period_return": {
+     "development": -0.25996523137778405,
+     "validation": -0.19702866853690548,
+     "holdout_exposed": -0.3674001277258617
+    },
+    "skipped": {
+     "capacity": 8055,
+     "unresolved_entry_or_horizon": 34
+    }
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 3391801,
+    "final_median": 5775942,
+    "final_max": 7603792,
+    "mdd_median": 0.7261153568353598,
+    "cagr_median": -0.22029834157790906
+   }
+  },
+  {
+   "signals": "revival_laggard_21",
+   "signal_count": 22,
+   "policy": "t20_nostop_h30",
+   "slots": 5,
+   "code_order": {
+    "final_value": 19520660,
+    "total_return": -0.023967021141763745,
+    "cagr": -0.00484853820440867,
+    "mdd": 0.21844057035531295,
+    "trades": 22,
+    "win_rate": 0.5909090909090909,
+    "payoff": 0.6866994214454111,
+    "mean_trade": -0.0007861383977814158,
+    "max_consecutive_losses": 3,
+    "mean_exposure": 0.07914283533544253,
+    "min_equity": 17334953.46657653,
+    "exit_reasons": {
+     "target": 8,
+     "time": 12,
+     "target_gap": 1,
+     "forced_missing_bar": 1
+    },
+    "yearly_return": {
+     "2021": 0.0,
+     "2022": 0.02038558691321324,
+     "2023": -0.09514797909834527,
+     "2024": 0.08201731369167486,
+     "2025": -0.004181467510498749,
+     "2026": -0.01891146296815316
+    },
+    "period_return": {
+     "development": -0.07670203958265798,
+     "validation": 0.08201731369167486,
+     "holdout_exposed": -0.023013852810674584
+    },
+    "skipped": {}
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 19520660,
+    "final_median": 19520660,
+    "final_max": 19520660,
+    "mdd_median": 0.21844057035531295,
+    "cagr_median": -0.00484853820440867
+   }
+  },
+  {
+   "signals": "revival_laggard_21",
+   "signal_count": 22,
+   "policy": "t20_nostop_h30",
+   "slots": 10,
+   "code_order": {
+    "final_value": 19871327,
+    "total_return": -0.00643365866258494,
+    "cagr": -0.001292327803581128,
+    "mdd": 0.11102819622164417,
+    "trades": 22,
+    "win_rate": 0.5909090909090909,
+    "payoff": 0.6866994214454111,
+    "mean_trade": -0.0007861383977814158,
+    "max_consecutive_losses": 3,
+    "mean_exposure": 0.03910336132270675,
+    "min_equity": 18732006.27939664,
+    "exit_reasons": {
+     "target": 8,
+     "time": 12,
+     "target_gap": 1,
+     "forced_missing_bar": 1
+    },
+    "yearly_return": {
+     "2021": 0.0,
+     "2022": 0.010958674475086472,
+     "2023": -0.046469638412585,
+     "2024": 0.04205579449624075,
+     "2025": -0.0019822596055911745,
+     "2026": -0.008940549022202982
+    },
+    "period_return": {
+     "development": -0.036020209577837026,
+     "validation": 0.04205579449624075,
+     "holdout_exposed": -0.010905086138615627
+    },
+    "skipped": {}
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 19871327,
+    "final_median": 19871327,
+    "final_max": 19871327,
+    "mdd_median": 0.11102819622164417,
+    "cagr_median": -0.001292327803581128
+   }
+  },
+  {
+   "signals": "revival_laggard_21",
+   "signal_count": 22,
+   "policy": "t20_s7_h15",
+   "slots": 5,
+   "code_order": {
+    "final_value": 18793449,
+    "total_return": -0.06032753782352884,
+    "cagr": -0.012389324513620292,
+    "mdd": 0.10590073530835964,
+    "trades": 22,
+    "win_rate": 0.2727272727272727,
+    "payoff": 1.930269821479316,
+    "mean_trade": -0.013290279004146966,
+    "max_consecutive_losses": 6,
+    "mean_exposure": 0.021873236741966336,
+    "min_equity": 18793449.243529424,
+    "exit_reasons": {
+     "target": 2,
+     "stop": 11,
+     "stop_gap": 3,
+     "time": 6
+    },
+    "yearly_return": {
+     "2021": 0.0,
+     "2022": -0.004518495744732731,
+     "2023": 0.006333382486319206,
+     "2024": -0.01256486932760803,
+     "2025": -0.008362121530382627,
+     "2026": -0.04205683529411752
+    },
+    "period_return": {
+     "development": 0.0017862693797723317,
+     "validation": -0.01256486932760803,
+     "holdout_exposed": -0.050067272456587375
+    },
+    "skipped": {}
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 18793449,
+    "final_median": 18793449,
+    "final_max": 18793449,
+    "mdd_median": 0.10590073530835964,
+    "cagr_median": -0.012389324513620292
+   }
+  },
+  {
+   "signals": "revival_laggard_21",
+   "signal_count": 22,
+   "policy": "t20_s7_h15",
+   "slots": 10,
+   "code_order": {
+    "final_value": 19405468,
+    "total_return": -0.029726597346202643,
+    "cagr": -0.006027872545244062,
+    "mdd": 0.05374265110479459,
+    "trades": 22,
+    "win_rate": 0.2727272727272727,
+    "payoff": 1.930269821479316,
+    "mean_trade": -0.013290279004146966,
+    "max_consecutive_losses": 6,
+    "mean_exposure": 0.010940434899196085,
+    "min_equity": 19405468.053075947,
+    "exit_reasons": {
+     "target": 2,
+     "stop": 11,
+     "stop_gap": 3,
+     "time": 6
+    },
+    "yearly_return": {
+     "2021": 0.0,
+     "2022": -0.001990187994541759,
+     "2023": 0.0033497427893862675,
+     "2024": -0.005985571766502162,
+     "2025": -0.004161048012002677,
+     "2026": -0.02112965000000011
+    },
+    "period_return": {
+     "development": 0.0013528881769602208,
+     "validation": -0.005985571766502162,
+     "holdout_exposed": -0.025202776523876036
+    },
+    "skipped": {}
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 19405468,
+    "final_median": 19405468,
+    "final_max": 19405468,
+    "mdd_median": 0.05374265110479459,
+    "cagr_median": -0.006027872545244062
+   }
+  },
+  {
+   "signals": "revival_laggard_21",
+   "signal_count": 22,
+   "policy": "t20_s10_h20",
+   "slots": 5,
+   "code_order": {
+    "final_value": 20336207,
+    "total_return": 0.01681036339007891,
+    "cagr": 0.003345586037556192,
+    "mdd": 0.10204407597360965,
+    "trades": 22,
+    "win_rate": 0.4090909090909091,
+    "payoff": 1.6032305492311418,
+    "mean_trade": 0.005185661513156515,
+    "max_consecutive_losses": 4,
+    "mean_exposure": 0.03809125742388058,
+    "min_equity": 19090222.246256765,
+    "exit_reasons": {
+     "target": 3,
+     "time": 9,
+     "stop": 8,
+     "stop_gap": 1,
+     "target_gap": 1
+    },
+    "yearly_return": {
+     "2021": 0.0,
+     "2022": 0.030267171293216544,
+     "2023": -0.004183497912445877,
+     "2024": 0.015486276344343741,
+     "2025": -0.03181755429855426,
+     "2026": 0.008044073853484157
+    },
+    "period_return": {
+     "development": 0.02595705073284993,
+     "validation": 0.015486276344343741,
+     "holdout_exposed": -0.024029423201684885
+    },
+    "skipped": {}
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 20336207,
+    "final_median": 20336207,
+    "final_max": 20336207,
+    "mdd_median": 0.10204407597360965,
+    "cagr_median": 0.003345586037556192
+   }
+  },
+  {
+   "signals": "revival_laggard_21",
+   "signal_count": 22,
+   "policy": "t20_s10_h20",
+   "slots": 10,
+   "code_order": {
+    "final_value": 20198882,
+    "total_return": 0.00994410185187422,
+    "cagr": 0.0019844507439763515,
+    "mdd": 0.0518757461904773,
+    "trades": 22,
+    "win_rate": 0.4090909090909091,
+    "payoff": 1.6032305492311418,
+    "mean_trade": 0.005185661513156515,
+    "max_consecutive_losses": 4,
+    "mean_exposure": 0.019107670490570113,
+    "min_equity": 19555443.677601956,
+    "exit_reasons": {
+     "target": 3,
+     "time": 9,
+     "stop": 8,
+     "stop_gap": 1,
+     "target_gap": 1
+    },
+    "yearly_return": {
+     "2021": 0.0,
+     "2022": 0.015281733993132596,
+     "2023": -0.001837663671006906,
+     "2024": 0.008401801174750423,
+     "2025": -0.01596036666734857,
+     "2026": 0.0042998147045199
+    },
+    "period_return": {
+     "development": 0.013415987634736393,
+     "validation": 0.008401801174750423,
+     "holdout_exposed": -0.01172917858211453
+    },
+    "skipped": {}
+   },
+   "random_order": {
+    "seeds": 5,
+    "final_min": 20198882,
+    "final_median": 20198882,
+    "final_max": 20198882,
+    "mdd_median": 0.0518757461904773,
+    "cagr_median": 0.0019844507439763515
+   }
+  }
+ ],
+ "warning": "Exploratory virtual portfolio: adjusted raw KRX prices (not DART-reconciled), observed calendar, current-industry sector proxy, fractional units, no liquidity/slippage beyond 0.5% round trip, stop-first on ambiguous bars. Holdout 2025-2026 already exposed. Not a recommendation."
+}

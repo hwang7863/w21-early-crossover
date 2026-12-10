@@ -20,6 +20,7 @@ KEEP=("krx_change","krx_change_rate","listed_shares")
 MINOR=.001          # |factor-1| at or below this is tick rounding, not an action
 SHARE_TOLERANCE=.05 # relative tolerance between 1/factor and the listed-share ratio
 BAND=(.69,1.31)     # same continuity band as research.price_audit
+APPLIED=("verified_base_and_shares","base_only_shares_unchanged","base_and_shares_disagree","base_only_shares_missing")
 
 def signed_change(row):
     c=row.get("krx_change");r=row.get("krx_change_rate")
@@ -28,10 +29,14 @@ def signed_change(row):
     if r is not None and c>0 and r<0:return -c
     return c
 
-def events_for(series):
-    """series: one stock's rows sorted by date. Returns per-session evidence where base != previous close."""
+NOISE=.02          # small base drift across untraded sessions with no share change is quote drift, not an action
+
+def events_for(series,session_index=None):
+    """series: one stock's rows sorted by date. Returns per-session evidence where base != previous close.
+    session_index maps date -> position in the observed calendar, to detect untraded gaps."""
     out=[];normal=0;checked=0;missing=0
     for a,b in zip(series,series[1:]):
+        gap=None if session_index is None else session_index[b["date"]]-session_index[a["date"]]-1
         ch=signed_change(b)
         if ch is None:missing+=1;continue
         base=b["close"]-ch
@@ -41,16 +46,18 @@ def events_for(series):
         if abs(factor-1)<=MINOR:normal+=1;continue
         shares=None
         if a.get("listed_shares") and b.get("listed_shares"):shares=b["listed_shares"]/a["listed_shares"]
-        if shares is not None and abs(shares*factor-1)<=SHARE_TOLERANCE:kind="verified_base_and_shares"
-        elif shares is not None and abs(shares-1)<=1e-9:kind="base_only_shares_unchanged"
+        share_change=shares is not None and abs(shares-1)>MINOR
+        if share_change and abs(shares*factor-1)<=SHARE_TOLERANCE:kind="verified_base_and_shares"
+        elif shares is not None and not share_change and gap and abs(factor-1)<NOISE:kind="gap_quote_drift"
+        elif shares is not None and not share_change:kind="base_only_shares_unchanged"
         elif shares is not None:kind="base_and_shares_disagree"
         else:kind="base_only_shares_missing"
-        out.append(dict(date=str(b["date"]),prev_date=str(a["date"]),prev_close=a["close"],base=base,factor=factor,share_ratio=shares,kind=kind))
+        out.append(dict(date=str(b["date"]),prev_date=str(a["date"]),untraded_sessions_between=gap,prev_close=a["close"],base=base,factor=factor,share_ratio=shares,kind=kind))
     return out,dict(checked=checked,normal=normal,missing_fields=missing)
 
 def adjusted_closes(series,events):
     """Backward-adjust: multiply each close by the factors of all later events."""
-    factor_on={e["date"]:e["factor"] for e in events}
+    factor_on={e["date"]:e["factor"] for e in events if e["kind"] in APPLIED}
     out=[];cum=1.0
     for x in reversed(series):
         out.append(x["close"]*cum)
@@ -60,14 +67,15 @@ def adjusted_closes(series,events):
 def discontinuities(series,closes):
     return [str(b["date"]) for a,b,ca,cb in zip(series,series[1:],closes,closes[1:]) if not BAND[0]<=cb/ca<=BAND[1]]
 
-def analyze(rows):
+def analyze(rows,calendar=None):
+    session_index={d:i for i,d in enumerate(calendar)} if calendar else None
     by=defaultdict(list)
     for x in rows:by[x["code"]].append(x)
     stats=Counter();kinds=Counter();factors=[];stocks={}
     raw_flagged=adj_flagged=explained=introduced=0
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
-        ev,s=events_for(series)
+        ev,s=events_for(series,session_index)
         stats.update(s)
         kinds.update(e["kind"] for e in ev)
         raw=discontinuities(series,[x["close"] for x in series])
@@ -89,13 +97,13 @@ def main():
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_evidence",
         method="KRX base price = close - CMPPREVDD_PRC; factor = base / previous close; cross-checked with LIST_SHRS",
         observed_sessions=len(calendar),observed_calendar_start=str(calendar[0]),observed_calendar_end=str(calendar[-1]),
-        rows=len(rows),field_presence=present,parameters=dict(minor=MINOR,share_tolerance=SHARE_TOLERANCE,band=BAND),
+        rows=len(rows),field_presence=present,parameters=dict(minor=MINOR,noise=NOISE,share_tolerance=SHARE_TOLERANCE,band=BAND,applied_kinds=APPLIED),
         adjusted_prices_verified=False,
         warning="Factors come from KRX base prices in the collected snapshots. Two-source agreement (base price and listed shares) is stronger evidence than base-only events. Not yet reconciled with DART notices; existing studies still use raw prices.")
     if not present["krx_change"]:
         report.update(status="fields_unavailable")
     else:
-        report.update(analyze(rows))
+        report.update(analyze(rows,calendar))
     (Path("research/status")/"price_adjustment.json").write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
 
 if __name__=="__main__":main()

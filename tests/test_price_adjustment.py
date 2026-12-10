@@ -60,5 +60,22 @@ class TestPriceAdjustment(unittest.TestCase):
         self.assertEqual(r["quality"], "ok_raw")
 
 
+class TestClassification(unittest.TestCase):
+    def test_tiny_drift_is_not_verified(self):
+        s = [row(0, 500, 0, 100), row(5, 505, 4, 100)]
+        index = {day(i): i for i in range(6)}
+        ev, _ = events_for(s, index)
+        self.assertEqual(ev[0]["kind"], "gap_quote_drift")
+        self.assertEqual(ev[0]["untraded_sessions_between"], 4)
+        self.assertEqual(adjusted_closes(s, ev), [500, 505])
+        ev, _ = events_for(s)  # without calendar: no gap info, shares unchanged -> single source
+        self.assertEqual(ev[0]["kind"], "base_only_shares_unchanged")
+
+    def test_share_change_required_for_verified(self):
+        s = [row(0, 10000, 0, 100), row(1, 10150, 100, 100)]  # factor 1.005, shares unchanged
+        ev, _ = events_for(s, {day(0): 0, day(1): 1})
+        self.assertEqual(ev[0]["kind"], "base_only_shares_unchanged")
+
+
 if __name__ == "__main__":
     unittest.main()

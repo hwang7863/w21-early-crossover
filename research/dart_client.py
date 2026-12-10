@@ -6,6 +6,19 @@ import os,json,urllib.request,urllib.parse
 from datetime import date
 
 BASE="https://opendart.fss.or.kr/api/"
+
+class Budget:
+    """Wall-clock budget for a batch of DART requests so a slow API cannot cancel the whole job.
+    Companies not reached are reported as not queried instead of silently missing."""
+    def __init__(self,env_name,default_seconds):
+        import time
+        self._time=time.monotonic
+        self.start=self._time()
+        self.seconds=float(os.environ.get(env_name,default_seconds))
+    def elapsed(self):return self._time()-self.start
+    def exhausted(self):return self.elapsed()>=self.seconds
+    def progress(self,label,done,total):
+        if done%10==0 or done==total:print(f"{label} {done}/{total} elapsed {self.elapsed():.0f}s",flush=True)
 def request_json(endpoint,params,key=None):
     if endpoint not in ("list.json","fnlttSinglAcntAll.json"): raise ValueError("unsupported endpoint")
     key=key or os.environ["DART_API_KEY"]

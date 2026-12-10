@@ -2,7 +2,7 @@
 import os,io,zipfile,json,urllib.request,urllib.parse,xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import datetime,timezone,date,timedelta
-from .dart_client import filings,current_statement
+from .dart_client import filings,current_statement,Budget
 
 def corporations(key):
     url="https://opendart.fss.or.kr/api/corpCode.xml?"+urllib.parse.urlencode({"crtfc_key":key})
@@ -33,11 +33,15 @@ def main():
     else:
         mapping=corporations(key)
         output["status"]="discovery_only"
-        for code in sorted({x["code"] for x in report["candidates"]}):
+        budget=Budget("W21_DART_DISCOVERY_SECONDS",300)
+        codes=sorted({x["code"] for x in report["candidates"]})
+        for n,code in enumerate(codes,1):
             stock=code.split(":")[-1]
             corp=mapping.get(stock)
             item=dict(code=code,corp_code=corp,verified=False,turnaround_qoq=None,turnaround_yoy=None)
-            if corp:
+            budget.progress("financial_discovery",n,len(codes))
+            if corp and budget.exhausted():item["status"]="not_queried_time_budget"
+            elif corp:
                 try:
                     docs=filings(corp,today-timedelta(days=150),today,key=key)
                     item["filings"]=[{k:x.get(k) for k in ("rcept_no","rcept_dt","report_nm")} for x in docs]

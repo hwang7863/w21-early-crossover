@@ -79,3 +79,30 @@ class TestClassification(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestApplyFactors(unittest.TestCase):
+    def test_backward_adjustment_only_before_event(self):
+        from research.price_adjustment import apply_factors
+        rows = [dict(code="A", date=day(i), open=c, high=c, low=c, close=c, turnover=1.0) for i, c in enumerate([10000, 10000, 2000, 2100])]
+        rows.append(dict(code="B", date=day(0), open=5, high=5, low=5, close=5, turnover=1.0))
+        factors = [dict(code="A", date=str(day(2)), factor=.2, kind="verified_base_and_shares"),
+                   dict(code="A", date=str(day(3)), factor=.5, kind="gap_quote_drift")]
+        self.assertEqual(apply_factors(rows, factors), 2)
+        self.assertEqual([round(r["close"], 6) for r in rows[:4]], [2000, 2000, 2000, 2100])
+        self.assertEqual(rows[0]["turnover"], 1.0)
+        self.assertEqual(rows[4]["close"], 5)
+
+    def test_price_basis_env(self):
+        import os
+        from research.price_adjustment import price_basis
+        old = os.environ.pop("W21_PRICE_BASIS", None)
+        try:
+            self.assertEqual(price_basis(), "raw")
+            os.environ["W21_PRICE_BASIS"] = "bogus"
+            with self.assertRaises(ValueError):
+                price_basis()
+        finally:
+            os.environ.pop("W21_PRICE_BASIS", None)
+            if old is not None:
+                os.environ["W21_PRICE_BASIS"] = old

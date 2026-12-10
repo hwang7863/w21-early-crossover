@@ -68,5 +68,7 @@ def main():
             e=[d["exits"]["T2_target20"] for d in ds if all(x["status"]=="measured" for x in d["exits"].values())]
             out.append(dict(medium=medium,feature=feature,state=state,period=period,h30_t20=horizon(ds,"30_20"),h30_t30=horizon(ds,"30_30"),h20_t20=horizon(ds,"20_20"),unique_stocks=len({d["code"] for d in ds}),**summary(d["event"] for d in ds),target20_comparable=len(e),target20_mean=mean(x["net"] for x in e) if e else None))
         report.update(status="provisional_proxy_only",groups=out,base_signals=dict(count),sector_week_count=len(history),observed_sessions=len(calendar),unpaired_dates=unpaired,comparisons="Compare yes and no within each feature and period; unknown is not false. all_base_signals is the reference group. older_* and any_* are separate comparators for leaders older than 3-4 weeks (weeks 5-12). Current membership creates selection and look-ahead bias.")
-    (folder/"exploratory_sector.json").write_text(json.dumps(report,ensure_ascii=False,default=str,indent=2)+"\n")
+    from .price_adjustment import price_basis
+    report["price_basis"]=price_basis()
+    (folder/("exploratory_sector_adjusted.json" if price_basis()=="adjusted" else "exploratory_sector.json")).write_text(json.dumps(report,ensure_ascii=False,default=str,indent=2)+"\n")
 if __name__=="__main__":main()

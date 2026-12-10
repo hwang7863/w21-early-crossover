@@ -108,6 +108,8 @@ def main():
         periods=PERIODS,groups=summarize(signals,pnames),
         adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,
         warning="Signals unchanged (cross + base reversal, SMA5 vs 20/21). Exits use daily raw OHLC: stop assumed first when stop and target touch the same bar, opening gaps fill at the open. Events overlap and are dependent; no capital allocation. Sector cohort uses current industries retrospectively. Exploratory only, no recommendations.")
-    (folder/"exploratory_exits.json").write_text(json.dumps(report,ensure_ascii=False,default=str,indent=1)+"\n")
+    from .price_adjustment import price_basis
+    report["price_basis"]=price_basis()
+    (folder/("exploratory_exits_adjusted.json" if price_basis()=="adjusted" else "exploratory_exits.json")).write_text(json.dumps(report,ensure_ascii=False,default=str,indent=1)+"\n")
 
 if __name__=="__main__":main()

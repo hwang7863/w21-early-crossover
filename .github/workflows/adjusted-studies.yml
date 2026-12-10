@@ -1,0 +1,41 @@
+name: W21 adjusted-price studies
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: w21-adjusted-studies
+  cancel-in-progress: false
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    env:
+      W21_PRICE_BASIS: adjusted
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Event study on adjusted prices
+        timeout-minutes: 30
+        run: python3 -u -m research.exploratory_events
+      - name: Sector comparison on adjusted prices
+        timeout-minutes: 30
+        run: python3 -u -m research.exploratory_sector
+      - name: Exit comparison on adjusted prices
+        timeout-minutes: 30
+        run: python3 -u -m research.exploratory_exits
+      - name: Publish private reports
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/exploratory_full_adjusted.json research/status/exploratory_sector_adjusted.json research/status/exploratory_exits_adjusted.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish adjusted-price exploratory studies [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -18,7 +18,7 @@ FIRST=date(2021,12,1)
 END=date(2026,11,30)
 LAST=END
 
-def load(keep=()):
+def load(keep=(),adjusted=None):
     """keep: optional extra decoded fields (e.g. krx_change) copied into rows; default output unchanged."""
     bounds=(START.strftime("%Y%m%d"),END.strftime("%Y%m%d"))
     manifest=query("""SELECT market,trade_date,row_count,1 packed FROM packed_daily WHERE trade_date BETWEEN ? AND ?
@@ -53,6 +53,12 @@ def load(keep=()):
                         item=dict(code=code,date=row["date"],tradable=True,**{k:float(row[k]) for k in ("open","high","low","close","turnover")})
                         for k in keep:item[k]=None if row.get(k) is None else float(row[k])
                         rows.append(item)
+    from .price_adjustment import price_basis,load_factors,apply_factors
+    if adjusted is None:adjusted=price_basis()=="adjusted"
+    if adjusted:
+        factors,_,factor_end=load_factors()
+        if factor_end<str(max(calendar)):raise ValueError("adjustment factors older than price window")
+        apply_factors(rows,factors)
     return rows,calendar,names,quality,sorted(set(counts)-common)
 
 def market_features(bars):
@@ -183,6 +189,19 @@ def main():
                     median_target_sessions=__import__("statistics").median(e["sessions"] for e in hits) if hits else None,
                     target_timing=dict(Counter("1-5" if e["sessions"]<=5 else "6-10" if e["sessions"]<=10 else "11-15" if e["sessions"]<=15 else "16-20" if e["sessions"]<=20 else "21-30" for e in hits))))
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",signal_window=[FIRST,min(LAST,max(calendar))],first_signal=min((d["week"] for d in details),default=None),last_signal=max((d["week"] for d in details),default=None),monthly_21_base=monthly,target_horizon_comparison=horizon_comparison,target_horizon_definition="Immediate hypothetical net 20/30 percent target exit, otherwise close on 15/20/30th observed session. 30 trading sessions approximates six weeks. No stop in this comparison; existing stop tests retained. Common measurable cohort per target, not a portfolio.",turnover_comparison=turnover_comparison,turnover_definition="Signal-week traded value divided by previous ten completed weeks mean; buckets fixed for descriptive exploration only, not a new selection rule.",event_count=len(details),observed_calendar_start=min(calendar),observed_calendar_end=max(calendar),observed_sessions=len(calendar),unpaired_dates=unpaired,quality=dict(quality),hold_sessions=20,round_trip_cost=.005,groups=stats,exit_comparison=exit_stats,success_examples=wins,failure_examples=losses,adjusted_prices_verified=False,calendar_verified=False,sector_verified=False,earnings_verified=False,holdout_exposed=True,warning="Raw KRX prices and observed paired sessions only. No verified corporate action adjustment, historical sectors or financials, or execution proof. Repeated signals overlap. Examples are illustrative subsets, not evidence of efficacy. All analyzed dates are exposed and must not be represented as untouched holdout in future research. Display names are latest observed labels only. Exit simulations use daily OHLC, conservative stop-first for ambiguous bars, hypothetical fills and a common measured cohort; not portfolio returns. No recommendations.")
+    from .price_adjustment import price_basis
+    basis=price_basis()
+    # Signal-year outcomes for the 21-week base-reversal cross, kept in the summary for both price bases.
+    by_year=defaultdict(list)
+    for d in details:
+        if d["medium"]==21 and d["phase"]=="cross" and d["base"]:by_year[d["week"].year].append(d)
+    report["price_basis"]=basis
+    report["by_year_21_base"]=[dict(year=y,**{k:(lambda es:dict(measured=len(es),target_hit_rate=mean(e["reason"] in ("target","target_gap") for e in es),mean_return=mean(e["net"] for e in es),median_return=__import__("statistics").median(e["net"] for e in es)) if es else dict(measured=0))([d["target_horizons"][k] for d in ds if d["target_horizons"][k]["status"]=="measured"]) for k in ("20_20","30_20","30_30")}) for y,ds in sorted(by_year.items())]
+    if basis=="adjusted":
+        report["adjusted_prices_verified"]=False
+        report["warning"]="KRX base-price adjusted OHLC (research.price_adjustment); single-source factors included; not reconciled with DART. "+report["warning"]
+        Path("research/status/exploratory_full_adjusted.json").write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
+        return
     p=Path("research/status/exploratory_full.json")
     p.write_text(json.dumps(report,ensure_ascii=False,default=str,separators=(",",":"))+"\n")
     by_year=defaultdict(list)

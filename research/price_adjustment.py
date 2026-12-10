@@ -90,6 +90,42 @@ def analyze(rows,calendar=None):
         raw_discontinuities_explained=explained,discontinuities_introduced=introduced,
         stocks=stocks,factors=factors)
 
+def apply_factors(rows,factors):
+    """Backward-adjust OHLC in place with applied-kind factors. Turnover (currency value) is unchanged.
+    Each row is multiplied by the product of factors of events dated after the row."""
+    from bisect import bisect_right
+    by=defaultdict(list)
+    for f in factors:
+        if f["kind"] in APPLIED:by[f["code"]].append((f["date"],f["factor"]))
+    suffix={}
+    for code,ev in by.items():
+        ev.sort()
+        dates=[d for d,_ in ev];cum=[1.0]*(len(ev)+1)
+        for i in range(len(ev)-1,-1,-1):cum[i]=cum[i+1]*ev[i][1]
+        suffix[code]=(dates,cum)
+    adjusted=0
+    for x in rows:
+        if x["code"] not in suffix:continue
+        dates,cum=suffix[x["code"]]
+        m=cum[bisect_right(dates,str(x["date"]))]
+        if m!=1.0:
+            for k in ("open","high","low","close"):x[k]*=m
+            adjusted+=1
+        x["price_basis"]="krx_base_adjusted"
+    return adjusted
+
+def price_basis():
+    """W21_PRICE_BASIS=adjusted switches studies to adjusted prices and separate output files."""
+    import os
+    basis=os.environ.get("W21_PRICE_BASIS","raw")
+    if basis not in ("raw","adjusted"):raise ValueError("W21_PRICE_BASIS must be raw or adjusted")
+    return basis
+
+def load_factors():
+    r=json.loads((Path("research/status")/"price_adjustment.json").read_text())
+    if not r.get("factors"):raise ValueError("no adjustment factors; run research.price_adjustment first")
+    return r["factors"],r["checked_at_utc"],r["observed_calendar_end"]
+
 def main():
     from .exploratory_events import load
     rows,calendar,names,quality,unpaired=load(keep=KEEP)

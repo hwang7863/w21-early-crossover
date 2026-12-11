@@ -4,7 +4,11 @@ Entry is next scheduled session open; missing/nontradable bars before exit are u
 """
 from math import isfinite
 
-def simulate(signal, sessions, prices, hold=20, target=None, stop=None, cost=.005):
+def simulate(signal, sessions, prices, hold=20, target=None, stop=None, cost=.005, schedule=None):
+    """schedule: optional ((from_session, target), ...) lowering the target over time; replaces target."""
+    if schedule is not None:
+        schedule=tuple(sorted(schedule))
+        if not schedule or schedule[0][0]!=1 or any(t<=0 for _,t in schedule):raise ValueError("invalid schedule")
     if hold<1 or not 0<=cost<1 or (target is not None and target<=0) or (stop is not None and not 0<stop<1):
         raise ValueError("invalid assumptions")
     days=[d for d in sorted(set(sessions)) if d>signal["week"]][:hold]
@@ -18,6 +22,7 @@ def simulate(signal, sessions, prices, hold=20, target=None, stop=None, cost=.00
         if not all(isfinite(x) and x>0 for x in (o,h,l,c)) or h<max(o,c) or l>min(o,c):
             return dict(status="invalid_price",date=d)
         if entry is None: entry=o
+        if schedule is not None:target=[t for start,t in schedule if start<=i+1][-1]
         tp=entry*(1+target)/(1-cost) if target is not None else None
         sl=entry*(1-stop)/(1-cost) if stop is not None else None
         exit_price=None; reason=None; ambiguous=False

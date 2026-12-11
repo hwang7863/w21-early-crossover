@@ -1,0 +1,48 @@
+import unittest
+from datetime import date,timedelta
+from research.exits import simulate
+from research import exploratory_user_exits as ue
+
+def bars(path):
+    days=[date(2024,1,8)+timedelta(days=i) for i in range(len(path))]
+    prices={("A",d):dict(open=o,high=h,low=l,close=c,tradable=True) for d,(o,h,l,c) in zip(days,path)}
+    return days,prices
+
+class TestSchedule(unittest.TestCase):
+    def test_step_down_target_hits_lower_level_later(self):
+        flat=[(100,104,99,101)]*12
+        days,prices=bars(flat+[(101,108,100,107)])  # +8% high on session 13
+        sig=dict(code="A",week=date(2024,1,7))
+        r=simulate(sig,days,prices,hold=30,schedule=((1,.20),(11,.05)),cost=0)
+        self.assertEqual((r["reason"],r["sessions"]),("target",13))
+        self.assertAlmostEqual(r["net"],.05)
+        self.assertEqual(simulate(sig,days,prices,hold=30,target=.20,cost=0)["status"],"incomplete_horizon")
+    def test_fixed_target_unchanged(self):
+        days,prices=bars([(100,104,99,101)]*5)
+        sig=dict(code="A",week=date(2024,1,7))
+        self.assertEqual(simulate(sig,days,prices,hold=5,target=.03,cost=0)["sessions"],1)
+    def test_three_percent_stop(self):
+        days,prices=bars([(100,101,96,97)])
+        r=simulate(dict(code="A",week=date(2024,1,7)),days,prices,hold=30,target=.10,stop=.03,cost=0)
+        self.assertEqual(r["reason"],"stop");self.assertAlmostEqual(r["net"],-.03)
+    def test_bad_schedule(self):
+        with self.assertRaises(ValueError):simulate(dict(code="A",week=date(2024,1,7)),[],{},schedule=((2,.1),))
+
+class TestScan(unittest.TestCase):
+    def test_ranking_uses_development_only(self):
+        ev=[]
+        for i in range(400):
+            good=i%2==0
+            for period in ("development","validation"):
+                net=.05 if (good and period=="development") else -.02
+                o=dict(status="measured",net=net,reason="target" if net>0 else "time",sessions=5,ambiguous=False)
+                ev.append(dict(period=period,features=dict(drawdown=i/400,rebound=.1,turnover_ratio=1+(i%7),sma_gap=.01,market_return4=.0,market_breadth=.5,market="KOSDAQ" if good else "KOSPI",medium=21,revival_laggard=None),outcomes={"p":o}))
+        s=ue.scan(ev,"p",min_dev=50)
+        top=s["top_by_development_mean"][0]
+        self.assertIn("market=KOSDAQ",top["condition"])
+        self.assertLess(top["validation"]["mean_return"],0)
+
+    def test_policy_names(self):
+        n=[x for x,_ in ue.policies()]
+        self.assertIn("t10_s3_h30",n);self.assertIn("step20_15_10_5_s3_h30",n);self.assertEqual(len(n),len(set(n)))
+if __name__=="__main__":unittest.main()

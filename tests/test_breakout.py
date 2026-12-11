@@ -1,0 +1,39 @@
+import json,unittest
+from datetime import date,timedelta
+from pathlib import Path
+from research import exploratory_breakout as eb
+
+def series(name):
+    raw=json.loads((Path(__file__).parent/"fixtures"/"owner_daily.json").read_text())[name]
+    s=[dict(date=date.fromisoformat(x["date"]),**{k:float(x[k]) for k in ("open","high","low","close","turnover")}) for x in raw]
+    # earlier history: a high (both fell ~77%) and ordinary sessions so a 20-session turnover base exists
+    pad=[dict(s[0],date=s[0]["date"]-timedelta(days=30-i),turnover=sum(x["turnover"] for x in s[:15])/15) for i in range(15)]
+    pad[0]=dict(pad[0],high=s[0]["high"]*3)
+    return pad+s
+
+class TestOwnerExamples(unittest.TestCase):
+    def check(self,name,owner_price):
+        s=series(name)
+        trig=[t for t in eb.triggers(s,first="2026-11-01")][0]
+        self.assertEqual(str(s[trig["index"]]["date"]),"2026-11-24")
+        k,entry=eb.fill(s,trig["index"],trig["box_high"]*eb.LIMIT)
+        self.assertLess(abs(entry/owner_price-1),.02)
+        return s,trig,k,entry
+    def test_hanguk_pim(self):
+        s,trig,k,entry=self.check("한국피아이엠",49350)
+        self.assertEqual(str(s[k]["date"]),"2026-11-24")
+    def test_hygen(self):
+        s,trig,k,entry=self.check("하이젠알앤엠",18000)
+        self.assertEqual(str(s[k]["date"]),"2026-11-26")
+
+class TestSimulate(unittest.TestCase):
+    def test_target_and_weekly_stop(self):
+        cal=[date(2024,1,1)+timedelta(days=i) for i in range(60) if (date(2024,1,1)+timedelta(days=i)).weekday()<5]
+        pos={d:i for i,d in enumerate(cal)}
+        up=[dict(date=d,open=100,high=100+i*3,low=99,close=100+i*2,turnover=1) for i,d in enumerate(cal)]
+        self.assertEqual(eb.simulate(up,0,100,None,pos,cal)["reason"],"target")
+        down=[dict(date=d,open=100-i*2,high=101-i*2,low=99-i*2,close=100-i*2,turnover=1) for i,d in enumerate(cal)]
+        r=eb.simulate(down,0,100,("weekly",.07),pos,cal)
+        self.assertEqual(r["reason"],"weekly_stop")
+        self.assertEqual(eb.simulate(down,0,100,("daily",.05),pos,cal)["reason"],"stop")
+if __name__=="__main__":unittest.main()

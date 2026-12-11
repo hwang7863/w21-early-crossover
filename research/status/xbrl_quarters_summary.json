@@ -1,0 +1,15 @@
+{
+ "receipts": 3164,
+ "records": 3822,
+ "companies": 1074,
+ "by_derivation": {
+  "three_month_context": 3822
+ },
+ "cfs_records_by_quarter": {
+  "2020Q1": 836,
+  "2020Q2": 1,
+  "2021Q1": 844
+ },
+ "verified": false,
+ "warning": "Exploratory XBRL quarters; not verified. Use fundamentals.features(require_verified=False) only for labelled exploratory studies."
+}

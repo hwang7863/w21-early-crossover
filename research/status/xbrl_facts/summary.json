@@ -1,0 +1,19 @@
+{
+ "checked_at_utc": "2026-12-11T00:10:40.936684+00:00",
+ "inventory_checked_at": "2026-12-10T21:25:56.833648+00:00",
+ "inventory_complete": false,
+ "eligible": 25028,
+ "processed": 1542,
+ "remaining": 23486,
+ "attempted_this_run": 1542,
+ "status_counts": {
+  "facts_extracted": 1457,
+  "api_no_archive": 85
+ },
+ "facts_by_receipt_year": {
+  "2021": 1457
+ },
+ "verified": false,
+ "historical_eligible": false,
+ "warning": "Receipt-specific XBRL facts as filed; the receipt date bounds availability. Fourth-quarter values must be derived (annual minus nine-month cumulative). Scope, restatements and first tradable date still require review."
+}

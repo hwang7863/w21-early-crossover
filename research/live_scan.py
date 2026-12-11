@@ -19,9 +19,10 @@ def query(sql,params=()):
     if not data.get("success") or not all(x.get("success") for x in data["result"]): raise ValueError("query failed")
     return data["result"][0]["results"]
 
-def main():
+def load_recent(weeks=30):
+    """Recent paired-market raw rows from D1: (rows, calendar, names, asof, counts, quality)."""
     today=(datetime.now(timezone.utc)+timedelta(hours=9)).date()
-    start=today-timedelta(weeks=30)
+    start=today-timedelta(weeks=weeks)
     manifest=query("""SELECT market,trade_date,row_count,1 packed FROM packed_daily WHERE trade_date>=?
     UNION ALL SELECT market,trade_date,row_count,0 packed FROM raw_daily WHERE trade_date>=?
     ORDER BY trade_date,market""",(start.strftime("%Y%m%d"),)*2)
@@ -52,6 +53,10 @@ def main():
                         row["code"]=row["market"]+":"+row["code"]
                         names[row["code"]]=row["name"]
                         rows.append(row)
+    return rows,calendar,names,asof,counts,quality
+
+def main():
+    rows,calendar,names,asof,counts,quality=load_recent()
     candidates=[]
     for medium in (20,21):
         for s in scan(rows,calendar,asof,medium):

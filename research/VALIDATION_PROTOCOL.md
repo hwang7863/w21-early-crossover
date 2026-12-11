@@ -34,3 +34,9 @@ rebound) and breakout_conf (12-session bottom box, 3x turnover, close above box,
 written in research/forward_log.py. Each new signal is logged when it first appears, before any outcome exists; outcomes
 are added later and entries are never edited otherwise. This is the only genuinely out-of-sample evidence; no
 conclusion before at least 30 closed entries per rule.
+
+### 2026-12-11 — breakout combined with the owner's weekly picture
+Owner clarified the two stocks were examples of the entry moment. Added breakout cohorts that also require the weekly
+picture at the last completed week before the breakout (flat 5w bottom, narrowing 5w/20w gap, 5w within 3% of the 10w
+line), with leader / volume-rebound / attention variants. Shape thresholds reuse the MA-stack study; nothing tuned to
+results. Past periods are already exposed; this is exploratory only.

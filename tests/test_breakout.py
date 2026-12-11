@@ -37,3 +37,19 @@ class TestSimulate(unittest.TestCase):
         self.assertEqual(r["reason"],"weekly_stop")
         self.assertEqual(eb.simulate(down,0,100,("daily",.05),pos,cal)["reason"],"stop")
 if __name__=="__main__":unittest.main()
+
+class TestWeeklyShape(unittest.TestCase):
+    def bars(self,closes):
+        from datetime import date,timedelta
+        return [dict(week=date(2025,1,3)+timedelta(days=7*k),close=c,high=c,low=c,turnover=1.0) for k,c in enumerate(closes)]
+    def test_flat_bottom_then_narrowing(self):
+        from research.exploratory_breakout import shape_at
+        closes=[200-5*k for k in range(20)]+[100]*8+[104,110,118]
+        b=self.bars(closes);self.assertTrue(shape_at(b,b[-1]["week"]))
+    def test_still_falling_is_not_shape(self):
+        from research.exploratory_breakout import shape_at
+        closes=[300-6*k for k in range(31)]
+        b=self.bars(closes);self.assertFalse(shape_at(b,b[-1]["week"]))
+    def test_short_history_none(self):
+        from research.exploratory_breakout import shape_at
+        b=self.bars([100]*10);self.assertIsNone(shape_at(b,b[-1]["week"]))

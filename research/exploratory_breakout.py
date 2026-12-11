@@ -20,7 +20,7 @@ from statistics import mean
 from .exploratory_events import load,END
 from .exploratory_exits import period_of,metrics
 from .exploratory_user_exits import index_trend,trend_at
-from .exploratory_leaders import attention_days,peer_kinds
+from .exploratory_leaders import attention_days,peer_kinds,volume_rebound
 from .weekly import weekly,week_end
 
 BOX=12;RANGE=.45;BOTTOM=.30;LOOKBACK=300;SURGE=3.0;LIMIT=1.10;WINDOW=5;COOLDOWN=20;HOLD=30;COST=.005
@@ -76,7 +76,24 @@ def simulate(series,k,entry,stop,calendar_pos,calendar,target=.20):
 
 COHORTS=(("all",lambda e:True),("leader",lambda e:e["kind"]=="leader"),("attention_prior",lambda e:e["attention"]),
  ("surge5x",lambda e:e["surge"]>=5),("leader_attention",lambda e:e["kind"]=="leader" and e["attention"]),
- ("index_up",lambda e:e["index_above_ma100"] is True))
+ ("index_up",lambda e:e["index_above_ma100"] is True),
+ ("weekly_shape",lambda e:e["weekly_shape"] is True),
+ ("weekly_shape_leader",lambda e:e["weekly_shape"] is True and e["kind"]=="leader"),
+ ("weekly_shape_leader_volume",lambda e:e["weekly_shape"] is True and e["kind"]=="leader" and e["volume_rebound"]),
+ ("weekly_shape_attention",lambda e:e["weekly_shape"] is True and e["attention"]))
+
+def shape_at(b,week):
+    """Owner's weekly picture at the last completed week before the breakout: 5w line flat at the bottom
+    (weeks i-8..i-2 within a 12% band, decline over), gap to the 20w line narrowing for 3 weeks, and the 5w
+    line within 3% of (or above) the 10w line. Uses completed weeks only."""
+    idx={x["week"]:k for k,x in enumerate(b)};i=idx.get(week)
+    if i is None or i<28:return None
+    if any((b[k]["week"]-b[k-1]["week"]).days!=7 for k in range(i-27,i+1)):return None
+    c=[x["close"] for x in b]
+    ma=lambda k,n:sum(c[k-n+1:k+1])/n
+    m5=[ma(k,5) for k in range(i-8,i+1)];g=[ma(k,5)/ma(k,20)-1 for k in range(i-2,i+1)]
+    flat=max(m5[:7])/min(m5[:7])-1<=.12 and m5[6]>=m5[0]*.95
+    return flat and g[0]<g[1]<g[2] and m5[-1]>=ma(i,10)*.97
 
 def summarize(events):
     out=[]
@@ -111,7 +128,8 @@ def main():
             i=pos[day];window_start=calendar[max(0,i-20)]
             j=bisect_right(att,calendar[i-1]) if i>0 else 0
             base=dict(code=code,name=names.get(code),date=str(day),period=period_of(day),**{k:v for k,v in trig.items() if k!="index"},
-                kind=info(code,prev_week)["kind"],attention=j>0 and att[j-1]>=window_start,**trend_at(trend,code.split(":")[0],calendar[i-1]))
+                kind=info(code,prev_week)["kind"],weekly_shape=shape_at(bars.get(code,[]),prev_week),
+                volume_rebound=volume_rebound(bars.get(code,[]),prev_week),attention=j>0 and att[j-1]>=window_start,**trend_at(trend,code.split(":")[0],calendar[i-1]))
             limit=trig["box_high"]*LIMIT
             for mode,start in (("intraday",t),("confirmed",t+1 if trig["closed_above"] else None)):
                 if start is None:continue
@@ -121,11 +139,11 @@ def main():
                     outcomes={n:simulate(series,k,entry,s,pos,calendar) for n,s in STOPS.items()})
                 events.append(e)
     from .price_adjustment import price_basis
-    recent=[dict(code=e["code"],name=e["name"],date=e["date"],entry_date=e["entry_date"],entry=e["entry"],box_high=e["box_high"],surge=round(e["surge"],1),kind=e["kind"],
-        nostop=e["outcomes"]["t20_nostop"].get("net"),w10=e["outcomes"]["t20_w10"].get("net")) for e in events if e["mode"]=="intraday" and e["date"]>="2026-09-01"]
+    recent=[dict(code=e["code"],name=e["name"],date=e["date"],entry_date=e["entry_date"],entry=e["entry"],box_high=e["box_high"],surge=round(e["surge"],1),kind=e["kind"],weekly_shape=e["weekly_shape"],
+        nostop=e["outcomes"]["t20_nostop"].get("net"),w10=e["outcomes"]["t20_w10"].get("net")) for e in events if e["mode"]=="intraday" and (e["date"]>="2026-09-01" or e["weekly_shape"])]
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",requested_by="owner",price_basis=price_basis(),
         parameters=dict(box_sessions=BOX,max_box_range=RANGE,min_bottom_drawdown=BOTTOM,surge=SURGE,limit=LIMIT,fill_window=WINDOW,cooldown=COOLDOWN,hold=HOLD,cost=COST),
-        signal_counts={m:sum(e["mode"]==m for e in events) for m in ("intraday","confirmed")},groups=summarize(events),recent_intraday_examples=recent[-60:],
+        signal_counts={m:sum(e["mode"]==m for e in events) for m in ("intraday","confirmed")},groups=summarize(events),recent_intraday_examples=recent[-200:],
         holdout_exposed=True,earnings_verified=False,sector_verified=False,
         warning="Owner-described breakout entry, compared separately. intraday mode uses the trigger day's full turnover (mild look-ahead); confirmed mode does not. Events overlap. Exploratory only, no recommendations.")
     out=folder/("exploratory_breakout_adjusted.json" if price_basis()=="adjusted" else "exploratory_breakout.json")

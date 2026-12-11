@@ -1,0 +1,4276 @@
+{
+ "checked_at_utc": "2026-12-11T00:44:29.107977+00:00",
+ "status": "exploratory_only",
+ "requested_by": "owner",
+ "price_basis": "adjusted",
+ "observed_calendar_start": "2021-06-01",
+ "observed_calendar_end": "2026-11-30",
+ "signal_count": 18425,
+ "policies": {
+  "t20_nostop_h30": {
+   "target": 0.2
+  },
+  "t5_s3_h30": {
+   "target": 0.05,
+   "stop": 0.03
+  },
+  "t5_nostop_h30": {
+   "target": 0.05
+  },
+  "t10_s3_h30": {
+   "target": 0.1,
+   "stop": 0.03
+  },
+  "t10_nostop_h30": {
+   "target": 0.1
+  },
+  "t15_s3_h30": {
+   "target": 0.15,
+   "stop": 0.03
+  },
+  "t15_nostop_h30": {
+   "target": 0.15
+  },
+  "t20_s3_h30": {
+   "target": 0.2,
+   "stop": 0.03
+  },
+  "step20_15_10_5_nostop_h30": {
+   "schedule": [
+    [
+     1,
+     0.2
+    ],
+    [
+     11,
+     0.15
+    ],
+    [
+     16,
+     0.1
+    ],
+    [
+     21,
+     0.05
+    ]
+   ]
+  },
+  "step20_15_10_5_s3_h30": {
+   "schedule": [
+    [
+     1,
+     0.2
+    ],
+    [
+     11,
+     0.15
+    ],
+    [
+     16,
+     0.1
+    ],
+    [
+     21,
+     0.05
+    ]
+   ],
+   "stop": 0.03
+  }
+ },
+ "exits": [
+  {
+   "medium": 20,
+   "cohort": "all_base",
+   "period": "all_periods",
+   "signals": 9402,
+   "comparable": 9275,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.020537777162715137,
+     "median_return": -0.04133426966292142,
+     "win_rate": 0.41455525606469,
+     "payoff": 1.0772279311769075,
+     "target_rate": 0.2866846361185984,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.906091644204853,
+     "return_per_session": -0.0008246085919905408,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.009290384413358417,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.2560646900269542,
+     "payoff": 1.7087199787036167,
+     "target_rate": 0.2557412398921833,
+     "stop_rate": 0.7436118598382749,
+     "stop_gap_rate": 0.030296495956873316,
+     "mean_sessions": 2.3191374663072777,
+     "return_per_session": -0.004005965385118518,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 453
+    },
+    "t5_nostop_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.012907762548063466,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.6981132075471698,
+     "payoff": 0.3190447154778336,
+     "target_rate": 0.6883018867924529,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.044420485175202,
+     "return_per_session": -0.0009190669391939986,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.009372000107956852,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.15924528301886792,
+     "payoff": 3.3420397058136944,
+     "target_rate": 0.15557951482479784,
+     "stop_rate": 0.8396765498652291,
+     "stop_gap_rate": 0.03816711590296496,
+     "mean_sessions": 3.198921832884097,
+     "return_per_session": -0.002929737141937978,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 173
+    },
+    "t10_nostop_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.01620682497045276,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.5476010781671159,
+     "payoff": 0.634595114451,
+     "target_rate": 0.5044743935309973,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.601401617250673,
+     "return_per_session": -0.0008268196982500254,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.009617513587149252,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.11849056603773585,
+     "payoff": 4.769617545256328,
+     "target_rate": 0.10911051212938006,
+     "stop_rate": 0.8803234501347709,
+     "stop_gap_rate": 0.04172506738544474,
+     "mean_sessions": 3.740700808625337,
+     "return_per_session": -0.0025710459294079643,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 92
+    },
+    "t15_nostop_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.018348404939156442,
+     "median_return": -0.023063540090771495,
+     "win_rate": 0.4629649595687332,
+     "payoff": 0.8958799361241403,
+     "target_rate": 0.3786522911051213,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.79989218328841,
+     "return_per_session": -0.0008047584081386681,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.00962786862140025,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.09800539083557952,
+     "payoff": 5.973887335216687,
+     "target_rate": 0.08107816711590296,
+     "stop_rate": 0.9002695417789758,
+     "stop_gap_rate": 0.04355795148247978,
+     "mean_sessions": 4.157196765498652,
+     "return_per_session": -0.0023159521101583933,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 35
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.019461991304529493,
+     "median_return": -0.007018255578093324,
+     "win_rate": 0.49369272237196765,
+     "payoff": 0.7789095550668764,
+     "target_rate": 0.4737466307277628,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.911698113207546,
+     "return_per_session": -0.0008494346952533625,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 9275,
+     "unresolved": 0,
+     "mean_return": -0.00975896745722809,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10555256064690027,
+     "payoff": 5.435541181069343,
+     "target_rate": 0.104366576819407,
+     "stop_rate": 0.8933692722371968,
+     "stop_gap_rate": 0.0432345013477089,
+     "mean_sessions": 3.862533692722372,
+     "return_per_session": -0.002526571477063239,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 36
+    }
+   }
+  },
+  {
+   "medium": 20,
+   "cohort": "all_base",
+   "period": "development",
+   "signals": 4284,
+   "comparable": 4269,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.01855337940861788,
+     "median_return": -0.04112855740922472,
+     "win_rate": 0.4026704146170063,
+     "payoff": 1.1384187902867422,
+     "target_rate": 0.2588428203326306,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 25.52166783790115,
+     "return_per_session": -0.0007269657894796767,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.008970644044304317,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.26118528929491686,
+     "payoff": 1.6991337547761254,
+     "target_rate": 0.2609510423986882,
+     "stop_rate": 0.7385804638088546,
+     "stop_gap_rate": 0.03865073787772312,
+     "mean_sessions": 2.5650035137034433,
+     "return_per_session": -0.003497322321930149,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 173
+    },
+    "t5_nostop_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.00993024407451964,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.6898571093933006,
+     "payoff": 0.3513118131720021,
+     "target_rate": 0.6790817521667838,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.576950105411104,
+     "return_per_session": -0.0006812292010818805,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.00884012564209249,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.16350433356758023,
+     "payoff": 3.338727213344193,
+     "target_rate": 0.1602248770203795,
+     "stop_rate": 0.8350901850550481,
+     "stop_gap_rate": 0.047317873038182245,
+     "mean_sessions": 3.5249472944483484,
+     "return_per_session": -0.002507874559150242,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 58
+    },
+    "t10_nostop_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.012952511788981802,
+     "median_return": 0.04395611702127655,
+     "win_rate": 0.5373623799484657,
+     "payoff": 0.6885080045483892,
+     "target_rate": 0.48723354415553993,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 20.237994846568284,
+     "return_per_session": -0.0006400096396495591,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.008335599928920946,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.1267275708596861,
+     "payoff": 4.7297457729965995,
+     "target_rate": 0.11618646052939799,
+     "stop_rate": 0.8718669477629422,
+     "stop_gap_rate": 0.05083157648161162,
+     "mean_sessions": 4.06980557507613,
+     "return_per_session": -0.0020481567915600044,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 28
+    },
+    "t15_nostop_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.014935993634658237,
+     "median_return": -0.025729166666666692,
+     "win_rate": 0.4520965097212462,
+     "payoff": 0.9670198441847281,
+     "target_rate": 0.3551182946825955,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.407589599437806,
+     "return_per_session": -0.00063808336912302,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.008480200936029199,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10353712813305224,
+     "payoff": 5.967007356138461,
+     "target_rate": 0.08573436401967674,
+     "stop_rate": 0.8943546498008902,
+     "stop_gap_rate": 0.05270555165144062,
+     "mean_sessions": 4.518154134457719,
+     "return_per_session": -0.001876917139978673,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 8
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.0174480370457449,
+     "median_return": -0.013254147812971406,
+     "win_rate": 0.4839540876083392,
+     "payoff": 0.8163991042508536,
+     "target_rate": 0.45982665729679084,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.43429374560787,
+     "return_per_session": -0.0007445514353943381,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 4269,
+     "unresolved": 0,
+     "mean_return": -0.008663016850889181,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.11290700398219723,
+     "payoff": 5.33749654542806,
+     "target_rate": 0.11150152260482549,
+     "stop_rate": 0.8859217615366597,
+     "stop_gap_rate": 0.052471304755211993,
+     "mean_sessions": 4.194893417662216,
+     "return_per_session": -0.0020651339589259497,
+     "worst_return": -0.1755714285714286,
+     "ambiguous": 9
+    }
+   }
+  },
+  {
+   "medium": 20,
+   "cohort": "all_base",
+   "period": "validation",
+   "signals": 1404,
+   "comparable": 1396,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.02435005194349922,
+     "median_return": -0.052333934778207136,
+     "win_rate": 0.4040114613180516,
+     "payoff": 1.0683129574160466,
+     "target_rate": 0.27793696275071633,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 25.00214899713467,
+     "return_per_session": -0.0009739183598293817,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.009312224900567222,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.25573065902578795,
+     "payoff": 1.7057061152863353,
+     "target_rate": 0.25429799426934097,
+     "stop_rate": 0.744269340974212,
+     "stop_gap_rate": 0.022206303724928367,
+     "mean_sessions": 2.055873925501433,
+     "return_per_session": -0.004529570021321199,
+     "worst_return": -0.06892668178382466,
+     "ambiguous": 86
+    },
+    "t5_nostop_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.01148841365868291,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.6998567335243553,
+     "payoff": 0.3256377100528805,
+     "target_rate": 0.6919770773638968,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.556590257879655,
+     "return_per_session": -0.0008474412400275479,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.00981374302205569,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.15544412607449856,
+     "payoff": 3.348798102883551,
+     "target_rate": 0.1504297994269341,
+     "stop_rate": 0.8445558739255015,
+     "stop_gap_rate": 0.02865329512893983,
+     "mean_sessions": 2.816618911174785,
+     "return_per_session": -0.003484228193995357,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 33
+    },
+    "t10_nostop_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.013940383835837199,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.5522922636103151,
+     "payoff": 0.64560473946551,
+     "target_rate": 0.5179083094555874,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.18051575931232,
+     "return_per_session": -0.0007267992170163105,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.012137474484857717,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.1017191977077364,
+     "payoff": 4.892451234241676,
+     "target_rate": 0.09455587392550144,
+     "stop_rate": 0.8982808022922636,
+     "stop_gap_rate": 0.0329512893982808,
+     "mean_sessions": 3.358166189111748,
+     "return_per_session": -0.003614316207521624,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 19
+    },
+    "t15_nostop_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.01872850318452806,
+     "median_return": -0.03150178157392253,
+     "win_rate": 0.4584527220630373,
+     "payoff": 0.9072587780582219,
+     "target_rate": 0.38108882521489973,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.76432664756447,
+     "return_per_session": -0.0008227128117814019,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.011618743510205632,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.08667621776504297,
+     "payoff": 6.116653934176074,
+     "target_rate": 0.07378223495702006,
+     "stop_rate": 0.913323782234957,
+     "stop_gap_rate": 0.034383954154727794,
+     "mean_sessions": 3.6382521489971347,
+     "return_per_session": -0.0031934959520076907,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 8
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.02245463964238248,
+     "median_return": -0.019424232797860708,
+     "win_rate": 0.4813753581661891,
+     "payoff": 0.7826369022373232,
+     "target_rate": 0.4648997134670487,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.01074498567335,
+     "return_per_session": -0.0009758327970851397,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 1396,
+     "unresolved": 0,
+     "mean_return": -0.011657414459981585,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.09312320916905444,
+     "payoff": 5.610331161482089,
+     "target_rate": 0.09169054441260745,
+     "stop_rate": 0.9068767908309455,
+     "stop_gap_rate": 0.0336676217765043,
+     "mean_sessions": 3.419054441260745,
+     "return_per_session": -0.0034095433869965,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 8
+    }
+   }
+  },
+  {
+   "medium": 20,
+   "cohort": "all_base",
+   "period": "holdout_exposed",
+   "signals": 3714,
+   "comparable": 3610,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.021410203317359624,
+     "median_return": -0.03764962280807349,
+     "win_rate": 0.4326869806094183,
+     "payoff": 1.0124005936179092,
+     "target_rate": 0.32299168975069253,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.1409972299169,
+     "return_per_session": -0.0008868814785673759,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.00966004710459068,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.2501385041551247,
+     "payoff": 1.7215335865599357,
+     "target_rate": 0.2501385041551247,
+     "stop_rate": 0.7493074792243767,
+     "stop_gap_rate": 0.023545706371191136,
+     "mean_sessions": 2.1301939058171744,
+     "return_per_session": -0.004534820552350111,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 194
+    },
+    "t5_nostop_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.01697768980931938,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.707202216066482,
+     "payoff": 0.28455521432716613,
+     "target_rate": 0.6977839335180055,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.603324099722991,
+     "return_per_session": -0.0012480544964495186,
+     "worst_return": -0.6813398692810457,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.009830143871583716,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.1556786703601108,
+     "payoff": 3.3431953223455535,
+     "target_rate": 0.1520775623268698,
+     "stop_rate": 0.843213296398892,
+     "stop_gap_rate": 0.03102493074792244,
+     "mean_sessions": 2.961218836565097,
+     "return_per_session": -0.0033196276310960915,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 82
+    },
+    "t10_nostop_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.020931649013561586,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.5578947368421052,
+     "payoff": 0.5759974268309236,
+     "target_rate": 0.5196675900277008,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.01135734072022,
+     "return_per_session": -0.0011010076050029481,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.01015896067683779,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.11523545706371191,
+     "payoff": 4.778193622469288,
+     "target_rate": 0.10637119113573407,
+     "stop_rate": 0.8833795013850415,
+     "stop_gap_rate": 0.03434903047091413,
+     "mean_sessions": 3.4994459833795015,
+     "return_per_session": -0.002903019713716807,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 45
+    },
+    "t15_nostop_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.022236761368066155,
+     "median_return": -0.01644784159435214,
+     "win_rate": 0.4775623268698061,
+     "payoff": 0.8188427477198263,
+     "target_rate": 0.4055401662049862,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.095013850415512,
+     "return_per_session": -0.001006415362244635,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.010215162805355013,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.09584487534626039,
+     "payoff": 5.931875607392435,
+     "target_rate": 0.07839335180055401,
+     "stop_rate": 0.9022160664819945,
+     "stop_gap_rate": 0.03628808864265928,
+     "mean_sessions": 3.9310249307479226,
+     "return_per_session": -0.0025986003613086882,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 19
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.02068632195580613,
+     "median_return": 0.019818512220159845,
+     "win_rate": 0.509972299168975,
+     "payoff": 0.7353662512297768,
+     "target_rate": 0.4936288088642659,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.255401662049863,
+     "return_per_session": -0.0009294966799489697,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 3610,
+     "unresolved": 0,
+     "mean_return": -0.010320845884545798,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10166204986149585,
+     "payoff": 5.5013406320872305,
+     "target_rate": 0.10083102493074793,
+     "stop_rate": 0.8969529085872576,
+     "stop_gap_rate": 0.036011080332409975,
+     "mean_sessions": 3.6409972299168976,
+     "return_per_session": -0.0028346206362758926,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 19
+    }
+   }
+  },
+  {
+   "medium": 20,
+   "cohort": "revival_laggard",
+   "period": "all_periods",
+   "signals": 17,
+   "comparable": 17,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": 0.04969488369301453,
+     "median_return": 0.0893426042983565,
+     "win_rate": 0.7058823529411765,
+     "payoff": 0.7661503262013772,
+     "target_rate": 0.47058823529411764,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.058823529411764,
+     "return_per_session": 0.0021551352621970586,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": -0.014620747643905719,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.17647058823529413,
+     "payoff": 1.904969889484477,
+     "target_rate": 0.17647058823529413,
+     "stop_rate": 0.8235294117647058,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1.5294117647058822,
+     "return_per_session": -0.00955971961332297,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 4
+    },
+    "t5_nostop_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": 0.0143904932800306,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.8823529411764706,
+     "payoff": 0.19525037985422752,
+     "target_rate": 0.8823529411764706,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.764705882352942,
+     "return_per_session": 0.0016418683608088603,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": -0.022352941176470607,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.058823529411764705,
+     "payoff": 3.3333333333333335,
+     "target_rate": 0.058823529411764705,
+     "stop_rate": 0.9411764705882353,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1.6470588235294117,
+     "return_per_session": -0.013571428571428583,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 1
+    },
+    "t10_nostop_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": 0.03396234571769259,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.7647058823529411,
+     "payoff": 0.5450438773366393,
+     "target_rate": 0.7058823529411765,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14,
+     "return_per_session": 0.0024258818369780424,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": -0.014533248081841461,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.058823529411764705,
+     "payoff": 7.76449275362318,
+     "target_rate": 0.058823529411764705,
+     "stop_rate": 0.9411764705882353,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.176470588235294,
+     "return_per_session": -0.0066774383078731046,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 1
+    },
+    "t15_nostop_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": 0.06402997244967168,
+     "median_return": 0.1499999999999999,
+     "win_rate": 0.7647058823529411,
+     "payoff": 0.7551765477839961,
+     "target_rate": 0.6470588235294118,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.352941176470587,
+     "return_per_session": 0.0034888126014244185,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": -0.014533248081841461,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.058823529411764705,
+     "payoff": 7.76449275362318,
+     "target_rate": 0.058823529411764705,
+     "stop_rate": 0.9411764705882353,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.176470588235294,
+     "return_per_session": -0.0066774383078731046,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": 0.033865828829390536,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.7058823529411765,
+     "payoff": 0.6548310995604938,
+     "target_rate": 0.7058823529411765,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.823529411764707,
+     "return_per_session": 0.0017991221565613722,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 17,
+     "unresolved": 0,
+     "mean_return": -0.014533248081841461,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.058823529411764705,
+     "payoff": 7.76449275362318,
+     "target_rate": 0.058823529411764705,
+     "stop_rate": 0.9411764705882353,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.176470588235294,
+     "return_per_session": -0.0066774383078731046,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "medium": 20,
+   "cohort": "revival_laggard",
+   "period": "development",
+   "signals": 7,
+   "comparable": 7,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.01567332291703865,
+     "median_return": 0.023304157549234095,
+     "win_rate": 0.5714285714285714,
+     "payoff": 0.6425716967032079,
+     "target_rate": 0.42857142857142855,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23,
+     "return_per_session": -0.0006814488224799413,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.007142857142857181,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.2857142857142857,
+     "payoff": 1.666666666666663,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0.7142857142857143,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1.4285714285714286,
+     "return_per_session": -0.005000000000000026,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 2
+    },
+    "t5_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.012194822373393897,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.8571428571428571,
+     "payoff": 0.12974754149003698,
+     "target_rate": 0.8571428571428571,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6.428571428571429,
+     "return_per_session": -0.0018969723691946061,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.011428571428571439,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.14285714285714285,
+     "payoff": 3.3333333333333335,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1.7142857142857142,
+     "return_per_session": -0.006666666666666673,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 1
+    },
+    "t10_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.011804956808560307,
+     "median_return": 0.10000000000000009,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.465169207130821,
+     "target_rate": 0.7142857142857143,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.285714285714286,
+     "return_per_session": 0.0008885451361281951,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.007562111801242206,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.14285714285714285,
+     "payoff": 7.76449275362318,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0,
+     "mean_sessions": 3,
+     "return_per_session": 0.002520703933747402,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 1
+    },
+    "t15_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.03482633601479516,
+     "median_return": 0.15000000000000013,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.5922586200154466,
+     "target_rate": 0.5714285714285714,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.714285714285715,
+     "return_per_session": 0.0018609492526989778,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.007562111801242206,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.14285714285714285,
+     "payoff": 7.76449275362318,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0,
+     "mean_sessions": 3,
+     "return_per_session": 0.002520703933747402,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.02614534542407213,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.5714285714285714,
+     "payoff": 0.5707942174812723,
+     "target_rate": 0.5714285714285714,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 20.285714285714285,
+     "return_per_session": -0.0012888550561162317,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.007562111801242206,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.14285714285714285,
+     "payoff": 7.76449275362318,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0,
+     "mean_sessions": 3,
+     "return_per_session": 0.002520703933747402,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "medium": 20,
+   "cohort": "revival_laggard",
+   "period": "validation",
+   "signals": 6,
+   "comparable": 6,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": 0.10305932599672335,
+     "median_return": 0.14467130214917823,
+     "win_rate": 0.8333333333333334,
+     "payoff": 1.0743402882681217,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.833333333333332,
+     "return_per_session": 0.004324167524338043,
+     "worst_return": -0.14144514767932492,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": -0.03000000000000001,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.03000000000000001,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 1
+    },
+    "t5_nostop_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": 0.018092475386779105,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.8333333333333334,
+     "payoff": 0.3534939219926908,
+     "target_rate": 0.8333333333333334,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8,
+     "return_per_session": 0.002261559423347388,
+     "worst_return": -0.14144514767932492,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": -0.03000000000000001,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.03000000000000001,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 0
+    },
+    "t10_nostop_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": 0.05975914205344581,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.8333333333333334,
+     "payoff": 0.7069878439853825,
+     "target_rate": 0.8333333333333334,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.166666666666666,
+     "return_per_session": 0.005877948398699588,
+     "worst_return": -0.14144514767932492,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": -0.03000000000000001,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.03000000000000001,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 0
+    },
+    "t15_nostop_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": 0.10142580872011255,
+     "median_return": 0.15000000000000002,
+     "win_rate": 0.8333333333333334,
+     "payoff": 1.0604817659780745,
+     "target_rate": 0.8333333333333334,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.5,
+     "return_per_session": 0.006543600562587906,
+     "worst_return": -0.14144514767932492,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": -0.03000000000000001,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.03000000000000001,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": 0.09309247538677921,
+     "median_return": 0.125,
+     "win_rate": 0.8333333333333334,
+     "payoff": 0.9897829815795363,
+     "target_rate": 0.8333333333333334,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 16.166666666666668,
+     "return_per_session": 0.0057582974466049,
+     "worst_return": -0.14144514767932492,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 6,
+     "unresolved": 0,
+     "mean_return": -0.03000000000000001,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.03000000000000001,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "medium": 20,
+   "cohort": "revival_laggard",
+   "period": "holdout_exposed",
+   "signals": 4,
+   "comparable": 4,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.08404258180504437,
+     "median_return": 0.11799433573635432,
+     "win_rate": 0.75,
+     "payoff": 1.4559403709392236,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22,
+     "return_per_session": 0.003820117354774744,
+     "worst_return": -0.09981834425253133,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.0046381774865992265,
+     "median_return": -0.02999999999999997,
+     "win_rate": 0.25,
+     "payoff": 2.3815763351201036,
+     "target_rate": 0.25,
+     "stop_rate": 0.75,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.5,
+     "return_per_session": -0.0018552709946396905,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 1
+    },
+    "t5_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.055361822513400716,
+     "median_return": 0.04999999999999993,
+     "win_rate": 1.0,
+     "payoff": null,
+     "target_rate": 1,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14,
+     "return_per_session": 0.003954415893814337,
+     "worst_return": 0.04999999999999982,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000054,
+     "median_return": -0.030000000000000082,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.5,
+     "return_per_session": -0.012000000000000021,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "t10_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.03404258180504427,
+     "median_return": 0.06799433573635416,
+     "win_rate": 0.75,
+     "payoff": 0.788060462031837,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 21,
+     "return_per_session": 0.0016210753240497272,
+     "worst_return": -0.09981834425253133,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000054,
+     "median_return": -0.030000000000000082,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.5,
+     "return_per_session": -0.012000000000000021,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "t15_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.05904258180504429,
+     "median_return": 0.09299433573635418,
+     "win_rate": 0.75,
+     "payoff": 1.1220004164855302,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22,
+     "return_per_session": 0.002683753718411104,
+     "worst_return": -0.09981834425253133,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000054,
+     "median_return": -0.030000000000000082,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.5,
+     "return_per_session": -0.012000000000000021,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.05004541393686718,
+     "median_return": 0.04999999999999993,
+     "win_rate": 0.75,
+     "payoff": 1.0018198633610784,
+     "target_rate": 0.75,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 20.25,
+     "return_per_session": 0.0024713784660181323,
+     "worst_return": -0.09981834425253133,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000054,
+     "median_return": -0.030000000000000082,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.5,
+     "return_per_session": -0.012000000000000021,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "all_base",
+   "period": "all_periods",
+   "signals": 9023,
+   "comparable": 8888,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.017589255191002223,
+     "median_return": -0.038261707681132795,
+     "win_rate": 0.4222547254725473,
+     "payoff": 1.0856719687712086,
+     "target_rate": 0.2933168316831683,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.755175517551756,
+     "return_per_session": -0.0007105283975276685,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.00934508805429145,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.25585058505850583,
+     "payoff": 1.7058154513496557,
+     "target_rate": 0.2556255625562556,
+     "stop_rate": 0.7438118811881188,
+     "stop_gap_rate": 0.029927992799279927,
+     "mean_sessions": 2.301980198019802,
+     "return_per_session": -0.004059586638638437,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 442
+    },
+    "t5_nostop_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.011077596543521105,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.7079207920792079,
+     "payoff": 0.3172363180913911,
+     "target_rate": 0.698019801980198,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.824707470747075,
+     "return_per_session": -0.0008012897608836335,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.009139223841829178,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.16044104410441043,
+     "payoff": 3.3581562846788096,
+     "target_rate": 0.1574032403240324,
+     "stop_rate": 0.8382088208820883,
+     "stop_gap_rate": 0.03701620162016202,
+     "mean_sessions": 3.1493024302430244,
+     "return_per_session": -0.002901983548504081,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 174
+    },
+    "t10_nostop_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.013597645126977231,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.556930693069307,
+     "payoff": 0.6371927185519292,
+     "target_rate": 0.5141764176417641,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.388726372637265,
+     "return_per_session": -0.0007013170883760155,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.009388279915700177,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.11903690369036904,
+     "payoff": 4.8065679713647596,
+     "target_rate": 0.11048604860486048,
+     "stop_rate": 0.8792754275427542,
+     "stop_gap_rate": 0.04027902790279028,
+     "mean_sessions": 3.708820882088209,
+     "return_per_session": -0.0025313381837987854,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 94
+    },
+    "t15_nostop_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.015638643190324163,
+     "median_return": -0.018564329409942737,
+     "win_rate": 0.46984698469846986,
+     "payoff": 0.90498705020864,
+     "target_rate": 0.3853510351035104,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.662916291629163,
+     "return_per_session": -0.0006900543155648727,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.009406137368603728,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.09833483348334833,
+     "payoff": 6.0253632087973354,
+     "target_rate": 0.0819081908190819,
+     "stop_rate": 0.8996399639963997,
+     "stop_gap_rate": 0.04219171917191719,
+     "mean_sessions": 4.137713771377138,
+     "return_per_session": -0.00227326922264928,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 42
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.016122178343217494,
+     "median_return": 0.0043781536045255365,
+     "win_rate": 0.5037128712871287,
+     "payoff": 0.7847718366393266,
+     "target_rate": 0.4836858685868587,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.74009900990099,
+     "return_per_session": -0.0007089757320844528,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 8888,
+     "unresolved": 0,
+     "mean_return": -0.009531493490837078,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10632313231323132,
+     "payoff": 5.460781979041596,
+     "target_rate": 0.1051980198019802,
+     "stop_rate": 0.8926642664266426,
+     "stop_gap_rate": 0.041854185418541856,
+     "mean_sessions": 3.844959495949595,
+     "return_per_session": -0.002478958101087375,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 43
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "all_base",
+   "period": "development",
+   "signals": 4139,
+   "comparable": 4124,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.016430450048789604,
+     "median_return": -0.039967975615549045,
+     "win_rate": 0.40397672162948595,
+     "payoff": 1.1666359185458874,
+     "target_rate": 0.2623666343355965,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 25.44325897187197,
+     "return_per_session": -0.0006457682982731809,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.009523236989133075,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.2555771096023278,
+     "payoff": 1.6914239938468856,
+     "target_rate": 0.25533462657613964,
+     "stop_rate": 0.7441804073714839,
+     "stop_gap_rate": 0.03976721629485936,
+     "mean_sessions": 2.5227934044616878,
+     "return_per_session": -0.003774877868433756,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 169
+    },
+    "t5_nostop_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.008952059542343141,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.6942289039767217,
+     "payoff": 0.35224315056494343,
+     "target_rate": 0.6838021338506305,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.506304558680892,
+     "return_per_session": -0.0006171150968277467,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.008992632814334366,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.16270611057225995,
+     "payoff": 3.332535759415594,
+     "target_rate": 0.15955383123181377,
+     "stop_rate": 0.8355965082444229,
+     "stop_gap_rate": 0.047284190106692534,
+     "mean_sessions": 3.4277400581959263,
+     "return_per_session": -0.0026234873886753626,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 61
+    },
+    "t10_nostop_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.01029045139517932,
+     "median_return": 0.06297344114152537,
+     "win_rate": 0.5429194956353055,
+     "payoff": 0.7036351140952044,
+     "target_rate": 0.49466537342386036,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 20.048496605237634,
+     "return_per_session": -0.0005132779578340532,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.009026231890333726,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.12318137730358875,
+     "payoff": 4.714082303234901,
+     "target_rate": 0.11226964112512124,
+     "stop_rate": 0.8748787584869059,
+     "stop_gap_rate": 0.050193986420950534,
+     "mean_sessions": 4.014306498545102,
+     "return_per_session": -0.002248515875308746,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 28
+    },
+    "t15_nostop_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.0126881706615101,
+     "median_return": -0.02301711113397026,
+     "win_rate": 0.4546556741028128,
+     "payoff": 0.9889520413502965,
+     "target_rate": 0.35790494665373423,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.362027158098932,
+     "return_per_session": -0.0005431108600141954,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.009338042431047478,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10038797284190107,
+     "payoff": 5.909957172224273,
+     "target_rate": 0.08171677982541223,
+     "stop_rate": 0.8974296799224054,
+     "stop_gap_rate": 0.051648884578079535,
+     "mean_sessions": 4.4544131910766245,
+     "return_per_session": -0.00209635748424822,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 10
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.014639409578725957,
+     "median_return": -0.007093060108967375,
+     "win_rate": 0.4919980601357905,
+     "payoff": 0.8246924331450436,
+     "target_rate": 0.4706595538312318,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.30965082444229,
+     "return_per_session": -0.0006280407067863583,
+     "worst_return": -0.7265696400625978,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 4124,
+     "unresolved": 0,
+     "mean_return": -0.009584369693122796,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10984481086323958,
+     "payoff": 5.244296143020494,
+     "target_rate": 0.1081474296799224,
+     "stop_rate": 0.8894277400581959,
+     "stop_gap_rate": 0.05140640155189137,
+     "mean_sessions": 4.126576139670223,
+     "return_per_session": -0.0023225961108495953,
+     "worst_return": -0.2574626865671641,
+     "ambiguous": 11
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "all_base",
+   "period": "validation",
+   "signals": 1359,
+   "comparable": 1352,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.021102111707343926,
+     "median_return": -0.04403664088052822,
+     "win_rate": 0.42159763313609466,
+     "payoff": 1.0398791456493777,
+     "target_rate": 0.28920118343195267,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.75369822485207,
+     "return_per_session": -0.0008524831932449574,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.00903009901873442,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.2581360946745562,
+     "payoff": 1.7170679430965068,
+     "target_rate": 0.257396449704142,
+     "stop_rate": 0.7418639053254438,
+     "stop_gap_rate": 0.020710059171597635,
+     "mean_sessions": 2.08801775147929,
+     "return_per_session": -0.004324723299089244,
+     "worst_return": -0.06892668178382466,
+     "ambiguous": 86
+    },
+    "t5_nostop_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.009356443797157046,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.7137573964497042,
+     "payoff": 0.3203198469662737,
+     "target_rate": 0.7041420118343196,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.293639053254438,
+     "return_per_session": -0.0007038286326020323,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.010393879959565616,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.14940828402366865,
+     "payoff": 3.3970198118025383,
+     "target_rate": 0.14718934911242604,
+     "stop_rate": 0.8498520710059172,
+     "stop_gap_rate": 0.028846153846153848,
+     "mean_sessions": 2.8468934911242605,
+     "return_per_session": -0.0036509549767037444,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 33
+    },
+    "t10_nostop_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.011731449815390312,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.5658284023668639,
+     "payoff": 0.6342215625540346,
+     "target_rate": 0.5288461538461539,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.98742603550296,
+     "return_per_session": -0.000617853614989977,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.01142387978709111,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10355029585798817,
+     "payoff": 5.0154053327195545,
+     "target_rate": 0.09911242603550297,
+     "stop_rate": 0.8957100591715976,
+     "stop_gap_rate": 0.031804733727810654,
+     "mean_sessions": 3.3742603550295858,
+     "return_per_session": -0.0033855952372089395,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 19
+    },
+    "t15_nostop_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.015812694391853992,
+     "median_return": -0.01840306000165154,
+     "win_rate": 0.47263313609467456,
+     "payoff": 0.8944272934941834,
+     "target_rate": 0.3927514792899408,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.524408284023668,
+     "return_per_session": -0.0007020248519944372,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.01098128774379779,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.08727810650887574,
+     "payoff": 6.308313706680898,
+     "target_rate": 0.07692307692307693,
+     "stop_rate": 0.9119822485207101,
+     "stop_gap_rate": 0.034023668639053255,
+     "mean_sessions": 3.7107988165680474,
+     "return_per_session": -0.0029592786584840764,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 8
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.019210219396446734,
+     "median_return": -0.00417290108063173,
+     "win_rate": 0.4977810650887574,
+     "payoff": 0.770467506750163,
+     "target_rate": 0.47633136094674555,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.77958579881657,
+     "return_per_session": -0.000843308546788622,
+     "worst_return": -0.5529627507163324,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 1352,
+     "unresolved": 0,
+     "mean_return": -0.010722276836969911,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.09615384615384616,
+     "payoff": 5.722687780103072,
+     "target_rate": 0.09541420118343195,
+     "stop_rate": 0.9031065088757396,
+     "stop_gap_rate": 0.03328402366863906,
+     "mean_sessions": 3.4955621301775146,
+     "return_per_session": -0.003067397013030749,
+     "worst_return": -0.07441860465116279,
+     "ambiguous": 8
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "all_base",
+   "period": "holdout_exposed",
+   "signals": 3525,
+   "comparable": 3412,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.01759791005512615,
+     "median_return": -0.032167712626451905,
+     "win_rate": 0.44460726846424387,
+     "payoff": 1.0113102344531466,
+     "target_rate": 0.3323563892145369,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.92409144196952,
+     "return_per_session": -0.0007355727634552724,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.009254577787229972,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.2552754982415006,
+     "payoff": 1.718901694109445,
+     "target_rate": 0.2552754982415006,
+     "stop_rate": 0.7441383352872216,
+     "stop_gap_rate": 0.021688159437280186,
+     "mean_sessions": 2.119871043376319,
+     "return_per_session": -0.004365632436060925,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 187
+    },
+    "t5_nostop_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.014328684792624894,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.7221570926143025,
+     "payoff": 0.27955639655611236,
+     "target_rate": 0.712778429073857,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.211313012895662,
+     "return_per_session": -0.0010845768909296567,
+     "worst_return": -0.6813398692810457,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.008819249142593811,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.16207502930832357,
+     "payoff": 3.3748091001830915,
+     "target_rate": 0.15885111371629543,
+     "stop_rate": 0.8367526377491208,
+     "stop_gap_rate": 0.027842907385697536,
+     "mean_sessions": 2.9325908558030482,
+     "return_per_session": -0.0030073234134049653,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 80
+    },
+    "t10_nostop_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.01833444554057632,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.5703399765533411,
+     "payoff": 0.5701672467711745,
+     "target_rate": 0.5319460726846424,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.75029308323564,
+     "return_per_session": -0.000977821811061123,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.009019274942221482,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.1201641266119578,
+     "payoff": 4.848976510680009,
+     "target_rate": 0.11283704572098475,
+     "stop_rate": 0.8780773739742087,
+     "stop_gap_rate": 0.031652989449003514,
+     "mean_sessions": 3.4721570926143026,
+     "return_per_session": -0.002597599907390875,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 47
+    },
+    "t15_nostop_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.01913583881880039,
+     "median_return": -0.011856539334364313,
+     "win_rate": 0.48710433763188743,
+     "payoff": 0.8208907035518901,
+     "target_rate": 0.4155920281359906,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 21.87280187573271,
+     "return_per_session": -0.0008748691149637804,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.00886429100729646,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10023446658851114,
+     "payoff": 6.066911504138493,
+     "target_rate": 0.08411488862837045,
+     "stop_rate": 0.8974208675263775,
+     "stop_gap_rate": 0.03399765533411489,
+     "mean_sessions": 3.9240914419695194,
+     "return_per_session": -0.0022589409901333573,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 24
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.016690732528679735,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.5202227432590856,
+     "payoff": 0.7438344956580081,
+     "target_rate": 0.5023446658851114,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.036049237983587,
+     "return_per_session": -0.0007574285366865981,
+     "worst_return": -0.7428447488584475,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 3412,
+     "unresolved": 0,
+     "mean_return": -0.008995737177180019,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.10609613130128957,
+     "payoff": 5.637327178677156,
+     "target_rate": 0.10550996483001172,
+     "stop_rate": 0.8924384525205158,
+     "stop_gap_rate": 0.033704572098475966,
+     "mean_sessions": 3.643024618991794,
+     "return_per_session": -0.002469304525224314,
+     "worst_return": -0.09254291845493567,
+     "ambiguous": 24
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "revival_laggard",
+   "period": "all_periods",
+   "signals": 22,
+   "comparable": 21,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": 0.008008125786824702,
+     "median_return": 0.0893426042983565,
+     "win_rate": 0.6190476190476191,
+     "payoff": 0.6684697003347514,
+     "target_rate": 0.42857142857142855,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.80952380952381,
+     "return_per_session": 0.0003363412830466375,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.021991520986458474,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.09523809523809523,
+     "payoff": 1.9780732372726655,
+     "target_rate": 0.09523809523809523,
+     "stop_rate": 0.9047619047619048,
+     "stop_gap_rate": 0.047619047619047616,
+     "mean_sessions": 1.6666666666666667,
+     "return_per_session": -0.013194912591875083,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 4
+    },
+    "t5_nostop_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.003693039077540467,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.8571428571428571,
+     "payoff": 0.15383129828012274,
+     "target_rate": 0.8571428571428571,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.904761904761905,
+     "return_per_session": -0.0004147263135205872,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.030631868131868162,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.047619047619047616,
+     "mean_sessions": 1.7142857142857142,
+     "return_per_session": -0.017868589743589763,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 1
+    },
+    "t10_nostop_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": 0.009779387146775651,
+     "median_return": 0.10000000000000009,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.45933457877328027,
+     "target_rate": 0.7142857142857143,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.666666666666666,
+     "return_per_session": 0.0006667763963710672,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.030631868131868162,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.047619047619047616,
+     "mean_sessions": 1.7142857142857142,
+     "return_per_session": -0.017868589743589763,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 1
+    },
+    "t15_nostop_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": 0.0365786732220878,
+     "median_return": 0.1499999999999999,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.6219341698148885,
+     "target_rate": 0.6190476190476191,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.761904761904763,
+     "return_per_session": 0.0019496247148828522,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.030631868131868162,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.047619047619047616,
+     "mean_sessions": 1.7142857142857142,
+     "return_per_session": -0.017868589743589763,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.01152134258791497,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.6190476190476191,
+     "payoff": 0.5390107588418857,
+     "target_rate": 0.6190476190476191,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.666666666666668,
+     "return_per_session": -0.0005858309790465239,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.030631868131868162,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.047619047619047616,
+     "mean_sessions": 1.7142857142857142,
+     "return_per_session": -0.017868589743589763,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "revival_laggard",
+   "period": "development",
+   "signals": 10,
+   "comparable": 10,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": -0.011436289455871319,
+     "median_return": 0.07893714664792018,
+     "win_rate": 0.6,
+     "payoff": 0.5955611961892234,
+     "target_rate": 0.4,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.9,
+     "return_per_session": -0.0004785058349736954,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": -0.0233269230769231,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.1,
+     "payoff": 1.5885947046843176,
+     "target_rate": 0.1,
+     "stop_rate": 0.9,
+     "stop_gap_rate": 0.1,
+     "mean_sessions": 1.7,
+     "return_per_session": -0.013721719457013589,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 2
+    },
+    "t5_nostop_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": 0.007266791759438762,
+     "median_return": 0.04999999999999993,
+     "win_rate": 0.9,
+     "payoff": 0.1320632970068276,
+     "target_rate": 0.9,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6.9,
+     "return_per_session": 0.0010531582260056177,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": -0.031326923076923106,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.1,
+     "mean_sessions": 1.8,
+     "return_per_session": -0.01740384615384617,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 1
+    },
+    "t10_nostop_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": 0.03826346976599224,
+     "median_return": 0.10000000000000009,
+     "win_rate": 0.8,
+     "payoff": 0.4386011609936926,
+     "target_rate": 0.8,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.3,
+     "return_per_session": 0.002876952613984379,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": -0.031326923076923106,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.1,
+     "mean_sessions": 1.8,
+     "return_per_session": -0.01740384615384617,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 1
+    },
+    "t15_nostop_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": 0.05954197052414769,
+     "median_return": 0.15000000000000002,
+     "win_rate": 0.8,
+     "payoff": 0.5434831795805195,
+     "target_rate": 0.6,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.3,
+     "return_per_session": 0.00325365959148348,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": -0.031326923076923106,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.1,
+     "mean_sessions": 1.8,
+     "return_per_session": -0.01740384615384617,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": -0.03146806267685811,
+     "median_return": 0.07499999999999996,
+     "win_rate": 0.6,
+     "payoff": 0.4710130492686807,
+     "target_rate": 0.6,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 20.2,
+     "return_per_session": -0.0015578248849929758,
+     "worst_return": -0.38536375661375666,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 10,
+     "unresolved": 0,
+     "mean_return": -0.031326923076923106,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.1,
+     "mean_sessions": 1.8,
+     "return_per_session": -0.01740384615384617,
+     "worst_return": -0.043269230769230727,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "revival_laggard",
+   "period": "validation",
+   "signals": 7,
+   "comparable": 7,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.01973315362618931,
+     "median_return": 0.0893426042983565,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.4888782095297973,
+     "target_rate": 0.42857142857142855,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.714285714285715,
+     "return_per_session": 0.000798451302793787,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.030000000000000027,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 1
+    },
+    "t5_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.05309557546804861,
+     "median_return": 0.04999999999999982,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.16085729777670144,
+     "target_rate": 0.7142857142857143,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.142857142857142,
+     "return_per_session": -0.004764987542004363,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.030000000000000027,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "t10_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.01738128975376287,
+     "median_return": 0.09999999999999987,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.32171459555340326,
+     "target_rate": 0.7142857142857143,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13,
+     "return_per_session": -0.00133702228875099,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.030000000000000027,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "t15_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.01833299596052291,
+     "median_return": 0.1499999999999999,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.4825718933301053,
+     "target_rate": 0.7142857142857143,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 17.571428571428573,
+     "return_per_session": 0.001043341233525694,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.030000000000000027,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": 0.01119013881766576,
+     "median_return": 0.10000000000000009,
+     "win_rate": 0.7142857142857143,
+     "payoff": 0.45040043377476496,
+     "target_rate": 0.7142857142857143,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.142857142857142,
+     "return_per_session": 0.0006167793049107112,
+     "worst_return": -0.48022388059701493,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 1,
+     "return_per_session": -0.030000000000000027,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "medium": 21,
+   "cohort": "revival_laggard",
+   "period": "holdout_exposed",
+   "signals": 5,
+   "comparable": 4,
+   "policies": {
+    "t20_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.036100365174676685,
+     "median_return": 0.05009082787373442,
+     "win_rate": 0.5,
+     "payoff": 1.5649541702915981,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22,
+     "return_per_session": 0.0016409256897580312,
+     "worst_return": -0.15578019504876228,
+     "ambiguous": 0
+    },
+    "t5_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.004638177486599199,
+     "median_return": -0.02999999999999997,
+     "win_rate": 0.25,
+     "payoff": 2.3815763351201067,
+     "target_rate": 0.25,
+     "stop_rate": 0.75,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.75,
+     "return_per_session": -0.0016866099951269814,
+     "worst_return": -0.030000000000000027,
+     "ambiguous": 1
+    },
+    "t5_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.055361822513400716,
+     "median_return": 0.04999999999999993,
+     "win_rate": 1.0,
+     "payoff": null,
+     "target_rate": 1,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10,
+     "return_per_session": 0.005536182251340072,
+     "worst_return": 0.04999999999999982,
+     "ambiguous": 0
+    },
+    "t10_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.75,
+     "return_per_session": -0.010909090909090919,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "t10_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.013899634825323415,
+     "median_return": 9.082787373426715e-05,
+     "win_rate": 0.5,
+     "payoff": 0.7824770851457982,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 21,
+     "return_per_session": -0.0006618873726344484,
+     "worst_return": -0.15578019504876228,
+     "ambiguous": 0
+    },
+    "t15_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.75,
+     "return_per_session": -0.010909090909090919,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "t15_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": 0.011100365174676607,
+     "median_return": 0.02509082787373429,
+     "win_rate": 0.5,
+     "payoff": 1.1737156277186978,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22,
+     "return_per_session": 0.0005045620533943913,
+     "worst_return": -0.15578019504876228,
+     "ambiguous": 0
+    },
+    "t20_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.75,
+     "return_per_session": -0.010909090909090919,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_nostop_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.0013996348253234037,
+     "median_return": -0.024909172126265755,
+     "win_rate": 0.5,
+     "payoff": 0.9780963564322479,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 21,
+     "return_per_session": -6.664927739635256e-05,
+     "worst_return": -0.15578019504876228,
+     "ambiguous": 0
+    },
+    "step20_15_10_5_s3_h30": {
+     "measured": 4,
+     "unresolved": 0,
+     "mean_return": -0.030000000000000027,
+     "median_return": -0.030000000000000027,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0,
+     "mean_sessions": 2.75,
+     "return_per_session": -0.010909090909090919,
+     "worst_return": -0.030000000000000138,
+     "ambiguous": 0
+    }
+   }
+  }
+ ],
+ "condition_scan": {
+  "t10_s3_h30": {
+   "policy": "t10_s3_h30",
+   "tested_conditions": 443,
+   "min_development_events": 150,
+   "quintile_edges_development": {
+    "drawdown": [
+     0.3349152542372882,
+     0.369842003141458,
+     0.4101910828025478,
+     0.4633333333333334
+    ],
+    "rebound": [
+     0.22023047375160054,
+     0.28748451053283786,
+     0.3692722371967656,
+     0.5069767441860464
+    ],
+    "turnover_ratio": [
+     0.5320663567862317,
+     0.9688795545154748,
+     1.5961572258666605,
+     3.689226934426538
+    ],
+    "sma_gap": [
+     0.00468127490039838,
+     0.010148514851485269,
+     0.017562254259501753,
+     0.028992452378099998
+    ],
+    "market_return4": [
+     -0.01066341165934992,
+     0.02082202000265121,
+     0.03968326718533133,
+     0.06943600355564938
+    ],
+    "market_breadth": [
+     0.3021505376344086,
+     0.418729817007535,
+     0.5042180402336145,
+     0.6389078498293516
+    ]
+   },
+   "baseline": {
+    "development": {
+     "measured": 4134,
+     "target_rate": 0.15940977261731978,
+     "win_rate": 0.1625544267053701,
+     "mean_return": -0.009014444781828397
+    },
+    "validation": {
+     "measured": 1359,
+     "target_rate": 0.14716703458425312,
+     "win_rate": 0.14937454010301693,
+     "mean_return": -0.01040212955096622
+    },
+    "holdout_exposed": {
+     "measured": 3507,
+     "target_rate": 0.1568291987453664,
+     "win_rate": 0.15996578272027373,
+     "mean_return": -0.009096205118228095
+    }
+   },
+   "top_by_development_mean": [
+    {
+     "condition": "rebound=q1 & market_breadth=q4",
+     "development": {
+      "measured": 187,
+      "target_rate": 0.25133689839572193,
+      "stop_rate": 0.732620320855615,
+      "win_rate": 0.2620320855614973,
+      "mean_return": 0.0035642255076423005
+     },
+     "validation": {
+      "measured": 32,
+      "target_rate": 0.15625,
+      "stop_rate": 0.84375,
+      "win_rate": 0.15625,
+      "mean_return": -0.009987218813905945
+     },
+     "holdout_exposed": {
+      "measured": 119,
+      "target_rate": 0.14285714285714285,
+      "stop_rate": 0.8403361344537815,
+      "win_rate": 0.15126050420168066,
+      "mean_return": -0.010665147882880874
+     }
+    },
+    {
+     "condition": "turnover_ratio=q5 & market=KOSPI",
+     "development": {
+      "measured": 199,
+      "target_rate": 0.24623115577889448,
+      "stop_rate": 0.7487437185929648,
+      "win_rate": 0.25125628140703515,
+      "mean_return": 0.002861016236246161
+     },
+     "validation": {
+      "measured": 83,
+      "target_rate": 0.14457831325301204,
+      "stop_rate": 0.8554216867469879,
+      "win_rate": 0.14457831325301204,
+      "mean_return": -0.01206674246261167
+     },
+     "holdout_exposed": {
+      "measured": 120,
+      "target_rate": 0.15,
+      "stop_rate": 0.85,
+      "win_rate": 0.15,
+      "mean_return": -0.010313373804267884
+     }
+    },
+    {
+     "condition": "rebound=q3 & sma_gap=q2",
+     "development": {
+      "measured": 164,
+      "target_rate": 0.25,
+      "stop_rate": 0.75,
+      "win_rate": 0.25,
+      "mean_return": 0.002372721163916032
+     },
+     "validation": {
+      "measured": 44,
+      "target_rate": 0.18181818181818182,
+      "stop_rate": 0.8181818181818182,
+      "win_rate": 0.18181818181818182,
+      "mean_return": -0.006892295403350807
+     },
+     "holdout_exposed": {
+      "measured": 93,
+      "target_rate": 0.08602150537634409,
+      "stop_rate": 0.9032258064516129,
+      "win_rate": 0.0967741935483871,
+      "mean_return": -0.017740092895521965
+     }
+    },
+    {
+     "condition": "drawdown=q2 & turnover_ratio=q5",
+     "development": {
+      "measured": 151,
+      "target_rate": 0.23841059602649006,
+      "stop_rate": 0.7549668874172185,
+      "win_rate": 0.23841059602649006,
+      "mean_return": 0.0015109105582901906
+     },
+     "validation": {
+      "measured": 44,
+      "target_rate": 0.06818181818181818,
+      "stop_rate": 0.9318181818181818,
+      "win_rate": 0.06818181818181818,
+      "mean_return": -0.021126758658008695
+     },
+     "holdout_exposed": {
+      "measured": 99,
+      "target_rate": 0.16161616161616163,
+      "stop_rate": 0.8383838383838383,
+      "win_rate": 0.16161616161616163,
+      "mean_return": -0.00897116477040344
+     }
+    },
+    {
+     "condition": "sma_gap=q2 & market_breadth=q5",
+     "development": {
+      "measured": 155,
+      "target_rate": 0.21935483870967742,
+      "stop_rate": 0.7741935483870968,
+      "win_rate": 0.22580645161290322,
+      "mean_return": 0.00029338206130379187
+     },
+     "validation": {
+      "measured": 25,
+      "target_rate": 0.12,
+      "stop_rate": 0.88,
+      "win_rate": 0.12,
+      "mean_return": -0.014204942255972184
+     },
+     "holdout_exposed": {
+      "measured": 121,
+      "target_rate": 0.1487603305785124,
+      "stop_rate": 0.8429752066115702,
+      "win_rate": 0.15702479338842976,
+      "mean_return": -0.009613739887517282
+     }
+    },
+    {
+     "condition": "turnover_ratio=q1 & market_breadth=q4",
+     "development": {
+      "measured": 157,
+      "target_rate": 0.22929936305732485,
+      "stop_rate": 0.7643312101910829,
+      "win_rate": 0.2356687898089172,
+      "mean_return": 1.4304659962519186e-05
+     },
+     "validation": {
+      "measured": 43,
+      "target_rate": 0.18604651162790697,
+      "stop_rate": 0.813953488372093,
+      "win_rate": 0.18604651162790697,
+      "mean_return": -0.0058874506362439965
+     },
+     "holdout_exposed": {
+      "measured": 148,
+      "target_rate": 0.17567567567567569,
+      "stop_rate": 0.8175675675675675,
+      "win_rate": 0.17567567567567569,
+      "mean_return": -0.0069599611988226204
+     }
+    },
+    {
+     "condition": "drawdown=q4 & market_breadth=q2",
+     "development": {
+      "measured": 156,
+      "target_rate": 0.22435897435897437,
+      "stop_rate": 0.7756410256410257,
+      "win_rate": 0.22435897435897437,
+      "mean_return": -6.027143754730884e-05
+     },
+     "validation": {
+      "measured": 69,
+      "target_rate": 0.11594202898550725,
+      "stop_rate": 0.8840579710144928,
+      "win_rate": 0.11594202898550725,
+      "mean_return": -0.015311908749560002
+     },
+     "holdout_exposed": {
+      "measured": 159,
+      "target_rate": 0.1320754716981132,
+      "stop_rate": 0.8553459119496856,
+      "win_rate": 0.13836477987421383,
+      "mean_return": -0.012680433678734513
+     }
+    },
+    {
+     "condition": "turnover_ratio=q2 & market_return4=q4",
+     "development": {
+      "measured": 157,
+      "target_rate": 0.21656050955414013,
+      "stop_rate": 0.7770700636942676,
+      "win_rate": 0.2229299363057325,
+      "mean_return": -0.0008336164841191877
+     },
+     "validation": {
+      "measured": 43,
+      "target_rate": 0.13953488372093023,
+      "stop_rate": 0.8604651162790697,
+      "win_rate": 0.13953488372093023,
+      "mean_return": -0.012785793684616473
+     },
+     "holdout_exposed": {
+      "measured": 209,
+      "target_rate": 0.16267942583732056,
+      "stop_rate": 0.8325358851674641,
+      "win_rate": 0.1674641148325359,
+      "mean_return": -0.007893502942095568
+     }
+    },
+    {
+     "condition": "rebound=q4 & market_breadth=q2",
+     "development": {
+      "measured": 167,
+      "target_rate": 0.2155688622754491,
+      "stop_rate": 0.7844311377245509,
+      "win_rate": 0.2155688622754491,
+      "mean_return": -0.0009122843519654968
+     },
+     "validation": {
+      "measured": 80,
+      "target_rate": 0.1,
+      "stop_rate": 0.9,
+      "win_rate": 0.1,
+      "mean_return": -0.017000000000000043
+     },
+     "holdout_exposed": {
+      "measured": 161,
+      "target_rate": 0.15527950310559005,
+      "stop_rate": 0.84472049689441,
+      "win_rate": 0.15527950310559005,
+      "mean_return": -0.010129022479254528
+     }
+    },
+    {
+     "condition": "drawdown=q2 & sma_gap=q2",
+     "development": {
+      "measured": 167,
+      "target_rate": 0.2155688622754491,
+      "stop_rate": 0.7784431137724551,
+      "win_rate": 0.2215568862275449,
+      "mean_return": -0.0013203746935794667
+     },
+     "validation": {
+      "measured": 46,
+      "target_rate": 0.17391304347826086,
+      "stop_rate": 0.8260869565217391,
+      "win_rate": 0.17391304347826086,
+      "mean_return": -0.00729305076514023
+     },
+     "holdout_exposed": {
+      "measured": 123,
+      "target_rate": 0.2032520325203252,
+      "stop_rate": 0.7804878048780488,
+      "win_rate": 0.21138211382113822,
+      "mean_return": -0.003009545794984741
+     }
+    },
+    {
+     "condition": "drawdown=q2 & market_return4=q4",
+     "development": {
+      "measured": 160,
+      "target_rate": 0.2125,
+      "stop_rate": 0.775,
+      "win_rate": 0.225,
+      "mean_return": -0.0016195773851377555
+     },
+     "validation": {
+      "measured": 30,
+      "target_rate": 0.03333333333333333,
+      "stop_rate": 0.9666666666666667,
+      "win_rate": 0.03333333333333333,
+      "mean_return": -0.02566666666666671
+     },
+     "holdout_exposed": {
+      "measured": 143,
+      "target_rate": 0.2867132867132867,
+      "stop_rate": 0.6923076923076923,
+      "win_rate": 0.3076923076923077,
+      "mean_return": 0.00916269832631631
+     }
+    },
+    {
+     "condition": "turnover_ratio=q5 & market_return4=q1",
+     "development": {
+      "measured": 179,
+      "target_rate": 0.2122905027932961,
+      "stop_rate": 0.7877094972067039,
+      "win_rate": 0.2122905027932961,
+      "mean_return": -0.0018527704227028852
+     },
+     "validation": {
+      "measured": 150,
+      "target_rate": 0.13333333333333333,
+      "stop_rate": 0.8666666666666667,
+      "win_rate": 0.13333333333333333,
+      "mean_return": -0.01278639914282678
+     },
+     "holdout_exposed": {
+      "measured": 120,
+      "target_rate": 0.16666666666666666,
+      "stop_rate": 0.8333333333333334,
+      "win_rate": 0.16666666666666666,
+      "mean_return": -0.008187748837716703
+     }
+    },
+    {
+     "condition": "turnover_ratio=q5 & market_breadth=q2",
+     "development": {
+      "measured": 186,
+      "target_rate": 0.21505376344086022,
+      "stop_rate": 0.7849462365591398,
+      "win_rate": 0.21505376344086022,
+      "mean_return": -0.0022378585310151937
+     },
+     "validation": {
+      "measured": 87,
+      "target_rate": 0.05747126436781609,
+      "stop_rate": 0.9425287356321839,
+      "win_rate": 0.05747126436781609,
+      "mean_return": -0.022682013502750516
+     },
+     "holdout_exposed": {
+      "measured": 135,
+      "target_rate": 0.14814814814814814,
+      "stop_rate": 0.8518518518518519,
+      "win_rate": 0.14814814814814814,
+      "mean_return": -0.010777428796430002
+     }
+    },
+    {
+     "condition": "rebound=q3 & market_breadth=q5",
+     "development": {
+      "measured": 189,
+      "target_rate": 0.21693121693121692,
+      "stop_rate": 0.783068783068783,
+      "win_rate": 0.21693121693121692,
+      "mean_return": -0.0023166120171682013
+     },
+     "validation": {
+      "measured": 18,
+      "target_rate": 0.2777777777777778,
+      "stop_rate": 0.7222222222222222,
+      "win_rate": 0.2777777777777778,
+      "mean_return": 0.006407218442932695
+     },
+     "holdout_exposed": {
+      "measured": 140,
+      "target_rate": 0.17142857142857143,
+      "stop_rate": 0.8285714285714286,
+      "win_rate": 0.17142857142857143,
+      "mean_return": -0.007134540304344515
+     }
+    },
+    {
+     "condition": "rebound=q3 & market_breadth=q3",
+     "development": {
+      "measured": 166,
+      "target_rate": 0.20481927710843373,
+      "stop_rate": 0.7831325301204819,
+      "win_rate": 0.21686746987951808,
+      "mean_return": -0.0025136952427261836
+     },
+     "validation": {
+      "measured": 56,
+      "target_rate": 0.10714285714285714,
+      "stop_rate": 0.8928571428571429,
+      "win_rate": 0.10714285714285714,
+      "mean_return": -0.012414328013675004
+     },
+     "holdout_exposed": {
+      "measured": 97,
+      "target_rate": 0.10309278350515463,
+      "stop_rate": 0.8865979381443299,
+      "win_rate": 0.1134020618556701,
+      "mean_return": -0.01628683387186569
+     }
+    }
+   ],
+   "bottom_by_development_mean": [
+    {
+     "condition": "market_breadth=q1 & market=KOSPI",
+     "development": {
+      "measured": 179,
+      "target_rate": 0.1005586592178771,
+      "stop_rate": 0.88268156424581,
+      "win_rate": 0.11173184357541899,
+      "mean_return": -0.017919738440457713
+     },
+     "validation": {
+      "measured": 75,
+      "target_rate": 0.13333333333333333,
+      "stop_rate": 0.8666666666666667,
+      "win_rate": 0.13333333333333333,
+      "mean_return": -0.012942875046958386
+     },
+     "holdout_exposed": {
+      "measured": 137,
+      "target_rate": 0.18248175182481752,
+      "stop_rate": 0.8102189781021898,
+      "win_rate": 0.18248175182481752,
+      "mean_return": -0.00639103465106765
+     }
+    },
+    {
+     "condition": "rebound=q4 & market_breadth=q3",
+     "development": {
+      "measured": 151,
+      "target_rate": 0.08609271523178808,
+      "stop_rate": 0.9139072847682119,
+      "win_rate": 0.08609271523178808,
+      "mean_return": -0.018513853659429584
+     },
+     "validation": {
+      "measured": 48,
+      "target_rate": 0.16666666666666666,
+      "stop_rate": 0.8333333333333334,
+      "win_rate": 0.16666666666666666,
+      "mean_return": -0.00863957819713622
+     },
+     "holdout_exposed": {
+      "measured": 134,
+      "target_rate": 0.11194029850746269,
+      "stop_rate": 0.8880597014925373,
+      "win_rate": 0.11194029850746269,
+      "mean_return": -0.014964161634177983
+     }
+    },
+    {
+     "condition": "drawdown=q4 & market_breadth=q1",
+     "development": {
+      "measured": 174,
+      "target_rate": 0.08045977011494253,
+      "stop_rate": 0.9195402298850575,
+      "win_rate": 0.08045977011494253,
+      "mean_return": -0.019582104057929005
+     },
+     "validation": {
+      "measured": 59,
+      "target_rate": 0.1864406779661017,
+      "stop_rate": 0.8135593220338984,
+      "win_rate": 0.1864406779661017,
+      "mean_return": -0.007041197868783755
+     },
+     "holdout_exposed": {
+      "measured": 85,
+      "target_rate": 0.17647058823529413,
+      "stop_rate": 0.8235294117647058,
+      "win_rate": 0.17647058823529413,
+      "mean_return": -0.007868063561580882
+     }
+    },
+    {
+     "condition": "turnover_ratio=q2 & market_return4=q5",
+     "development": {
+      "measured": 189,
+      "target_rate": 0.07936507936507936,
+      "stop_rate": 0.9153439153439153,
+      "win_rate": 0.07936507936507936,
+      "mean_return": -0.01991867251866016
+     },
+     "validation": {
+      "measured": 0,
+      "target_rate": null,
+      "stop_rate": null,
+      "win_rate": null,
+      "mean_return": null
+     },
+     "holdout_exposed": {
+      "measured": 120,
+      "target_rate": 0.10833333333333334,
+      "stop_rate": 0.8916666666666667,
+      "win_rate": 0.10833333333333334,
+      "mean_return": -0.016008118167621065
+     }
+    },
+    {
+     "condition": "turnover_ratio=q4 & market_breadth=q1",
+     "development": {
+      "measured": 156,
+      "target_rate": 0.07692307692307693,
+      "stop_rate": 0.9230769230769231,
+      "win_rate": 0.07692307692307693,
+      "mean_return": -0.020465609183809717
+     },
+     "validation": {
+      "measured": 72,
+      "target_rate": 0.19444444444444445,
+      "stop_rate": 0.8055555555555556,
+      "win_rate": 0.19444444444444445,
+      "mean_return": -0.0029690604802051677
+     },
+     "holdout_exposed": {
+      "measured": 120,
+      "target_rate": 0.26666666666666666,
+      "stop_rate": 0.725,
+      "win_rate": 0.275,
+      "mean_return": 0.004866619237479146
+     }
+    }
+   ],
+   "validation_positive_share_of_top15": 0.06666666666666667
+  },
+  "t20_nostop_h30": {
+   "policy": "t20_nostop_h30",
+   "tested_conditions": 441,
+   "min_development_events": 150,
+   "quintile_edges_development": {
+    "drawdown": [
+     0.3349152542372882,
+     0.369842003141458,
+     0.4101910828025478,
+     0.4633333333333334
+    ],
+    "rebound": [
+     0.22023047375160054,
+     0.28748451053283786,
+     0.3692722371967656,
+     0.5069767441860464
+    ],
+    "turnover_ratio": [
+     0.5320663567862317,
+     0.9688795545154748,
+     1.5961572258666605,
+     3.689226934426538
+    ],
+    "sma_gap": [
+     0.00468127490039838,
+     0.010148514851485269,
+     0.017562254259501753,
+     0.028992452378099998
+    ],
+    "market_return4": [
+     -0.01066341165934992,
+     0.02082202000265121,
+     0.03968326718533133,
+     0.06943600355564938
+    ],
+    "market_breadth": [
+     0.3021505376344086,
+     0.418729817007535,
+     0.5042180402336145,
+     0.6389078498293516
+    ]
+   },
+   "baseline": {
+    "development": {
+     "measured": 4124,
+     "target_rate": 0.2623666343355965,
+     "win_rate": 0.40397672162948595,
+     "mean_return": -0.016430450048789604
+    },
+    "validation": {
+     "measured": 1352,
+     "target_rate": 0.28920118343195267,
+     "win_rate": 0.42159763313609466,
+     "mean_return": -0.021102111707343926
+    },
+    "holdout_exposed": {
+     "measured": 3412,
+     "target_rate": 0.3323563892145369,
+     "win_rate": 0.44460726846424387,
+     "mean_return": -0.01759791005512615
+    }
+   },
+   "top_by_development_mean": [
+    {
+     "condition": "drawdown=q2 & market_breadth=q2",
+     "development": {
+      "measured": 162,
+      "target_rate": 0.3333333333333333,
+      "stop_rate": 0,
+      "win_rate": 0.5246913580246914,
+      "mean_return": 0.024814195157605145
+     },
+     "validation": {
+      "measured": 55,
+      "target_rate": 0.23636363636363636,
+      "stop_rate": 0,
+      "win_rate": 0.34545454545454546,
+      "mean_return": -0.027071961756888502
+     },
+     "holdout_exposed": {
+      "measured": 165,
+      "target_rate": 0.32727272727272727,
+      "stop_rate": 0,
+      "win_rate": 0.509090909090909,
+      "mean_return": 0.007011809172808289
+     }
+    },
+    {
+     "condition": "rebound=q2 & sma_gap=q3",
+     "development": {
+      "measured": 204,
+      "target_rate": 0.27941176470588236,
+      "stop_rate": 0,
+      "win_rate": 0.5245098039215687,
+      "mean_return": 0.023228039527795608
+     },
+     "validation": {
+      "measured": 60,
+      "target_rate": 0.3,
+      "stop_rate": 0,
+      "win_rate": 0.4166666666666667,
+      "mean_return": -0.0023391744720484367
+     },
+     "holdout_exposed": {
+      "measured": 133,
+      "target_rate": 0.24812030075187969,
+      "stop_rate": 0,
+      "win_rate": 0.45864661654135336,
+      "mean_return": -0.00011663796566842248
+     }
+    },
+    {
+     "condition": "drawdown=q3 & turnover_ratio=q1",
+     "development": {
+      "measured": 183,
+      "target_rate": 0.3005464480874317,
+      "stop_rate": 0,
+      "win_rate": 0.4644808743169399,
+      "mean_return": 0.020214170486705457
+     },
+     "validation": {
+      "measured": 31,
+      "target_rate": 0.2903225806451613,
+      "stop_rate": 0,
+      "win_rate": 0.4838709677419355,
+      "mean_return": 0.024809178767308464
+     },
+     "holdout_exposed": {
+      "measured": 117,
+      "target_rate": 0.2564102564102564,
+      "stop_rate": 0,
+      "win_rate": 0.36752136752136755,
+      "mean_return": -0.019470517124157476
+     }
+    },
+    {
+     "condition": "rebound=q1 & sma_gap=q3",
+     "development": {
+      "measured": 184,
+      "target_rate": 0.27717391304347827,
+      "stop_rate": 0,
+      "win_rate": 0.46195652173913043,
+      "mean_return": 0.01986793259936261
+     },
+     "validation": {
+      "measured": 71,
+      "target_rate": 0.2676056338028169,
+      "stop_rate": 0,
+      "win_rate": 0.4507042253521127,
+      "mean_return": -0.0048041098439572045
+     },
+     "holdout_exposed": {
+      "measured": 111,
+      "target_rate": 0.25225225225225223,
+      "stop_rate": 0,
+      "win_rate": 0.45045045045045046,
+      "mean_return": 0.014870045807447826
+     }
+    },
+    {
+     "condition": "rebound=q1 & market_return4=q3",
+     "development": {
+      "measured": 197,
+      "target_rate": 0.23857868020304568,
+      "stop_rate": 0,
+      "win_rate": 0.4467005076142132,
+      "mean_return": 0.018774395643812485
+     },
+     "validation": {
+      "measured": 5,
+      "target_rate": 0.2,
+      "stop_rate": 0,
+      "win_rate": 0.4,
+      "mean_return": -0.05634937985613355
+     },
+     "holdout_exposed": {
+      "measured": 66,
+      "target_rate": 0.24242424242424243,
+      "stop_rate": 0,
+      "win_rate": 0.3787878787878788,
+      "mean_return": 0.006964371118049896
+     }
+    },
+    {
+     "condition": "rebound=q1 & market_breadth=q2",
+     "development": {
+      "measured": 178,
+      "target_rate": 0.25280898876404495,
+      "stop_rate": 0,
+      "win_rate": 0.4887640449438202,
+      "mean_return": 0.018461532592029515
+     },
+     "validation": {
+      "measured": 80,
+      "target_rate": 0.1875,
+      "stop_rate": 0,
+      "win_rate": 0.425,
+      "mean_return": -0.015741843600889153
+     },
+     "holdout_exposed": {
+      "measured": 167,
+      "target_rate": 0.2634730538922156,
+      "stop_rate": 0,
+      "win_rate": 0.4491017964071856,
+      "mean_return": 0.002713328234237023
+     }
+    },
+    {
+     "condition": "drawdown=q3 & rebound=q1",
+     "development": {
+      "measured": 162,
+      "target_rate": 0.2716049382716049,
+      "stop_rate": 0,
+      "win_rate": 0.4691358024691358,
+      "mean_return": 0.017004495250387754
+     },
+     "validation": {
+      "measured": 61,
+      "target_rate": 0.16393442622950818,
+      "stop_rate": 0,
+      "win_rate": 0.4426229508196721,
+      "mean_return": -0.016920850413648738
+     },
+     "holdout_exposed": {
+      "measured": 87,
+      "target_rate": 0.2413793103448276,
+      "stop_rate": 0,
+      "win_rate": 0.39080459770114945,
+      "mean_return": -0.0058414926153930605
+     }
+    },
+    {
+     "condition": "rebound=q1 & market_return4=q1",
+     "development": {
+      "measured": 160,
+      "target_rate": 0.25,
+      "stop_rate": 0,
+      "win_rate": 0.50625,
+      "mean_return": 0.015974730195225526
+     },
+     "validation": {
+      "measured": 109,
+      "target_rate": 0.29357798165137616,
+      "stop_rate": 0,
+      "win_rate": 0.5045871559633027,
+      "mean_return": 0.010864329706321823
+     },
+     "holdout_exposed": {
+      "measured": 92,
+      "target_rate": 0.29347826086956524,
+      "stop_rate": 0,
+      "win_rate": 0.4673913043478261,
+      "mean_return": 0.015634204658776872
+     }
+    },
+    {
+     "condition": "drawdown=q2 & market_return4=q1",
+     "development": {
+      "measured": 164,
+      "target_rate": 0.2865853658536585,
+      "stop_rate": 0,
+      "win_rate": 0.5182926829268293,
+      "mean_return": 0.01590478892983091
+     },
+     "validation": {
+      "measured": 77,
+      "target_rate": 0.2597402597402597,
+      "stop_rate": 0,
+      "win_rate": 0.36363636363636365,
+      "mean_return": -0.03544492549448234
+     },
+     "holdout_exposed": {
+      "measured": 86,
+      "target_rate": 0.3488372093023256,
+      "stop_rate": 0,
+      "win_rate": 0.5348837209302325,
+      "mean_return": 0.031158338716560163
+     }
+    },
+    {
+     "condition": "drawdown=q3 & market_return4=q3",
+     "development": {
+      "measured": 151,
+      "target_rate": 0.3443708609271523,
+      "stop_rate": 0,
+      "win_rate": 0.46357615894039733,
+      "mean_return": 0.014856235067907796
+     },
+     "validation": {
+      "measured": 13,
+      "target_rate": 0.23076923076923078,
+      "stop_rate": 0,
+      "win_rate": 0.23076923076923078,
+      "mean_return": -0.07914708688917123
+     },
+     "holdout_exposed": {
+      "measured": 74,
+      "target_rate": 0.2702702702702703,
+      "stop_rate": 0,
+      "win_rate": 0.3918918918918919,
+      "mean_return": -0.022375986953832045
+     }
+    },
+    {
+     "condition": "drawdown=q2 & turnover_ratio=q3",
+     "development": {
+      "measured": 167,
+      "target_rate": 0.2754491017964072,
+      "stop_rate": 0,
+      "win_rate": 0.5089820359281437,
+      "mean_return": 0.014387278257566102
+     },
+     "validation": {
+      "measured": 38,
+      "target_rate": 0.23684210526315788,
+      "stop_rate": 0,
+      "win_rate": 0.42105263157894735,
+      "mean_return": -0.008673977574651753
+     },
+     "holdout_exposed": {
+      "measured": 119,
+      "target_rate": 0.2773109243697479,
+      "stop_rate": 0,
+      "win_rate": 0.5042016806722689,
+      "mean_return": 0.005791616414257642
+     }
+    },
+    {
+     "condition": "drawdown=q3 & market_breadth=q4",
+     "development": {
+      "measured": 170,
+      "target_rate": 0.25882352941176473,
+      "stop_rate": 0,
+      "win_rate": 0.4470588235294118,
+      "mean_return": 0.014178582965235735
+     },
+     "validation": {
+      "measured": 36,
+      "target_rate": 0.4444444444444444,
+      "stop_rate": 0,
+      "win_rate": 0.6388888888888888,
+      "mean_return": 0.05679273791615025
+     },
+     "holdout_exposed": {
+      "measured": 111,
+      "target_rate": 0.26126126126126126,
+      "stop_rate": 0,
+      "win_rate": 0.3963963963963964,
+      "mean_return": -0.009172221696442292
+     }
+    },
+    {
+     "condition": "drawdown=q3 & sma_gap=q2",
+     "development": {
+      "measured": 157,
+      "target_rate": 0.2802547770700637,
+      "stop_rate": 0,
+      "win_rate": 0.4394904458598726,
+      "mean_return": 0.013125084206158114
+     },
+     "validation": {
+      "measured": 59,
+      "target_rate": 0.23728813559322035,
+      "stop_rate": 0,
+      "win_rate": 0.3559322033898305,
+      "mean_return": -0.03215807649206081
+     },
+     "holdout_exposed": {
+      "measured": 104,
+      "target_rate": 0.22115384615384615,
+      "stop_rate": 0,
+      "win_rate": 0.3173076923076923,
+      "mean_return": -0.041489750732413094
+     }
+    },
+    {
+     "condition": "drawdown=q2 & rebound=q1",
+     "development": {
+      "measured": 219,
+      "target_rate": 0.2191780821917808,
+      "stop_rate": 0,
+      "win_rate": 0.4429223744292237,
+      "mean_return": 0.01308801435994661
+     },
+     "validation": {
+      "measured": 60,
+      "target_rate": 0.1,
+      "stop_rate": 0,
+      "win_rate": 0.2833333333333333,
+      "mean_return": -0.04568939649585522
+     },
+     "holdout_exposed": {
+      "measured": 135,
+      "target_rate": 0.21481481481481482,
+      "stop_rate": 0,
+      "win_rate": 0.4666666666666667,
+      "mean_return": 0.005591734304877549
+     }
+    },
+    {
+     "condition": "drawdown=q3 & rebound=q2",
+     "development": {
+      "measured": 178,
+      "target_rate": 0.25280898876404495,
+      "stop_rate": 0,
+      "win_rate": 0.449438202247191,
+      "mean_return": 0.012880072916723549
+     },
+     "validation": {
+      "measured": 41,
+      "target_rate": 0.34146341463414637,
+      "stop_rate": 0,
+      "win_rate": 0.43902439024390244,
+      "mean_return": 0.008793627804217476
+     },
+     "holdout_exposed": {
+      "measured": 114,
+      "target_rate": 0.24561403508771928,
+      "stop_rate": 0,
+      "win_rate": 0.4473684210526316,
+      "mean_return": -0.004148317151509341
+     }
+    }
+   ],
+   "bottom_by_development_mean": [
+    {
+     "condition": "drawdown=q5 & turnover_ratio=q5",
+     "development": {
+      "measured": 198,
+      "target_rate": 0.3181818181818182,
+      "stop_rate": 0,
+      "win_rate": 0.37373737373737376,
+      "mean_return": -0.059567994558863434
+     },
+     "validation": {
+      "measured": 90,
+      "target_rate": 0.34444444444444444,
+      "stop_rate": 0,
+      "win_rate": 0.3888888888888889,
+      "mean_return": -0.07265046717741185
+     },
+     "holdout_exposed": {
+      "measured": 209,
+      "target_rate": 0.4019138755980861,
+      "stop_rate": 0,
+      "win_rate": 0.4019138755980861,
+      "mean_return": -0.06800936675251534
+     }
+    },
+    {
+     "condition": "market_return4=q2 & market_breadth=q1",
+     "development": {
+      "measured": 228,
+      "target_rate": 0.15350877192982457,
+      "stop_rate": 0,
+      "win_rate": 0.3201754385964912,
+      "mean_return": -0.060769510036760045
+     },
+     "validation": {
+      "measured": 119,
+      "target_rate": 0.23529411764705882,
+      "stop_rate": 0,
+      "win_rate": 0.3697478991596639,
+      "mean_return": -0.02893937479771077
+     },
+     "holdout_exposed": {
+      "measured": 61,
+      "target_rate": 0.47540983606557374,
+      "stop_rate": 0,
+      "win_rate": 0.5409836065573771,
+      "mean_return": 0.04235063699609135
+     }
+    },
+    {
+     "condition": "drawdown=q5 & market_breadth=q1",
+     "development": {
+      "measured": 175,
+      "target_rate": 0.24,
+      "stop_rate": 0,
+      "win_rate": 0.3485714285714286,
+      "mean_return": -0.06412452977282462
+     },
+     "validation": {
+      "measured": 104,
+      "target_rate": 0.38461538461538464,
+      "stop_rate": 0,
+      "win_rate": 0.5,
+      "mean_return": -0.01995688410679012
+     },
+     "holdout_exposed": {
+      "measured": 166,
+      "target_rate": 0.3674698795180723,
+      "stop_rate": 0,
+      "win_rate": 0.42771084337349397,
+      "mean_return": -0.014634316732088579
+     }
+    },
+    {
+     "condition": "drawdown=q5 & rebound=q5",
+     "development": {
+      "measured": 342,
+      "target_rate": 0.2894736842105263,
+      "stop_rate": 0,
+      "win_rate": 0.3508771929824561,
+      "mean_return": -0.07371535475659646
+     },
+     "validation": {
+      "measured": 200,
+      "target_rate": 0.36,
+      "stop_rate": 0,
+      "win_rate": 0.445,
+      "mean_return": -0.03771480414940863
+     },
+     "holdout_exposed": {
+      "measured": 704,
+      "target_rate": 0.36363636363636365,
+      "stop_rate": 0,
+      "win_rate": 0.3977272727272727,
+      "mean_return": -0.07688056270421381
+     }
+    },
+    {
+     "condition": "rebound=q5 & market_breadth=q1",
+     "development": {
+      "measured": 180,
+      "target_rate": 0.23333333333333334,
+      "stop_rate": 0,
+      "win_rate": 0.32222222222222224,
+      "mean_return": -0.08475621016701199
+     },
+     "validation": {
+      "measured": 102,
+      "target_rate": 0.37254901960784315,
+      "stop_rate": 0,
+      "win_rate": 0.43137254901960786,
+      "mean_return": -0.04992123037840444
+     },
+     "holdout_exposed": {
+      "measured": 136,
+      "target_rate": 0.36764705882352944,
+      "stop_rate": 0,
+      "win_rate": 0.4485294117647059,
+      "mean_return": -0.030940219599251823
+     }
+    }
+   ],
+   "validation_positive_share_of_top15": 0.26666666666666666
+  },
+  "step20_15_10_5_s3_h30": {
+   "policy": "step20_15_10_5_s3_h30",
+   "tested_conditions": 443,
+   "min_development_events": 150,
+   "quintile_edges_development": {
+    "drawdown": [
+     0.3349152542372882,
+     0.369842003141458,
+     0.4101910828025478,
+     0.4633333333333334
+    ],
+    "rebound": [
+     0.22023047375160054,
+     0.28748451053283786,
+     0.3692722371967656,
+     0.5069767441860464
+    ],
+    "turnover_ratio": [
+     0.5320663567862317,
+     0.9688795545154748,
+     1.5961572258666605,
+     3.689226934426538
+    ],
+    "sma_gap": [
+     0.00468127490039838,
+     0.010148514851485269,
+     0.017562254259501753,
+     0.028992452378099998
+    ],
+    "market_return4": [
+     -0.01066341165934992,
+     0.02082202000265121,
+     0.03968326718533133,
+     0.06943600355564938
+    ],
+    "market_breadth": [
+     0.3021505376344086,
+     0.418729817007535,
+     0.5042180402336145,
+     0.6389078498293516
+    ]
+   },
+   "baseline": {
+    "development": {
+     "measured": 4133,
+     "target_rate": 0.10791192838132108,
+     "win_rate": 0.1096056133559158,
+     "mean_return": -0.00963126968695913
+    },
+    "validation": {
+     "measured": 1359,
+     "target_rate": 0.09492273730684327,
+     "win_rate": 0.09565857247976453,
+     "mean_return": -0.010893780952656664
+    },
+    "holdout_exposed": {
+     "measured": 3504,
+     "target_rate": 0.10273972602739725,
+     "win_rate": 0.10331050228310502,
+     "mean_return": -0.00955327888374152
+    }
+   },
+   "top_by_development_mean": [
+    {
+     "condition": "turnover_ratio=q5 & market=KOSPI",
+     "development": {
+      "measured": 199,
+      "target_rate": 0.17587939698492464,
+      "stop_rate": 0.8241206030150754,
+      "win_rate": 0.17587939698492464,
+      "mean_return": 0.00763899938904573
+     },
+     "validation": {
+      "measured": 83,
+      "target_rate": 0.07228915662650602,
+      "stop_rate": 0.927710843373494,
+      "win_rate": 0.07228915662650602,
+      "mean_return": -0.01643854312414245
+     },
+     "holdout_exposed": {
+      "measured": 119,
+      "target_rate": 0.08403361344537816,
+      "stop_rate": 0.9159663865546218,
+      "win_rate": 0.08403361344537816,
+      "mean_return": -0.009942195289147398
+     }
+    },
+    {
+     "condition": "drawdown=q2 & turnover_ratio=q5",
+     "development": {
+      "measured": 151,
+      "target_rate": 0.17218543046357615,
+      "stop_rate": 0.8278145695364238,
+      "win_rate": 0.17218543046357615,
+      "mean_return": 0.006810307104060083
+     },
+     "validation": {
+      "measured": 44,
+      "target_rate": 0.022727272727272728,
+      "stop_rate": 0.9772727272727273,
+      "win_rate": 0.022727272727272728,
+      "mean_return": -0.02477272727272732
+     },
+     "holdout_exposed": {
+      "measured": 98,
+      "target_rate": 0.11224489795918367,
+      "stop_rate": 0.8877551020408163,
+      "win_rate": 0.11224489795918367,
+      "mean_return": -0.005627652781293814
+     }
+    },
+    {
+     "condition": "drawdown=q4 & turnover_ratio=q5",
+     "development": {
+      "measured": 175,
+      "target_rate": 0.14285714285714285,
+      "stop_rate": 0.8571428571428571,
+      "win_rate": 0.14285714285714285,
+      "mean_return": 0.00409472281619219
+     },
+     "validation": {
+      "measured": 75,
+      "target_rate": 0.04,
+      "stop_rate": 0.96,
+      "win_rate": 0.04,
+      "mean_return": -0.021563775503156947
+     },
+     "holdout_exposed": {
+      "measured": 113,
+      "target_rate": 0.07964601769911504,
+      "stop_rate": 0.9203539823008849,
+      "win_rate": 0.07964601769911504,
+      "mean_return": -0.011237406911209613
+     }
+    },
+    {
+     "condition": "turnover_ratio=q1 & market_breadth=q4",
+     "development": {
+      "measured": 157,
+      "target_rate": 0.17197452229299362,
+      "stop_rate": 0.8152866242038217,
+      "win_rate": 0.18471337579617833,
+      "mean_return": 0.002842313190618535
+     },
+     "validation": {
+      "measured": 43,
+      "target_rate": 0.09302325581395349,
+      "stop_rate": 0.9069767441860465,
+      "win_rate": 0.09302325581395349,
+      "mean_return": -0.013329311101360302
+     },
+     "holdout_exposed": {
+      "measured": 148,
+      "target_rate": 0.12162162162162163,
+      "stop_rate": 0.8716216216216216,
+      "win_rate": 0.12162162162162163,
+      "mean_return": -0.004106953204143085
+     }
+    },
+    {
+     "condition": "rebound=q5 & market=KOSPI",
+     "development": {
+      "measured": 165,
+      "target_rate": 0.15151515151515152,
+      "stop_rate": 0.8484848484848485,
+      "win_rate": 0.15151515151515152,
+      "mean_return": 0.0024726846368195226
+     },
+     "validation": {
+      "measured": 68,
+      "target_rate": 0.058823529411764705,
+      "stop_rate": 0.9411764705882353,
+      "win_rate": 0.058823529411764705,
+      "mean_return": -0.01823014390941564
+     },
+     "holdout_exposed": {
+      "measured": 226,
+      "target_rate": 0.084070796460177,
+      "stop_rate": 0.915929203539823,
+      "win_rate": 0.084070796460177,
+      "mean_return": -0.011041230855280882
+     }
+    },
+    {
+     "condition": "sma_gap=q3 & market_breadth=q4",
+     "development": {
+      "measured": 170,
+      "target_rate": 0.16470588235294117,
+      "stop_rate": 0.8294117647058824,
+      "win_rate": 0.17058823529411765,
+      "mean_return": 0.0024395836215070237
+     },
+     "validation": {
+      "measured": 41,
+      "target_rate": 0.12195121951219512,
+      "stop_rate": 0.8780487804878049,
+      "win_rate": 0.12195121951219512,
+      "mean_return": -0.009364175815077792
+     },
+     "holdout_exposed": {
+      "measured": 134,
+      "target_rate": 0.1044776119402985,
+      "stop_rate": 0.8955223880597015,
+      "win_rate": 0.1044776119402985,
+      "mean_return": -0.011749873774229007
+     }
+    },
+    {
+     "condition": "drawdown=q2 & sma_gap=q2",
+     "development": {
+      "measured": 167,
+      "target_rate": 0.17365269461077845,
+      "stop_rate": 0.8203592814371258,
+      "win_rate": 0.17964071856287425,
+      "mean_return": 0.0014442657604490402
+     },
+     "validation": {
+      "measured": 46,
+      "target_rate": 0.10869565217391304,
+      "stop_rate": 0.8913043478260869,
+      "win_rate": 0.10869565217391304,
+      "mean_return": -0.01369580955080657
+     },
+     "holdout_exposed": {
+      "measured": 123,
+      "target_rate": 0.16260162601626016,
+      "stop_rate": 0.8292682926829268,
+      "win_rate": 0.16260162601626016,
+      "mean_return": 0.00020604935351984703
+     }
+    },
+    {
+     "condition": "drawdown=q2 & market_return4=q1",
+     "development": {
+      "measured": 164,
+      "target_rate": 0.16463414634146342,
+      "stop_rate": 0.823170731707317,
+      "win_rate": 0.17682926829268292,
+      "mean_return": 0.0008216778267485447
+     },
+     "validation": {
+      "measured": 78,
+      "target_rate": 0.08974358974358974,
+      "stop_rate": 0.9102564102564102,
+      "win_rate": 0.08974358974358974,
+      "mean_return": -0.012466038334093932
+     },
+     "holdout_exposed": {
+      "measured": 91,
+      "target_rate": 0.08791208791208792,
+      "stop_rate": 0.9120879120879121,
+      "win_rate": 0.08791208791208792,
+      "mean_return": -0.014222618756092358
+     }
+    },
+    {
+     "condition": "rebound=q3 & sma_gap=q2",
+     "development": {
+      "measured": 164,
+      "target_rate": 0.17073170731707318,
+      "stop_rate": 0.8292682926829268,
+      "win_rate": 0.17073170731707318,
+      "mean_return": 0.0007484026779164462
+     },
+     "validation": {
+      "measured": 44,
+      "target_rate": 0.09090909090909091,
+      "stop_rate": 0.9090909090909091,
+      "win_rate": 0.09090909090909091,
+      "mean_return": -0.012187919838781945
+     },
+     "holdout_exposed": {
+      "measured": 93,
+      "target_rate": 0.07526881720430108,
+      "stop_rate": 0.9247311827956989,
+      "win_rate": 0.07526881720430108,
+      "mean_return": -0.017354823906908172
+     }
+    },
+    {
+     "condition": "drawdown=q3 & market_return4=q3",
+     "development": {
+      "measured": 151,
+      "target_rate": 0.15894039735099338,
+      "stop_rate": 0.8344370860927153,
+      "win_rate": 0.16556291390728478,
+      "mean_return": 0.00021048745228058625
+     },
+     "validation": {
+      "measured": 13,
+      "target_rate": 0.07692307692307693,
+      "stop_rate": 0.9230769230769231,
+      "win_rate": 0.07692307692307693,
+      "mean_return": -0.02097668532862949
+     },
+     "holdout_exposed": {
+      "measured": 75,
+      "target_rate": 0.08,
+      "stop_rate": 0.92,
+      "win_rate": 0.08,
+      "mean_return": -0.01673985854232705
+     }
+    },
+    {
+     "condition": "drawdown=q2 & market_breadth=q2",
+     "development": {
+      "measured": 162,
+      "target_rate": 0.15432098765432098,
+      "stop_rate": 0.845679012345679,
+      "win_rate": 0.15432098765432098,
+      "mean_return": 0.00011189317635889944
+     },
+     "validation": {
+      "measured": 55,
+      "target_rate": 0.05454545454545454,
+      "stop_rate": 0.9454545454545454,
+      "win_rate": 0.05454545454545454,
+      "mean_return": -0.018538516477910456
+     },
+     "holdout_exposed": {
+      "measured": 166,
+      "target_rate": 0.1144578313253012,
+      "stop_rate": 0.8855421686746988,
+      "win_rate": 0.1144578313253012,
+      "mean_return": -0.00889195794727928
+     }
+    },
+    {
+     "condition": "turnover_ratio=q5 & market_breadth=q4",
+     "development": {
+      "measured": 156,
+      "target_rate": 0.14102564102564102,
+      "stop_rate": 0.8589743589743589,
+      "win_rate": 0.14102564102564102,
+      "mean_return": 3.4315516005798494e-05
+     },
+     "validation": {
+      "measured": 50,
+      "target_rate": 0.14,
+      "stop_rate": 0.86,
+      "win_rate": 0.14,
+      "mean_return": 0.0014636995949991126
+     },
+     "holdout_exposed": {
+      "measured": 121,
+      "target_rate": 0.06611570247933884,
+      "stop_rate": 0.9338842975206612,
+      "win_rate": 0.06611570247933884,
+      "mean_return": -0.01721475667767605
+     }
+    },
+    {
+     "condition": "turnover_ratio=q5 & market_return4=q5",
+     "development": {
+      "measured": 163,
+      "target_rate": 0.1411042944785276,
+      "stop_rate": 0.8588957055214724,
+      "win_rate": 0.1411042944785276,
+      "mean_return": -0.0001614019386386375
+     },
+     "validation": {
+      "measured": 0,
+      "target_rate": null,
+      "stop_rate": null,
+      "win_rate": null,
+      "mean_return": null
+     },
+     "holdout_exposed": {
+      "measured": 145,
+      "target_rate": 0.09655172413793103,
+      "stop_rate": 0.903448275862069,
+      "win_rate": 0.09655172413793103,
+      "mean_return": -0.003965179706938883
+     }
+    },
+    {
+     "condition": "rebound=q2 & market_return4=q3",
+     "development": {
+      "measured": 164,
+      "target_rate": 0.1524390243902439,
+      "stop_rate": 0.8414634146341463,
+      "win_rate": 0.15853658536585366,
+      "mean_return": -0.00037426918244410886
+     },
+     "validation": {
+      "measured": 16,
+      "target_rate": 0.0625,
+      "stop_rate": 0.9375,
+      "win_rate": 0.0625,
+      "mean_return": -0.02266855682951148
+     },
+     "holdout_exposed": {
+      "measured": 87,
+      "target_rate": 0.08045977011494253,
+      "stop_rate": 0.896551724137931,
+      "win_rate": 0.08045977011494253,
+      "mean_return": -0.015901817926288864
+     }
+    },
+    {
+     "condition": "drawdown=q2 & market_return4=q4",
+     "development": {
+      "measured": 160,
+      "target_rate": 0.1625,
+      "stop_rate": 0.8375,
+      "win_rate": 0.1625,
+      "mean_return": -0.0006657768809534455
+     },
+     "validation": {
+      "measured": 30,
+      "target_rate": 0.06666666666666667,
+      "stop_rate": 0.9333333333333333,
+      "win_rate": 0.06666666666666667,
+      "mean_return": -0.019617742987606046
+     },
+     "holdout_exposed": {
+      "measured": 143,
+      "target_rate": 0.2517482517482518,
+      "stop_rate": 0.7412587412587412,
+      "win_rate": 0.2517482517482518,
+      "mean_return": 0.015482424073670316
+     }
+    }
+   ],
+   "bottom_by_development_mean": [
+    {
+     "condition": "rebound=q4 & market_breadth=q3",
+     "development": {
+      "measured": 151,
+      "target_rate": 0.046357615894039736,
+      "stop_rate": 0.9536423841059603,
+      "win_rate": 0.046357615894039736,
+      "mean_return": -0.020698438783216058
+     },
+     "validation": {
+      "measured": 48,
+      "target_rate": 0.10416666666666667,
+      "stop_rate": 0.8958333333333334,
+      "win_rate": 0.10416666666666667,
+      "mean_return": -0.009351279793942617
+     },
+     "holdout_exposed": {
+      "measured": 134,
+      "target_rate": 0.06716417910447761,
+      "stop_rate": 0.9328358208955224,
+      "win_rate": 0.06716417910447761,
+      "mean_return": -0.015112479636732989
+     }
+    },
+    {
+     "condition": "sma_gap=q5 & market_breadth=q1",
+     "development": {
+      "measured": 151,
+      "target_rate": 0.039735099337748346,
+      "stop_rate": 0.9602649006622517,
+      "win_rate": 0.039735099337748346,
+      "mean_return": -0.020813134654914668
+     },
+     "validation": {
+      "measured": 82,
+      "target_rate": 0.0975609756097561,
+      "stop_rate": 0.9024390243902439,
+      "win_rate": 0.0975609756097561,
+      "mean_return": -0.009266264316984749
+     },
+     "holdout_exposed": {
+      "measured": 113,
+      "target_rate": 0.1415929203539823,
+      "stop_rate": 0.8584070796460177,
+      "win_rate": 0.1415929203539823,
+      "mean_return": 0.0015228598092953875
+     }
+    },
+    {
+     "condition": "turnover_ratio=q4 & market_breadth=q1",
+     "development": {
+      "measured": 156,
+      "target_rate": 0.04487179487179487,
+      "stop_rate": 0.9551282051282052,
+      "win_rate": 0.04487179487179487,
+      "mean_return": -0.020831006352624446
+     },
+     "validation": {
+      "measured": 72,
+      "target_rate": 0.16666666666666666,
+      "stop_rate": 0.8333333333333334,
+      "win_rate": 0.16666666666666666,
+      "mean_return": 0.005603454139677868
+     },
+     "holdout_exposed": {
+      "measured": 119,
+      "target_rate": 0.16806722689075632,
+      "stop_rate": 0.8319327731092437,
+      "win_rate": 0.16806722689075632,
+      "mean_return": 0.0047109701723565
+     }
+    },
+    {
+     "condition": "drawdown=q5 & sma_gap=q5",
+     "development": {
+      "measured": 266,
+      "target_rate": 0.045112781954887216,
+      "stop_rate": 0.9548872180451128,
+      "win_rate": 0.045112781954887216,
+      "mean_return": -0.021333471314901178
+     },
+     "validation": {
+      "measured": 148,
+      "target_rate": 0.11486486486486487,
+      "stop_rate": 0.8851351351351351,
+      "win_rate": 0.11486486486486487,
+      "mean_return": -0.004831959300670455
+     },
+     "holdout_exposed": {
+      "measured": 434,
+      "target_rate": 0.0967741935483871,
+      "stop_rate": 0.9032258064516129,
+      "win_rate": 0.0967741935483871,
+      "mean_return": -0.007460491628543138
+     }
+    },
+    {
+     "condition": "drawdown=q4 & market_breadth=q1",
+     "development": {
+      "measured": 174,
+      "target_rate": 0.05172413793103448,
+      "stop_rate": 0.9482758620689655,
+      "win_rate": 0.05172413793103448,
+      "mean_return": -0.021359175792040185
+     },
+     "validation": {
+      "measured": 59,
+      "target_rate": 0.11864406779661017,
+      "stop_rate": 0.8813559322033898,
+      "win_rate": 0.11864406779661017,
+      "mean_return": -0.007447420601401141
+     },
+     "holdout_exposed": {
+      "measured": 85,
+      "target_rate": 0.11764705882352941,
+      "stop_rate": 0.8823529411764706,
+      "win_rate": 0.11764705882352941,
+      "mean_return": -0.006798762090992654
+     }
+    }
+   ],
+   "validation_positive_share_of_top15": 0.06666666666666667
+  }
+ },
+ "holdout_exposed": true,
+ "earnings_verified": false,
+ "sector_verified": false,
+ "warning": "Owner-requested exit variants compared separately; the frozen grid is unchanged. Conditions are ranked on development data only, with many comparisons (multiple-testing risk); validation and exposed-holdout figures are descriptive. Events overlap; no capital allocation. Exploratory only, no recommendations."
+}

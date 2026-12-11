@@ -43,6 +43,8 @@ def check(code,bars,info,attention,calendar,trend,names,recent_weeks=8):
 
 def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=40)
+    for x in rows:
+        for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
     last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
     bars=weekly(rows,calendar,last_week)
     mapping=json.loads(Path("research/status/industry_mapping.json").read_text())

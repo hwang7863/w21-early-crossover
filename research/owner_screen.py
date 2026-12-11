@@ -59,7 +59,11 @@ def main():
     named=[]
     for c in wanted:
         code=next((k for k in bars if k.split(":")[1]==c),None)
-        named.append(check(code,bars[code],info,attention,calendar,trend,names) if code else dict(code=c,status="not_found"))
+        r=check(code,bars[code],info,attention,calendar,trend,names) if code else dict(code=c,status="not_found")
+        if code:
+            daily=sorted((x for x in rows if x["code"]==code),key=lambda x:x["date"])[-30:]
+            r["daily"]=[dict(date=str(x["date"]),open=x["open"],high=x["high"],low=x["low"],close=x["close"],turnover=x["turnover"]) for x in daily]
+        named.append(r)
     matches=[]
     for code,b in bars.items():
         r=check(code,b,info,attention,calendar,trend,names,recent_weeks=3)

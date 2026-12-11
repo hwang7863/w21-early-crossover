@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-11T03:07:29.473688+00:00",
+ "checked_at_utc": "2026-12-11T03:12:34.265309+00:00",
  "latest_paired_date": "2026-12-10",
  "latest_completed_week": "2026-12-04",
  "price_basis": "raw",
@@ -204,7 +204,249 @@
    "latest_cross": null,
    "ma_stack_signals": [],
    "meets_all_latest_week": false,
-   "attention_sessions_20d": 1
+   "attention_sessions_20d": 1,
+   "daily": [
+    {
+     "date": "2026-10-30",
+     "open": 47900.0,
+     "high": 48900.0,
+     "low": 44400.0,
+     "close": 44600.0,
+     "turnover": 2243830450.0
+    },
+    {
+     "date": "2026-11-02",
+     "open": 43150.0,
+     "high": 47750.0,
+     "low": 43150.0,
+     "close": 46750.0,
+     "turnover": 1415928675.0
+    },
+    {
+     "date": "2026-11-03",
+     "open": 45550.0,
+     "high": 45600.0,
+     "low": 42300.0,
+     "close": 42650.0,
+     "turnover": 1924784600.0
+    },
+    {
+     "date": "2026-11-04",
+     "open": 43750.0,
+     "high": 44000.0,
+     "low": 40450.0,
+     "close": 42350.0,
+     "turnover": 2607731375.0
+    },
+    {
+     "date": "2026-11-05",
+     "open": 42050.0,
+     "high": 42800.0,
+     "low": 37950.0,
+     "close": 38250.0,
+     "turnover": 2730061825.0
+    },
+    {
+     "date": "2026-11-06",
+     "open": 32850.0,
+     "high": 38300.0,
+     "low": 32700.0,
+     "close": 36600.0,
+     "turnover": 2197740250.0
+    },
+    {
+     "date": "2026-11-09",
+     "open": 35000.0,
+     "high": 37250.0,
+     "low": 33350.0,
+     "close": 34300.0,
+     "turnover": 2005804200.0
+    },
+    {
+     "date": "2026-11-10",
+     "open": 35750.0,
+     "high": 37400.0,
+     "low": 35450.0,
+     "close": 36500.0,
+     "turnover": 1186360775.0
+    },
+    {
+     "date": "2026-11-11",
+     "open": 37550.0,
+     "high": 40400.0,
+     "low": 37450.0,
+     "close": 39550.0,
+     "turnover": 2122526100.0
+    },
+    {
+     "date": "2026-11-12",
+     "open": 39600.0,
+     "high": 40900.0,
+     "low": 37600.0,
+     "close": 38700.0,
+     "turnover": 2047005875.0
+    },
+    {
+     "date": "2026-11-13",
+     "open": 39450.0,
+     "high": 44950.0,
+     "low": 39450.0,
+     "close": 42150.0,
+     "turnover": 4927413125.0
+    },
+    {
+     "date": "2026-11-16",
+     "open": 44150.0,
+     "high": 45200.0,
+     "low": 41450.0,
+     "close": 41450.0,
+     "turnover": 2852772150.0
+    },
+    {
+     "date": "2026-11-17",
+     "open": 41050.0,
+     "high": 43400.0,
+     "low": 40150.0,
+     "close": 41850.0,
+     "turnover": 2709842975.0
+    },
+    {
+     "date": "2026-11-18",
+     "open": 41750.0,
+     "high": 45150.0,
+     "low": 40650.0,
+     "close": 43900.0,
+     "turnover": 3210663950.0
+    },
+    {
+     "date": "2026-11-19",
+     "open": 43500.0,
+     "high": 43950.0,
+     "low": 41525.0,
+     "close": 42850.0,
+     "turnover": 1608539700.0
+    },
+    {
+     "date": "2026-11-20",
+     "open": 40700.0,
+     "high": 41950.0,
+     "low": 38000.0,
+     "close": 38550.0,
+     "turnover": 2049455175.0
+    },
+    {
+     "date": "2026-11-23",
+     "open": 36800.0,
+     "high": 40700.0,
+     "low": 36800.0,
+     "close": 39500.0,
+     "turnover": 1985731125.0
+    },
+    {
+     "date": "2026-11-24",
+     "open": 41300.0,
+     "high": 51300.0,
+     "low": 41300.0,
+     "close": 51300.0,
+     "turnover": 11092056775.0
+    },
+    {
+     "date": "2026-11-25",
+     "open": 53000.0,
+     "high": 56800.0,
+     "low": 52400.0,
+     "close": 54500.0,
+     "turnover": 20765974800.0
+    },
+    {
+     "date": "2026-11-26",
+     "open": 54300.0,
+     "high": 55900.0,
+     "low": 53100.0,
+     "close": 53800.0,
+     "turnover": 7196429900.0
+    },
+    {
+     "date": "2026-11-27",
+     "open": 55200.0,
+     "high": 61000.0,
+     "low": 55200.0,
+     "close": 57300.0,
+     "turnover": 18340692500.0
+    },
+    {
+     "date": "2026-11-30",
+     "open": 62600.0,
+     "high": 66200.0,
+     "low": 60500.0,
+     "close": 63200.0,
+     "turnover": 15199178900.0
+    },
+    {
+     "date": "2026-12-01",
+     "open": 60700.0,
+     "high": 63700.0,
+     "low": 60100.0,
+     "close": 61600.0,
+     "turnover": 7150224450.0
+    },
+    {
+     "date": "2026-12-02",
+     "open": 63000.0,
+     "high": 65300.0,
+     "low": 61300.0,
+     "close": 62400.0,
+     "turnover": 7228649600.0
+    },
+    {
+     "date": "2026-12-03",
+     "open": 61100.0,
+     "high": 62600.0,
+     "low": 59300.0,
+     "close": 61000.0,
+     "turnover": 8663960650.0
+    },
+    {
+     "date": "2026-12-04",
+     "open": 60600.0,
+     "high": 60600.0,
+     "low": 52700.0,
+     "close": 53700.0,
+     "turnover": 10553358850.0
+    },
+    {
+     "date": "2026-12-07",
+     "open": 56000.0,
+     "high": 58400.0,
+     "low": 54000.0,
+     "close": 55200.0,
+     "turnover": 5593886300.0
+    },
+    {
+     "date": "2026-12-08",
+     "open": 56100.0,
+     "high": 58200.0,
+     "low": 54400.0,
+     "close": 57900.0,
+     "turnover": 4561315350.0
+    },
+    {
+     "date": "2026-12-09",
+     "open": 57600.0,
+     "high": 61500.0,
+     "low": 56400.0,
+     "close": 58600.0,
+     "turnover": 6924620950.0
+    },
+    {
+     "date": "2026-12-10",
+     "open": 65500.0,
+     "high": 76100.0,
+     "low": 65200.0,
+     "close": 70800.0,
+     "turnover": 95407544800.0
+    }
+   ]
   },
   {
    "code": "KOSDAQ:160190",
@@ -417,241 +659,249 @@
    "latest_cross": null,
    "ma_stack_signals": [],
    "meets_all_latest_week": false,
-   "attention_sessions_20d": 0
-  },
-  {
-   "code": "KOSDAQ:218410",
-   "name": "RFHIC",
-   "weeks": [
+   "attention_sessions_20d": 0,
+   "daily": [
     {
-     "week": "2026-10-16",
-     "close": 50300.0,
-     "turnover_ratio": 0.89,
-     "week_return": -0.1402,
-     "phase_20": "cross",
-     "sma5": 57900.0,
-     "sma20": 55980.0,
-     "drawdown": 0.727,
-     "rebound": 0.45,
-     "base_reversal": true,
-     "phase_21": "cross",
-     "sma21": 57604.8,
-     "ma5": 57900.0,
-     "ma10": 53375.0,
-     "ma20": 55980.0,
-     "ma60": 54093.3,
-     "above": [
-      10,
-      20,
-      60
-     ],
-     "sector_kind": "middle",
-     "attention_20d": true,
-     "volume_rebound_4w": false,
-     "index_above_ma20": false,
-     "index_above_ma100": false
+     "date": "2026-10-30",
+     "open": 17690.0,
+     "high": 17920.0,
+     "low": 16950.0,
+     "close": 17300.0,
+     "turnover": 1668724865.0
     },
     {
-     "week": "2026-10-23",
-     "close": 45350.0,
-     "turnover_ratio": 0.61,
-     "week_return": -0.0984,
-     "phase_20": "none",
-     "sma5": 54950.0,
-     "sma20": 54107.5,
-     "drawdown": 0.727,
-     "rebound": 0.307,
-     "base_reversal": true,
-     "phase_21": "none",
-     "sma21": 55473.8,
-     "ma5": 54950.0,
-     "ma10": 52590.0,
-     "ma20": 54107.5,
-     "ma60": 54410.8,
-     "above": [
-      10,
-      20,
-      60
-     ],
-     "sector_kind": "middle",
-     "attention_20d": false,
-     "volume_rebound_4w": false,
-     "index_above_ma20": false,
-     "index_above_ma100": false
+     "date": "2026-11-02",
+     "open": 17240.0,
+     "high": 17530.0,
+     "low": 16910.0,
+     "close": 16930.0,
+     "turnover": 2441380790.0
     },
     {
-     "week": "2026-10-30",
-     "close": 49500.0,
-     "turnover_ratio": 1.81,
-     "week_return": 0.0915,
-     "phase_20": "none",
-     "sma5": 53130.0,
-     "sma20": 52732.5,
-     "drawdown": 0.727,
-     "rebound": 0.427,
-     "base_reversal": true,
-     "phase_21": "none",
-     "sma21": 53888.1,
-     "ma5": 53130.0,
-     "ma10": 52825.0,
-     "ma20": 52732.5,
-     "ma60": 54774.2,
-     "above": [
-      10,
-      20
-     ],
-     "sector_kind": "middle",
-     "attention_20d": true,
-     "volume_rebound_4w": false,
-     "index_above_ma20": false,
-     "index_above_ma100": false
+     "date": "2026-11-03",
+     "open": 16420.0,
+     "high": 16790.0,
+     "low": 15970.0,
+     "close": 16310.0,
+     "turnover": 1462829140.0
     },
     {
-     "week": "2026-11-06",
-     "close": 37200.0,
-     "turnover_ratio": 0.74,
-     "week_return": -0.2485,
-     "phase_20": "none",
-     "sma5": 48170.0,
-     "sma20": 50937.5,
-     "drawdown": 0.729,
-     "rebound": 0.081,
-     "base_reversal": false,
-     "phase_21": "none",
-     "sma21": 51992.9,
-     "ma5": 48170.0,
-     "ma10": 51865.0,
-     "ma20": 50937.5,
-     "ma60": 54884.2,
-     "above": [],
-     "sector_kind": "middle",
-     "attention_20d": true,
-     "volume_rebound_4w": false,
-     "index_above_ma20": false,
-     "index_above_ma100": false
+     "date": "2026-11-04",
+     "open": 16470.0,
+     "high": 16800.0,
+     "low": 15290.0,
+     "close": 16090.0,
+     "turnover": 2585457860.0
     },
     {
-     "week": "2026-11-13",
-     "close": 54600.0,
-     "turnover_ratio": 1.95,
-     "week_return": 0.4677,
-     "phase_20": "none",
-     "sma5": 47390.0,
-     "sma20": 50637.5,
-     "drawdown": 0.676,
-     "rebound": 0.587,
-     "base_reversal": true,
-     "phase_21": "none",
-     "sma21": 51111.9,
-     "ma5": 47390.0,
-     "ma10": 52495.0,
-     "ma20": 50637.5,
-     "ma60": 55260.0,
-     "above": [],
-     "sector_kind": "laggard",
-     "attention_20d": true,
-     "volume_rebound_4w": false,
-     "index_above_ma20": false,
-     "index_above_ma100": false
+     "date": "2026-11-05",
+     "open": 16120.0,
+     "high": 16200.0,
+     "low": 14370.0,
+     "close": 14410.0,
+     "turnover": 1897393380.0
     },
     {
-     "week": "2026-11-20",
-     "close": 52200.0,
-     "turnover_ratio": 1.25,
-     "week_return": -0.044,
-     "phase_20": "none",
-     "sma5": 47770.0,
-     "sma20": 50357.5,
-     "drawdown": 0.675,
-     "rebound": 0.517,
-     "base_reversal": true,
-     "phase_21": "none",
-     "sma21": 50711.9,
-     "ma5": 47770.0,
-     "ma10": 52835.0,
-     "ma20": 50357.5,
-     "ma60": 55641.7,
-     "above": [],
-     "sector_kind": "leader",
-     "attention_20d": true,
-     "volume_rebound_4w": false,
-     "index_above_ma20": false,
-     "index_above_ma100": false
+     "date": "2026-11-06",
+     "open": 13000.0,
+     "high": 14560.0,
+     "low": 12750.0,
+     "close": 14180.0,
+     "turnover": 1885973975.0
     },
     {
-     "week": "2026-11-27",
-     "close": 66200.0,
-     "turnover_ratio": 2.37,
-     "week_return": 0.2682,
-     "phase_20": "cross",
-     "sma5": 51940.0,
-     "sma20": 51062.5,
-     "drawdown": 0.641,
-     "rebound": 0.924,
-     "base_reversal": true,
-     "phase_21": "cross",
-     "sma21": 51111.9,
-     "ma5": 51940.0,
-     "ma10": 53445.0,
-     "ma20": 51062.5,
-     "ma60": 56263.3,
-     "above": [
-      20
-     ],
-     "sector_kind": "leader",
-     "attention_20d": true,
-     "volume_rebound_4w": true,
-     "index_above_ma20": true,
-     "index_above_ma100": false
+     "date": "2026-11-09",
+     "open": 14160.0,
+     "high": 14300.0,
+     "low": 13530.0,
+     "close": 13610.0,
+     "turnover": 1201377550.0
     },
     {
-     "week": "2026-12-04",
-     "close": 65600.0,
-     "turnover_ratio": 2.41,
-     "week_return": -0.0091,
-     "phase_20": "none",
-     "sma5": 55160.0,
-     "sma20": 52030.0,
-     "drawdown": 0.609,
-     "rebound": 0.907,
-     "base_reversal": true,
-     "phase_21": "none",
-     "sma21": 51754.8,
-     "ma5": 55160.0,
-     "ma10": 54145.0,
-     "ma20": 52030.0,
-     "ma60": 56876.7,
-     "above": [
-      10,
-      20
-     ],
-     "sector_kind": "leader",
-     "attention_20d": true,
-     "volume_rebound_4w": true,
-     "index_above_ma20": true,
-     "index_above_ma100": false
+     "date": "2026-11-10",
+     "open": 13920.0,
+     "high": 14750.0,
+     "low": 13590.0,
+     "close": 13790.0,
+     "turnover": 3894186435.0
+    },
+    {
+     "date": "2026-11-11",
+     "open": 13790.0,
+     "high": 15160.0,
+     "low": 13790.0,
+     "close": 14540.0,
+     "turnover": 9165292520.0
+    },
+    {
+     "date": "2026-11-12",
+     "open": 14530.0,
+     "high": 14740.0,
+     "low": 13770.0,
+     "close": 14250.0,
+     "turnover": 2483970705.0
+    },
+    {
+     "date": "2026-11-13",
+     "open": 14370.0,
+     "high": 16290.0,
+     "low": 14370.0,
+     "close": 15180.0,
+     "turnover": 5574138635.0
+    },
+    {
+     "date": "2026-11-16",
+     "open": 15840.0,
+     "high": 15940.0,
+     "low": 14390.0,
+     "close": 14390.0,
+     "turnover": 2754802740.0
+    },
+    {
+     "date": "2026-11-17",
+     "open": 14210.0,
+     "high": 14590.0,
+     "low": 13590.0,
+     "close": 13590.0,
+     "turnover": 1687286655.0
+    },
+    {
+     "date": "2026-11-18",
+     "open": 13880.0,
+     "high": 14930.0,
+     "low": 13780.0,
+     "close": 14650.0,
+     "turnover": 2473054990.0
+    },
+    {
+     "date": "2026-11-19",
+     "open": 14600.0,
+     "high": 14940.0,
+     "low": 13910.0,
+     "close": 14790.0,
+     "turnover": 1681158240.0
+    },
+    {
+     "date": "2026-11-20",
+     "open": 14030.0,
+     "high": 14600.0,
+     "low": 13520.0,
+     "close": 13650.0,
+     "turnover": 1397372905.0
+    },
+    {
+     "date": "2026-11-23",
+     "open": 13100.0,
+     "high": 14970.0,
+     "low": 13080.0,
+     "close": 14590.0,
+     "turnover": 3682201015.0
+    },
+    {
+     "date": "2026-11-24",
+     "open": 15110.0,
+     "high": 17330.0,
+     "low": 15010.0,
+     "close": 16960.0,
+     "turnover": 8918490250.0
+    },
+    {
+     "date": "2026-11-25",
+     "open": 16700.0,
+     "high": 17340.0,
+     "low": 15550.0,
+     "close": 17310.0,
+     "turnover": 6120943235.0
+    },
+    {
+     "date": "2026-11-26",
+     "open": 17310.0,
+     "high": 18670.0,
+     "low": 17280.0,
+     "close": 17700.0,
+     "turnover": 7380585770.0
+    },
+    {
+     "date": "2026-11-27",
+     "open": 18450.0,
+     "high": 19375.0,
+     "low": 18040.0,
+     "close": 19040.0,
+     "turnover": 6618347210.0
+    },
+    {
+     "date": "2026-11-30",
+     "open": 20900.0,
+     "high": 22450.0,
+     "low": 20000.0,
+     "close": 21400.0,
+     "turnover": 12174748800.0
+    },
+    {
+     "date": "2026-12-01",
+     "open": 20700.0,
+     "high": 21750.0,
+     "low": 20000.0,
+     "close": 20700.0,
+     "turnover": 6863901900.0
+    },
+    {
+     "date": "2026-12-02",
+     "open": 21350.0,
+     "high": 25100.0,
+     "low": 21000.0,
+     "close": 21650.0,
+     "turnover": 15203292300.0
+    },
+    {
+     "date": "2026-12-03",
+     "open": 22250.0,
+     "high": 23700.0,
+     "low": 21900.0,
+     "close": 23350.0,
+     "turnover": 7753883050.0
+    },
+    {
+     "date": "2026-12-04",
+     "open": 23100.0,
+     "high": 23100.0,
+     "low": 20600.0,
+     "close": 20600.0,
+     "turnover": 6872149975.0
+    },
+    {
+     "date": "2026-12-07",
+     "open": 21900.0,
+     "high": 22450.0,
+     "low": 20800.0,
+     "close": 21150.0,
+     "turnover": 5142105175.0
+    },
+    {
+     "date": "2026-12-08",
+     "open": 21150.0,
+     "high": 22700.0,
+     "low": 20850.0,
+     "close": 22450.0,
+     "turnover": 4566187775.0
+    },
+    {
+     "date": "2026-12-09",
+     "open": 22650.0,
+     "high": 24850.0,
+     "low": 22400.0,
+     "close": 23800.0,
+     "turnover": 8845301350.0
+    },
+    {
+     "date": "2026-12-10",
+     "open": 25000.0,
+     "high": 25950.0,
+     "low": 23800.0,
+     "close": 25300.0,
+     "turnover": 10433183825.0
     }
-   ],
-   "latest_cross": {
-    "week": "2026-11-27",
-    "medium": 21
-   },
-   "ma_stack_signals": [
-    {
-     "week": "2026-10-16",
-     "type": "x20"
-    },
-    {
-     "week": "2026-10-16",
-     "type": "all_above"
-    },
-    {
-     "week": "2026-12-04",
-     "type": "x10"
-    }
-   ],
-   "meets_all_latest_week": true,
-   "attention_sessions_20d": 7
+   ]
   }
  ],
  "matches_all_conditions": [

@@ -53,3 +53,13 @@ class TestWeeklyShape(unittest.TestCase):
     def test_short_history_none(self):
         from research.exploratory_breakout import shape_at
         b=self.bars([100]*10);self.assertIsNone(shape_at(b,b[-1]["week"]))
+
+class TestSequential(unittest.TestCase):
+    def test_one_position_at_a_time(self):
+        from datetime import date,timedelta
+        from research.exploratory_breakout import sequential
+        cal=[date(2024,1,1)+timedelta(days=i) for i in range(30)]
+        ev=lambda d,n,s:dict(entry_date=str(cal[d]),surge=3,name="x",outcomes={"t20_w10":dict(status="measured",net=n,sessions=s)})
+        r=sequential([ev(0,.2,5),ev(3,-.1,2),ev(6,-.1,2)],cal)
+        self.assertEqual(r["trades"],2);self.assertAlmostEqual(r["final_multiple"],1.2*0.9)
+        self.assertAlmostEqual(r["max_drawdown"],.1)

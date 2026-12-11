@@ -40,3 +40,8 @@ Owner clarified the two stocks were examples of the entry moment. Added breakout
 picture at the last completed week before the breakout (flat 5w bottom, narrowing 5w/20w gap, 5w within 3% of the 10w
 line), with leader / volume-rebound / attention variants. Shape thresholds reuse the MA-stack study; nothing tuned to
 results. Past periods are already exposed; this is exploratory only.
+
+### 2026-12-11 — breakout: lower entry limits, 5% weekly stop, sequential one-position simulation
+To test "lose less": entry limits at box high x1.05 and x1.03 (confirmed mode), a weekly-close -5% stop, and a
+sequential all-capital one-position simulation per calendar year (owner asked for a compounded 1-year figure from 20M KRW).
+Many variants are compared on exposed data; any best variant is optimistic and needs unseen 2019-2020 and forward data.

@@ -14,7 +14,7 @@ One trigger per stock per 20 sessions. Exploratory; owner-described, compared se
 import json
 from bisect import bisect_right
 from collections import defaultdict
-from datetime import datetime,timezone,timedelta
+from datetime import datetime,timezone,timedelta,date
 from pathlib import Path
 from statistics import mean
 from .exploratory_events import load,END
@@ -24,7 +24,9 @@ from .exploratory_leaders import attention_days,peer_kinds,volume_rebound
 from .weekly import weekly,week_end
 
 BOX=12;RANGE=.45;BOTTOM=.30;LOOKBACK=300;SURGE=3.0;LIMIT=1.10;WINDOW=5;COOLDOWN=20;HOLD=30;COST=.005
-STOPS={"t20_nostop":None,"t20_s5":("daily",.05),"t20_w7":("weekly",.07),"t20_w10":("weekly",.10)}
+STOPS={"t20_nostop":None,"t20_s5":("daily",.05),"t20_w5":("weekly",.05),"t20_w7":("weekly",.07),"t20_w10":("weekly",.10)}
+MODES=("intraday","confirmed","confirmed_l105","confirmed_l103")
+LIMITS={"intraday":LIMIT,"confirmed":LIMIT,"confirmed_l105":1.05,"confirmed_l103":1.03}
 FIRST="2021-12-01"
 
 def triggers(series,first=FIRST):
@@ -95,9 +97,28 @@ def shape_at(b,week):
     flat=max(m5[:7])/min(m5[:7])-1<=.12 and m5[6]>=m5[0]*.95
     return flat and g[0]<g[1]<g[2] and m5[-1]>=ma(i,10)*.97
 
+def sequential(events,calendar,policy="t20_w10",capital=1.0):
+    """One position at a time, all capital, in entry-date order; a signal is taken only when no position is
+    open on its entry date. Same-day ties go to the larger turnover surge (known at the signal). Returns
+    compounded growth per calendar year and overall. Exploratory; ignores slippage beyond the 0.5% cost."""
+    pos={d:i for i,d in enumerate(calendar)}
+    ds=sorted((e for e in events if e["outcomes"][policy]["status"]=="measured"),key=lambda e:(e["entry_date"],-e["surge"]))
+    free_from=-1;trades=[];equity=capital;peak=capital;mdd=0
+    for e in ds:
+        i=pos.get(date.fromisoformat(e["entry_date"]))
+        if i is None or i<=free_from:continue
+        o=e["outcomes"][policy];free_from=i+o["sessions"]
+        equity*=1+o["net"];peak=max(peak,equity);mdd=max(mdd,1-equity/peak)
+        trades.append(dict(year=e["entry_date"][:4],net=o["net"],name=e["name"],entry_date=e["entry_date"]))
+    years={}
+    for t in trades:
+        y=years.setdefault(t["year"],dict(trades=0,growth=1.0,targets=0))
+        y["trades"]+=1;y["growth"]*=1+t["net"];y["targets"]+=t["net"]>=.19
+    return dict(policy=policy,trades=len(trades),final_multiple=equity/capital,max_drawdown=mdd,years=years,last_trades=trades[-15:])
+
 def summarize(events):
     out=[]
-    for mode in ("intraday","confirmed"):
+    for mode in MODES:
         for name,keep in COHORTS:
             for period in ("all_periods","development","validation","holdout_exposed"):
                 ds=[e for e in events if e["mode"]==mode and keep(e) and (period=="all_periods" or e["period"]==period)]
@@ -130,9 +151,10 @@ def main():
             base=dict(code=code,name=names.get(code),date=str(day),period=period_of(day),**{k:v for k,v in trig.items() if k!="index"},
                 kind=info(code,prev_week)["kind"],weekly_shape=shape_at(bars.get(code,[]),prev_week),
                 volume_rebound=volume_rebound(bars.get(code,[]),prev_week),attention=j>0 and att[j-1]>=window_start,**trend_at(trend,code.split(":")[0],calendar[i-1]))
-            limit=trig["box_high"]*LIMIT
-            for mode,start in (("intraday",t),("confirmed",t+1 if trig["closed_above"] else None)):
+            conf=t+1 if trig["closed_above"] else None
+            for mode,start in (("intraday",t),("confirmed",conf),("confirmed_l105",conf),("confirmed_l103",conf)):
                 if start is None:continue
+                limit=trig["box_high"]*LIMITS[mode]
                 k,entry=fill(series,start,limit)
                 if k is None:continue
                 e=dict(base,mode=mode,entry=entry,entry_date=str(series[k]["date"]),
@@ -143,7 +165,10 @@ def main():
         nostop=e["outcomes"]["t20_nostop"].get("net"),w10=e["outcomes"]["t20_w10"].get("net")) for e in events if e["mode"]=="intraday" and (e["date"]>="2026-09-01" or e["weekly_shape"])]
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",requested_by="owner",price_basis=price_basis(),
         parameters=dict(box_sessions=BOX,max_box_range=RANGE,min_bottom_drawdown=BOTTOM,surge=SURGE,limit=LIMIT,fill_window=WINDOW,cooldown=COOLDOWN,hold=HOLD,cost=COST),
-        signal_counts={m:sum(e["mode"]==m for e in events) for m in ("intraday","confirmed")},groups=summarize(events),recent_intraday_examples=recent[-200:],
+        signal_counts={m:sum(e["mode"]==m for e in events) for m in MODES},groups=summarize(events),
+        sequential={f"{m}|{c}|{p}":sequential([e for e in events if e["mode"]==m and keep(e)],calendar,p)
+            for m in MODES for c,keep in COHORTS if c in ("all","weekly_shape","weekly_shape_attention","weekly_shape_leader_volume")
+            for p in ("t20_w5","t20_w7","t20_w10")},recent_intraday_examples=recent[-200:],
         holdout_exposed=True,earnings_verified=False,sector_verified=False,
         warning="Owner-described breakout entry, compared separately. intraday mode uses the trigger day's full turnover (mild look-ahead); confirmed mode does not. Events overlap. Exploratory only, no recommendations.")
     out=folder/("exploratory_breakout_adjusted.json" if price_basis()=="adjusted" else "exploratory_breakout.json")

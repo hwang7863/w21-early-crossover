@@ -12,6 +12,7 @@ from datetime import datetime,timezone,timedelta
 from pathlib import Path
 from .live_scan import load_recent
 from .weekly import weekly,signal,week_end
+from .exploratory_ma_stack import stack_signals
 from .exploratory_leaders import attention_days,recently_attended,volume_rebound,peer_kinds
 from .exploratory_user_exits import index_trend,trend_at
 
@@ -30,6 +31,9 @@ def check(code,bars,info,attention,calendar,trend,names,recent_weeks=8):
                 row[f"phase_{medium}"]=s["phase"];row["sma5"]=round(s["sma5"],1);row[f"sma{medium}"]=round(s["sma_medium"],1)
                 row["drawdown"]=round(s["drawdown"],3);row["rebound"]=round(s["rebound"],3);row["base_reversal"]=s["base_reversal"]
                 if s["phase"]=="cross" and s["base_reversal"]:cross=dict(week=str(w),medium=medium)
+        closes=[b["close"] for b in bars[:i+1]]
+        for n in (5,10,20,60):row[f"ma{n}"]=round(sum(closes[-n:])/n,1) if len(closes)>=n else None
+        row["above"]=[n for n in (10,20,60) if row["ma5"] and row[f"ma{n}"] and row["ma5"]>row[f"ma{n}"]]
         p=info(code,w);row["sector_kind"]=p["kind"]
         row["attention_20d"]=recently_attended(attention.get(code,[]),calendar,w)
         row["volume_rebound_4w"]=volume_rebound(bars,w)
@@ -37,12 +41,13 @@ def check(code,bars,info,attention,calendar,trend,names,recent_weeks=8):
         out["weeks"].append(row)
     last=out["weeks"][-1]
     out["latest_cross"]=cross
+    out["ma_stack_signals"]=[dict(week=str(w),type=t) for w,t,_ in stack_signals(bars,first=str(bars[max(0,len(bars)-recent_weeks)]["week"]))]
     out["meets_all_latest_week"]=bool(cross and last["sector_kind"]=="leader" and last["attention_20d"] and last["volume_rebound_4w"])
     out["attention_sessions_20d"]=len([d for d in attention.get(code,[]) if d>calendar[-21]]) if len(calendar)>21 else None
     return out
 
 def main():
-    rows,calendar,names,asof,counts,quality=load_recent(weeks=40)
+    rows,calendar,names,asof,counts,quality=load_recent(weeks=70)
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
     last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))

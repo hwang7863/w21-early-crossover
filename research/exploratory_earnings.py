@@ -4,7 +4,7 @@ receipt-specific XBRL standalone quarters (research.xbrl_quarters) known by the 
 Point in time: a quarter counts only from the weekday after its filing (available_on <= signal Friday);
 later restatements never reach back. Consolidated figures first, separate if no consolidated quarter.
 improving = latest quarter's operating profit and revenue both up year over year, or operating profit
-turned positive year over year or quarter over quarter. Unknown (no filings yet) is reported, never false.
+turned positive year over year or quarter over quarter. Unknown (no filings yet, or latest quarter older than MAX_STALE_DAYS) is reported, never false.
 """
 import json
 from collections import defaultdict
@@ -15,7 +15,14 @@ from .exploratory_leaders import build_events,POLICIES
 from .fundamentals import features
 from . import xbrl_quarters
 
-def earnings_lookup(records):
+MAX_STALE_DAYS=200  # latest quarter must have ended within ~6.5 months of the signal (Q4 filings land by ~90 days)
+
+def quarter_end(year,quarter):
+    from calendar import monthrange
+    from datetime import date
+    m=quarter*3;return date(year,m,monthrange(year,m)[1])
+
+def earnings_lookup(records,max_stale_days=MAX_STALE_DAYS):
     by=defaultdict(list)
     for x in records:by[x["code"]].append(x)
     def look(code,asof):
@@ -23,7 +30,10 @@ def earnings_lookup(records):
         if not rs:return None
         for scope in ("CFS","OFS"):
             f=features(rs,code,asof,scope=scope,require_verified=False)
-            if f["status"]=="reported":return f
+            if f["status"]=="reported":
+                from datetime import datetime
+                age=(datetime.strptime(asof,"%Y%m%d").date()-quarter_end(f["year"],f["quarter"])).days
+                return f if age<=max_stale_days else None
         return None
     return look
 

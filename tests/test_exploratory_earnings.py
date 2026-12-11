@@ -19,3 +19,9 @@ class TestEarnings(unittest.TestCase):
         self.assertIsNone(self.look("999999","20241201"))
         self.assertIsNone(ee.classify(None))
 if __name__=="__main__":unittest.main()
+
+class TestStale(unittest.TestCase):
+    def test_old_quarter_is_unknown(self):
+        look=ee.earnings_lookup([q(2023,3,100,10,"20231115"),q(2024,3,120,12,"20241115")])
+        self.assertIsNotNone(look("000001","20250301"))
+        self.assertIsNone(look("000001","20250601"))

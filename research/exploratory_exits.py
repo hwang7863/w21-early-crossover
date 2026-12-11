@@ -48,7 +48,7 @@ def metrics(outcomes):
         mean_return=mean(nets),median_return=median(nets),win_rate=len(wins)/len(nets),
         payoff=mean(wins)/mean(losses) if wins and losses else None,
         target_rate=mean(e["reason"] in ("target","target_gap") for e in measured),
-        stop_rate=mean(e["reason"] in ("stop","stop_gap") for e in measured),
+        stop_rate=mean(e["reason"] in ("stop","stop_gap","weekly_stop") for e in measured),
         stop_gap_rate=mean(e["reason"]=="stop_gap" for e in measured),
         mean_sessions=sessions,return_per_session=mean(nets)/sessions,
         worst_return=min(nets),ambiguous=sum(e["ambiguous"] for e in measured))

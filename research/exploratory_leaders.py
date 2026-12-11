@@ -96,7 +96,8 @@ def summarize(events):
                     policies={n:metrics([e["outcomes"][n] for e in common]) for n in POLICIES}))
     return out
 
-def main():
+def build_events():
+    """Shared by the leader and earnings studies: base cross signals with leader/attention/volume flags and exits."""
     folder=Path("research/status")
     mapping=json.loads((folder/"industry_mapping.json").read_text())
     rows,calendar,names,quality,unpaired=load()
@@ -118,6 +119,11 @@ def main():
             **info(code,week),**trend_at(trend,code.split(":")[0],week))
         e["outcomes"]=run(dict(code=code,week=week),calendar,prices,wk,d["medium"])
         events.append(e)
+    return events,calendar
+
+def main():
+    folder=Path("research/status")
+    events,calendar=build_events()
     recent=[dict(code=e["code"],name=e["name"],week=str(e["week"]),medium=e["medium"],kind=e["kind"],attention=e["attention"],
         volume_rebound=e["volume_rebound"],t20_w10=e["outcomes"]["t20_w10_h30"].get("net"),t20_nostop=e["outcomes"]["t20_nostop_h30"].get("net"))
         for e in events if e["medium"]==21 and e["kind"]=="leader" and e["attention"] and str(e["week"])>="2026-06-01"]

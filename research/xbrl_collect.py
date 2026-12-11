@@ -136,7 +136,7 @@ def main(fetcher=fetch):
     counts=Counter(v["status"] for v in done.values())
     by_year=Counter(v["received"][:4] for v in done.values() if v["status"]=="facts_extracted")
     summary=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),inventory_checked_at=inventory.get("checked_at_utc"),
-        inventory_complete=inventory.get("complete"),eligible=len(total),processed=len(done),remaining=len(total)-sum(1 for x,_ in total if x["rcept_no"] in done),
+        inventory_complete=inventory.get("inventory_complete",inventory.get("complete")),eligible=len(total),processed=len(done),remaining=len(total)-sum(1 for x,_ in total if x["rcept_no"] in done),
         attempted_this_run=attempted,status_counts=dict(counts),facts_by_receipt_year=dict(sorted(by_year.items())),
         verified=False,historical_eligible=False,
         warning="Receipt-specific XBRL facts as filed; the receipt date bounds availability. Fourth-quarter values must be derived (annual minus nine-month cumulative). Scope, restatements and first tradable date still require review.")

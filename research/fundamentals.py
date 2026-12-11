@@ -5,11 +5,11 @@ Never backdate restatements. No predictions or automatic exclusions.
 """
 from math import isfinite
 
-def features(records, code, asof, scope="CFS"):
+def features(records, code, asof, scope="CFS", require_verified=True):
     known={}
     for x in records:
         if x["code"]!=code or x["scope"]!=scope or x["available_on"]>asof: continue
-        if not x.get("receipt") or not x.get("verified"): continue
+        if not x.get("receipt") or (require_verified and not x.get("verified")): continue
         if x.get("period_basis")!="standalone_quarter" or not x.get("currency"): continue
         y,q=x["year"],x["quarter"]
         if q not in (1,2,3,4): raise ValueError("invalid quarter")
@@ -39,4 +39,4 @@ def features(records, code, asof, scope="CFS"):
         operating_margin=op/sales if op is not None and sales is not None and sales>0 else None,
         negative_equity=None if equity is None else equity<0,
         evidence=[dict(receipt=x["receipt"],available_on=x["available_on"]) for x in (cur,prev,yoy) if x is not None],
-        research_only=True)
+        verified=require_verified, research_only=True)

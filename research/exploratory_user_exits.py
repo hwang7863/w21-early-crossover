@@ -27,9 +27,57 @@ def policies():
     out+=[("step20_15_10_5_nostop_h30",dict(schedule=STEP)),("step20_15_10_5_s3_h30",dict(schedule=STEP,stop=.03))]
     return out
 
-def run(signal,calendar,prices):
+WEEKLY=(("t20_wma_h30",dict(target=.20,rule="ma")),("t20_w7_h30",dict(target=.20,rule=.07)),
+        ("t20_w10_h30",dict(target=.20,rule=.10)),("t20_wma_or_w10_h30",dict(target=.20,rule=("ma",.10))))
+
+def weekly_closes(rows,calendar,asof):
+    """{(code, week): (close, sma20, sma21)} from complete weeks only, using closes up to that week."""
+    from .weekly import weekly
+    out={}
+    for code,bars in weekly(rows,calendar,asof).items():
+        closes=[b["close"] for b in bars]
+        for i,b in enumerate(bars):
+            sma=lambda n:sum(closes[i-n+1:i+1])/n if i>=n-1 and (b["week"]-bars[i-n+1]["week"]).days==7*(n-1) else None
+            out[code,b["week"]]=(b["close"],sma(20),sma(21))
+    return out
+
+def simulate_weekly(signal,calendar,prices,wk,medium,target=.20,rule="ma",hold=HOLD,cost=.005):
+    """Intraday +target exits immediately; the stop is judged only on the weekly close (last session
+    of each week) and executed at the next session's open. Missing bars or weeks -> unresolved."""
+    from .weekly import week_end
+    i0=bisect_right(calendar,signal["week"]);days=calendar[i0:i0+hold]
+    if len(days)<hold:return dict(status="incomplete_horizon")
+    rules=rule if isinstance(rule,tuple) else (rule,)
+    entry=None;pending=False
+    for i,d in enumerate(days):
+        b=prices.get((signal["code"],d))
+        if b is None or not b.get("tradable",False):return dict(status="unresolved_execution",date=d)
+        o,h,l,c=(float(b[k]) for k in ("open","high","low","close"))
+        if entry is None:entry=o
+        tp=entry*(1+target)/(1-cost)
+        def done(price,reason):
+            return dict(status="measured",entry_date=days[0],exit_date=d,sessions=i+1,entry=entry,exit=price,
+                net=price/entry*(1-cost)-1,reason=reason,ambiguous=False,research_only=True)
+        if pending:return done(o,"target_gap" if o>=tp else "weekly_stop")
+        if o>=tp:return done(o,"target_gap")
+        if h>=tp:return done(tp,"target")
+        if i+1==hold:return done(c,"time")
+        nxt=calendar[i0+i+1] if i0+i+1<len(calendar) else None
+        if nxt is None or week_end(nxt)!=week_end(d):
+            w=wk.get((signal["code"],week_end(d)))
+            if w is None:return dict(status="unresolved_week",date=d)
+            close,s20,s21=w;sma=s20 if medium==20 else s21
+            for r in rules:
+                if r=="ma" and sma is not None and close<sma:pending=True
+                if r!="ma" and close<=entry*(1-r):pending=True
+    return dict(status="incomplete_horizon")
+
+def run(signal,calendar,prices,wk=None,medium=21):
     i=bisect_right(calendar,signal["week"]);window=calendar[i:i+HOLD]
-    return {n:simulate(signal,window,prices,hold=HOLD,cost=.005,**kw) for n,kw in policies()}
+    out={n:simulate(signal,window,prices,hold=HOLD,cost=.005,**kw) for n,kw in policies()}
+    if wk is not None:
+        for n,kw in WEEKLY:out[n]=simulate_weekly(signal,calendar,prices,wk,medium,**kw)
+    return out
 
 def index_trend(rows,calendar,cap=.30):
     """Equal-weight daily index proxy per market (KOSPI/KOSDAQ), from consecutive-session closes only.
@@ -120,13 +168,14 @@ def main():
     _,details,_,_,_=evaluate(rows,calendar,names)
     flag=sector_flags(rows,calendar,asof,mapping["membership"])
     trend=index_trend(rows,calendar)
+    wk=weekly_closes(rows,calendar,asof)
     events=[]
     for d in details:
         if d["phase"]!="cross" or not d["base"]:continue
         f=flag(d["code"],d["week"])
         events.append(dict(week=d["week"],period=period_of(d["week"]),medium=d["medium"],clean=not d["flags"],
-            revival_laggard=f,features=features(d,f,trend),outcomes=run(dict(code=d["code"],week=d["week"]),calendar,prices)))
-    names_=[n for n,_ in policies()]
+            revival_laggard=f,features=features(d,f,trend),outcomes=run(dict(code=d["code"],week=d["week"]),calendar,prices,wk,d["medium"])))
+    names_=[n for n,_ in policies()]+[n for n,_ in WEEKLY]
     exits=[]
     for medium in (20,21):
         for cohort,keep in (("all_base",lambda e:True),("revival_laggard",lambda e:e["revival_laggard"] is True)):
@@ -143,12 +192,12 @@ def main():
                     for period in ("all_periods","development","validation","holdout_exposed"):
                         ds=[e for e in events if e["medium"]==medium and keep(e) and e["features"].get(field) is state and (period=="all_periods" or e["period"]==period)]
                         regimes.append(dict(medium=medium,cohort=cohort,field=field,state=state,period=period,signals=len(ds),
-                            policies={n:metrics([e["outcomes"][n] for e in ds if e["outcomes"][n]["status"]=="measured"]) for n in ("t20_nostop_h30","t20_s5_h30","t20_s3_h30","t10_s3_h30")}))
+                            policies={n:metrics([e["outcomes"][n] for e in ds if e["outcomes"][n]["status"]=="measured"]) for n in ("t20_nostop_h30","t20_s5_h30","t20_wma_h30","t20_w10_h30")}))
     from .price_adjustment import price_basis
     report=dict(market_regimes=regimes,market_regime_definition="Equal-weight daily index proxy per market from adjusted closes (returns clipped at +-30%); above_ma20/ma100 = index level above its 20/100-session average at the signal week's last session. Not the official KOSPI/KOSDAQ index.",checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",requested_by="owner",
         price_basis=price_basis(),observed_calendar_start=str(calendar[0]),observed_calendar_end=str(calendar[-1]),
-        signal_count=len(events),policies=dict(policies()),exits=exits,
-        condition_scan={p:scan([e for e in events if e["medium"]==21],p) for p in ("t20_s5_h30","t20_nostop_h30","t10_s3_h30")},
+        signal_count=len(events),policies=dict(policies()),weekly_policies=dict(WEEKLY),exits=exits,
+        condition_scan={p:scan([e for e in events if e["medium"]==21],p) for p in ("t20_wma_h30","t20_w10_h30","t20_nostop_h30")},
         holdout_exposed=True,earnings_verified=False,sector_verified=False,
         warning="Owner-requested exit variants compared separately; the frozen grid is unchanged. Conditions are ranked on development data only, with many comparisons (multiple-testing risk); validation and exposed-holdout figures are descriptive. Events overlap; no capital allocation. Exploratory only, no recommendations.")
     out=folder/("exploratory_user_exits_adjusted.json" if price_basis()=="adjusted" else "exploratory_user_exits.json")

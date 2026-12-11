@@ -60,3 +60,23 @@ class TestIndexTrend(unittest.TestCase):
         self.assertFalse(ue.trend_at(t,"KOSPI",cal[125])["index_above_ma20"])
         self.assertIsNone(ue.trend_at(t,"KOSPI",cal[10])["index_above_ma20"])
         self.assertIsNone(ue.trend_at(t,"KOSDAQ",cal[50])["index_above_ma20"])
+
+class TestWeeklyStop(unittest.TestCase):
+    def setUp(self):
+        self.cal=[date(2024,1,8)+timedelta(days=i) for i in range(60) if (date(2024,1,8)+timedelta(days=i)).weekday()<5]
+    def prices(self,closes):
+        return {("A",d):dict(open=c,high=c*1.01,low=c*0.95,close=c,tradable=True) for d,c in zip(self.cal,closes)}
+    def test_daily_dip_does_not_stop_but_weekly_close_does(self):
+        closes=[100,99,93,98,99]+[95,92,90,89,88]+[80]*30   # week 1 dips 7% intraday-ish, closes 99
+        wk={("A",date(2024,1,12)):(99,None,None),("A",date(2024,1,19)):(88,None,None)}
+        r=ue.simulate_weekly(dict(code="A",week=date(2024,1,7)),self.cal,self.prices(closes),wk,21,rule=.10,cost=0)
+        self.assertEqual((r["reason"],r["sessions"]),("weekly_stop",11))
+        self.assertAlmostEqual(r["net"],-.20)  # executed at next open (80), gap risk kept
+    def test_ma_rule_and_target(self):
+        closes=[100]*5+[121]+[100]*30
+        wk={("A",date(2024,1,12)):(100,101,101)}
+        r=ue.simulate_weekly(dict(code="A",week=date(2024,1,7)),self.cal,self.prices(closes),wk,21,rule="ma",cost=0)
+        self.assertEqual((r["reason"],r["sessions"]),("target_gap",6))
+    def test_missing_week_unresolved(self):
+        r=ue.simulate_weekly(dict(code="A",week=date(2024,1,7)),self.cal,self.prices([100]*40),{},21,cost=0)
+        self.assertEqual(r["status"],"unresolved_week")

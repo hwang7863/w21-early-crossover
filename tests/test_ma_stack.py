@@ -29,7 +29,7 @@ class TestShape(unittest.TestCase):
         x20=[x for w,t,x in sig if t=="x20"][0]
         self.assertTrue(x20["flat_base"]);self.assertTrue(x20["narrowing"])
     def test_v_shape_not_flat(self):
-        closes=[100.0]*30+[100-i*3 for i in range(1,21)]+[45,52,60,69,79,90,100]
+        closes=[100.0]*45+[100-i*3 for i in range(1,21)]+[45,52,60,69,79,90,100]
         sig=ms.stack_signals(bars(closes),first="2000-01-01")
         x20=[x for w,t,x in sig if t=="x20"][0]
         self.assertFalse(x20["flat_base"])

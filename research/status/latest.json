@@ -1,32 +1,32 @@
 {
-  "checked_at_utc": "2026-12-11T02:31:01.679037+00:00",
+  "checked_at_utc": "2026-12-11T03:31:47.880243+00:00",
   "markets": [
     {
       "market": "KOSDAQ",
-      "snapshots": 1376,
-      "days": 1376,
-      "records": 2327162,
-      "payload_bytes": 134844503,
-      "oldest": "20210429",
+      "snapshots": 1385,
+      "days": 1385,
+      "records": 2340641,
+      "payload_bytes": 135649964,
+      "oldest": "20210416",
       "newest": "20261210",
-      "next_date": "20210428",
+      "next_date": "20210415",
       "review_days": 90
     },
     {
       "market": "KOSPI",
-      "snapshots": 1376,
-      "days": 1376,
-      "records": 1304658,
-      "payload_bytes": 73784011,
-      "oldest": "20210429",
+      "snapshots": 1385,
+      "days": 1385,
+      "records": 1312956,
+      "payload_bytes": 74273686,
+      "oldest": "20210416",
       "newest": "20261210",
-      "next_date": "20210428",
+      "next_date": "20210415",
       "review_days": 90
     }
   ],
   "status": "query_succeeded",
   "payload_limit_bytes": 340000000,
-  "database_allocated_bytes": 214945792,
+  "database_allocated_bytes": 216301568,
   "recent_snapshots": [
     {
       "market": "KOSDAQ",
@@ -214,7 +214,7 @@
     {
       "market": "KOSDAQ",
       "trade_date": "20261204",
-      "checked_at": "2026-12-10T23:40:39.351Z",
+      "checked_at": "2026-12-11T02:40:39.855Z",
       "status": "already_saved",
       "http": null,
       "row_count": 1837
@@ -222,7 +222,7 @@
     {
       "market": "KOSPI",
       "trade_date": "20261204",
-      "checked_at": "2026-12-10T23:40:38.809Z",
+      "checked_at": "2026-12-11T02:40:39.200Z",
       "status": "already_saved",
       "http": null,
       "row_count": 935
@@ -262,7 +262,7 @@
     {
       "market": "KOSDAQ",
       "trade_date": "20261209",
-      "checked_at": "2026-12-11T02:20:38.453Z",
+      "checked_at": "2026-12-11T03:20:39.081Z",
       "status": "already_saved",
       "http": null,
       "row_count": 1835
@@ -270,7 +270,7 @@
     {
       "market": "KOSPI",
       "trade_date": "20261209",
-      "checked_at": "2026-12-11T02:20:38.133Z",
+      "checked_at": "2026-12-11T03:20:38.544Z",
       "status": "already_saved",
       "http": null,
       "row_count": 935
@@ -278,7 +278,7 @@
     {
       "market": "KOSDAQ",
       "trade_date": "20261210",
-      "checked_at": "2026-12-11T02:00:39.796Z",
+      "checked_at": "2026-12-11T03:00:39.664Z",
       "status": "already_saved",
       "http": null,
       "row_count": 1835
@@ -286,7 +286,7 @@
     {
       "market": "KOSPI",
       "trade_date": "20261210",
-      "checked_at": "2026-12-11T02:00:39.030Z",
+      "checked_at": "2026-12-11T03:00:39.006Z",
       "status": "already_saved",
       "http": null,
       "row_count": 935
@@ -296,16 +296,16 @@
   "backfill_last_attempt": [
     {
       "market": "KOSDAQ",
-      "trade_date": "20210429",
-      "checked_at": "2026-12-11T02:30:43.298Z",
+      "trade_date": "20210416",
+      "checked_at": "2026-12-11T03:30:43.989Z",
       "status": "saved",
       "http": null,
-      "row_count": 1499
+      "row_count": 1498
     },
     {
       "market": "KOSPI",
-      "trade_date": "20210429",
-      "checked_at": "2026-12-11T02:30:40.833Z",
+      "trade_date": "20210416",
+      "checked_at": "2026-12-11T03:30:41.114Z",
       "status": "saved",
       "http": null,
       "row_count": 922

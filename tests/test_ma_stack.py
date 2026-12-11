@@ -21,3 +21,15 @@ class TestStack(unittest.TestCase):
     def test_no_bottom_no_signal(self):
         self.assertEqual(ms.stack_signals(bars([100+i*0.5 for i in range(80)]),first="2000-01-01"),[])
 if __name__=="__main__":unittest.main()
+
+class TestShape(unittest.TestCase):
+    def test_flat_then_break_flags(self):
+        closes=[100.0]*20+[100-i*1.5 for i in range(1,31)]+[55]*10+[56,58,62,67,73,80]
+        sig=ms.stack_signals(bars(closes),first="2000-01-01")
+        x20=[x for w,t,x in sig if t=="x20"][0]
+        self.assertTrue(x20["flat_base"]);self.assertTrue(x20["narrowing"])
+    def test_v_shape_not_flat(self):
+        closes=[100.0]*30+[100-i*3 for i in range(1,21)]+[45,52,60,69,79,90,100]
+        sig=ms.stack_signals(bars(closes),first="2000-01-01")
+        x20=[x for w,t,x in sig if t=="x20"][0]
+        self.assertFalse(x20["flat_base"])

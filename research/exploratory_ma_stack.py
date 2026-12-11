@@ -6,6 +6,8 @@ Signal types per stock and completed week (no look-ahead; all averages use close
   x20        5w crosses above 20w (closest to the existing W21 cross; reference)
   x60_stack  5w crosses above 60w while already above 10w and 20w (pink through green)
   all_above  first week 5w is above 10w, 20w and 60w together after not being so the week before
+Flags: flat_base (5w line within a 12% band over weeks t-8..t-2, decline ended) and narrowing (5w/20w gap
+rising for 3 weeks into the signal) describe the owner's 'bottom, flatten, narrow, break' shape.
 Each requires a bottom: >=30% drawdown within the last 60 weeks and >=10% rebound from its low, and the
 same type must not have fired in the prior 8 weeks. Entry next session open; exits from the existing
 simulators (+20% target; none / daily -5% / weekly -7% / weekly -10%). Exploratory, no recommendations.
@@ -40,6 +42,13 @@ def stack_signals(bars,first=FIRST,cooldown=8):
         rebound=closes[i]/min(x["low"] for x in window)-1
         if dd<.30 or rebound<.10:continue
         rising=now[5]>prev[5]
+        ma5=[sma(closes,k,5) for k in range(i-8,i+1)]
+        ma20=[sma(closes,k,20) for k in range(i-2,i+1)]
+        # Owner's shape: 5w line bottomed and went flat (weeks i-8..i-2 within a 12% band, decline over),
+        # then the gap to the 20w line narrowed for 3 weeks into the break.
+        flat=max(ma5[:7])/min(ma5[:7])-1<=.12 and ma5[6]>=ma5[0]*.95
+        gaps=[a/b-1 for a,b in zip(ma5[6:],ma20)]
+        narrowing=gaps[0]<gaps[1]<gaps[2]
         fired={
          "x10":rising and prev[5]<=prev[10] and now[5]>now[10],
          "x20":rising and prev[5]<=prev[20] and now[5]>now[20],
@@ -47,11 +56,13 @@ def stack_signals(bars,first=FIRST,cooldown=8):
          "all_above":rising and all(now[5]>now[n] for n in (10,20,60)) and not all(prev[5]>prev[n] for n in (10,20,60))}
         for t,ok in fired.items():
             if ok and i-last[t]>cooldown:
-                out.append((bars[i]["week"],t,dict(drawdown=dd,rebound=rebound,gap60=now[5]/now[60]-1)))
+                out.append((bars[i]["week"],t,dict(drawdown=dd,rebound=rebound,gap60=now[5]/now[60]-1,flat_base=flat,narrowing=narrowing)))
                 last[t]=i
     return out
 
-COHORTS=(("all",lambda e:True),("leader",lambda e:e["kind"]=="leader"),
+COHORTS=(("all",lambda e:True),
+ ("flat_narrowing",lambda e:e["flat_base"] and e["narrowing"]),
+ ("flat_narrowing_leader_volume",lambda e:e["flat_base"] and e["narrowing"] and e["kind"]=="leader" and e["volume_rebound"] is True),("leader",lambda e:e["kind"]=="leader"),
  ("leader_volume_rebound",lambda e:e["kind"]=="leader" and e["volume_rebound"] is True),
  ("leader_attention_volume_rebound",lambda e:e["kind"]=="leader" and e["attention"] is True and e["volume_rebound"] is True),
  ("index_up",lambda e:e["index_above_ma100"] is True))

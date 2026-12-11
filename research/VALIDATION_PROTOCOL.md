@@ -45,3 +45,9 @@ results. Past periods are already exposed; this is exploratory only.
 To test "lose less": entry limits at box high x1.05 and x1.03 (confirmed mode), a weekly-close -5% stop, and a
 sequential all-capital one-position simulation per calendar year (owner asked for a compounded 1-year figure from 20M KRW).
 Many variants are compared on exposed data; any best variant is optimistic and needs unseen 2019-2020 and forward data.
+
+### 2026-12-11 — robustness check on the 5 available years (owner accepts lower accuracy)
+Rule frozen before the run: intraday breakout + weekly picture + top-30 turnover within 20 sessions, +20% / weekly -10% / 30 sessions.
+Checked on neighbouring settings (box 10/12/15, surge 2.5/3/4x, limit 1.05/1.10/1.15), per calendar year, with month-resampled
+95% intervals, and against the unfiltered breakouts. Pass criteria written before results: most neighbours (>= 2/3) positive and
+above breakout-only, the base interval of the mean not mostly below zero, and no single year carrying the whole result.

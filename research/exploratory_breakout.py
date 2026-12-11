@@ -29,19 +29,19 @@ MODES=("intraday","confirmed","confirmed_l105","confirmed_l103")
 LIMITS={"intraday":LIMIT,"confirmed":LIMIT,"confirmed_l105":1.05,"confirmed_l103":1.03}
 FIRST="2021-12-01"
 
-def triggers(series,first=FIRST):
+def triggers(series,first=FIRST,box=BOX,surge=SURGE):
     """series: one stock's daily bars sorted by date (consecutive listed sessions). Yields trigger dicts."""
     last=-999
-    for t in range(max(BOX,20),len(series)):
+    for t in range(max(box,20),len(series)):
         d=series[t]
         if str(d["date"])<first or t-last<COOLDOWN:continue
-        box=series[t-BOX:t]
-        hi=max(x["high"] for x in box);lo=min(x["low"] for x in box)
+        window=series[t-box:t]
+        hi=max(x["high"] for x in window);lo=min(x["low"] for x in window)
         if hi/lo-1>RANGE or d["high"]<=hi:continue
         past=series[max(0,t-LOOKBACK):t]
         if lo>max(x["high"] for x in past)*(1-BOTTOM):continue
         base=mean(x["turnover"] for x in series[t-20:t])
-        if base<=0 or d["turnover"]<SURGE*base:continue
+        if base<=0 or d["turnover"]<surge*base:continue
         last=t
         yield dict(index=t,box_high=hi,box_low=lo,surge=d["turnover"]/base,closed_above=d["close"]>hi,
                    drawdown=1-lo/max(x["high"] for x in past))

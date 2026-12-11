@@ -44,5 +44,19 @@ class TestScan(unittest.TestCase):
 
     def test_policy_names(self):
         n=[x for x,_ in ue.policies()]
-        self.assertIn("t10_s3_h30",n);self.assertIn("step20_15_10_5_s3_h30",n);self.assertEqual(len(n),len(set(n)))
+        self.assertIn("t10_s3_h30",n);self.assertIn("step20_15_10_5_s3_h30",n);self.assertEqual(len(n),len(set(n)));self.assertIn("t20_s5_h30",n)
 if __name__=="__main__":unittest.main()
+
+class TestIndexTrend(unittest.TestCase):
+    def test_trend_uses_past_only(self):
+        cal=[date(2024,1,1)+timedelta(days=i) for i in range(130)]
+        rows=[]
+        for k in range(120):
+            for i,d in enumerate(cal):
+                c=100*(1.01**i if i<110 else 1.01**110*0.9**(i-110))
+                rows.append(dict(code=f"KOSPI:{k:03d}",date=d,close=c))
+        t=ue.index_trend(rows,cal)
+        self.assertTrue(ue.trend_at(t,"KOSPI",cal[105])["index_above_ma100"])
+        self.assertFalse(ue.trend_at(t,"KOSPI",cal[125])["index_above_ma20"])
+        self.assertIsNone(ue.trend_at(t,"KOSPI",cal[10])["index_above_ma20"])
+        self.assertIsNone(ue.trend_at(t,"KOSDAQ",cal[50])["index_above_ma20"])

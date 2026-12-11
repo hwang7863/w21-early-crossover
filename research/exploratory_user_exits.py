@@ -20,7 +20,7 @@ from .exits import simulate
 HOLD=30
 STEP=((1,.20),(11,.15),(16,.10),(21,.05))
 def policies():
-    out=[("t20_nostop_h30",dict(target=.20))]
+    out=[("t20_nostop_h30",dict(target=.20)),("t20_s5_h30",dict(target=.20,stop=.05)),("t25_s5_h30",dict(target=.25,stop=.05)),("t30_s5_h30",dict(target=.30,stop=.05))]
     for t in (.05,.10,.15,.20):
         out.append((f"t{round(t*100)}_s3_h30",dict(target=t,stop=.03)))
         if t!=.20:out.append((f"t{round(t*100)}_nostop_h30",dict(target=t)))
@@ -31,15 +31,47 @@ def run(signal,calendar,prices):
     i=bisect_right(calendar,signal["week"]);window=calendar[i:i+HOLD]
     return {n:simulate(signal,window,prices,hold=HOLD,cost=.005,**kw) for n,kw in policies()}
 
-def features(d,flag):
+def index_trend(rows,calendar,cap=.30):
+    """Equal-weight daily index proxy per market (KOSPI/KOSDAQ), from consecutive-session closes only.
+    Daily stock returns are clipped to the +-30% price limit to blunt residual corporate-action errors.
+    Returns {market: (sessions, levels)}; values at a session use data up to that session only."""
+    pos={d:i for i,d in enumerate(calendar)}
+    by=defaultdict(dict)
+    for x in rows:by[x["code"]][x["date"]]=x["close"]
+    sums=defaultdict(lambda:defaultdict(lambda:[0.0,0]))
+    for code,series in by.items():
+        market=code.split(":")[0]
+        for d,c in series.items():
+            i=pos.get(d)
+            if not i:continue
+            prev=series.get(calendar[i-1])
+            if prev:
+                r=max(-cap,min(cap,c/prev-1));cell=sums[market][d];cell[0]+=r;cell[1]+=1
+    out={}
+    for market,cells in sums.items():
+        level=1.0;days=[];levels=[]
+        for d in calendar:
+            if d in cells and cells[d][1]>=100:level*=1+cells[d][0]/cells[d][1]
+            days.append(d);levels.append(level)
+        out[market]=(days,levels)
+    return out
+
+def trend_at(trend,market,week):
+    if market not in trend:return dict(index_above_ma20=None,index_above_ma100=None)
+    days,levels=trend[market];i=bisect_right(days,week)-1
+    def above(n):return None if i<n-1 else levels[i]>sum(levels[i-n+1:i+1])/n
+    return dict(index_above_ma20=above(20),index_above_ma100=above(100))
+
+def features(d,flag,trend=None):
     m=d.get("market_context") or {}
     return dict(drawdown=d.get("drawdown"),rebound=d.get("rebound"),turnover_ratio=d.get("turnover_ratio"),
         sma_gap=(d["sma5"]/d["sma_medium"]-1) if d.get("sma5") and d.get("sma_medium") else None,
         market_return4=m.get("return4"),market_breadth=m.get("breadth"),
-        market=d["code"].split(":")[0],medium=d["medium"],revival_laggard=flag)
+        market=d["code"].split(":")[0],medium=d["medium"],revival_laggard=flag,
+        **(trend_at(trend,d["code"].split(":")[0],d["week"]) if trend else {}))
 
 NUMERIC=("drawdown","rebound","turnover_ratio","sma_gap","market_return4","market_breadth")
-CATEGORICAL=("market","medium","revival_laggard")
+CATEGORICAL=("market","medium","revival_laggard","index_above_ma20","index_above_ma100")
 
 def cuts(values,k=5):
     v=sorted(x for x in values if x is not None)
@@ -53,7 +85,7 @@ def scan(events,policy,min_dev=150):
     dev=[e for e in events if e["period"]=="development"]
     edges={f:cuts([e["features"][f] for e in dev]) for f in NUMERIC}
     def label(e,f):
-        return bucket(e["features"][f],edges[f]) if f in NUMERIC else (None if e["features"][f] is None else str(e["features"][f]))
+        return bucket(e["features"][f],edges[f]) if f in NUMERIC else (None if e["features"].get(f) is None else str(e["features"][f]))
     feats=[f for f in NUMERIC if edges[f]]+list(CATEGORICAL)
     keys=[(f,) for f in feats]+list(combinations(feats,2))
     cells=defaultdict(lambda:defaultdict(list))
@@ -87,12 +119,13 @@ def main():
     prices={(x["code"],x["date"]):x for x in rows}
     _,details,_,_,_=evaluate(rows,calendar,names)
     flag=sector_flags(rows,calendar,asof,mapping["membership"])
+    trend=index_trend(rows,calendar)
     events=[]
     for d in details:
         if d["phase"]!="cross" or not d["base"]:continue
         f=flag(d["code"],d["week"])
         events.append(dict(week=d["week"],period=period_of(d["week"]),medium=d["medium"],clean=not d["flags"],
-            revival_laggard=f,features=features(d,f),outcomes=run(dict(code=d["code"],week=d["week"]),calendar,prices)))
+            revival_laggard=f,features=features(d,f,trend),outcomes=run(dict(code=d["code"],week=d["week"]),calendar,prices)))
     names_=[n for n,_ in policies()]
     exits=[]
     for medium in (20,21):
@@ -102,11 +135,20 @@ def main():
                 common=[e for e in ds if all(e["outcomes"][n]["status"]=="measured" for n in names_)]
                 exits.append(dict(medium=medium,cohort=cohort,period=period,signals=len(ds),comparable=len(common),
                     policies={n:metrics([e["outcomes"][n] for e in common]) for n in names_}))
+    regimes=[]
+    for medium in (20,21):
+        for cohort,keep in (("all_base",lambda e:True),("revival_laggard",lambda e:e["revival_laggard"] is True)):
+            for field in ("index_above_ma20","index_above_ma100"):
+                for state in (True,False):
+                    for period in ("all_periods","development","validation","holdout_exposed"):
+                        ds=[e for e in events if e["medium"]==medium and keep(e) and e["features"].get(field) is state and (period=="all_periods" or e["period"]==period)]
+                        regimes.append(dict(medium=medium,cohort=cohort,field=field,state=state,period=period,signals=len(ds),
+                            policies={n:metrics([e["outcomes"][n] for e in ds if e["outcomes"][n]["status"]=="measured"]) for n in ("t20_nostop_h30","t20_s5_h30","t20_s3_h30","t10_s3_h30")}))
     from .price_adjustment import price_basis
-    report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",requested_by="owner",
+    report=dict(market_regimes=regimes,market_regime_definition="Equal-weight daily index proxy per market from adjusted closes (returns clipped at +-30%); above_ma20/ma100 = index level above its 20/100-session average at the signal week's last session. Not the official KOSPI/KOSDAQ index.",checked_at_utc=datetime.now(timezone.utc).isoformat(),status="exploratory_only",requested_by="owner",
         price_basis=price_basis(),observed_calendar_start=str(calendar[0]),observed_calendar_end=str(calendar[-1]),
         signal_count=len(events),policies=dict(policies()),exits=exits,
-        condition_scan={p:scan([e for e in events if e["medium"]==21],p) for p in ("t10_s3_h30","t20_nostop_h30","step20_15_10_5_s3_h30")},
+        condition_scan={p:scan([e for e in events if e["medium"]==21],p) for p in ("t20_s5_h30","t20_nostop_h30","t10_s3_h30")},
         holdout_exposed=True,earnings_verified=False,sector_verified=False,
         warning="Owner-requested exit variants compared separately; the frozen grid is unchanged. Conditions are ranked on development data only, with many comparisons (multiple-testing risk); validation and exposed-holdout figures are descriptive. Events overlap; no capital allocation. Exploratory only, no recommendations.")
     out=folder/("exploratory_user_exits_adjusted.json" if price_basis()=="adjusted" else "exploratory_user_exits.json")

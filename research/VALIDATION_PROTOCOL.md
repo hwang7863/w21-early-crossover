@@ -27,3 +27,10 @@ Actual KRX sample ingestion observed; full historical collection, adjustment, po
 2026-12-11 — Owner-requested variant: within-sector leaders instead of laggards, a turnover-backed rebound in the 4 weeks before the cross, and recent attention (top-30 daily turnover in its market within 20 sessions; proxy for real-time search ranking, which has no free history) instead of the sector-revival flag. Requested after seeing one live outcome (RFHIC, cross week 2026-11-27), so 2021-12..2026-11 results for it are exploratory and in-sample; the original laggard/revival definition and results are retained. Confirmation must come from 2019-01..2021-11 (not yet inspected for any variant) and from new signals after 2026-12-11.
 2026-12-11 — Owner-described signal added for separate comparison: the 5-week average breaking up through the 10-, 20- and 60-week averages after a bottom (exploratory_ma_stack). The frozen 20/21-week cross is unchanged. 60-week averages first exist in 2022-08 with the current data; confirmation again requires 2019-2021 data and new signals.
 2026-12-11 — Owner entry rule added for separate comparison (exploratory_breakout): buy the breakout from a flat 12-session bottom box on a >=3x turnover surge at box high x 1.10, before the weekly cross. Box length and limit were fitted to two owner examples (한국피아이엠 49,350, 하이젠알앤엠 ~18,000 in 2026-11), so 2021-12..2026-11 results are in-sample; an intraday variant uses the trigger day's full turnover (mild look-ahead) and a confirmed variant enters from the next session.
+
+### 2026-12-11 — forward (prospective) signal log
+From 2026-12-11 the rules w21_cross20/21, stack_x10_shape (flat base + narrowing + 5w over 10w + sector leader + volume
+rebound) and breakout_conf (12-session bottom box, 3x turnover, close above box, entry at box high x1.10) are frozen as
+written in research/forward_log.py. Each new signal is logged when it first appears, before any outcome exists; outcomes
+are added later and entries are never edited otherwise. This is the only genuinely out-of-sample evidence; no
+conclusion before at least 30 closed entries per rule.

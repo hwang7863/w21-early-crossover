@@ -1,0 +1,34 @@
+name: W21 forward signal log
+on:
+  schedule:
+    - cron: '17 12 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: w21-forward-log
+  cancel-in-progress: false
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Record new signals and update outcomes
+        run: python3 -u -m research.forward_log
+      - name: Publish private log
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/forward_log.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update forward signal log [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main

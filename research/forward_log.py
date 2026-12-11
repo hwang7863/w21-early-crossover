@@ -1,0 +1,101 @@
+"""Prospective (forward) log of owner/W21 signals from 2026-12-11 on: each signal is written when it first
+appears, before its outcome is known, and outcomes are filled in later from new data. Past entries are
+never rewritten except to add outcomes. This is the only evidence that is genuinely out of sample.
+
+Rules logged (definitions frozen as of 2026-12-11):
+  w21_cross20/21   weekly SMA5 over SMA20 or SMA21 with base reversal (existing W21 signal)
+  stack_x10_shape  5w over 10w after a flat bottom with a narrowing 5w/20w gap, sector leader, volume rebound
+  breakout_conf    12-session bottom box broken on >=3x turnover, close above the box, entry next sessions at box high x1.10
+Weekly rules enter at the next session's open. Exits: +20% target, max 30 sessions, weekly-close -7% and
+-10% stops and no stop, cost 0.5%. Raw prices (recent corporate actions not adjusted; flagged by audit only).
+"""
+import json
+from datetime import datetime,timezone,timedelta
+from pathlib import Path
+from collections import defaultdict
+from .live_scan import load_recent
+from .weekly import weekly,signal,week_end
+from .exploratory_ma_stack import stack_signals
+from .exploratory_leaders import volume_rebound,peer_kinds,attention_days,recently_attended
+from .exploratory_breakout import triggers,fill,simulate,LIMIT,WINDOW
+from .exploratory_user_exits import index_trend,trend_at
+
+START="2026-12-11"
+STOPS={"t20_nostop":None,"t20_w7":("weekly",.07),"t20_w10":("weekly",.10)}
+PATH=Path("research/status/forward_log.json")
+
+def key(e):return f'{e["rule"]}|{e["code"]}|{e["signal_date"]}'
+
+def new_signals(rows,calendar,names,membership,start=START):
+    asof=calendar[-1]
+    last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    bars=weekly(rows,calendar,last_week)
+    info=peer_kinds(rows,calendar,last_week,membership,bars)
+    attention=attention_days(rows);trend=index_trend(rows,calendar)
+    by=defaultdict(list)
+    for x in rows:by[x["code"]].append(x)
+    out=[]
+    for code,b in bars.items():
+        if not b or b[-1]["week"]!=last_week:continue
+        ctx=lambda w:dict(kind=info(code,w)["kind"],attention=recently_attended(attention.get(code,[]),calendar,w),
+            volume_rebound=volume_rebound(b,w),**trend_at(trend,code.split(":")[0],w))
+        if str(last_week)>=start:
+            for medium in (20,21):
+                s=signal(b,medium)
+                if s and s["phase"]=="cross" and s["base_reversal"]:
+                    out.append(dict(rule=f"w21_cross{medium}",code=code,name=names.get(code),signal_date=str(last_week),medium=medium,
+                        drawdown=s["drawdown"],rebound=s["rebound"],**ctx(last_week)))
+            for w,t,x in stack_signals(b,first=str(last_week)):
+                if t=="x10" and x["flat_base"] and x["narrowing"]:
+                    c=ctx(w)
+                    if c["kind"]=="leader" and c["volume_rebound"]:
+                        out.append(dict(rule="stack_x10_shape",code=code,name=names.get(code),signal_date=str(w),**x,**c))
+    for code,series in by.items():
+        series.sort(key=lambda x:x["date"])
+        for trig in triggers(series,first=start):
+            if not trig["closed_above"]:continue
+            day=series[trig["index"]]["date"]
+            out.append(dict(rule="breakout_conf",code=code,name=names.get(code),signal_date=str(day),box_high=trig["box_high"],
+                surge=trig["surge"],limit=trig["box_high"]*LIMIT,**{k:v for k,v in ctx(week_end(day)-timedelta(days=7)).items()}))
+    return out
+
+def update_outcome(e,series,calendar,pos):
+    idx={str(x["date"]):i for i,x in enumerate(series)}
+    if e["rule"]=="breakout_conf":
+        t=idx.get(e["signal_date"])
+        if t is None:return
+        k,entry=fill(series,t+1,e["limit"])
+        if k is None:
+            if len(series)-(t+1)>=WINDOW:e["status"]="not_filled"
+            return
+    else:
+        later=[i for i,x in enumerate(series) if str(x["date"])>e["signal_date"]]
+        if not later:return
+        k=later[0];entry=series[k]["open"]
+    e["entry_date"]=str(series[k]["date"]);e["entry"]=entry
+    e["outcomes"]={n:simulate(series,k,entry,s,pos,calendar) for n,s in STOPS.items()}
+    e["status"]="closed" if all(o["status"]=="measured" for o in e["outcomes"].values()) else "open"
+
+def main():
+    log=json.loads(PATH.read_text()) if PATH.exists() else dict(started=START,definitions_frozen="2026-12-11",entries={})
+    rows,calendar,names,asof,counts,quality=load_recent(weeks=70)
+    for x in rows:
+        for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
+    membership=json.loads(Path("research/status/industry_mapping.json").read_text())["membership"]
+    now=datetime.now(timezone.utc).isoformat();added=0
+    for e in new_signals(rows,calendar,names,membership):
+        k=key(e)
+        if k not in log["entries"]:
+            e.update(logged_at_utc=now,data_through=str(asof),status="pending");log["entries"][k]=e;added+=1
+    pos={d:i for i,d in enumerate(calendar)}
+    by=defaultdict(list)
+    for x in rows:by[x["code"]].append(x)
+    for e in log["entries"].values():
+        if e.get("status") in ("closed","not_filled"):continue
+        s=sorted(by.get(e["code"],[]),key=lambda x:x["date"])
+        if s:update_outcome(e,s,calendar,pos)
+    log.update(checked_at_utc=now,data_through=str(asof),entry_count=len(log["entries"]),
+        warning="Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.")
+    PATH.write_text(json.dumps(log,ensure_ascii=False,default=str,indent=1)+"\n")
+    print("forward log",added,"added",len(log["entries"]),"total")
+if __name__=="__main__":main()

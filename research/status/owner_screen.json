@@ -1,45 +1,10 @@
 {
- "checked_at_utc": "2026-12-11T13:42:37.601961+00:00",
- "latest_paired_date": "2026-12-10",
- "latest_completed_week": "2026-12-04",
+ "checked_at_utc": "2026-12-12T00:36:20.372610+00:00",
+ "latest_paired_date": "2026-12-11",
+ "latest_completed_week": "2026-12-11",
  "price_basis": "raw",
  "named": [],
  "matches_all_conditions": [
-  {
-   "code": "KOSDAQ:104620",
-   "name": "노랑풍선",
-   "cross": {
-    "week": "2026-11-20",
-    "medium": 21
-   },
-   "latest": {
-    "week": "2026-12-04",
-    "close": 4530.0,
-    "turnover_ratio": 9.09,
-    "week_return": 0.0307,
-    "phase_20": "none",
-    "sma5": 3949.0,
-    "sma20": 3274.0,
-    "drawdown": 0.412,
-    "rebound": 0.791,
-    "base_reversal": true,
-    "phase_21": "none",
-    "sma21": 3270.2,
-    "ma5": 3949.0,
-    "ma10": 3424.0,
-    "ma20": 3274.0,
-    "ma60": 4240.0,
-    "above": [
-     10,
-     20
-    ],
-    "sector_kind": "leader",
-    "attention_20d": true,
-    "volume_rebound_4w": true,
-    "index_above_ma20": true,
-    "index_above_ma100": false
-   }
-  },
   {
    "code": "KOSDAQ:218410",
    "name": "RFHIC",
@@ -48,25 +13,26 @@
     "medium": 21
    },
    "latest": {
-    "week": "2026-12-04",
-    "close": 65600.0,
-    "turnover_ratio": 2.41,
-    "week_return": -0.0091,
+    "week": "2026-12-11",
+    "close": 70700.0,
+    "turnover_ratio": 2.16,
+    "week_return": 0.0777,
     "phase_20": "none",
-    "sma5": 55160.0,
-    "sma20": 52030.0,
+    "sma5": 61860.0,
+    "sma20": 53312.5,
     "drawdown": 0.609,
-    "rebound": 0.907,
+    "rebound": 1.055,
     "base_reversal": true,
     "phase_21": "none",
-    "sma21": 51754.8,
-    "ma5": 55160.0,
-    "ma10": 54145.0,
-    "ma20": 52030.0,
-    "ma60": 56876.7,
+    "sma21": 52919.0,
+    "ma5": 61860.0,
+    "ma10": 55015.0,
+    "ma20": 53312.5,
+    "ma60": 57587.5,
     "above": [
      10,
-     20
+     20,
+     60
     ],
     "sector_kind": "leader",
     "attention_20d": true,
@@ -83,22 +49,57 @@
     "medium": 21
    },
    "latest": {
-    "week": "2026-12-04",
-    "close": 5460.0,
-    "turnover_ratio": 1.23,
-    "week_return": -0.1374,
+    "week": "2026-12-11",
+    "close": 6090.0,
+    "turnover_ratio": 1.41,
+    "week_return": 0.1154,
     "phase_20": "none",
-    "sma5": 5333.0,
-    "sma20": 4986.0,
+    "sma5": 5643.0,
+    "sma20": 5074.0,
     "drawdown": 0.503,
-    "rebound": 0.515,
+    "rebound": 0.689,
     "base_reversal": true,
     "phase_21": "none",
-    "sma21": 4957.9,
-    "ma5": 5333.0,
-    "ma10": 4934.0,
-    "ma20": 4986.0,
-    "ma60": 8088.7,
+    "sma21": 5038.6,
+    "ma5": 5643.0,
+    "ma10": 5015.0,
+    "ma20": 5074.0,
+    "ma60": 7933.8,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:065350",
+   "name": "신성델타테크",
+   "cross": {
+    "week": "2026-12-04",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 33900.0,
+    "turnover_ratio": 7.39,
+    "week_return": -0.2024,
+    "phase_20": "none",
+    "sma5": 33650.0,
+    "sma20": 31390.0,
+    "drawdown": 0.485,
+    "rebound": 0.5,
+    "base_reversal": true,
+    "phase_21": "none",
+    "sma21": 31204.8,
+    "ma5": 33650.0,
+    "ma10": 31905.0,
+    "ma20": 31390.0,
+    "ma60": 46750.8,
     "above": [
      10,
      20
@@ -118,23 +119,24 @@
     "medium": 21
    },
    "latest": {
-    "week": "2026-12-04",
-    "close": 7060.0,
-    "turnover_ratio": 9.35,
-    "week_return": 0.3551,
-    "phase_20": "cross",
-    "sma5": 5036.0,
-    "sma20": 4995.2,
+    "week": "2026-12-11",
+    "close": 9010.0,
+    "turnover_ratio": 16.44,
+    "week_return": 0.2762,
+    "phase_20": "none",
+    "sma5": 5989.0,
+    "sma20": 5253.2,
     "drawdown": 0.474,
-    "rebound": 1.139,
+    "rebound": 1.73,
     "base_reversal": true,
-    "phase_21": "cross",
-    "sma21": 4938.8,
-    "ma5": 5036.0,
-    "ma10": 5309.0,
-    "ma20": 4995.2,
-    "ma60": 5991.0,
+    "phase_21": "none",
+    "sma21": 5186.4,
+    "ma5": 5989.0,
+    "ma10": 5660.0,
+    "ma20": 5253.2,
+    "ma60": 6025.2,
     "above": [
+     10,
      20
     ],
     "sector_kind": "leader",
@@ -152,28 +154,29 @@
     "medium": 21
    },
    "latest": {
-    "week": "2026-12-04",
-    "close": 42850.0,
-    "turnover_ratio": 1.75,
-    "week_return": 0.0713,
+    "week": "2026-12-11",
+    "close": 40900.0,
+    "turnover_ratio": 1.54,
+    "week_return": -0.0455,
     "phase_20": "none",
-    "sma5": 39080.0,
-    "sma20": 37647.5,
-    "drawdown": 0.827,
-    "rebound": 1.186,
+    "sma5": 41960.0,
+    "sma20": 38247.5,
+    "drawdown": 0.817,
+    "rebound": 1.087,
     "base_reversal": true,
-    "phase_21": "cross",
-    "sma21": 37678.6,
-    "ma5": 39080.0,
-    "ma10": 41035.0,
-    "ma20": 37647.5,
-    "ma60": 60647.5,
+    "phase_21": "none",
+    "sma21": 37802.4,
+    "ma5": 41960.0,
+    "ma10": 40280.0,
+    "ma20": 38247.5,
+    "ma60": 60205.8,
     "above": [
+     10,
      20
     ],
-    "sector_kind": "leader",
+    "sector_kind": "middle",
     "attention_20d": true,
-    "volume_rebound_4w": true,
+    "volume_rebound_4w": false,
     "index_above_ma20": true,
     "index_above_ma100": false
    }
@@ -186,22 +189,22 @@
     "medium": 21
    },
    "latest": {
-    "week": "2026-12-04",
-    "close": 18200.0,
-    "turnover_ratio": 5.23,
-    "week_return": 0.052,
-    "phase_20": "cross",
-    "sma5": 16070.0,
-    "sma20": 15955.5,
+    "week": "2026-12-11",
+    "close": 17690.0,
+    "turnover_ratio": 1.16,
+    "week_return": -0.028,
+    "phase_20": "none",
+    "sma5": 16848.0,
+    "sma20": 16087.5,
     "drawdown": 0.388,
-    "rebound": 0.489,
+    "rebound": 0.415,
     "base_reversal": true,
-    "phase_21": "cross",
-    "sma21": 16019.0,
-    "ma5": 16070.0,
-    "ma10": 15401.0,
-    "ma20": 15955.5,
-    "ma60": 14980.5,
+    "phase_21": "none",
+    "sma21": 16038.1,
+    "ma5": 16848.0,
+    "ma10": 15658.0,
+    "ma20": 16087.5,
+    "ma60": 15014.2,
     "above": [
      10,
      20,
@@ -222,25 +225,447 @@
     "medium": 21
    },
    "latest": {
-    "week": "2026-12-04",
-    "close": 33700.0,
-    "turnover_ratio": 16.37,
-    "week_return": 0.888,
-    "phase_20": "cross",
-    "sma5": 19748.0,
-    "sma20": 18797.0,
+    "week": "2026-12-11",
+    "close": 30300.0,
+    "turnover_ratio": 3.82,
+    "week_return": -0.1009,
+    "phase_20": "none",
+    "sma5": 22804.0,
+    "sma20": 19610.5,
     "drawdown": 0.574,
-    "rebound": 2.064,
+    "rebound": 1.755,
     "base_reversal": true,
-    "phase_21": "cross",
-    "sma21": 18647.6,
-    "ma5": 19748.0,
-    "ma10": 20489.0,
-    "ma20": 18797.0,
-    "ma60": 18268.8,
+    "phase_21": "none",
+    "sma21": 19344.8,
+    "ma5": 22804.0,
+    "ma10": 21029.0,
+    "ma20": 19610.5,
+    "ma60": 18532.3,
     "above": [
+     10,
      20,
      60
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:054920",
+   "name": "한컴위드",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 6110.0,
+    "turnover_ratio": 17.21,
+    "week_return": 0.0356,
+    "phase_20": "cross",
+    "sma5": 4489.0,
+    "sma20": 4195.2,
+    "drawdown": 0.485,
+    "rebound": 1.186,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 4144.8,
+    "ma5": 4489.0,
+    "ma10": 4262.0,
+    "ma20": 4195.2,
+    "ma60": 4500.5,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:056360",
+   "name": "코위버",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 7210.0,
+    "turnover_ratio": 14.18,
+    "week_return": -0.078,
+    "phase_20": "cross",
+    "sma5": 5918.0,
+    "sma20": 5650.5,
+    "drawdown": 0.48,
+    "rebound": 0.769,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 5614.0,
+    "ma5": 5918.0,
+    "ma10": 5581.0,
+    "ma20": 5650.5,
+    "ma60": 6166.0,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:066310",
+   "name": "큐에스아이",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 8210.0,
+    "turnover_ratio": 3.77,
+    "week_return": -0.0775,
+    "phase_20": "cross",
+    "sma5": 7656.0,
+    "sma20": 7566.0,
+    "drawdown": 0.488,
+    "rebound": 0.532,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 7530.5,
+    "ma5": 7656.0,
+    "ma10": 7550.0,
+    "ma20": 7566.0,
+    "ma60": 8796.0,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": false,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:090710",
+   "name": "휴림로봇",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 7660.0,
+    "turnover_ratio": 2.62,
+    "week_return": 0.145,
+    "phase_20": "cross",
+    "sma5": 6135.0,
+    "sma20": 6110.5,
+    "drawdown": 0.652,
+    "rebound": 0.817,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 6131.9,
+    "ma5": 6135.0,
+    "ma10": 5659.0,
+    "ma20": 6110.5,
+    "ma60": 8518.5,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:100790",
+   "name": "미래에셋벤처투자",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 18420.0,
+    "turnover_ratio": 1.79,
+    "week_return": -0.0573,
+    "phase_20": "cross",
+    "sma5": 16726.0,
+    "sma20": 15601.0,
+    "drawdown": 0.713,
+    "rebound": 0.842,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 15495.7,
+    "ma5": 16726.0,
+    "ma10": 15302.0,
+    "ma20": 15601.0,
+    "ma60": 21538.8,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:108490",
+   "name": "로보티즈",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 289500.0,
+    "turnover_ratio": 1.06,
+    "week_return": 0.0904,
+    "phase_20": "cross",
+    "sma5": 266800.0,
+    "sma20": 265015.0,
+    "drawdown": 0.551,
+    "rebound": 0.868,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 261509.5,
+    "ma5": 266800.0,
+    "ma10": 256450.0,
+    "ma20": 265015.0,
+    "ma60": 264663.3,
+    "above": [
+     10,
+     20,
+     60
+    ],
+    "sector_kind": "middle",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:115500",
+   "name": "케이씨에스",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 13100.0,
+    "turnover_ratio": 6.95,
+    "week_return": -0.0521,
+    "phase_20": "cross",
+    "sma5": 10148.0,
+    "sma20": 9535.5,
+    "drawdown": 0.533,
+    "rebound": 1.141,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 9454.3,
+    "ma5": 10148.0,
+    "ma10": 9742.0,
+    "ma20": 9535.5,
+    "ma60": 10426.7,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:125490",
+   "name": "한라캐스트",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 20
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 14850.0,
+    "turnover_ratio": 5.09,
+    "week_return": 0.2273,
+    "phase_20": "cross",
+    "sma5": 11726.0,
+    "sma20": 10909.5,
+    "drawdown": 0.568,
+    "rebound": 1.45,
+    "base_reversal": true,
+    "phase_21": "none",
+    "sma21": 10741.9,
+    "ma5": 11726.0,
+    "ma10": 10966.0,
+    "ma20": 10909.5,
+    "ma60": 13562.3,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:277810",
+   "name": "레인보우로보틱스",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 551000.0,
+    "turnover_ratio": 2.28,
+    "week_return": 0.0762,
+    "phase_20": "cross",
+    "sma5": 473100.0,
+    "sma20": 435300.0,
+    "drawdown": 0.559,
+    "rebound": 0.834,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 434500.0,
+    "ma5": 473100.0,
+    "ma10": 418350.0,
+    "ma20": 435300.0,
+    "ma60": 525125.0,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:448900",
+   "name": "한국피아이엠",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 84400.0,
+    "turnover_ratio": 10.17,
+    "week_return": 0.5717,
+    "phase_20": "cross",
+    "sma5": 55220.0,
+    "sma20": 52527.5,
+    "drawdown": 0.645,
+    "rebound": 1.581,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 52233.3,
+    "ma5": 55220.0,
+    "ma10": 49255.0,
+    "ma20": 52527.5,
+    "ma60": 68759.2,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:451250",
+   "name": "삐아",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 7770.0,
+    "turnover_ratio": 1.32,
+    "week_return": -0.0051,
+    "phase_20": "cross",
+    "sma5": 7496.0,
+    "sma20": 7269.5,
+    "drawdown": 0.375,
+    "rebound": 0.413,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 7259.0,
+    "ma5": 7496.0,
+    "ma10": 7119.0,
+    "ma20": 7269.5,
+    "ma60": 8257.5,
+    "above": [
+     10,
+     20
+    ],
+    "sector_kind": "leader",
+    "attention_20d": true,
+    "volume_rebound_4w": true,
+    "index_above_ma20": true,
+    "index_above_ma100": false
+   }
+  },
+  {
+   "code": "KOSDAQ:465480",
+   "name": "인스피언",
+   "cross": {
+    "week": "2026-12-11",
+    "medium": 21
+   },
+   "latest": {
+    "week": "2026-12-11",
+    "close": 6120.0,
+    "turnover_ratio": 304.29,
+    "week_return": 0.6474,
+    "phase_20": "cross",
+    "sma5": 3810.0,
+    "sma20": 3532.8,
+    "drawdown": 0.412,
+    "rebound": 1.354,
+    "base_reversal": true,
+    "phase_21": "cross",
+    "sma21": 3523.1,
+    "ma5": 3810.0,
+    "ma10": 3575.0,
+    "ma20": 3532.8,
+    "ma60": 4566.3,
+    "above": [
+     10,
+     20
     ],
     "sector_kind": "leader",
     "attention_20d": true,

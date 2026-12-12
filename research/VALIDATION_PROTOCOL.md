@@ -51,3 +51,11 @@ Rule frozen before the run: intraday breakout + weekly picture + top-30 turnover
 Checked on neighbouring settings (box 10/12/15, surge 2.5/3/4x, limit 1.05/1.10/1.15), per calendar year, with month-resampled
 95% intervals, and against the unfiltered breakouts. Pass criteria written before results: most neighbours (>= 2/3) positive and
 above breakout-only, the base interval of the mean not mostly below zero, and no single year carrying the whole result.
+
+### 2026-12-12 — faster earnings source (fnlttMultiAcnt)
+Receipt-level XBRL collection runs at ~200 receipts per 10 minutes and scheduled runs fire irregularly; 47k receipts would
+take months. Added research/dart_multi.py: OpenDART major accounts for 100 companies per request. Each value is usable only
+from the weekday after its own rcept_no date (a corrected filing therefore counts from the correction date). Gaps: current
+companies only (delisted missing), standard account names only, three-month vs cumulative interpretation checked in summary.
+The earnings study can use it with source=multi; results are labelled separately from the XBRL source.
+Forward log: breakout entries now also record the weekly picture flag before any entry (definitions unchanged).

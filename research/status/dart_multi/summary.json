@@ -1,0 +1,17 @@
+{
+ "checked_at_utc": "2026-12-12T01:09:35.056150+00:00",
+ "calls": 31,
+ "errors": 0,
+ "records": 3762,
+ "companies": 1720,
+ "cfs_records_by_quarter": {
+  "2018Q1": 1382,
+  "2018Q2": 303
+ },
+ "three_month_vs_cumulative": {
+  "agree": 1277,
+  "disagree": 51
+ },
+ "verified": false,
+ "warning": "Exploratory; availability from each value's own receipt date; current companies only (survivorship gap)."
+}

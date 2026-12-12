@@ -10,7 +10,7 @@ Weekly rules enter at the next session's open. Exits: +20% target, max 30 sessio
 -10% stops and no stop, cost 0.5%. Raw prices (recent corporate actions not adjusted; flagged by audit only).
 """
 import json
-from datetime import datetime,timezone,timedelta
+from datetime import datetime,timezone,timedelta,date
 from pathlib import Path
 from collections import defaultdict
 from .live_scan import load_recent
@@ -87,6 +87,14 @@ def main():
         k=key(e)
         if k not in log["entries"]:
             e.update(logged_at_utc=now,data_through=str(asof),status="pending");log["entries"][k]=e;added+=1
+    # Extra attribute recorded before any entry (rule definitions unchanged): the owner's weekly picture
+    # at the last completed week before a breakout, so the frozen breakout+picture+attention combination can be tracked.
+    from .exploratory_breakout import shape_at
+    wb=weekly(rows,calendar,week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7)))
+    for e in log["entries"].values():
+        if e["rule"]=="breakout_conf" and "weekly_shape" not in e and e.get("status")=="pending":
+            d=date.fromisoformat(e["signal_date"])
+            e["weekly_shape"]=shape_at(wb.get(e["code"],[]),week_end(d)-timedelta(days=7))
     pos={d:i for i,d in enumerate(calendar)}
     by=defaultdict(list)
     for x in rows:by[x["code"]].append(x)

@@ -64,7 +64,12 @@ def summarize(events):
 
 def main():
     folder=Path("research/status")
-    receipts=xbrl_quarters.load();records=xbrl_quarters.build(receipts)
+    import os
+    if os.environ.get("W21_EARNINGS_SOURCE")=="multi":
+        from . import dart_multi
+        records=dart_multi.build(dart_multi.load())[0]
+    else:
+        receipts=xbrl_quarters.load();records=xbrl_quarters.build(receipts)
     look=earnings_lookup(records)
     events,calendar=build_events()
     for e in events:
@@ -81,6 +86,7 @@ def main():
         earnings_verified=False,holdout_exposed=True,
         warning="Unverified XBRL facts as filed; coverage is partial while collection runs, so unknown is common and not random. Q4 derived from annual minus nine months. Exploratory only, no recommendations.")
     out=folder/("exploratory_earnings_adjusted.json" if price_basis()=="adjusted" else "exploratory_earnings.json")
+    if os.environ.get("W21_EARNINGS_SOURCE")=="multi":out=out.with_name(out.stem+"_multi.json")
     out.write_text(json.dumps(report,ensure_ascii=False,default=str,indent=1)+"\n")
     print("written",out,len(events),dict((p,dict(v)) for p,v in coverage.items()))
 if __name__=="__main__":main()

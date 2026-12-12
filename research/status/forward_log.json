@@ -1090,7 +1090,8 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "pending"
+   "status": "pending",
+   "bottom_shape": false
   },
   "w21_cross20|KOSDAQ:127710|2026-12-11": {
    "rule": "w21_cross20",
@@ -1432,7 +1433,8 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "pending"
+   "status": "pending",
+   "bottom_shape": true
   },
   "w21_cross20|KOSDAQ:310210|2026-12-11": {
    "rule": "w21_cross20",
@@ -2402,7 +2404,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:453450|2026-12-11": {
    "rule": "breakout_conf",
@@ -2420,7 +2423,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:348340|2026-12-11": {
    "rule": "breakout_conf",
@@ -2438,7 +2442,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:060570|2026-12-11": {
    "rule": "breakout_conf",
@@ -2456,7 +2461,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": null
+   "weekly_shape": null,
+   "bottom_shape": null
   },
   "breakout_conf|KOSDAQ:014470|2026-12-11": {
    "rule": "breakout_conf",
@@ -2474,7 +2480,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:066910|2026-12-11": {
    "rule": "breakout_conf",
@@ -2492,7 +2499,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": null
+   "weekly_shape": null,
+   "bottom_shape": null
   },
   "breakout_conf|KOSDAQ:136410|2026-12-11": {
    "rule": "breakout_conf",
@@ -2510,7 +2518,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:209640|2026-12-11": {
    "rule": "breakout_conf",
@@ -2528,7 +2537,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:043590|2026-12-11": {
    "rule": "breakout_conf",
@@ -2546,7 +2556,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": null
+   "weekly_shape": null,
+   "bottom_shape": null
   },
   "breakout_conf|KOSDAQ:344860|2026-12-11": {
    "rule": "breakout_conf",
@@ -2564,7 +2575,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:099750|2026-12-11": {
    "rule": "breakout_conf",
@@ -2582,7 +2594,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:199430|2026-12-11": {
    "rule": "breakout_conf",
@@ -2600,7 +2613,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:123410|2026-12-11": {
    "rule": "breakout_conf",
@@ -2618,7 +2632,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:484810|2026-12-11": {
    "rule": "breakout_conf",
@@ -2636,7 +2651,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:106240|2026-12-11": {
    "rule": "breakout_conf",
@@ -2654,7 +2670,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:290720|2026-12-11": {
    "rule": "breakout_conf",
@@ -2672,7 +2689,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:126640|2026-12-11": {
    "rule": "breakout_conf",
@@ -2690,7 +2708,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSPI:058730|2026-12-11": {
    "rule": "breakout_conf",
@@ -2708,7 +2727,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSPI:200880|2026-12-11": {
    "rule": "breakout_conf",
@@ -2726,7 +2746,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSPI:134790|2026-12-11": {
    "rule": "breakout_conf",
@@ -2744,7 +2765,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSPI:005850|2026-12-11": {
    "rule": "breakout_conf",
@@ -2762,7 +2784,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSPI:004560|2026-12-11": {
    "rule": "breakout_conf",
@@ -2780,7 +2803,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSPI:017800|2026-12-11": {
    "rule": "breakout_conf",
@@ -2798,7 +2822,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:486990|2026-12-11": {
    "rule": "breakout_conf",
@@ -2816,7 +2841,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": false
+   "weekly_shape": false,
+   "bottom_shape": false
   },
   "breakout_conf|KOSDAQ:468670|2026-12-11": {
    "rule": "breakout_conf",
@@ -2834,7 +2860,8 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": null
+   "weekly_shape": null,
+   "bottom_shape": null
   },
   "breakout_conf|KOSDAQ:420610|2026-12-11": {
    "rule": "breakout_conf",
@@ -2852,10 +2879,11 @@
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
    "status": "pending",
-   "weekly_shape": null
+   "weekly_shape": null,
+   "bottom_shape": null
   }
  },
- "checked_at_utc": "2026-12-12T05:58:02.703357+00:00",
+ "checked_at_utc": "2026-12-12T15:11:21.127968+00:00",
  "data_through": "2026-12-11",
  "entry_count": 166,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation."

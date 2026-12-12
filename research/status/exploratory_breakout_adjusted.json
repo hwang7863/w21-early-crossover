@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-11T06:52:29.968538+00:00",
+ "checked_at_utc": "2026-12-12T15:17:28.819286+00:00",
  "status": "exploratory_only",
  "requested_by": "owner",
  "price_basis": "adjusted",
@@ -3462,6 +3462,694 @@
    }
   },
   {
+   "mode": "intraday",
+   "cohort": "bottom_shape",
+   "period": "all_periods",
+   "signals": 1397,
+   "comparable": 1380,
+   "unique_stocks": 1052,
+   "mean_entry_vs_box": 0.10406622292501609,
+   "policies": {
+    "t20_nostop": {
+     "measured": 1380,
+     "unresolved": 0,
+     "mean_return": -0.017745812216805837,
+     "median_return": -0.06672942161675638,
+     "win_rate": 0.39710144927536234,
+     "payoff": 1.2250783252682667,
+     "target_rate": 0.32318840579710145,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.547826086956523,
+     "return_per_session": -0.0007870298514973664,
+     "worst_return": -0.5366337907375645,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 1380,
+     "unresolved": 0,
+     "mean_return": -0.018585036095229553,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.186231884057971,
+     "payoff": 2.9803644395228712,
+     "target_rate": 0.17681159420289855,
+     "stop_rate": 0.8094202898550724,
+     "stop_gap_rate": 0.4289855072463768,
+     "mean_sessions": 2.716666666666667,
+     "return_per_session": -0.006841117581066093,
+     "worst_return": -0.27823834196891195,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 1380,
+     "unresolved": 0,
+     "mean_return": -0.01609708903835435,
+     "median_return": -0.07424603488903492,
+     "win_rate": 0.28043478260869564,
+     "payoff": 1.9943895602433244,
+     "target_rate": 0.2492753623188406,
+     "stop_rate": 0.7028985507246377,
+     "stop_gap_rate": 0,
+     "mean_sessions": 7.061594202898551,
+     "return_per_session": -0.002279526205534018,
+     "worst_return": -0.34367864693446093,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 1380,
+     "unresolved": 0,
+     "mean_return": -0.01695992898791313,
+     "median_return": -0.08696989989441994,
+     "win_rate": 0.3072463768115942,
+     "payoff": 1.7607034658054903,
+     "target_rate": 0.26594202898550723,
+     "stop_rate": 0.644927536231884,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.16159420289855,
+     "return_per_session": -0.0018511984499976365,
+     "worst_return": -0.34367864693446093,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 1380,
+     "unresolved": 0,
+     "mean_return": -0.017008409588775034,
+     "median_return": -0.10570435230491892,
+     "win_rate": 0.34202898550724636,
+     "payoff": 1.527570078868588,
+     "target_rate": 0.2876811594202899,
+     "stop_rate": 0.5398550724637681,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.366666666666667,
+     "return_per_session": -0.0013753430934319434,
+     "worst_return": -0.41775939264161954,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "intraday",
+   "cohort": "bottom_shape",
+   "period": "development",
+   "signals": 564,
+   "comparable": 563,
+   "unique_stocks": 500,
+   "mean_entry_vs_box": 0.10298836949724209,
+   "policies": {
+    "t20_nostop": {
+     "measured": 563,
+     "unresolved": 0,
+     "mean_return": -0.014615614620182175,
+     "median_return": -0.05625273602801706,
+     "win_rate": 0.40852575488454707,
+     "payoff": 1.1992375433583662,
+     "target_rate": 0.30550621669627,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.964476021314386,
+     "return_per_session": -0.0006364445070123416,
+     "worst_return": -0.4886549165120594,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 563,
+     "unresolved": 0,
+     "mean_return": -0.021386849366727554,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.17761989342806395,
+     "payoff": 2.910279894018099,
+     "target_rate": 0.16163410301953818,
+     "stop_rate": 0.8188277087033747,
+     "stop_gap_rate": 0.45293072824156305,
+     "mean_sessions": 2.936056838365897,
+     "return_per_session": -0.007284208223513377,
+     "worst_return": -0.20630570409982174,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 563,
+     "unresolved": 0,
+     "mean_return": -0.018933830390593306,
+     "median_return": -0.07150667033420444,
+     "win_rate": 0.2753108348134991,
+     "payoff": 1.9246401894879235,
+     "target_rate": 0.2291296625222025,
+     "stop_rate": 0.7033747779751333,
+     "stop_gap_rate": 0,
+     "mean_sessions": 7.385435168738899,
+     "return_per_session": -0.002563671599303519,
+     "worst_return": -0.34367864693446093,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 563,
+     "unresolved": 0,
+     "mean_return": -0.017095700741162945,
+     "median_return": -0.08455093374731748,
+     "win_rate": 0.31793960923623443,
+     "payoff": 1.6523753238261905,
+     "target_rate": 0.2522202486678508,
+     "stop_rate": 0.6181172291296625,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.763765541740675,
+     "return_per_session": -0.0017509331484945859,
+     "worst_return": -0.34367864693446093,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 563,
+     "unresolved": 0,
+     "mean_return": -0.018332507666979657,
+     "median_return": -0.10406926406926409,
+     "win_rate": 0.35346358792184723,
+     "payoff": 1.4153120355854225,
+     "target_rate": 0.2753108348134991,
+     "stop_rate": 0.5186500888099467,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.08348134991119,
+     "return_per_session": -0.0014011949248587492,
+     "worst_return": -0.34367864693446093,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "intraday",
+   "cohort": "bottom_shape",
+   "period": "validation",
+   "signals": 257,
+   "comparable": 255,
+   "unique_stocks": 246,
+   "mean_entry_vs_box": 0.10680623189825919,
+   "policies": {
+    "t20_nostop": {
+     "measured": 255,
+     "unresolved": 0,
+     "mean_return": -0.0397266898672598,
+     "median_return": -0.09775034610059996,
+     "win_rate": 0.33725490196078434,
+     "payoff": 1.2381394508332357,
+     "target_rate": 0.29411764705882354,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.235294117647058,
+     "return_per_session": -0.0017097562727681434,
+     "worst_return": -0.47027849740932637,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 255,
+     "unresolved": 0,
+     "mean_return": -0.02954830340043645,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.1568627450980392,
+     "payoff": 2.937984052056981,
+     "target_rate": 0.1568627450980392,
+     "stop_rate": 0.8392156862745098,
+     "stop_gap_rate": 0.4588235294117647,
+     "mean_sessions": 2.3490196078431373,
+     "return_per_session": -0.012578993935077287,
+     "worst_return": -0.27823834196891195,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 255,
+     "unresolved": 0,
+     "mean_return": -0.02931744670448075,
+     "median_return": -0.07569351015439829,
+     "win_rate": 0.23529411764705882,
+     "payoff": 2.0727193000305673,
+     "target_rate": 0.2235294117647059,
+     "stop_rate": 0.7450980392156863,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6.290196078431372,
+     "return_per_session": -0.004660816028455481,
+     "worst_return": -0.27823834196891195,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 255,
+     "unresolved": 0,
+     "mean_return": -0.035264800309599074,
+     "median_return": -0.09849333197597476,
+     "win_rate": 0.24705882352941178,
+     "payoff": 1.8436962089114082,
+     "target_rate": 0.23529411764705882,
+     "stop_rate": 0.7098039215686275,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.254901960784315,
+     "return_per_session": -0.004271982935367108,
+     "worst_return": -0.27823834196891195,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 255,
+     "unresolved": 0,
+     "mean_return": -0.03574838468718334,
+     "median_return": -0.11367560497056906,
+     "win_rate": 0.27450980392156865,
+     "payoff": 1.635715484313412,
+     "target_rate": 0.25098039215686274,
+     "stop_rate": 0.6274509803921569,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.058823529411764,
+     "return_per_session": -0.0032325667004367916,
+     "worst_return": -0.41775939264161954,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "intraday",
+   "cohort": "bottom_shape",
+   "period": "holdout_exposed",
+   "signals": 576,
+   "comparable": 562,
+   "unique_stocks": 509,
+   "mean_entry_vs_box": 0.10390275173579859,
+   "policies": {
+    "t20_nostop": {
+     "measured": 562,
+     "unresolved": 0,
+     "mean_return": -0.010908049665263772,
+     "median_return": -0.06344038677248331,
+     "win_rate": 0.4128113879003559,
+     "payoff": 1.2531444513248535,
+     "target_rate": 0.3540925266903915,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 21.818505338078293,
+     "return_per_session": -0.0004999448631445311,
+     "worst_return": -0.5366337907375645,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 562,
+     "unresolved": 0,
+     "mean_return": -0.010803801158074512,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.20818505338078291,
+     "payoff": 3.073341171151745,
+     "target_rate": 0.20106761565836298,
+     "stop_rate": 0.7864768683274022,
+     "stop_gap_rate": 0.3914590747330961,
+     "mean_sessions": 2.6637010676156585,
+     "return_per_session": -0.004055936039303858,
+     "worst_return": -0.20824076173203354,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 562,
+     "unresolved": 0,
+     "mean_return": -0.007256739240893918,
+     "median_return": -0.07615068225636629,
+     "win_rate": 0.30604982206405695,
+     "payoff": 2.0329995226428883,
+     "target_rate": 0.28113879003558717,
+     "stop_rate": 0.6832740213523132,
+     "stop_gap_rate": 0,
+     "mean_sessions": 7.087188612099644,
+     "return_per_session": -0.0010239235383837264,
+     "worst_return": -0.2576879947229551,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 562,
+     "unresolved": 0,
+     "mean_return": -0.008518324567789353,
+     "median_return": -0.08607427671543805,
+     "win_rate": 0.3238434163701068,
+     "payoff": 1.8508547645005209,
+     "target_rate": 0.29359430604982206,
+     "stop_rate": 0.6423487544483986,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.969750889679716,
+     "return_per_session": -0.0009496723680019075,
+     "worst_return": -0.2582727272727273,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 562,
+     "unresolved": 0,
+     "mean_return": -0.007178941851900797,
+     "median_return": -0.10053071795938257,
+     "win_rate": 0.3612099644128114,
+     "payoff": 1.6079055238514393,
+     "target_rate": 0.3167259786476868,
+     "stop_rate": 0.5213523131672598,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.241992882562277,
+     "return_per_session": -0.0005864193780186407,
+     "worst_return": -0.2923677363399827,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "intraday",
+   "cohort": "bottom_shape_attention",
+   "period": "all_periods",
+   "signals": 38,
+   "comparable": 38,
+   "unique_stocks": 36,
+   "mean_entry_vs_box": 0.10098167254364207,
+   "policies": {
+    "t20_nostop": {
+     "measured": 38,
+     "unresolved": 0,
+     "mean_return": 0.013195887506545946,
+     "median_return": -0.032582376533501156,
+     "win_rate": 0.47368421052631576,
+     "payoff": 1.2727398762269087,
+     "target_rate": 0.47368421052631576,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 20.55263157894737,
+     "return_per_session": 0.0006420534254145273,
+     "worst_return": -0.4131367292225202,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 38,
+     "unresolved": 0,
+     "mean_return": -0.018403364536897764,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.18421052631578946,
+     "payoff": 2.9611168338621945,
+     "target_rate": 0.18421052631578946,
+     "stop_rate": 0.8157894736842105,
+     "stop_gap_rate": 0.39473684210526316,
+     "mean_sessions": 3.789473684210526,
+     "return_per_session": -0.004856443419459133,
+     "worst_return": -0.20079757199322423,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 38,
+     "unresolved": 0,
+     "mean_return": -0.008608673777708062,
+     "median_return": -0.07597638942180324,
+     "win_rate": 0.3157894736842105,
+     "payoff": 1.9246204680253458,
+     "target_rate": 0.3157894736842105,
+     "stop_rate": 0.6578947368421053,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.763157894736842,
+     "return_per_session": -0.0009823711818405596,
+     "worst_return": -0.2752399774138906,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 38,
+     "unresolved": 0,
+     "mean_return": -0.016204072113857087,
+     "median_return": -0.09117431972103263,
+     "win_rate": 0.3157894736842105,
+     "payoff": 1.7519412739158182,
+     "target_rate": 0.3157894736842105,
+     "stop_rate": 0.6578947368421053,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.921052631578947,
+     "return_per_session": -0.0016333016984789637,
+     "worst_return": -0.2752399774138906,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 38,
+     "unresolved": 0,
+     "mean_return": -0.010151972568476733,
+     "median_return": -0.09352175602175616,
+     "win_rate": 0.34210526315789475,
+     "payoff": 1.6902904161982901,
+     "target_rate": 0.34210526315789475,
+     "stop_rate": 0.5526315789473685,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.131578947368421,
+     "return_per_session": -0.0009119975357024015,
+     "worst_return": -0.2752399774138906,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "intraday",
+   "cohort": "bottom_shape_attention",
+   "period": "development",
+   "signals": 21,
+   "comparable": 21,
+   "unique_stocks": 21,
+   "mean_entry_vs_box": 0.10177635984087605,
+   "policies": {
+    "t20_nostop": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": 0.01906861025582362,
+     "median_return": -0.02761363636363645,
+     "win_rate": 0.47619047619047616,
+     "payoff": 1.3338882782182735,
+     "target_rate": 0.47619047619047616,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.285714285714285,
+     "return_per_session": 0.0009887427540056692,
+     "worst_return": -0.38427758073548623,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.022205335520999153,
+     "median_return": -0.050000000000000155,
+     "win_rate": 0.19047619047619047,
+     "payoff": 2.684962218355507,
+     "target_rate": 0.19047619047619047,
+     "stop_rate": 0.8095238095238095,
+     "stop_gap_rate": 0.47619047619047616,
+     "mean_sessions": 2.0476190476190474,
+     "return_per_session": -0.010844466184674006,
+     "worst_return": -0.20079757199322423,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.020783495871380155,
+     "median_return": -0.07291135655621639,
+     "win_rate": 0.2857142857142857,
+     "payoff": 1.9025984722329048,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6.904761904761905,
+     "return_per_session": -0.003010023539992988,
+     "worst_return": -0.2752399774138906,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.03263559130330153,
+     "median_return": -0.10216482330725674,
+     "win_rate": 0.2857142857142857,
+     "payoff": 1.6744234238713547,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.761904761904763,
+     "return_per_session": -0.003724714224833326,
+     "worst_return": -0.2752399774138906,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 21,
+     "unresolved": 0,
+     "mean_return": -0.024124052261115164,
+     "median_return": -0.10728726215644824,
+     "win_rate": 0.3333333333333333,
+     "payoff": 1.5167405867694483,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6190476190476191,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.571428571428571,
+     "return_per_session": -0.002520423370564271,
+     "worst_return": -0.2752399774138906,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "intraday",
+   "cohort": "bottom_shape_attention",
+   "period": "validation",
+   "signals": 5,
+   "comparable": 5,
+   "unique_stocks": 5,
+   "mean_entry_vs_box": 0.10000000000000009,
+   "policies": {
+    "t20_nostop": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": -0.04575733229355052,
+     "median_return": -0.07986926923308635,
+     "win_rate": 0.4,
+     "payoff": 0.9637241488625788,
+     "target_rate": 0.4,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.2,
+     "return_per_session": -0.002061141094304078,
+     "worst_return": -0.3027978414279786,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": -0.015968430993434833,
+     "median_return": -0.05065394511149235,
+     "win_rate": 0.2,
+     "payoff": 2.902465561112532,
+     "target_rate": 0.2,
+     "stop_rate": 0.8,
+     "stop_gap_rate": 0.6,
+     "mean_sessions": 3.6,
+     "return_per_session": -0.00443567527595412,
+     "worst_return": -0.12065449213543067,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": 0.012371013321845804,
+     "median_return": -0.09545454545454557,
+     "win_rate": 0.4,
+     "payoff": 1.7656319109216945,
+     "target_rate": 0.4,
+     "stop_rate": 0.6,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6,
+     "return_per_session": 0.0020618355536409674,
+     "worst_return": -0.1398126393156215,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": 0.012371013321845804,
+     "median_return": -0.09545454545454557,
+     "win_rate": 0.4,
+     "payoff": 1.7656319109216945,
+     "target_rate": 0.4,
+     "stop_rate": 0.6,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6,
+     "return_per_session": 0.0020618355536409674,
+     "worst_return": -0.1398126393156215,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": 0.012371013321845804,
+     "median_return": -0.09545454545454557,
+     "win_rate": 0.4,
+     "payoff": 1.7656319109216945,
+     "target_rate": 0.4,
+     "stop_rate": 0.6,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6,
+     "return_per_session": 0.0020618355536409674,
+     "worst_return": -0.1398126393156215,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "intraday",
+   "cohort": "bottom_shape_attention",
+   "period": "holdout_exposed",
+   "signals": 12,
+   "comparable": 12,
+   "unique_stocks": 12,
+   "mean_entry_vs_box": 0.10000000000000009,
+   "policies": {
+    "t20_nostop": {
+     "measured": 12,
+     "unresolved": 0,
+     "mean_return": 0.027482464278683543,
+     "median_return": 0.08122444164831694,
+     "win_rate": 0.5,
+     "payoff": 1.356949238376178,
+     "target_rate": 0.5,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.083333333333332,
+     "return_per_session": 0.0012444889484686888,
+     "worst_return": -0.4131367292225202,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 12,
+     "unresolved": 0,
+     "mean_return": -0.01276447095782989,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.16666666666666666,
+     "payoff": 3.6155011985812973,
+     "target_rate": 0.16666666666666666,
+     "stop_rate": 0.8333333333333334,
+     "stop_gap_rate": 0.16666666666666666,
+     "mean_sessions": 6.916666666666667,
+     "return_per_session": -0.0018454656806501045,
+     "worst_return": -0.08914940287594442,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 12,
+     "unresolved": 0,
+     "mean_return": 0.003955728594737325,
+     "median_return": -0.07753980075162092,
+     "win_rate": 0.3333333333333333,
+     "payoff": 2.1261575322059483,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.166666666666666,
+     "return_per_session": 0.00030043508314460697,
+     "worst_return": -0.1415305873750914,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 12,
+     "unresolved": 0,
+     "mean_return": 0.0006448008694611429,
+     "median_return": -0.08564058329545726,
+     "win_rate": 0.3333333333333333,
+     "payoff": 2.0195329490215177,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.583333333333334,
+     "return_per_session": 4.747000265971604e-05,
+     "worst_return": -0.1415305873750914,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 12,
+     "unresolved": 0,
+     "mean_return": 0.00491458943933946,
+     "median_return": -0.062183327117854126,
+     "win_rate": 0.3333333333333333,
+     "payoff": 2.1591716314658513,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.4166666666666667,
+     "stop_gap_rate": 0,
+     "mean_sessions": 16,
+     "return_per_session": 0.00030716183995871626,
+     "worst_return": -0.1415305873750914,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
    "mode": "confirmed",
    "cohort": "all",
    "period": "all_periods",
@@ -6897,6 +7585,694 @@
      "mean_sessions": 14.923076923076923,
      "return_per_session": 0.0009809593010858754,
      "worst_return": -0.24674814814814816,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape",
+   "period": "all_periods",
+   "signals": 933,
+   "comparable": 922,
+   "unique_stocks": 776,
+   "mean_entry_vs_box": 0.14108740615415244,
+   "policies": {
+    "t20_nostop": {
+     "measured": 922,
+     "unresolved": 0,
+     "mean_return": -0.022033703768731046,
+     "median_return": -0.06859089082274011,
+     "win_rate": 0.3958785249457701,
+     "payoff": 1.1760950092374414,
+     "target_rate": 0.31778741865509763,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.150759219088936,
+     "return_per_session": -0.0009517486472134,
+     "worst_return": -0.4689708561020036,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 922,
+     "unresolved": 0,
+     "mean_return": -0.019092282366444703,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.1540130151843818,
+     "payoff": 3.5133552284580705,
+     "target_rate": 0.14316702819956617,
+     "stop_rate": 0.8427331887201736,
+     "stop_gap_rate": 0.2874186550976139,
+     "mean_sessions": 3.343817787418655,
+     "return_per_session": -0.005709725702842042,
+     "worst_return": -0.26850940665701883,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 922,
+     "unresolved": 0,
+     "mean_return": -0.014341473429181113,
+     "median_return": -0.06908206171879294,
+     "win_rate": 0.279826464208243,
+     "payoff": 2.0455638159846528,
+     "target_rate": 0.24078091106290672,
+     "stop_rate": 0.6898047722342733,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.921908893709327,
+     "return_per_session": -0.001607444505434596,
+     "worst_return": -0.32512854173504,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 922,
+     "unresolved": 0,
+     "mean_return": -0.016481610790159286,
+     "median_return": -0.08532747061505624,
+     "win_rate": 0.31453362255965295,
+     "payoff": 1.714095720499923,
+     "target_rate": 0.2592190889370933,
+     "stop_rate": 0.6182212581344902,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.247288503253795,
+     "return_per_session": -0.001465385260224384,
+     "worst_return": -0.32512854173504,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 922,
+     "unresolved": 0,
+     "mean_return": -0.016594087605323448,
+     "median_return": -0.10365637511293613,
+     "win_rate": 0.34490238611713664,
+     "payoff": 1.517090103211641,
+     "target_rate": 0.28199566160520606,
+     "stop_rate": 0.5151843817787418,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.004338394793926,
+     "return_per_session": -0.0011849247809873156,
+     "worst_return": -0.41775939264161954,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape",
+   "period": "development",
+   "signals": 371,
+   "comparable": 371,
+   "unique_stocks": 340,
+   "mean_entry_vs_box": 0.1392694568075274,
+   "policies": {
+    "t20_nostop": {
+     "measured": 371,
+     "unresolved": 0,
+     "mean_return": -0.02212205381501562,
+     "median_return": -0.06324390243902445,
+     "win_rate": 0.40161725067385445,
+     "payoff": 1.119789678609181,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.975741239892184,
+     "return_per_session": -0.0009226848752524784,
+     "worst_return": -0.4689708561020036,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 371,
+     "unresolved": 0,
+     "mean_return": -0.026320042843993138,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.1293800539083558,
+     "payoff": 3.3496846508190994,
+     "target_rate": 0.11320754716981132,
+     "stop_rate": 0.8706199460916442,
+     "stop_gap_rate": 0.2830188679245283,
+     "mean_sessions": 3.495956873315364,
+     "return_per_session": -0.00752870924835887,
+     "worst_return": -0.20255447941888616,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 371,
+     "unresolved": 0,
+     "mean_return": -0.019060099004306403,
+     "median_return": -0.06885026737967925,
+     "win_rate": 0.2695417789757412,
+     "payoff": 1.950918521882294,
+     "target_rate": 0.215633423180593,
+     "stop_rate": 0.692722371967655,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.477088948787062,
+     "return_per_session": -0.002011176544538588,
+     "worst_return": -0.32512854173504,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 371,
+     "unresolved": 0,
+     "mean_return": -0.018805114279048622,
+     "median_return": -0.08197398726459848,
+     "win_rate": 0.32075471698113206,
+     "payoff": 1.5726588402109565,
+     "target_rate": 0.23180592991913745,
+     "stop_rate": 0.5849056603773585,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.212938005390836,
+     "return_per_session": -0.001539769895724352,
+     "worst_return": -0.32512854173504,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 371,
+     "unresolved": 0,
+     "mean_return": -0.01962997052127214,
+     "median_return": -0.09847388723650208,
+     "win_rate": 0.353099730458221,
+     "payoff": 1.3802705752261664,
+     "target_rate": 0.2560646900269542,
+     "stop_rate": 0.49056603773584906,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.892183288409704,
+     "return_per_session": -0.0013181391969940206,
+     "worst_return": -0.32512854173504,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape",
+   "period": "validation",
+   "signals": 165,
+   "comparable": 163,
+   "unique_stocks": 162,
+   "mean_entry_vs_box": 0.13660208646552469,
+   "policies": {
+    "t20_nostop": {
+     "measured": 163,
+     "unresolved": 0,
+     "mean_return": -0.030880754204093887,
+     "median_return": -0.08232139910905811,
+     "win_rate": 0.34355828220858897,
+     "payoff": 1.3511806446011076,
+     "target_rate": 0.31901840490797545,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.12883435582822,
+     "return_per_session": -0.0013351625822990195,
+     "worst_return": -0.45785256410256403,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 163,
+     "unresolved": 0,
+     "mean_return": -0.014607512968643228,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.17177914110429449,
+     "payoff": 3.5199473080537547,
+     "target_rate": 0.1656441717791411,
+     "stop_rate": 0.8159509202453987,
+     "stop_gap_rate": 0.3374233128834356,
+     "mean_sessions": 3.226993865030675,
+     "return_per_session": -0.004526662764047236,
+     "worst_return": -0.17721153846153848,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 163,
+     "unresolved": 0,
+     "mean_return": -0.01986169372838108,
+     "median_return": -0.06692816930775658,
+     "win_rate": 0.2331288343558282,
+     "payoff": 2.4080314330939765,
+     "target_rate": 0.22085889570552147,
+     "stop_rate": 0.7177914110429447,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.07361963190184,
+     "return_per_session": -0.002460073007390666,
+     "worst_return": -0.2827918781725888,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 163,
+     "unresolved": 0,
+     "mean_return": -0.024972749988612847,
+     "median_return": -0.08987093153759818,
+     "win_rate": 0.26380368098159507,
+     "payoff": 1.9743363089387433,
+     "target_rate": 0.25153374233128833,
+     "stop_rate": 0.6503067484662577,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.607361963190185,
+     "return_per_session": -0.002354284701066451,
+     "worst_return": -0.2827918781725888,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 163,
+     "unresolved": 0,
+     "mean_return": -0.027471606593195468,
+     "median_return": -0.10891504329004342,
+     "win_rate": 0.2822085889570552,
+     "payoff": 1.7844399793144405,
+     "target_rate": 0.26993865030674846,
+     "stop_rate": 0.5644171779141104,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.969325153374234,
+     "return_per_session": -0.0021181986162208425,
+     "worst_return": -0.41775939264161954,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape",
+   "period": "holdout_exposed",
+   "signals": 397,
+   "comparable": 388,
+   "unique_stocks": 367,
+   "mean_entry_vs_box": 0.1447099997542664,
+   "policies": {
+    "t20_nostop": {
+     "measured": 388,
+     "unresolved": 0,
+     "mean_return": -0.01823255147972146,
+     "median_return": -0.06661585135076914,
+     "win_rate": 0.41237113402061853,
+     "payoff": 1.1622538123657904,
+     "target_rate": 0.3479381443298969,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.371134020618555,
+     "return_per_session": -0.0008150034532410054,
+     "worst_return": -0.43523676012461054,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 388,
+     "unresolved": 0,
+     "mean_return": -0.014065267610442567,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.17010309278350516,
+     "payoff": 3.585088095439819,
+     "target_rate": 0.16237113402061856,
+     "stop_rate": 0.8273195876288659,
+     "stop_gap_rate": 0.2706185567010309,
+     "mean_sessions": 3.247422680412371,
+     "return_per_session": -0.004331209391152156,
+     "worst_return": -0.26850940665701883,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 388,
+     "unresolved": 0,
+     "mean_return": -0.0075105301375803955,
+     "median_return": -0.07126751254217267,
+     "win_rate": 0.30927835051546393,
+     "payoff": 1.9933183470132816,
+     "target_rate": 0.27319587628865977,
+     "stop_rate": 0.6752577319587629,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.74742268041237,
+     "return_per_session": -0.0008585992025283423,
+     "worst_return": -0.3157172373081465,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 388,
+     "unresolved": 0,
+     "mean_return": -0.010692756450659612,
+     "median_return": -0.08763511045402222,
+     "win_rate": 0.32989690721649484,
+     "payoff": 1.7518517427311824,
+     "target_rate": 0.28865979381443296,
+     "stop_rate": 0.6365979381443299,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.592783505154639,
+     "return_per_session": -0.0010094378352447516,
+     "worst_return": -0.3157172373081465,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 388,
+     "unresolved": 0,
+     "mean_return": -0.009121540809343796,
+     "median_return": -0.10270239787576346,
+     "win_rate": 0.3634020618556701,
+     "payoff": 1.554828186608284,
+     "target_rate": 0.3118556701030928,
+     "stop_rate": 0.5180412371134021,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.59020618556701,
+     "return_per_session": -0.000671184872752777,
+     "worst_return": -0.31865407319952777,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape_attention",
+   "period": "all_periods",
+   "signals": 29,
+   "comparable": 29,
+   "unique_stocks": 29,
+   "mean_entry_vs_box": 0.1464972854541773,
+   "policies": {
+    "t20_nostop": {
+     "measured": 29,
+     "unresolved": 0,
+     "mean_return": 0.005678306660459845,
+     "median_return": -0.05709109490407416,
+     "win_rate": 0.41379310344827586,
+     "payoff": 1.5106056575242048,
+     "target_rate": 0.41379310344827586,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 21.413793103448278,
+     "return_per_session": 0.00026517052037574153,
+     "worst_return": -0.3027978414279786,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 29,
+     "unresolved": 0,
+     "mean_return": -0.03130777780117105,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.10344827586206896,
+     "payoff": 3.486731345949739,
+     "target_rate": 0.10344827586206896,
+     "stop_rate": 0.896551724137931,
+     "stop_gap_rate": 0.2413793103448276,
+     "mean_sessions": 4.551724137931035,
+     "return_per_session": -0.006878223910863336,
+     "worst_return": -0.11951886792452826,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 29,
+     "unresolved": 0,
+     "mean_return": -0.011112628407583171,
+     "median_return": -0.08114211737629462,
+     "win_rate": 0.27586206896551724,
+     "payoff": 2.2266109489912345,
+     "target_rate": 0.27586206896551724,
+     "stop_rate": 0.7241379310344828,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.793103448275861,
+     "return_per_session": -0.0012637891130192628,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 29,
+     "unresolved": 0,
+     "mean_return": -0.01961040799033609,
+     "median_return": -0.0907596728530985,
+     "win_rate": 0.27586206896551724,
+     "payoff": 1.9950713923347965,
+     "target_rate": 0.27586206896551724,
+     "stop_rate": 0.7241379310344828,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.448275862068966,
+     "return_per_session": -0.002075554130364039,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 29,
+     "unresolved": 0,
+     "mean_return": -0.023957513199696717,
+     "median_return": -0.09158896658896676,
+     "win_rate": 0.27586206896551724,
+     "payoff": 1.894302853850553,
+     "target_rate": 0.27586206896551724,
+     "stop_rate": 0.5862068965517241,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.517241379310345,
+     "return_per_session": -0.002080143361650314,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape_attention",
+   "period": "development",
+   "signals": 18,
+   "comparable": 18,
+   "unique_stocks": 18,
+   "mean_entry_vs_box": 0.15684423377655263,
+   "policies": {
+    "t20_nostop": {
+     "measured": 18,
+     "unresolved": 0,
+     "mean_return": 0.013621209254546142,
+     "median_return": -0.061529860634781997,
+     "win_rate": 0.4444444444444444,
+     "payoff": 1.448388858746283,
+     "target_rate": 0.4444444444444444,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.5,
+     "return_per_session": 0.0006985235515151868,
+     "worst_return": -0.2994109589041096,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 18,
+     "unresolved": 0,
+     "mean_return": -0.03361369367859722,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.1111111111111111,
+     "payoff": 3.1839323293910318,
+     "target_rate": 0.1111111111111111,
+     "stop_rate": 0.8888888888888888,
+     "stop_gap_rate": 0.3333333333333333,
+     "mean_sessions": 2.5555555555555554,
+     "return_per_session": -0.013153184482929348,
+     "worst_return": -0.11951886792452826,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 18,
+     "unresolved": 0,
+     "mean_return": 0.009630021821572528,
+     "median_return": -0.067396749557261,
+     "win_rate": 0.3333333333333333,
+     "payoff": 2.2849418348222814,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 6.333333333333333,
+     "return_per_session": 0.0015205297613009256,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 18,
+     "unresolved": 0,
+     "mean_return": -0.001853560133789721,
+     "median_return": -0.0852424346095233,
+     "win_rate": 0.3333333333333333,
+     "payoff": 1.9531198102087715,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 7.111111111111111,
+     "return_per_session": -0.0002606568938141795,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 18,
+     "unresolved": 0,
+     "mean_return": -0.015021120020802334,
+     "median_return": -0.10819111111111118,
+     "win_rate": 0.3333333333333333,
+     "payoff": 1.6743178103235032,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6111111111111112,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.222222222222221,
+     "return_per_session": -0.0016287961468339882,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape_attention",
+   "period": "validation",
+   "signals": 3,
+   "comparable": 3,
+   "unique_stocks": 3,
+   "mean_entry_vs_box": 0.13977987421383653,
+   "policies": {
+    "t20_nostop": {
+     "measured": 3,
+     "unresolved": 0,
+     "mean_return": 0.036115779056941966,
+     "median_return": 0.20000000000000018,
+     "win_rate": 0.6666666666666666,
+     "payoff": 0.6789103526297704,
+     "target_rate": 0.6666666666666666,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 17.333333333333332,
+     "return_per_session": 0.002083602637900498,
+     "worst_return": -0.3027978414279786,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 3,
+     "unresolved": 0,
+     "mean_return": 0.03704839286626812,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.3333333333333333,
+     "payoff": 4.2229035719760875,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 4.666666666666667,
+     "return_per_session": 0.007938941328486025,
+     "worst_return": -0.050000000000000044,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 3,
+     "unresolved": 0,
+     "mean_return": -0.00929267741097243,
+     "median_return": -0.09545454545454557,
+     "win_rate": 0.3333333333333333,
+     "payoff": 1.7667336813365448,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 5.333333333333333,
+     "return_per_session": -0.0017423770145573308,
+     "worst_return": -0.14356866537717605,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 3,
+     "unresolved": 0,
+     "mean_return": -0.00929267741097243,
+     "median_return": -0.09545454545454557,
+     "win_rate": 0.3333333333333333,
+     "payoff": 1.7667336813365448,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 5.333333333333333,
+     "return_per_session": -0.0017423770145573308,
+     "worst_return": -0.14356866537717605,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 3,
+     "unresolved": 0,
+     "mean_return": -0.00929267741097243,
+     "median_return": -0.09545454545454557,
+     "win_rate": 0.3333333333333333,
+     "payoff": 1.7667336813365448,
+     "target_rate": 0.3333333333333333,
+     "stop_rate": 0.6666666666666666,
+     "stop_gap_rate": 0,
+     "mean_sessions": 5.333333333333333,
+     "return_per_session": -0.0017423770145573308,
+     "worst_return": -0.14356866537717605,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed",
+   "cohort": "bottom_shape_attention",
+   "period": "holdout_exposed",
+   "signals": 8,
+   "comparable": 8,
+   "unique_stocks": 8,
+   "mean_entry_vs_box": 0.12573568094396065,
+   "policies": {
+    "t20_nostop": {
+     "measured": 8,
+     "unresolved": 0,
+     "mean_return": -0.02360727632491512,
+     "median_return": -0.06898877918370228,
+     "win_rate": 0.25,
+     "payoff": 2.108774557470459,
+     "target_rate": 0.25,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 27.25,
+     "return_per_session": -0.0008663220669693621,
+     "worst_return": -0.1842183517417162,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 8,
+     "unresolved": 0,
+     "mean_return": -0.051753031077251835,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.125,
+     "mean_sessions": 9,
+     "return_per_session": -0.005750336786361315,
+     "worst_return": -0.0640242486180147,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 8,
+     "unresolved": 0,
+     "mean_return": -0.05846607304691252,
+     "median_return": -0.08993697321499444,
+     "win_rate": 0.125,
+     "payoff": 2.0966602789811417,
+     "target_rate": 0.125,
+     "stop_rate": 0.875,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.625,
+     "return_per_session": -0.0037418286750024016,
+     "worst_return": -0.1271929824561404,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 8,
+     "unresolved": 0,
+     "mean_return": -0.0634324646348268,
+     "median_return": -0.09078350615131986,
+     "win_rate": 0.125,
+     "payoff": 1.9789112598257363,
+     "target_rate": 0.125,
+     "stop_rate": 0.875,
+     "stop_gap_rate": 0,
+     "mean_sessions": 16.25,
+     "return_per_session": -0.0039035362852201105,
+     "worst_return": -0.1271929824561404,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 8,
+     "unresolved": 0,
+     "mean_return": -0.04956371127298069,
+     "median_return": -0.07408101139748224,
+     "win_rate": 0.125,
+     "payoff": 2.346986181512855,
+     "target_rate": 0.125,
+     "stop_rate": 0.5,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19,
+     "return_per_session": -0.0026086163827884574,
+     "worst_return": -0.1271929824561404,
      "ambiguous": 0
     }
    }
@@ -10342,6 +11718,694 @@
    }
   },
   {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape",
+   "period": "all_periods",
+   "signals": 1525,
+   "comparable": 1508,
+   "unique_stocks": 1151,
+   "mean_entry_vs_box": 0.0901126674571191,
+   "policies": {
+    "t20_nostop": {
+     "measured": 1508,
+     "unresolved": 0,
+     "mean_return": -0.012156769824154036,
+     "median_return": -0.04154634283614367,
+     "win_rate": 0.40251989389920423,
+     "payoff": 1.2576279166146926,
+     "target_rate": 0.28249336870026526,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.34946949602122,
+     "return_per_session": -0.0004992622047121187,
+     "worst_return": -0.5199326145552561,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 1508,
+     "unresolved": 0,
+     "mean_return": -0.013463101437056582,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.17639257294429708,
+     "payoff": 3.336196740459596,
+     "target_rate": 0.14257294429708223,
+     "stop_rate": 0.8103448275862069,
+     "stop_gap_rate": 0.20159151193633953,
+     "mean_sessions": 5.83289124668435,
+     "return_per_session": -0.002308135171337122,
+     "worst_return": -0.26850940665701883,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 1508,
+     "unresolved": 0,
+     "mean_return": -0.012456815718406246,
+     "median_return": -0.06498134414395523,
+     "win_rate": 0.29244031830238726,
+     "payoff": 1.9381355965501046,
+     "target_rate": 0.21220159151193635,
+     "stop_rate": 0.6412466843501327,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.973474801061007,
+     "return_per_session": -0.0010403676397516958,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 1508,
+     "unresolved": 0,
+     "mean_return": -0.01248880528118164,
+     "median_return": -0.07721655598718874,
+     "win_rate": 0.3302387267904509,
+     "payoff": 1.654214655198151,
+     "target_rate": 0.23209549071618038,
+     "stop_rate": 0.5537135278514589,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.464854111405835,
+     "return_per_session": -0.0008633896467254351,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 1508,
+     "unresolved": 0,
+     "mean_return": -0.01186981788808944,
+     "median_return": -0.07605501105501106,
+     "win_rate": 0.36273209549071617,
+     "payoff": 1.4711961910134208,
+     "target_rate": 0.2546419098143236,
+     "stop_rate": 0.4389920424403183,
+     "stop_gap_rate": 0,
+     "mean_sessions": 17.27387267904509,
+     "return_per_session": -0.0006871544157257046,
+     "worst_return": -0.40984578884934764,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape",
+   "period": "development",
+   "signals": 622,
+   "comparable": 620,
+   "unique_stocks": 559,
+   "mean_entry_vs_box": 0.08834706413560736,
+   "policies": {
+    "t20_nostop": {
+     "measured": 620,
+     "unresolved": 0,
+     "mean_return": -0.014043623910576359,
+     "median_return": -0.03544612942808356,
+     "win_rate": 0.4096774193548387,
+     "payoff": 1.1725289408284496,
+     "target_rate": 0.25,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 25.161290322580644,
+     "return_per_session": -0.0005581440272152142,
+     "worst_return": -0.4689708561020036,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 620,
+     "unresolved": 0,
+     "mean_return": -0.018004793637563275,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.1693548387096774,
+     "payoff": 3.008865881599975,
+     "target_rate": 0.12096774193548387,
+     "stop_rate": 0.8161290322580645,
+     "stop_gap_rate": 0.20483870967741935,
+     "mean_sessions": 6.401612903225806,
+     "return_per_session": -0.0028125402003752156,
+     "worst_return": -0.20255447941888616,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 620,
+     "unresolved": 0,
+     "mean_return": -0.015265229743673687,
+     "median_return": -0.06420941251854856,
+     "win_rate": 0.29516129032258065,
+     "payoff": 1.7940785807386417,
+     "target_rate": 0.19516129032258064,
+     "stop_rate": 0.6274193548387097,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.816129032258065,
+     "return_per_session": -0.001191095197719316,
+     "worst_return": -0.3666666666666666,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 620,
+     "unresolved": 0,
+     "mean_return": -0.014094230295397855,
+     "median_return": -0.07603846839030093,
+     "win_rate": 0.3387096774193548,
+     "payoff": 1.5307083451872543,
+     "target_rate": 0.21129032258064517,
+     "stop_rate": 0.535483870967742,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.36774193548387,
+     "return_per_session": -0.0009171308546543524,
+     "worst_return": -0.3666666666666666,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 620,
+     "unresolved": 0,
+     "mean_return": -0.011956296887750285,
+     "median_return": -0.0627096834700352,
+     "win_rate": 0.3774193548387097,
+     "payoff": 1.3654397354968062,
+     "target_rate": 0.23387096774193547,
+     "stop_rate": 0.41774193548387095,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.088709677419356,
+     "return_per_session": -0.0006609811921894941,
+     "worst_return": -0.40984578884934764,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape",
+   "period": "validation",
+   "signals": 272,
+   "comparable": 270,
+   "unique_stocks": 264,
+   "mean_entry_vs_box": 0.08493654566934633,
+   "policies": {
+    "t20_nostop": {
+     "measured": 270,
+     "unresolved": 0,
+     "mean_return": -0.016669332253398044,
+     "median_return": -0.05169133235485979,
+     "win_rate": 0.35185185185185186,
+     "payoff": 1.4696920098427908,
+     "target_rate": 0.2851851851851852,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.696296296296296,
+     "return_per_session": -0.0006749729616702867,
+     "worst_return": -0.42207986333546865,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 270,
+     "unresolved": 0,
+     "mean_return": -0.014160508690990517,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.15185185185185185,
+     "payoff": 3.947906650548831,
+     "target_rate": 0.14444444444444443,
+     "stop_rate": 0.825925925925926,
+     "stop_gap_rate": 0.22962962962962963,
+     "mean_sessions": 5.055555555555555,
+     "return_per_session": -0.0028009797410750476,
+     "worst_return": -0.17721153846153848,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 270,
+     "unresolved": 0,
+     "mean_return": -0.018736655331774897,
+     "median_return": -0.06826889362710259,
+     "win_rate": 0.24444444444444444,
+     "payoff": 2.219640467032416,
+     "target_rate": 0.2037037037037037,
+     "stop_rate": 0.6814814814814815,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.248148148148148,
+     "return_per_session": -0.001665754672235503,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 270,
+     "unresolved": 0,
+     "mean_return": -0.017019066817804247,
+     "median_return": -0.08022307917327659,
+     "win_rate": 0.28888888888888886,
+     "payoff": 1.875469428521433,
+     "target_rate": 0.23333333333333334,
+     "stop_rate": 0.5962962962962963,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.74074074074074,
+     "return_per_session": -0.0012385843775760503,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 270,
+     "unresolved": 0,
+     "mean_return": -0.020830940833363645,
+     "median_return": -0.08506647115304328,
+     "win_rate": 0.3074074074074074,
+     "payoff": 1.655043344033978,
+     "target_rate": 0.24814814814814815,
+     "stop_rate": 0.4703703703703704,
+     "stop_gap_rate": 0,
+     "mean_sessions": 16.703703703703702,
+     "return_per_session": -0.0012470851496692206,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape",
+   "period": "holdout_exposed",
+   "signals": 631,
+   "comparable": 618,
+   "unique_stocks": 562,
+   "mean_entry_vs_box": 0.09414539713678889,
+   "policies": {
+    "t20_nostop": {
+     "measured": 618,
+     "unresolved": 0,
+     "mean_return": -0.008292301556390732,
+     "median_return": -0.04216463020688971,
+     "win_rate": 0.4174757281553398,
+     "payoff": 1.255189228202478,
+     "target_rate": 0.313915857605178,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.383495145631066,
+     "return_per_session": -0.0003546219889176855,
+     "worst_return": -0.5199326145552561,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 618,
+     "unresolved": 0,
+     "mean_return": -0.008602018713955753,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.1941747572815534,
+     "payoff": 3.394336473773634,
+     "target_rate": 0.1634304207119741,
+     "stop_rate": 0.7977346278317152,
+     "stop_gap_rate": 0.18608414239482202,
+     "mean_sessions": 5.601941747572815,
+     "return_per_session": -0.001535542335420178,
+     "worst_return": -0.26850940665701883,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 618,
+     "unresolved": 0,
+     "mean_return": -0.00689569372605131,
+     "median_return": -0.06423132023140576,
+     "win_rate": 0.3106796116504854,
+     "payoff": 1.9726273555797922,
+     "target_rate": 0.23300970873786409,
+     "stop_rate": 0.6375404530744336,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.444983818770227,
+     "return_per_session": -0.000602507948918381,
+     "worst_return": -0.28620902906617196,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 618,
+     "unresolved": 0,
+     "mean_return": -0.00889894423959239,
+     "median_return": -0.07651713191819326,
+     "win_rate": 0.33980582524271846,
+     "payoff": 1.6908310277991656,
+     "target_rate": 0.2524271844660194,
+     "stop_rate": 0.5533980582524272,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.875404530744337,
+     "return_per_session": -0.000641346651902985,
+     "worst_return": -0.28620902906617196,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 618,
+     "unresolved": 0,
+     "mean_return": -0.007868005307161027,
+     "median_return": -0.07622219860751972,
+     "win_rate": 0.37216828478964403,
+     "payoff": 1.5080858158062613,
+     "target_rate": 0.2783171521035599,
+     "stop_rate": 0.44660194174757284,
+     "stop_gap_rate": 0,
+     "mean_sessions": 16.705501618122977,
+     "return_per_session": -0.00047098288258674105,
+     "worst_return": -0.3013427654418027,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape_attention",
+   "period": "all_periods",
+   "signals": 44,
+   "comparable": 44,
+   "unique_stocks": 42,
+   "mean_entry_vs_box": 0.09830127573477032,
+   "policies": {
+    "t20_nostop": {
+     "measured": 44,
+     "unresolved": 0,
+     "mean_return": -0.00933950828797248,
+     "median_return": -0.0522727647867951,
+     "win_rate": 0.36363636363636365,
+     "payoff": 1.5532730699536716,
+     "target_rate": 0.3409090909090909,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.522727272727273,
+     "return_per_session": -0.0003970418982326465,
+     "worst_return": -0.3674071237073918,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 44,
+     "unresolved": 0,
+     "mean_return": -0.04202565252613657,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.06818181818181818,
+     "payoff": 3.3481294644370174,
+     "target_rate": 0.06818181818181818,
+     "stop_rate": 0.9318181818181818,
+     "stop_gap_rate": 0.3181818181818182,
+     "mean_sessions": 3.8636363636363638,
+     "return_per_session": -0.010877227712647111,
+     "worst_return": -0.11951886792452826,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 44,
+     "unresolved": 0,
+     "mean_return": -0.03507996864794548,
+     "median_return": -0.07808180974842305,
+     "win_rate": 0.20454545454545456,
+     "payoff": 2.004782916381167,
+     "target_rate": 0.18181818181818182,
+     "stop_rate": 0.7727272727272727,
+     "stop_gap_rate": 0,
+     "mean_sessions": 9.545454545454545,
+     "return_per_session": -0.003675044334546669,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 44,
+     "unresolved": 0,
+     "mean_return": -0.027906295396600736,
+     "median_return": -0.08479146170021312,
+     "win_rate": 0.25,
+     "payoff": 1.8735961967338919,
+     "target_rate": 0.22727272727272727,
+     "stop_rate": 0.6590909090909091,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.5,
+     "return_per_session": -0.0024266343823131074,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 44,
+     "unresolved": 0,
+     "mean_return": -0.024852620231069527,
+     "median_return": -0.10132451669192272,
+     "win_rate": 0.29545454545454547,
+     "payoff": 1.6781833544120908,
+     "target_rate": 0.2727272727272727,
+     "stop_rate": 0.5681818181818182,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.863636363636363,
+     "return_per_session": -0.00179264801666731,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape_attention",
+   "period": "development",
+   "signals": 25,
+   "comparable": 25,
+   "unique_stocks": 25,
+   "mean_entry_vs_box": 0.11013066328963966,
+   "policies": {
+    "t20_nostop": {
+     "measured": 25,
+     "unresolved": 0,
+     "mean_return": 0.006014372050537759,
+     "median_return": -0.03981049562682215,
+     "win_rate": 0.4,
+     "payoff": 1.6220865102645594,
+     "target_rate": 0.36,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.64,
+     "return_per_session": 0.00026565247573046637,
+     "worst_return": -0.2994109589041096,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 25,
+     "unresolved": 0,
+     "mean_return": -0.04002387495350454,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.08,
+     "payoff": 3.284314056332336,
+     "target_rate": 0.08,
+     "stop_rate": 0.92,
+     "stop_gap_rate": 0.36,
+     "mean_sessions": 3.28,
+     "return_per_session": -0.012202400900458703,
+     "worst_return": -0.11951886792452826,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 25,
+     "unresolved": 0,
+     "mean_return": -0.019023639697484728,
+     "median_return": -0.07303124639686387,
+     "win_rate": 0.28,
+     "payoff": 1.859572787080252,
+     "target_rate": 0.24,
+     "stop_rate": 0.68,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.32,
+     "return_per_session": -0.0018433759396787527,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 25,
+     "unresolved": 0,
+     "mean_return": -0.0189763495418136,
+     "median_return": -0.08077814569536423,
+     "win_rate": 0.28,
+     "payoff": 1.8608533674426517,
+     "target_rate": 0.24,
+     "stop_rate": 0.64,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.28,
+     "return_per_session": -0.001682300491295532,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 25,
+     "unresolved": 0,
+     "mean_return": -0.0006988572567007445,
+     "median_return": -0.08610405016098965,
+     "win_rate": 0.36,
+     "payoff": 1.7606665445121361,
+     "target_rate": 0.32,
+     "stop_rate": 0.48,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.08,
+     "return_per_session": -4.9634748345223333e-05,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape_attention",
+   "period": "validation",
+   "signals": 5,
+   "comparable": 5,
+   "unique_stocks": 5,
+   "mean_entry_vs_box": 0.09060076425365682,
+   "policies": {
+    "t20_nostop": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": 0.0007406594808979872,
+     "median_return": -0.0015147211966297647,
+     "win_rate": 0.4,
+     "payoff": 1.5140171393563289,
+     "target_rate": 0.4,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 21.2,
+     "return_per_session": 3.493676796688619e-05,
+     "worst_return": -0.27341860465116274,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": -0.011583360870382897,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.2,
+     "payoff": 3.1017754039338996,
+     "target_rate": 0.2,
+     "stop_rate": 0.8,
+     "stop_gap_rate": 0.4,
+     "mean_sessions": 1.8,
+     "return_per_session": -0.006435200483546053,
+     "worst_return": -0.09822335826311979,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": -0.03967177247993401,
+     "median_return": -0.07862579281183923,
+     "win_rate": 0.2,
+     "payoff": 2.0082394933575425,
+     "target_rate": 0.2,
+     "stop_rate": 0.8,
+     "stop_gap_rate": 0,
+     "mean_sessions": 3.4,
+     "return_per_session": -0.01166816837645118,
+     "worst_return": -0.14356866537717605,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": -0.03967177247993401,
+     "median_return": -0.07862579281183923,
+     "win_rate": 0.2,
+     "payoff": 2.0082394933575425,
+     "target_rate": 0.2,
+     "stop_rate": 0.8,
+     "stop_gap_rate": 0,
+     "mean_sessions": 3.4,
+     "return_per_session": -0.01166816837645118,
+     "worst_return": -0.14356866537717605,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 5,
+     "unresolved": 0,
+     "mean_return": -0.07149762099585041,
+     "median_return": -0.14356866537717605,
+     "win_rate": 0.2,
+     "payoff": 1.4350081963269403,
+     "target_rate": 0.2,
+     "stop_rate": 0.8,
+     "stop_gap_rate": 0,
+     "mean_sessions": 8.2,
+     "return_per_session": -0.008719222072664685,
+     "worst_return": -0.1522515856236787,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l105",
+   "cohort": "bottom_shape_attention",
+   "period": "holdout_exposed",
+   "signals": 14,
+   "comparable": 14,
+   "unique_stocks": 13,
+   "mean_entry_vs_box": 0.07992755205861561,
+   "policies": {
+    "t20_nostop": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.04035721166705165,
+     "median_return": -0.07345074643817118,
+     "win_rate": 0.2857142857142857,
+     "payoff": 1.4995507533074497,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 25.928571428571427,
+     "return_per_session": -0.0015564764830267854,
+     "worst_return": -0.3674071237073918,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.05647250235432007,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.0,
+     "payoff": null,
+     "target_rate": 0,
+     "stop_rate": 1,
+     "stop_gap_rate": 0.21428571428571427,
+     "mean_sessions": 5.642857142857143,
+     "return_per_session": -0.01000778522734786,
+     "worst_return": -0.10065109153581009,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.0621120546909152,
+     "median_return": -0.08355191515082167,
+     "win_rate": 0.07142857142857142,
+     "payoff": 2.4308862444804755,
+     "target_rate": 0.07142857142857142,
+     "stop_rate": 0.9285714285714286,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.357142857142858,
+     "return_per_session": -0.005997025970157329,
+     "worst_return": -0.1271929824561404,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.03965067117895874,
+     "median_return": -0.09489625364358412,
+     "win_rate": 0.21428571428571427,
+     "payoff": 1.904581511202063,
+     "target_rate": 0.21428571428571427,
+     "stop_rate": 0.6428571428571429,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.785714285714286,
+     "return_per_session": -0.0026816879058232965,
+     "worst_return": -0.23495555555555558,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.051325410983592036,
+     "median_return": -0.10270614151310503,
+     "win_rate": 0.21428571428571427,
+     "payoff": 1.668492207257299,
+     "target_rate": 0.21428571428571427,
+     "stop_rate": 0.6428571428571429,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.5,
+     "return_per_session": -0.003311316837651099,
+     "worst_return": -0.23495555555555558,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
    "mode": "confirmed_l103",
    "cohort": "all",
    "period": "all_periods",
@@ -13780,6 +15844,694 @@
      "ambiguous": 0
     }
    }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape",
+   "period": "all_periods",
+   "signals": 1859,
+   "comparable": 1835,
+   "unique_stocks": 1326,
+   "mean_entry_vs_box": 0.0726525189691857,
+   "policies": {
+    "t20_nostop": {
+     "measured": 1835,
+     "unresolved": 0,
+     "mean_return": -0.012557224970491419,
+     "median_return": -0.040011350737797935,
+     "win_rate": 0.3989100817438692,
+     "payoff": 1.258666102983373,
+     "target_rate": 0.2653950953678474,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.882288828337874,
+     "return_per_session": -0.0005046651880429216,
+     "worst_return": -0.5106109177505038,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 1835,
+     "unresolved": 0,
+     "mean_return": -0.012255566707578925,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.18692098092643053,
+     "payoff": 3.175966863591576,
+     "target_rate": 0.13787465940054497,
+     "stop_rate": 0.7950953678474114,
+     "stop_gap_rate": 0.17384196185286105,
+     "mean_sessions": 6.917711171662125,
+     "return_per_session": -0.0017716216250517826,
+     "worst_return": -0.26850940665701883,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 1835,
+     "unresolved": 0,
+     "mean_return": -0.01061357238923489,
+     "median_return": -0.0625194132873167,
+     "win_rate": 0.2970027247956403,
+     "payoff": 1.9464245799953033,
+     "target_rate": 0.20653950953678474,
+     "stop_rate": 0.6223433242506812,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.111716621253406,
+     "return_per_session": -0.0008094723746569421,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 1835,
+     "unresolved": 0,
+     "mean_return": -0.012474119696904545,
+     "median_return": -0.07550004172809976,
+     "win_rate": 0.3291553133514986,
+     "payoff": 1.649680806414279,
+     "target_rate": 0.2212534059945504,
+     "stop_rate": 0.5307901907356948,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.717711171662126,
+     "return_per_session": -0.0007936346177040371,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 1835,
+     "unresolved": 0,
+     "mean_return": -0.011833010149730611,
+     "median_return": -0.06038658026848298,
+     "win_rate": 0.3640326975476839,
+     "payoff": 1.4522954666616397,
+     "target_rate": 0.24196185286103541,
+     "stop_rate": 0.40544959128065394,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.543869209809266,
+     "return_per_session": -0.0006381090168318934,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape",
+   "period": "development",
+   "signals": 771,
+   "comparable": 767,
+   "unique_stocks": 678,
+   "mean_entry_vs_box": 0.07057268996119494,
+   "policies": {
+    "t20_nostop": {
+     "measured": 767,
+     "unresolved": 0,
+     "mean_return": -0.013610574175194047,
+     "median_return": -0.0357221115537848,
+     "win_rate": 0.40547588005215124,
+     "payoff": 1.1902818810777138,
+     "target_rate": 0.24119947848761408,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 25.611473272490223,
+     "return_per_session": -0.0005314248825276845,
+     "worst_return": -0.4689708561020036,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 767,
+     "unresolved": 0,
+     "mean_return": -0.014273050910544087,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.19165580182529335,
+     "payoff": 2.8527304570133345,
+     "target_rate": 0.12385919165580182,
+     "stop_rate": 0.78748370273794,
+     "stop_gap_rate": 0.16688396349413298,
+     "mean_sessions": 7.82529335071708,
+     "return_per_session": -0.0018239636868356073,
+     "worst_return": -0.20255447941888616,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 767,
+     "unresolved": 0,
+     "mean_return": -0.014238167250276105,
+     "median_return": -0.06300889328063242,
+     "win_rate": 0.29726205997392435,
+     "payoff": 1.7930611429795693,
+     "target_rate": 0.1877444589308996,
+     "stop_rate": 0.6088657105606258,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.951760104302478,
+     "return_per_session": -0.0010205283880909983,
+     "worst_return": -0.3666666666666666,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 767,
+     "unresolved": 0,
+     "mean_return": -0.013817902625809812,
+     "median_return": -0.07278191646720278,
+     "win_rate": 0.3350717079530639,
+     "payoff": 1.5492373643233266,
+     "target_rate": 0.2033898305084746,
+     "stop_rate": 0.5149934810951761,
+     "stop_gap_rate": 0,
+     "mean_sessions": 16.423728813559322,
+     "return_per_session": -0.0008413377243785128,
+     "worst_return": -0.3983864837784611,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 767,
+     "unresolved": 0,
+     "mean_return": -0.013369214497944438,
+     "median_return": -0.05480687178991783,
+     "win_rate": 0.3728813559322034,
+     "payoff": 1.3503127521707217,
+     "target_rate": 0.22294654498044328,
+     "stop_rate": 0.39374185136897,
+     "stop_gap_rate": 0,
+     "mean_sessions": 19.26857887874837,
+     "return_per_session": -0.0006938350037163126,
+     "worst_return": -0.3983864837784611,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape",
+   "period": "validation",
+   "signals": 328,
+   "comparable": 326,
+   "unique_stocks": 317,
+   "mean_entry_vs_box": 0.06809865721942918,
+   "policies": {
+    "t20_nostop": {
+     "measured": 326,
+     "unresolved": 0,
+     "mean_return": -0.017978531293203596,
+     "median_return": -0.05185337954826147,
+     "win_rate": 0.3496932515337423,
+     "payoff": 1.4378823201555428,
+     "target_rate": 0.2607361963190184,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 25.29447852760736,
+     "return_per_session": -0.0007107690033451822,
+     "worst_return": -0.41165217391304343,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 326,
+     "unresolved": 0,
+     "mean_return": -0.014954644703775284,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.15337423312883436,
+     "payoff": 3.7459156010183188,
+     "target_rate": 0.13190184049079753,
+     "stop_rate": 0.8220858895705522,
+     "stop_gap_rate": 0.18404907975460122,
+     "mean_sessions": 5.776073619631902,
+     "return_per_session": -0.0025890675376690083,
+     "worst_return": -0.17721153846153848,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 326,
+     "unresolved": 0,
+     "mean_return": -0.01395816639462116,
+     "median_return": -0.06350402408438122,
+     "win_rate": 0.254601226993865,
+     "payoff": 2.2632232448867207,
+     "target_rate": 0.20245398773006135,
+     "stop_rate": 0.6656441717791411,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.245398773006135,
+     "return_per_session": -0.0011398703017651548,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 326,
+     "unresolved": 0,
+     "mean_return": -0.01593791336587593,
+     "median_return": -0.07858223327404557,
+     "win_rate": 0.29141104294478526,
+     "payoff": 1.8610280214241957,
+     "target_rate": 0.22085889570552147,
+     "stop_rate": 0.5613496932515337,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.322085889570552,
+     "return_per_session": -0.0010401921435987094,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 326,
+     "unresolved": 0,
+     "mean_return": -0.020161426094452144,
+     "median_return": -0.07528899438510156,
+     "win_rate": 0.3098159509202454,
+     "payoff": 1.629331191444034,
+     "target_rate": 0.2331288343558282,
+     "stop_rate": 0.4325153374233129,
+     "stop_gap_rate": 0,
+     "mean_sessions": 18.15644171779141,
+     "return_per_session": -0.0011104282660570027,
+     "worst_return": -0.401806,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape",
+   "period": "holdout_exposed",
+   "signals": 760,
+   "comparable": 742,
+   "unique_stocks": 659,
+   "mean_entry_vs_box": 0.07680317635402335,
+   "policies": {
+    "t20_nostop": {
+     "measured": 742,
+     "unresolved": 0,
+     "mean_return": -0.009086517826002085,
+     "median_return": -0.039941919802293335,
+     "win_rate": 0.4137466307277628,
+     "payoff": 1.2539195944541286,
+     "target_rate": 0.29245283018867924,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.947439353099732,
+     "return_per_session": -0.00037943588423060086,
+     "worst_return": -0.5106109177505038,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 742,
+     "unresolved": 0,
+     "mean_return": -0.008984259685430283,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.1967654986522911,
+     "payoff": 3.2896533686380653,
+     "target_rate": 0.15498652291105122,
+     "stop_rate": 0.7911051212938005,
+     "stop_gap_rate": 0.1765498652291105,
+     "mean_sessions": 6.481132075471698,
+     "return_per_session": -0.0013862176516093304,
+     "worst_return": -0.26850940665701883,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 742,
+     "unresolved": 0,
+     "mean_return": -0.00539739731622339,
+     "median_return": -0.061810619062683425,
+     "win_rate": 0.31536388140161725,
+     "payoff": 1.9749106230910618,
+     "target_rate": 0.22776280323450135,
+     "stop_rate": 0.6172506738544474,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.623989218328841,
+     "return_per_session": -0.0004275508496463922,
+     "worst_return": -0.2723490102130879,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 742,
+     "unresolved": 0,
+     "mean_return": -0.009563232577558168,
+     "median_return": -0.07506163036610358,
+     "win_rate": 0.33962264150943394,
+     "payoff": 1.6665063336040682,
+     "target_rate": 0.2398921832884097,
+     "stop_rate": 0.5336927223719676,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.161725067385445,
+     "return_per_session": -0.0006307483175598365,
+     "worst_return": -0.29733860342555996,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 742,
+     "unresolved": 0,
+     "mean_return": -0.006585931533747829,
+     "median_return": -0.059873418573856585,
+     "win_rate": 0.37870619946091644,
+     "payoff": 1.4870563884722203,
+     "target_rate": 0.26549865229110514,
+     "stop_rate": 0.4056603773584906,
+     "stop_gap_rate": 0,
+     "mean_sessions": 17.964959568733153,
+     "return_per_session": -0.00036659873953795116,
+     "worst_return": -0.29733860342555996,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape_attention",
+   "period": "all_periods",
+   "signals": 47,
+   "comparable": 47,
+   "unique_stocks": 44,
+   "mean_entry_vs_box": 0.0871473543133084,
+   "policies": {
+    "t20_nostop": {
+     "measured": 47,
+     "unresolved": 0,
+     "mean_return": -0.01618627991070648,
+     "median_return": -0.07111055350743445,
+     "win_rate": 0.3617021276595745,
+     "payoff": 1.4348708152042224,
+     "target_rate": 0.3404255319148936,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 23.404255319148938,
+     "return_per_session": -0.0006915955961847314,
+     "worst_return": -0.3551237668861761,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 47,
+     "unresolved": 0,
+     "mean_return": -0.03414112730093133,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.0851063829787234,
+     "payoff": 3.5764293596091825,
+     "target_rate": 0.0851063829787234,
+     "stop_rate": 0.9148936170212766,
+     "stop_gap_rate": 0.2127659574468085,
+     "mean_sessions": 4.25531914893617,
+     "return_per_session": -0.008023164915718863,
+     "worst_return": -0.11951886792452826,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 47,
+     "unresolved": 0,
+     "mean_return": -0.020069924297203397,
+     "median_return": -0.07731306778476577,
+     "win_rate": 0.2553191489361702,
+     "payoff": 2.0584847434730347,
+     "target_rate": 0.23404255319148937,
+     "stop_rate": 0.723404255319149,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.02127659574468,
+     "return_per_session": -0.002002731299296305,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 47,
+     "unresolved": 0,
+     "mean_return": -0.02286828062435074,
+     "median_return": -0.08118329466357299,
+     "win_rate": 0.2553191489361702,
+     "payoff": 1.9773631845512518,
+     "target_rate": 0.23404255319148937,
+     "stop_rate": 0.6595744680851063,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.340425531914894,
+     "return_per_session": -0.00201652755974575,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 47,
+     "unresolved": 0,
+     "mean_return": -0.027884702087385586,
+     "median_return": -0.10582666666666674,
+     "win_rate": 0.2978723404255319,
+     "payoff": 1.5796273015367246,
+     "target_rate": 0.2765957446808511,
+     "stop_rate": 0.5319148936170213,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.148936170212766,
+     "return_per_session": -0.0019707984933941694,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape_attention",
+   "period": "development",
+   "signals": 26,
+   "comparable": 26,
+   "unique_stocks": 26,
+   "mean_entry_vs_box": 0.10147925959589811,
+   "policies": {
+    "t20_nostop": {
+     "measured": 26,
+     "unresolved": 0,
+     "mean_return": -0.003306265868331292,
+     "median_return": -0.05818435740245215,
+     "win_rate": 0.38461538461538464,
+     "payoff": 1.5294150824713706,
+     "target_rate": 0.34615384615384615,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 22.884615384615383,
+     "return_per_session": -0.00014447548332203965,
+     "worst_return": -0.2994109589041096,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 26,
+     "unresolved": 0,
+     "mean_return": -0.03722835223931047,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.07692307692307693,
+     "payoff": 3.508933119587621,
+     "target_rate": 0.07692307692307693,
+     "stop_rate": 0.9230769230769231,
+     "stop_gap_rate": 0.23076923076923078,
+     "mean_sessions": 4.269230769230769,
+     "return_per_session": -0.008720154578577227,
+     "worst_return": -0.11951886792452826,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 26,
+     "unresolved": 0,
+     "mean_return": -0.018691090648293215,
+     "median_return": -0.07268873058029474,
+     "win_rate": 0.2692307692307692,
+     "payoff": 1.9599309582906927,
+     "target_rate": 0.23076923076923078,
+     "stop_rate": 0.6923076923076923,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.307692307692308,
+     "return_per_session": -0.001813314764386655,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 26,
+     "unresolved": 0,
+     "mean_return": -0.01987997802907126,
+     "median_return": -0.07866818243672319,
+     "win_rate": 0.2692307692307692,
+     "payoff": 1.925885698417552,
+     "target_rate": 0.23076923076923078,
+     "stop_rate": 0.6538461538461539,
+     "stop_gap_rate": 0,
+     "mean_sessions": 11.576923076923077,
+     "return_per_session": -0.0017172074045044942,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 26,
+     "unresolved": 0,
+     "mean_return": -0.01212879846088736,
+     "median_return": -0.0824377247259171,
+     "win_rate": 0.34615384615384615,
+     "payoff": 1.587742393765944,
+     "target_rate": 0.3076923076923077,
+     "stop_rate": 0.5,
+     "stop_gap_rate": 0,
+     "mean_sessions": 14.461538461538462,
+     "return_per_session": -0.0008386935105932749,
+     "worst_return": -0.2729474548440066,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape_attention",
+   "period": "validation",
+   "signals": 7,
+   "comparable": 7,
+   "unique_stocks": 7,
+   "mean_entry_vs_box": 0.06757197446689774,
+   "policies": {
+    "t20_nostop": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.07342906502833899,
+     "median_return": -0.12136337674771791,
+     "win_rate": 0.2857142857142857,
+     "payoff": 1.0940877677349292,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24,
+     "return_per_session": -0.003059544376180791,
+     "worst_return": -0.32170646165280814,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.0175888480905994,
+     "median_return": -0.050000000000000044,
+     "win_rate": 0.14285714285714285,
+     "payoff": 3.7137682835768344,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0.2857142857142857,
+     "mean_sessions": 2,
+     "return_per_session": -0.0087944240452997,
+     "worst_return": -0.06342849054540078,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.0586738196903746,
+     "median_return": -0.07862579281183923,
+     "win_rate": 0.14285714285714285,
+     "payoff": 1.964904391287342,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0,
+     "mean_sessions": 4.571428571428571,
+     "return_per_session": -0.012834898057269445,
+     "worst_return": -0.16802155432712407,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.06319553574296646,
+     "median_return": -0.08135330412347919,
+     "win_rate": 0.14285714285714285,
+     "payoff": 1.8680858924487735,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0,
+     "mean_sessions": 5.285714285714286,
+     "return_per_session": -0.01195591216758825,
+     "worst_return": -0.16802155432712407,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 7,
+     "unresolved": 0,
+     "mean_return": -0.10393956521818444,
+     "median_return": -0.1522515856236787,
+     "win_rate": 0.14285714285714285,
+     "payoff": 1.2936931987752476,
+     "target_rate": 0.14285714285714285,
+     "stop_rate": 0.8571428571428571,
+     "stop_gap_rate": 0,
+     "mean_sessions": 10.857142857142858,
+     "return_per_session": -0.00957338100693804,
+     "worst_return": -0.17451551743882732,
+     "ambiguous": 0
+    }
+   }
+  },
+  {
+   "mode": "confirmed_l103",
+   "cohort": "bottom_shape_attention",
+   "period": "holdout_exposed",
+   "signals": 14,
+   "comparable": 14,
+   "unique_stocks": 13,
+   "mean_entry_vs_box": 0.07031864871170428,
+   "policies": {
+    "t20_nostop": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.011484913430587005,
+     "median_return": -0.0522727647867951,
+     "win_rate": 0.35714285714285715,
+     "payoff": 1.5603458029372315,
+     "target_rate": 0.35714285714285715,
+     "stop_rate": 0,
+     "stop_gap_rate": 0,
+     "mean_sessions": 24.071428571428573,
+     "return_per_session": -0.0004771180653656322,
+     "worst_return": -0.3551237668861761,
+     "ambiguous": 0
+    },
+    "t20_s5": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.03668384916339318,
+     "median_return": -0.04999999999999993,
+     "win_rate": 0.07142857142857142,
+     "payoff": 3.643631083866734,
+     "target_rate": 0.07142857142857142,
+     "stop_rate": 0.9285714285714286,
+     "stop_gap_rate": 0.14285714285714285,
+     "mean_sessions": 5.357142857142857,
+     "return_per_session": -0.0068476518438333935,
+     "worst_return": -0.08318800593456366,
+     "ambiguous": 0
+    },
+    "t20_w5": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.003328667662879568,
+     "median_return": -0.0731982859923303,
+     "win_rate": 0.2857142857142857,
+     "payoff": 2.3623869799226647,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0.7142857142857143,
+     "stop_gap_rate": 0,
+     "mean_sessions": 12.214285714285714,
+     "return_per_session": -0.0002725224987152863,
+     "worst_return": -0.1271929824561404,
+     "ambiguous": 0
+    },
+    "t20_w7": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.008254357884847621,
+     "median_return": -0.08233887006898494,
+     "win_rate": 0.2857142857142857,
+     "payoff": 2.184453004560257,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0.5714285714285714,
+     "stop_gap_rate": 0,
+     "mean_sessions": 13.928571428571429,
+     "return_per_session": -0.0005926205660916241,
+     "worst_return": -0.13847560975609752,
+     "ambiguous": 0
+    },
+    "t20_w10": {
+     "measured": 14,
+     "unresolved": 0,
+     "mean_return": -0.01911823439976858,
+     "median_return": -0.0867029835273242,
+     "win_rate": 0.2857142857142857,
+     "payoff": 1.8732638094655865,
+     "target_rate": 0.2857142857142857,
+     "stop_rate": 0.42857142857142855,
+     "stop_gap_rate": 0,
+     "mean_sessions": 15.214285714285714,
+     "return_per_session": -0.0012565975661819725,
+     "worst_return": -0.18989041880319635,
+     "ambiguous": 0
+    }
+   }
   }
  ],
  "sequential": {
@@ -14563,381 +17315,6 @@
     }
    ]
   },
-  "intraday|weekly_shape_leader_volume|t20_w5": {
-   "policy": "t20_w5",
-   "trades": 56,
-   "final_multiple": 0.03574007764692909,
-   "max_drawdown": 0.9648090655605814,
-   "years": {
-    "2022": {
-     "trades": 10,
-     "growth": 0.299439040735731,
-     "targets": 1
-    },
-    "2023": {
-     "trades": 10,
-     "growth": 0.6420486532260284,
-     "targets": 3
-    },
-    "2024": {
-     "trades": 11,
-     "growth": 0.469749561753906,
-     "targets": 2
-    },
-    "2025": {
-     "trades": 16,
-     "growth": 0.5241655529986914,
-     "targets": 4
-    },
-    "2026": {
-     "trades": 9,
-     "growth": 0.7549953368453438,
-     "targets": 3
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "코세스",
-     "entry_date": "2025-07-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.06302744425385953,
-     "name": "제이엠티",
-     "entry_date": "2025-08-13"
-    },
-    {
-     "year": "2025",
-     "net": -0.07994251193608104,
-     "name": "그린리소스",
-     "entry_date": "2025-08-22"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "파두",
-     "entry_date": "2025-09-18"
-    },
-    {
-     "year": "2025",
-     "net": -0.1415305873750914,
-     "name": "LK삼양",
-     "entry_date": "2025-10-30"
-    },
-    {
-     "year": "2025",
-     "net": -0.08511688311688315,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-11-28"
-    },
-    {
-     "year": "2026",
-     "net": -0.14094425883594175,
-     "name": "모트렉스",
-     "entry_date": "2026-01-07"
-    },
-    {
-     "year": "2026",
-     "net": -0.13463718004130043,
-     "name": "AP위성",
-     "entry_date": "2026-01-22"
-    },
-    {
-     "year": "2026",
-     "net": 0.19999999999999996,
-     "name": "한컴위드",
-     "entry_date": "2026-01-27"
-    },
-    {
-     "year": "2026",
-     "net": -0.07479233964005538,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-06"
-    },
-    {
-     "year": "2026",
-     "net": 0.20000000000000018,
-     "name": "태광산업",
-     "entry_date": "2026-02-25"
-    },
-    {
-     "year": "2026",
-     "net": -0.12419199559895489,
-     "name": "지아이에스",
-     "entry_date": "2026-03-18"
-    },
-    {
-     "year": "2026",
-     "net": 0.20000000000000018,
-     "name": "코위버",
-     "entry_date": "2026-03-25"
-    },
-    {
-     "year": "2026",
-     "net": -0.20716513332293796,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-02"
-    },
-    {
-     "year": "2026",
-     "net": -0.08514959723820481,
-     "name": "제주항공",
-     "entry_date": "2026-11-19"
-    }
-   ]
-  },
-  "intraday|weekly_shape_leader_volume|t20_w7": {
-   "policy": "t20_w7",
-   "trades": 55,
-   "final_multiple": 0.03611254073546073,
-   "max_drawdown": 0.9671592898886799,
-   "years": {
-    "2022": {
-     "trades": 10,
-     "growth": 0.20946823735003203,
-     "targets": 1
-    },
-    "2023": {
-     "trades": 10,
-     "growth": 0.7509785026705168,
-     "targets": 4
-    },
-    "2024": {
-     "trades": 10,
-     "growth": 0.522734116181518,
-     "targets": 2
-    },
-    "2025": {
-     "trades": 16,
-     "growth": 0.5816841725256185,
-     "targets": 5
-    },
-    "2026": {
-     "trades": 9,
-     "growth": 0.7549953368453438,
-     "targets": 3
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "코세스",
-     "entry_date": "2025-07-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.10569468267581483,
-     "name": "제이엠티",
-     "entry_date": "2025-08-13"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "하나마이크론",
-     "entry_date": "2025-08-28"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "파두",
-     "entry_date": "2025-09-18"
-    },
-    {
-     "year": "2025",
-     "net": -0.1415305873750914,
-     "name": "LK삼양",
-     "entry_date": "2025-10-30"
-    },
-    {
-     "year": "2025",
-     "net": -0.08511688311688315,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-11-28"
-    },
-    {
-     "year": "2026",
-     "net": -0.14094425883594175,
-     "name": "모트렉스",
-     "entry_date": "2026-01-07"
-    },
-    {
-     "year": "2026",
-     "net": -0.13463718004130043,
-     "name": "AP위성",
-     "entry_date": "2026-01-22"
-    },
-    {
-     "year": "2026",
-     "net": 0.19999999999999996,
-     "name": "한컴위드",
-     "entry_date": "2026-01-27"
-    },
-    {
-     "year": "2026",
-     "net": -0.07479233964005538,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-06"
-    },
-    {
-     "year": "2026",
-     "net": 0.20000000000000018,
-     "name": "태광산업",
-     "entry_date": "2026-02-25"
-    },
-    {
-     "year": "2026",
-     "net": -0.12419199559895489,
-     "name": "지아이에스",
-     "entry_date": "2026-03-18"
-    },
-    {
-     "year": "2026",
-     "net": 0.20000000000000018,
-     "name": "코위버",
-     "entry_date": "2026-03-25"
-    },
-    {
-     "year": "2026",
-     "net": -0.20716513332293796,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-02"
-    },
-    {
-     "year": "2026",
-     "net": -0.08514959723820481,
-     "name": "제주항공",
-     "entry_date": "2026-11-19"
-    }
-   ]
-  },
-  "intraday|weekly_shape_leader_volume|t20_w10": {
-   "policy": "t20_w10",
-   "trades": 45,
-   "final_multiple": 0.05793007939348136,
-   "max_drawdown": 0.9420699206065186,
-   "years": {
-    "2022": {
-     "trades": 10,
-     "growth": 0.19146706070276365,
-     "targets": 1
-    },
-    "2023": {
-     "trades": 10,
-     "growth": 0.7509785026705168,
-     "targets": 4
-    },
-    "2024": {
-     "trades": 8,
-     "growth": 0.8445590255008275,
-     "targets": 3
-    },
-    "2025": {
-     "trades": 11,
-     "growth": 0.6785939343574482,
-     "targets": 3
-    },
-    "2026": {
-     "trades": 6,
-     "growth": 0.7029793493932379,
-     "targets": 2
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": -0.08521237403835735,
-     "name": "멤레이비티",
-     "entry_date": "2025-03-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.10615018427518441,
-     "name": "디에스엠",
-     "entry_date": "2025-05-15"
-    },
-    {
-     "year": "2025",
-     "net": -0.1311016569637261,
-     "name": "헬릭스미스",
-     "entry_date": "2025-05-30"
-    },
-    {
-     "year": "2025",
-     "net": -0.08290303590951165,
-     "name": "네패스",
-     "entry_date": "2025-06-18"
-    },
-    {
-     "year": "2025",
-     "net": -0.10569468267581483,
-     "name": "제이엠티",
-     "entry_date": "2025-08-13"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "하나마이크론",
-     "entry_date": "2025-08-28"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "파두",
-     "entry_date": "2025-09-18"
-    },
-    {
-     "year": "2025",
-     "net": -0.1415305873750914,
-     "name": "LK삼양",
-     "entry_date": "2025-10-30"
-    },
-    {
-     "year": "2025",
-     "net": -0.07348701298701299,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-11-28"
-    },
-    {
-     "year": "2026",
-     "net": -0.13463718004130043,
-     "name": "AP위성",
-     "entry_date": "2026-01-22"
-    },
-    {
-     "year": "2026",
-     "net": 0.19999999999999996,
-     "name": "한컴위드",
-     "entry_date": "2026-01-27"
-    },
-    {
-     "year": "2026",
-     "net": -0.09729118597138897,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-06"
-    },
-    {
-     "year": "2026",
-     "net": 0.20000000000000018,
-     "name": "태광산업",
-     "entry_date": "2026-02-25"
-    },
-    {
-     "year": "2026",
-     "net": -0.2117727960390594,
-     "name": "지아이에스",
-     "entry_date": "2026-03-18"
-    },
-    {
-     "year": "2026",
-     "net": -0.20716513332293796,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-02"
-    }
-   ]
-  },
   "intraday|weekly_shape_attention|t20_w5": {
    "policy": "t20_w5",
    "trades": 55,
@@ -15292,6 +17669,771 @@
      "net": 0.19999999999999996,
      "name": "흥구석유",
      "entry_date": "2026-02-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.0672755593316341,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.10571889103804011,
+     "name": "금강철강",
+     "entry_date": "2026-09-09"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-26"
+    }
+   ]
+  },
+  "intraday|bottom_shape|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 132,
+   "final_multiple": 0.3637426578117874,
+   "max_drawdown": 0.9311334992808428,
+   "years": {
+    "2021": {
+     "trades": 2,
+     "growth": 0.7746442796296558,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 24,
+     "growth": 1.2432595478938455,
+     "targets": 8
+    },
+    "2023": {
+     "trades": 27,
+     "growth": 1.2318761783054561,
+     "targets": 11
+    },
+    "2024": {
+     "trades": 34,
+     "growth": 0.11418684178020953,
+     "targets": 6
+    },
+    "2025": {
+     "trades": 24,
+     "growth": 2.185695932327146,
+     "targets": 11
+    },
+    "2026": {
+     "trades": 21,
+     "growth": 1.2284493422901297,
+     "targets": 8
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "좋은사람들",
+     "entry_date": "2026-02-06"
+    },
+    {
+     "year": "2026",
+     "net": -0.12303795048274557,
+     "name": "엔피케이",
+     "entry_date": "2026-02-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.10056497175141255,
+     "name": "한창제지",
+     "entry_date": "2026-02-24"
+    },
+    {
+     "year": "2026",
+     "net": -0.07736363636363641,
+     "name": "웨이브일렉트로",
+     "entry_date": "2026-03-06"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "세중",
+     "entry_date": "2026-03-18"
+    },
+    {
+     "year": "2026",
+     "net": -0.10725296442687748,
+     "name": "동국S&C",
+     "entry_date": "2026-03-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": 0.20346337296219819,
+     "name": "대호특수강",
+     "entry_date": "2026-04-27"
+    },
+    {
+     "year": "2026",
+     "net": -0.16341902632886252,
+     "name": "스마트레이더시스템",
+     "entry_date": "2026-05-11"
+    },
+    {
+     "year": "2026",
+     "net": -0.16467397712533904,
+     "name": "탑엔지니어링",
+     "entry_date": "2026-05-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.07788373242918711,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-03"
+    },
+    {
+     "year": "2026",
+     "net": -0.1030239634842145,
+     "name": "세운메디칼",
+     "entry_date": "2026-08-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.0691235990037361,
+     "name": "세방전지",
+     "entry_date": "2026-08-28"
+    },
+    {
+     "year": "2026",
+     "net": 0.22256459330143552,
+     "name": "동국생명과학",
+     "entry_date": "2026-09-22"
+    },
+    {
+     "year": "2026",
+     "net": 0.019996806472216466,
+     "name": "액토즈소프트",
+     "entry_date": "2026-09-28"
+    }
+   ]
+  },
+  "intraday|bottom_shape|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 109,
+   "final_multiple": 2.1816728804977368,
+   "max_drawdown": 0.767485909181091,
+   "years": {
+    "2021": {
+     "trades": 2,
+     "growth": 0.7746442796296558,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 18,
+     "growth": 1.1909182307906814,
+     "targets": 7
+    },
+    "2023": {
+     "trades": 25,
+     "growth": 1.7924407224853909,
+     "targets": 12
+    },
+    "2024": {
+     "trades": 23,
+     "growth": 0.44871018865357004,
+     "targets": 6
+    },
+    "2025": {
+     "trades": 20,
+     "growth": 2.3935217935701,
+     "targets": 9
+    },
+    "2026": {
+     "trades": 21,
+     "growth": 1.2284493422901297,
+     "targets": 8
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "좋은사람들",
+     "entry_date": "2026-02-06"
+    },
+    {
+     "year": "2026",
+     "net": -0.12303795048274557,
+     "name": "엔피케이",
+     "entry_date": "2026-02-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.10056497175141255,
+     "name": "한창제지",
+     "entry_date": "2026-02-24"
+    },
+    {
+     "year": "2026",
+     "net": -0.07736363636363641,
+     "name": "웨이브일렉트로",
+     "entry_date": "2026-03-06"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "세중",
+     "entry_date": "2026-03-18"
+    },
+    {
+     "year": "2026",
+     "net": -0.10725296442687748,
+     "name": "동국S&C",
+     "entry_date": "2026-03-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": 0.20346337296219819,
+     "name": "대호특수강",
+     "entry_date": "2026-04-27"
+    },
+    {
+     "year": "2026",
+     "net": -0.16341902632886252,
+     "name": "스마트레이더시스템",
+     "entry_date": "2026-05-11"
+    },
+    {
+     "year": "2026",
+     "net": -0.16467397712533904,
+     "name": "탑엔지니어링",
+     "entry_date": "2026-05-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.07788373242918711,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-03"
+    },
+    {
+     "year": "2026",
+     "net": -0.1030239634842145,
+     "name": "세운메디칼",
+     "entry_date": "2026-08-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.0691235990037361,
+     "name": "세방전지",
+     "entry_date": "2026-08-28"
+    },
+    {
+     "year": "2026",
+     "net": 0.22256459330143552,
+     "name": "동국생명과학",
+     "entry_date": "2026-09-22"
+    },
+    {
+     "year": "2026",
+     "net": 0.019996806472216466,
+     "name": "액토즈소프트",
+     "entry_date": "2026-09-28"
+    }
+   ]
+  },
+  "intraday|bottom_shape|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 87,
+   "final_multiple": 0.7957008688073364,
+   "max_drawdown": 0.7415149301018875,
+   "years": {
+    "2021": {
+     "trades": 2,
+     "growth": 0.7746442796296558,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 17,
+     "growth": 1.3371408490466978,
+     "targets": 8
+    },
+    "2023": {
+     "trades": 25,
+     "growth": 2.0538656192809652,
+     "targets": 13
+    },
+    "2024": {
+     "trades": 16,
+     "growth": 0.7973457206827584,
+     "targets": 5
+    },
+    "2025": {
+     "trades": 12,
+     "growth": 0.9644838386636952,
+     "targets": 4
+    },
+    "2026": {
+     "trades": 15,
+     "growth": 0.4863587235198032,
+     "targets": 5
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "삼기",
+     "entry_date": "2026-01-12"
+    },
+    {
+     "year": "2026",
+     "net": -0.11951432834285136,
+     "name": "휴맥스홀딩스",
+     "entry_date": "2026-01-14"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "셀레믹스",
+     "entry_date": "2026-02-03"
+    },
+    {
+     "year": "2026",
+     "net": -0.12933265236636038,
+     "name": "노랑풍선",
+     "entry_date": "2026-02-05"
+    },
+    {
+     "year": "2026",
+     "net": -0.1789248416367062,
+     "name": "한창제지",
+     "entry_date": "2026-02-24"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "에프알텍",
+     "entry_date": "2026-03-11"
+    },
+    {
+     "year": "2026",
+     "net": -0.12854767184035487,
+     "name": "비비씨",
+     "entry_date": "2026-03-16"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "씨이랩",
+     "entry_date": "2026-04-15"
+    },
+    {
+     "year": "2026",
+     "net": -0.1275211494561569,
+     "name": "E8",
+     "entry_date": "2026-04-21"
+    },
+    {
+     "year": "2026",
+     "net": -0.16467397712533904,
+     "name": "탑엔지니어링",
+     "entry_date": "2026-05-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.10037437310164588,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-03"
+    },
+    {
+     "year": "2026",
+     "net": -0.07377023661270243,
+     "name": "세방전지",
+     "entry_date": "2026-08-28"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "한화갤러리아우",
+     "entry_date": "2026-10-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.167787979966611,
+     "name": "유니테크노",
+     "entry_date": "2026-10-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.294943488943489,
+     "name": "아이엠티",
+     "entry_date": "2026-11-10"
+    }
+   ]
+  },
+  "intraday|bottom_shape_attention|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 29,
+   "final_multiple": 0.2934138421680623,
+   "max_drawdown": 0.75722166347545,
+   "years": {
+    "2022": {
+     "trades": 9,
+     "growth": 0.5439655839250643,
+     "targets": 2
+    },
+    "2023": {
+     "trades": 6,
+     "growth": 0.5511810277735272,
+     "targets": 1
+    },
+    "2024": {
+     "trades": 5,
+     "growth": 1.0018977160391662,
+     "targets": 2
+    },
+    "2025": {
+     "trades": 6,
+     "growth": 0.9606542320157616,
+     "targets": 2
+    },
+    "2026": {
+     "trades": 3,
+     "growth": 1.0167739897848675,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": -0.14778362133734047,
+     "name": "유유제약",
+     "entry_date": "2023-12-07"
+    },
+    {
+     "year": "2024",
+     "net": 0.19999999999999996,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-06"
+    },
+    {
+     "year": "2024",
+     "net": -0.1398126393156215,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-02"
+    },
+    {
+     "year": "2024",
+     "net": -0.11402292721940821,
+     "name": "슈어소프트테크",
+     "entry_date": "2024-05-30"
+    },
+    {
+     "year": "2024",
+     "net": -0.09545454545454557,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-16"
+    },
+    {
+     "year": "2024",
+     "net": 0.21114517859880433,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2025-02-17"
+    },
+    {
+     "year": "2025",
+     "net": -0.0859952465834819,
+     "name": "한국가스공사",
+     "entry_date": "2025-03-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.0907596728530985,
+     "name": "POSCO홀딩스",
+     "entry_date": "2025-07-03"
+    },
+    {
+     "year": "2025",
+     "net": -0.08528592000743263,
+     "name": "삼성SDI",
+     "entry_date": "2025-08-05"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "디아이",
+     "entry_date": "2025-10-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.1224091224091225,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-18"
+    },
+    {
+     "year": "2026",
+     "net": -0.08911427357689039,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.06979368149580922,
+     "name": "금강철강",
+     "entry_date": "2026-09-09"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-26"
+    }
+   ]
+  },
+  "intraday|bottom_shape_attention|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 27,
+   "final_multiple": 0.25187105701236745,
+   "max_drawdown": 0.7901074524896938,
+   "years": {
+    "2022": {
+     "trades": 7,
+     "growth": 0.4669486128847295,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 6,
+     "growth": 0.5511810277735272,
+     "targets": 1
+    },
+    "2024": {
+     "trades": 5,
+     "growth": 1.0018977160391662,
+     "targets": 2
+    },
+    "2025": {
+     "trades": 6,
+     "growth": 0.9606542320157616,
+     "targets": 2
+    },
+    "2026": {
+     "trades": 3,
+     "growth": 1.0167739897848675,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": -0.14778362133734047,
+     "name": "유유제약",
+     "entry_date": "2023-12-07"
+    },
+    {
+     "year": "2024",
+     "net": 0.19999999999999996,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-06"
+    },
+    {
+     "year": "2024",
+     "net": -0.1398126393156215,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-02"
+    },
+    {
+     "year": "2024",
+     "net": -0.11402292721940821,
+     "name": "슈어소프트테크",
+     "entry_date": "2024-05-30"
+    },
+    {
+     "year": "2024",
+     "net": -0.09545454545454557,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-16"
+    },
+    {
+     "year": "2024",
+     "net": 0.21114517859880433,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2025-02-17"
+    },
+    {
+     "year": "2025",
+     "net": -0.0859952465834819,
+     "name": "한국가스공사",
+     "entry_date": "2025-03-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.0907596728530985,
+     "name": "POSCO홀딩스",
+     "entry_date": "2025-07-03"
+    },
+    {
+     "year": "2025",
+     "net": -0.08528592000743263,
+     "name": "삼성SDI",
+     "entry_date": "2025-08-05"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "디아이",
+     "entry_date": "2025-10-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.1224091224091225,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-18"
+    },
+    {
+     "year": "2026",
+     "net": -0.08911427357689039,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.06979368149580922,
+     "name": "금강철강",
+     "entry_date": "2026-09-09"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-26"
+    }
+   ]
+  },
+  "intraday|bottom_shape_attention|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 27,
+   "final_multiple": 0.49941676991643563,
+   "max_drawdown": 0.6680391216426502,
+   "years": {
+    "2022": {
+     "trades": 7,
+     "growth": 0.4288444975899815,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 7,
+     "growth": 1.0956264786181984,
+     "targets": 4
+    },
+    "2024": {
+     "trades": 5,
+     "growth": 1.0018977160391662,
+     "targets": 2
+    },
+    "2025": {
+     "trades": 5,
+     "growth": 1.0599093260795607,
+     "targets": 2
+    },
+    "2026": {
+     "trades": 3,
+     "growth": 1.000941416588196,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-13"
+    },
+    {
+     "year": "2023",
+     "net": -0.14778362133734047,
+     "name": "유유제약",
+     "entry_date": "2023-12-07"
+    },
+    {
+     "year": "2024",
+     "net": 0.19999999999999996,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-06"
+    },
+    {
+     "year": "2024",
+     "net": -0.1398126393156215,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-02"
+    },
+    {
+     "year": "2024",
+     "net": -0.11402292721940821,
+     "name": "슈어소프트테크",
+     "entry_date": "2024-05-30"
+    },
+    {
+     "year": "2024",
+     "net": -0.09545454545454557,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-16"
+    },
+    {
+     "year": "2024",
+     "net": 0.21114517859880433,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2025-02-17"
+    },
+    {
+     "year": "2025",
+     "net": -0.12856209150326803,
+     "name": "한국가스공사",
+     "entry_date": "2025-03-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.03755111670336586,
+     "name": "POSCO홀딩스",
+     "entry_date": "2025-07-03"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "디아이",
+     "entry_date": "2025-10-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.1224091224091225,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-18"
     },
     {
      "year": "2026",
@@ -16093,381 +19235,6 @@
     }
    ]
   },
-  "confirmed|weekly_shape_leader_volume|t20_w5": {
-   "policy": "t20_w5",
-   "trades": 42,
-   "final_multiple": 0.11299515720187346,
-   "max_drawdown": 0.8978945490418841,
-   "years": {
-    "2022": {
-     "trades": 5,
-     "growth": 0.5416130565480998,
-     "targets": 0
-    },
-    "2023": {
-     "trades": 13,
-     "growth": 0.6166609648213127,
-     "targets": 4
-    },
-    "2024": {
-     "trades": 7,
-     "growth": 0.7266387340906814,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 14,
-     "growth": 0.76116480183556,
-     "targets": 5
-    },
-    "2026": {
-     "trades": 3,
-     "growth": 0.6116838378855313,
-     "targets": 0
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "포스코스틸리온",
-     "entry_date": "2025-02-20"
-    },
-    {
-     "year": "2025",
-     "net": -0.15270425776754892,
-     "name": "상신이디피",
-     "entry_date": "2025-02-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.06904052443384978,
-     "name": "멤레이비티",
-     "entry_date": "2025-03-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.24366554054054068,
-     "name": "디에스엠",
-     "entry_date": "2025-05-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.10495385594568796,
-     "name": "레몬",
-     "entry_date": "2025-06-11"
-    },
-    {
-     "year": "2025",
-     "net": -0.15673749999999997,
-     "name": "드림씨아이에스",
-     "entry_date": "2025-06-20"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "코세스",
-     "entry_date": "2025-07-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.07994251193608104,
-     "name": "그린리소스",
-     "entry_date": "2025-08-22"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "파두",
-     "entry_date": "2025-09-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.06558548009367682,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2025",
-     "net": 0.21782705099778266,
-     "name": "서진오토모티브",
-     "entry_date": "2025-12-15"
-    },
-    {
-     "year": "2026",
-     "net": -0.11236030828516375,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    },
-    {
-     "year": "2026",
-     "net": -0.08514959723820481,
-     "name": "제주항공",
-     "entry_date": "2026-11-20"
-    }
-   ]
-  },
-  "confirmed|weekly_shape_leader_volume|t20_w7": {
-   "policy": "t20_w7",
-   "trades": 40,
-   "final_multiple": 0.0679377470288947,
-   "max_drawdown": 0.9320622529711053,
-   "years": {
-    "2022": {
-     "trades": 5,
-     "growth": 0.4438334810003331,
-     "targets": 0
-    },
-    "2023": {
-     "trades": 13,
-     "growth": 0.7212835439962134,
-     "targets": 5
-    },
-    "2024": {
-     "trades": 6,
-     "growth": 0.7596826692424006,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 13,
-     "growth": 0.5735522006085243,
-     "targets": 4
-    },
-    "2026": {
-     "trades": 3,
-     "growth": 0.4870571092162688,
-     "targets": 0
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": -0.09899022801302937,
-     "name": "씨앤지하이테크",
-     "entry_date": "2025-02-07"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "포스코스틸리온",
-     "entry_date": "2025-02-20"
-    },
-    {
-     "year": "2025",
-     "net": -0.15270425776754892,
-     "name": "상신이디피",
-     "entry_date": "2025-02-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.09491548380106185,
-     "name": "멤레이비티",
-     "entry_date": "2025-03-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.24366554054054068,
-     "name": "디에스엠",
-     "entry_date": "2025-05-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.10495385594568796,
-     "name": "레몬",
-     "entry_date": "2025-06-11"
-    },
-    {
-     "year": "2025",
-     "net": -0.15673749999999997,
-     "name": "드림씨아이에스",
-     "entry_date": "2025-06-20"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "코세스",
-     "entry_date": "2025-07-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.07994251193608104,
-     "name": "그린리소스",
-     "entry_date": "2025-08-22"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "파두",
-     "entry_date": "2025-09-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.11801522248243557,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2026",
-     "net": -0.2932113037893386,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    },
-    {
-     "year": "2026",
-     "net": -0.08514959723820481,
-     "name": "제주항공",
-     "entry_date": "2026-11-20"
-    }
-   ]
-  },
-  "confirmed|weekly_shape_leader_volume|t20_w10": {
-   "policy": "t20_w10",
-   "trades": 34,
-   "final_multiple": 0.07799528845914351,
-   "max_drawdown": 0.9220047115408565,
-   "years": {
-    "2022": {
-     "trades": 5,
-     "growth": 0.3879284574079896,
-     "targets": 0
-    },
-    "2023": {
-     "trades": 11,
-     "growth": 0.7755056566372562,
-     "targets": 5
-    },
-    "2024": {
-     "trades": 6,
-     "growth": 0.6234022563912688,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 10,
-     "growth": 0.7811484693880132,
-     "targets": 4
-    },
-    "2026": {
-     "trades": 2,
-     "growth": 0.5323898942886367,
-     "targets": 0
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2024",
-     "net": -0.15395748530076891,
-     "name": "아이센스",
-     "entry_date": "2024-07-08"
-    },
-    {
-     "year": "2024",
-     "net": -0.06817460317460322,
-     "name": "아이티아이즈",
-     "entry_date": "2024-08-22"
-    },
-    {
-     "year": "2024",
-     "net": -0.10977452626529138,
-     "name": "삼일기업공사",
-     "entry_date": "2024-12-19"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "씨앤지하이테크",
-     "entry_date": "2025-02-07"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "포스코스틸리온",
-     "entry_date": "2025-02-20"
-    },
-    {
-     "year": "2025",
-     "net": -0.15270425776754892,
-     "name": "상신이디피",
-     "entry_date": "2025-02-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.08521237403835735,
-     "name": "멤레이비티",
-     "entry_date": "2025-03-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.24366554054054068,
-     "name": "디에스엠",
-     "entry_date": "2025-05-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.1556168452317811,
-     "name": "레몬",
-     "entry_date": "2025-06-11"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "코세스",
-     "entry_date": "2025-07-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.13714313553541846,
-     "name": "그린리소스",
-     "entry_date": "2025-08-22"
-    },
-    {
-     "year": "2025",
-     "net": -0.11801522248243557,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2026",
-     "net": -0.2932113037893386,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    }
-   ]
-  },
   "confirmed|weekly_shape_attention|t20_w5": {
    "policy": "t20_w5",
    "trades": 46,
@@ -16828,6 +19595,771 @@
      "net": 0.2092990390050875,
      "name": "흥구석유",
      "entry_date": "2026-02-23"
+    },
+    {
+     "year": "2026",
+     "net": -0.0672755593316341,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed|bottom_shape|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 90,
+   "final_multiple": 0.13442799124009977,
+   "max_drawdown": 0.937392537687181,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.9991786067193673,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 19,
+     "growth": 0.5844150623124277,
+     "targets": 5
+    },
+    "2023": {
+     "trades": 23,
+     "growth": 0.5231485391617728,
+     "targets": 6
+    },
+    "2024": {
+     "trades": 15,
+     "growth": 0.34322079302429276,
+     "targets": 2
+    },
+    "2025": {
+     "trades": 17,
+     "growth": 1.2715361463293549,
+     "targets": 5
+    },
+    "2026": {
+     "trades": 15,
+     "growth": 1.0083187977809906,
+     "targets": 5
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2026",
+     "net": -0.13392957746478884,
+     "name": "태웅",
+     "entry_date": "2026-01-21"
+    },
+    {
+     "year": "2026",
+     "net": -0.0037939393939393495,
+     "name": "유니드",
+     "entry_date": "2026-01-27"
+    },
+    {
+     "year": "2026",
+     "net": 0.26918729817007536,
+     "name": "세중",
+     "entry_date": "2026-03-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.13627151051625241,
+     "name": "동국S&C",
+     "entry_date": "2026-03-23"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.0861533068473942,
+     "name": "호텔신라우",
+     "entry_date": "2026-04-27"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "제이투케이바이오",
+     "entry_date": "2026-05-15"
+    },
+    {
+     "year": "2026",
+     "net": -0.16467397712533904,
+     "name": "탑엔지니어링",
+     "entry_date": "2026-05-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "실리콘투",
+     "entry_date": "2026-08-13"
+    },
+    {
+     "year": "2026",
+     "net": -0.0691235990037361,
+     "name": "세방전지",
+     "entry_date": "2026-08-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.05361162646876938,
+     "name": "어보브반도체",
+     "entry_date": "2026-09-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.08545956805625321,
+     "name": "이지케어텍",
+     "entry_date": "2026-09-29"
+    },
+    {
+     "year": "2026",
+     "net": -0.055291330291330376,
+     "name": "동화약품",
+     "entry_date": "2026-10-07"
+    },
+    {
+     "year": "2026",
+     "net": -0.1151371807000946,
+     "name": "야스",
+     "entry_date": "2026-10-14"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed|bottom_shape|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 78,
+   "final_multiple": 0.22551796498583654,
+   "max_drawdown": 0.8756115223886278,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.9991786067193673,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 16,
+     "growth": 0.5020693002203516,
+     "targets": 4
+    },
+    "2023": {
+     "trades": 18,
+     "growth": 1.024322391488932,
+     "targets": 6
+    },
+    "2024": {
+     "trades": 14,
+     "growth": 0.3376063491008256,
+     "targets": 2
+    },
+    "2025": {
+     "trades": 17,
+     "growth": 1.6876095809819625,
+     "targets": 7
+    },
+    "2026": {
+     "trades": 12,
+     "growth": 0.7702914835732434,
+     "targets": 4
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2025",
+     "net": -0.09692535107169264,
+     "name": "아이스크림에듀",
+     "entry_date": "2025-10-27"
+    },
+    {
+     "year": "2025",
+     "net": -0.16198102016607363,
+     "name": "한성크린텍",
+     "entry_date": "2025-11-12"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "BGF에코머티리얼즈",
+     "entry_date": "2025-12-04"
+    },
+    {
+     "year": "2026",
+     "net": -0.13392957746478884,
+     "name": "태웅",
+     "entry_date": "2026-01-21"
+    },
+    {
+     "year": "2026",
+     "net": -0.0037939393939393495,
+     "name": "유니드",
+     "entry_date": "2026-01-27"
+    },
+    {
+     "year": "2026",
+     "net": 0.26918729817007536,
+     "name": "세중",
+     "entry_date": "2026-03-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.13627151051625241,
+     "name": "동국S&C",
+     "entry_date": "2026-03-23"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.0861533068473942,
+     "name": "호텔신라우",
+     "entry_date": "2026-04-27"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "제이투케이바이오",
+     "entry_date": "2026-05-15"
+    },
+    {
+     "year": "2026",
+     "net": -0.16467397712533904,
+     "name": "탑엔지니어링",
+     "entry_date": "2026-05-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "실리콘투",
+     "entry_date": "2026-08-13"
+    },
+    {
+     "year": "2026",
+     "net": -0.0691235990037361,
+     "name": "세방전지",
+     "entry_date": "2026-08-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.15575757575757587,
+     "name": "어보브반도체",
+     "entry_date": "2026-09-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.2143710815047022,
+     "name": "휴니드",
+     "entry_date": "2026-10-22"
+    }
+   ]
+  },
+  "confirmed|bottom_shape|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 62,
+   "final_multiple": 0.47390743265333674,
+   "max_drawdown": 0.6580386717470594,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.9991786067193673,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 13,
+     "growth": 0.3667708001072315,
+     "targets": 3
+    },
+    "2023": {
+     "trades": 14,
+     "growth": 1.454410203560495,
+     "targets": 5
+    },
+    "2024": {
+     "trades": 11,
+     "growth": 0.8624091360146257,
+     "targets": 4
+    },
+    "2025": {
+     "trades": 12,
+     "growth": 1.4321011986234262,
+     "targets": 4
+    },
+    "2026": {
+     "trades": 11,
+     "growth": 0.7199157434676505,
+     "targets": 4
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "성호전자",
+     "entry_date": "2025-10-13"
+    },
+    {
+     "year": "2025",
+     "net": 0.2993529411764706,
+     "name": "휴림에이텍",
+     "entry_date": "2025-10-21"
+    },
+    {
+     "year": "2025",
+     "net": -0.10378911061837903,
+     "name": "아이스크림에듀",
+     "entry_date": "2025-10-27"
+    },
+    {
+     "year": "2025",
+     "net": -0.0050000000000000044,
+     "name": "코렌텍",
+     "entry_date": "2025-12-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.10849452554744521,
+     "name": "휴젤",
+     "entry_date": "2026-01-26"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "좋은사람들",
+     "entry_date": "2026-02-10"
+    },
+    {
+     "year": "2026",
+     "net": -0.11289156626506025,
+     "name": "마니커",
+     "entry_date": "2026-02-20"
+    },
+    {
+     "year": "2026",
+     "net": -0.20928318584070804,
+     "name": "현대힘스",
+     "entry_date": "2026-03-24"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.14196073849030144,
+     "name": "호텔신라우",
+     "entry_date": "2026-04-27"
+    },
+    {
+     "year": "2026",
+     "net": -0.16467397712533904,
+     "name": "탑엔지니어링",
+     "entry_date": "2026-05-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "실리콘투",
+     "entry_date": "2026-08-13"
+    },
+    {
+     "year": "2026",
+     "net": -0.07377023661270243,
+     "name": "세방전지",
+     "entry_date": "2026-08-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.1637173507462686,
+     "name": "한화갤러리아우",
+     "entry_date": "2026-10-19"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed|bottom_shape_attention|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 23,
+   "final_multiple": 0.6653910870677584,
+   "max_drawdown": 0.5291834402601497,
+   "years": {
+    "2022": {
+     "trades": 7,
+     "growth": 0.880393165079517,
+     "targets": 2
+    },
+    "2023": {
+     "trades": 7,
+     "growth": 1.1496859843374894,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 3,
+     "growth": 0.9382512439279322,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 4,
+     "growth": 0.6409981680279697,
+     "targets": 0
+    },
+    "2026": {
+     "trades": 2,
+     "growth": 1.0930628717077315,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "카나리아바이오",
+     "entry_date": "2023-02-27"
+    },
+    {
+     "year": "2023",
+     "net": -0.08077814569536423,
+     "name": "SFA넥셀",
+     "entry_date": "2023-03-30"
+    },
+    {
+     "year": "2023",
+     "net": 0.39001251042535423,
+     "name": "박셀바이오",
+     "entry_date": "2023-04-11"
+    },
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-16"
+    },
+    {
+     "year": "2023",
+     "net": -0.029534246575342427,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2023",
+     "net": -0.11441208492106714,
+     "name": "한화솔루션",
+     "entry_date": "2023-12-20"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.09545454545454557,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-16"
+    },
+    {
+     "year": "2024",
+     "net": 0.21114517859880433,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": -0.11692564346997136,
+     "name": "한미반도체",
+     "entry_date": "2025-06-26"
+    },
+    {
+     "year": "2025",
+     "net": -0.09080733944954122,
+     "name": "삼천당제약",
+     "entry_date": "2025-07-24"
+    },
+    {
+     "year": "2025",
+     "net": -0.08528592000743263,
+     "name": "삼성SDI",
+     "entry_date": "2025-08-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.08911427357689039,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed|bottom_shape_attention|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 22,
+   "final_multiple": 0.47046427749051933,
+   "max_drawdown": 0.6079464354245672,
+   "years": {
+    "2022": {
+     "trades": 6,
+     "growth": 0.6224813382186887,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 7,
+     "growth": 1.1496859843374894,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 3,
+     "growth": 0.9382512439279322,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 4,
+     "growth": 0.6409981680279697,
+     "targets": 0
+    },
+    "2026": {
+     "trades": 2,
+     "growth": 1.0930628717077315,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "카나리아바이오",
+     "entry_date": "2023-02-27"
+    },
+    {
+     "year": "2023",
+     "net": -0.08077814569536423,
+     "name": "SFA넥셀",
+     "entry_date": "2023-03-30"
+    },
+    {
+     "year": "2023",
+     "net": 0.39001251042535423,
+     "name": "박셀바이오",
+     "entry_date": "2023-04-11"
+    },
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-16"
+    },
+    {
+     "year": "2023",
+     "net": -0.029534246575342427,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2023",
+     "net": -0.11441208492106714,
+     "name": "한화솔루션",
+     "entry_date": "2023-12-20"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.09545454545454557,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-16"
+    },
+    {
+     "year": "2024",
+     "net": 0.21114517859880433,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": -0.11692564346997136,
+     "name": "한미반도체",
+     "entry_date": "2025-06-26"
+    },
+    {
+     "year": "2025",
+     "net": -0.09080733944954122,
+     "name": "삼천당제약",
+     "entry_date": "2025-07-24"
+    },
+    {
+     "year": "2025",
+     "net": -0.08528592000743263,
+     "name": "삼성SDI",
+     "entry_date": "2025-08-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.08911427357689039,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed|bottom_shape_attention|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 21,
+   "final_multiple": 0.2611104588623544,
+   "max_drawdown": 0.782407950948038,
+   "years": {
+    "2022": {
+     "trades": 6,
+     "growth": 0.5942816802792514,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 6,
+     "growth": 0.6331943222441127,
+     "targets": 2
+    },
+    "2024": {
+     "trades": 3,
+     "growth": 0.9382512439279322,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 4,
+     "growth": 0.66075607012484,
+     "targets": 0
+    },
+    "2026": {
+     "trades": 2,
+     "growth": 1.119269328802039,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": -0.2729474548440066,
+     "name": "제이케이시냅스",
+     "entry_date": "2023-02-03"
+    },
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "카나리아바이오",
+     "entry_date": "2023-02-27"
+    },
+    {
+     "year": "2023",
+     "net": -0.12097350993377476,
+     "name": "SFA넥셀",
+     "entry_date": "2023-03-30"
+    },
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-16"
+    },
+    {
+     "year": "2023",
+     "net": -0.2230821917808219,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2023",
+     "net": -0.11441208492106714,
+     "name": "한화솔루션",
+     "entry_date": "2023-12-20"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.09545454545454557,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-16"
+    },
+    {
+     "year": "2024",
+     "net": 0.21114517859880433,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": -0.11692564346997136,
+     "name": "한미반도체",
+     "entry_date": "2025-06-26"
+    },
+    {
+     "year": "2025",
+     "net": -0.09080733944954122,
+     "name": "삼천당제약",
+     "entry_date": "2025-07-24"
+    },
+    {
+     "year": "2025",
+     "net": -0.05709109490407416,
+     "name": "삼성SDI",
+     "entry_date": "2025-08-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
     },
     {
      "year": "2026",
@@ -17623,381 +21155,6 @@
     }
    ]
   },
-  "confirmed_l105|weekly_shape_leader_volume|t20_w5": {
-   "policy": "t20_w5",
-   "trades": 49,
-   "final_multiple": 0.14041590507148655,
-   "max_drawdown": 0.9115496450708401,
-   "years": {
-    "2022": {
-     "trades": 7,
-     "growth": 0.39296275459794633,
-     "targets": 0
-    },
-    "2023": {
-     "trades": 13,
-     "growth": 0.9966587378443064,
-     "targets": 5
-    },
-    "2024": {
-     "trades": 9,
-     "growth": 0.5184030096421942,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 16,
-     "growth": 0.8175634232300859,
-     "targets": 5
-    },
-    "2026": {
-     "trades": 4,
-     "growth": 0.8459203405178235,
-     "targets": 1
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": -0.2076496138996139,
-     "name": "디에스엠",
-     "entry_date": "2025-05-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.1154081235761516,
-     "name": "레몬",
-     "entry_date": "2025-06-05"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": -0.07168900804289546,
-     "name": "심텍홀딩스",
-     "entry_date": "2025-07-17"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "코세스",
-     "entry_date": "2025-07-24"
-    },
-    {
-     "year": "2025",
-     "net": -0.0706238859180035,
-     "name": "제이엠티",
-     "entry_date": "2025-08-14"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "하나마이크론",
-     "entry_date": "2025-08-29"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "파두",
-     "entry_date": "2025-09-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.10065109153581009,
-     "name": "LK삼양",
-     "entry_date": "2025-10-31"
-    },
-    {
-     "year": "2025",
-     "net": -0.06558548009367682,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2025",
-     "net": 0.24827272727272742,
-     "name": "서진오토모티브",
-     "entry_date": "2025-12-15"
-    },
-    {
-     "year": "2026",
-     "net": -0.05430505197002655,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-11"
-    },
-    {
-     "year": "2026",
-     "net": -0.11236030828516375,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": 0.3378316831683168,
-     "name": "코스맥스엔비티",
-     "entry_date": "2026-04-21"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    }
-   ]
-  },
-  "confirmed_l105|weekly_shape_leader_volume|t20_w7": {
-   "policy": "t20_w7",
-   "trades": 44,
-   "final_multiple": 0.04425978875005837,
-   "max_drawdown": 0.9560794619542409,
-   "years": {
-    "2022": {
-     "trades": 7,
-     "growth": 0.38708887186853014,
-     "targets": 0
-    },
-    "2023": {
-     "trades": 13,
-     "growth": 1.1091419490170058,
-     "targets": 6
-    },
-    "2024": {
-     "trades": 9,
-     "growth": 0.4569307463174807,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 11,
-     "growth": 0.3349490790452709,
-     "targets": 1
-    },
-    "2026": {
-     "trades": 4,
-     "growth": 0.6735694000091524,
-     "targets": 1
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": -0.09899022801302937,
-     "name": "씨앤지하이테크",
-     "entry_date": "2025-02-07"
-    },
-    {
-     "year": "2025",
-     "net": -0.09898516783762701,
-     "name": "한화솔루션",
-     "entry_date": "2025-02-13"
-    },
-    {
-     "year": "2025",
-     "net": -0.1462526096033403,
-     "name": "나라엠앤디",
-     "entry_date": "2025-03-27"
-    },
-    {
-     "year": "2025",
-     "net": -0.15756666666666663,
-     "name": "디모아",
-     "entry_date": "2025-04-03"
-    },
-    {
-     "year": "2025",
-     "net": -0.2076496138996139,
-     "name": "디에스엠",
-     "entry_date": "2025-05-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.1154081235761516,
-     "name": "레몬",
-     "entry_date": "2025-06-05"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": -0.14798123324396784,
-     "name": "심텍홀딩스",
-     "entry_date": "2025-07-17"
-    },
-    {
-     "year": "2025",
-     "net": 0.009188948306595224,
-     "name": "제이엠티",
-     "entry_date": "2025-08-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.10065109153581009,
-     "name": "LK삼양",
-     "entry_date": "2025-10-31"
-    },
-    {
-     "year": "2025",
-     "net": -0.11801522248243557,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2026",
-     "net": -0.05430505197002655,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-11"
-    },
-    {
-     "year": "2026",
-     "net": -0.2932113037893386,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": 0.3378316831683168,
-     "name": "코스맥스엔비티",
-     "entry_date": "2026-04-21"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    }
-   ]
-  },
-  "confirmed_l105|weekly_shape_leader_volume|t20_w10": {
-   "policy": "t20_w10",
-   "trades": 41,
-   "final_multiple": 0.12298668821383933,
-   "max_drawdown": 0.9037760589545898,
-   "years": {
-    "2022": {
-     "trades": 7,
-     "growth": 0.555974117933709,
-     "targets": 1
-    },
-    "2023": {
-     "trades": 10,
-     "growth": 1.5054043459065267,
-     "targets": 6
-    },
-    "2024": {
-     "trades": 9,
-     "growth": 0.38352824378269806,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 11,
-     "growth": 0.6209268884540601,
-     "targets": 3
-    },
-    "2026": {
-     "trades": 4,
-     "growth": 0.6170389061121483,
-     "targets": 1
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "씨앤지하이테크",
-     "entry_date": "2025-02-07"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "포스코스틸리온",
-     "entry_date": "2025-02-20"
-    },
-    {
-     "year": "2025",
-     "net": -0.11235684147076552,
-     "name": "상신이디피",
-     "entry_date": "2025-02-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.041651058516374406,
-     "name": "멤레이비티",
-     "entry_date": "2025-03-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.2076496138996139,
-     "name": "디에스엠",
-     "entry_date": "2025-05-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.1154081235761516,
-     "name": "레몬",
-     "entry_date": "2025-06-05"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": -0.14798123324396784,
-     "name": "심텍홀딩스",
-     "entry_date": "2025-07-17"
-    },
-    {
-     "year": "2025",
-     "net": 0.009188948306595224,
-     "name": "제이엠티",
-     "entry_date": "2025-08-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.20532107749265927,
-     "name": "LK삼양",
-     "entry_date": "2025-10-31"
-    },
-    {
-     "year": "2025",
-     "net": -0.11801522248243557,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2026",
-     "net": -0.13367416001933763,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-11"
-    },
-    {
-     "year": "2026",
-     "net": -0.2932113037893386,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": 0.3378316831683168,
-     "name": "코스맥스엔비티",
-     "entry_date": "2026-04-21"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    }
-   ]
-  },
   "confirmed_l105|weekly_shape_attention|t20_w5": {
    "policy": "t20_w5",
    "trades": 58,
@@ -18370,6 +21527,771 @@
      "net": -0.24674814814814816,
      "name": "라온로보틱스",
      "entry_date": "2026-11-03"
+    }
+   ]
+  },
+  "confirmed_l105|bottom_shape|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 87,
+   "final_multiple": 0.574764849677366,
+   "max_drawdown": 0.730975578736278,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.995,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 15,
+     "growth": 0.8379834659538208,
+     "targets": 3
+    },
+    "2023": {
+     "trades": 22,
+     "growth": 0.8033026175027336,
+     "targets": 7
+    },
+    "2024": {
+     "trades": 18,
+     "growth": 0.6292800631399607,
+     "targets": 4
+    },
+    "2025": {
+     "trades": 16,
+     "growth": 0.7715631058691581,
+     "targets": 3
+    },
+    "2026": {
+     "trades": 15,
+     "growth": 1.7674090020873432,
+     "targets": 7
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "우진플라임",
+     "entry_date": "2026-01-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "좋은사람들",
+     "entry_date": "2026-02-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.04394570707070711,
+     "name": "코콤",
+     "entry_date": "2026-02-19"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "지에스이",
+     "entry_date": "2026-03-04"
+    },
+    {
+     "year": "2026",
+     "net": 0.20752427184466016,
+     "name": "에프알텍",
+     "entry_date": "2026-03-12"
+    },
+    {
+     "year": "2026",
+     "net": -0.09105405405405409,
+     "name": "남양유업",
+     "entry_date": "2026-03-16"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.05335687313030257,
+     "name": "앱코",
+     "entry_date": "2026-04-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.1414189837008628,
+     "name": "에스엠벡셀",
+     "entry_date": "2026-05-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.09254493850520351,
+     "name": "아시아나항공",
+     "entry_date": "2026-06-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.05753505753505761,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-05"
+    },
+    {
+     "year": "2026",
+     "net": -0.029664057403783417,
+     "name": "세방전지",
+     "entry_date": "2026-08-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.1637173507462686,
+     "name": "한화갤러리아우",
+     "entry_date": "2026-10-19"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "산돌",
+     "entry_date": "2026-11-12"
+    }
+   ]
+  },
+  "confirmed_l105|bottom_shape|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 77,
+   "final_multiple": 0.29413496153026464,
+   "max_drawdown": 0.8415408683898689,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.995,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 14,
+     "growth": 0.5953327479680072,
+     "targets": 2
+    },
+    "2023": {
+     "trades": 20,
+     "growth": 0.6000872636222695,
+     "targets": 5
+    },
+    "2024": {
+     "trades": 14,
+     "growth": 0.7156444389877918,
+     "targets": 3
+    },
+    "2025": {
+     "trades": 14,
+     "growth": 0.8554324400483999,
+     "targets": 3
+    },
+    "2026": {
+     "trades": 14,
+     "growth": 1.3516565998216499,
+     "targets": 6
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2025",
+     "net": -0.08109668109668111,
+     "name": "테라젠이텍스",
+     "entry_date": "2025-12-17"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "우진플라임",
+     "entry_date": "2026-01-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "좋은사람들",
+     "entry_date": "2026-02-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.04394570707070711,
+     "name": "코콤",
+     "entry_date": "2026-02-19"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "지에스이",
+     "entry_date": "2026-03-04"
+    },
+    {
+     "year": "2026",
+     "net": 0.20752427184466016,
+     "name": "에프알텍",
+     "entry_date": "2026-03-12"
+    },
+    {
+     "year": "2026",
+     "net": -0.09105405405405409,
+     "name": "남양유업",
+     "entry_date": "2026-03-16"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.05335687313030257,
+     "name": "앱코",
+     "entry_date": "2026-04-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.12021945243421761,
+     "name": "에스엠벡셀",
+     "entry_date": "2026-05-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.09254493850520351,
+     "name": "아시아나항공",
+     "entry_date": "2026-06-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.04060014060014061,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-05"
+    },
+    {
+     "year": "2026",
+     "net": -0.13256410256410256,
+     "name": "옵티시스",
+     "entry_date": "2026-09-18"
+    },
+    {
+     "year": "2026",
+     "net": -0.17696018062397367,
+     "name": "휴니드",
+     "entry_date": "2026-10-20"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "산돌",
+     "entry_date": "2026-11-12"
+    }
+   ]
+  },
+  "confirmed_l105|bottom_shape|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 58,
+   "final_multiple": 0.2972116785644163,
+   "max_drawdown": 0.8092131791366536,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.995,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 10,
+     "growth": 0.621431648380501,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 14,
+     "growth": 0.5704049197032641,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 10,
+     "growth": 1.1722369211932613,
+     "targets": 3
+    },
+    "2025": {
+     "trades": 13,
+     "growth": 0.8955414161878166,
+     "targets": 4
+    },
+    "2026": {
+     "trades": 10,
+     "growth": 0.8027218569595235,
+     "targets": 3
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2025",
+     "net": -0.18047480620155032,
+     "name": "씨티씨바이오",
+     "entry_date": "2025-09-04"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "성호전자",
+     "entry_date": "2025-10-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.11541998773758433,
+     "name": "신화프리텍",
+     "entry_date": "2025-10-16"
+    },
+    {
+     "year": "2025",
+     "net": -0.03422173274596185,
+     "name": "신대양제지",
+     "entry_date": "2025-11-04"
+    },
+    {
+     "year": "2025",
+     "net": -0.07790604457271122,
+     "name": "테라젠이텍스",
+     "entry_date": "2025-12-17"
+    },
+    {
+     "year": "2026",
+     "net": -0.22438934426229507,
+     "name": "코아시아씨엠",
+     "entry_date": "2026-02-03"
+    },
+    {
+     "year": "2026",
+     "net": -0.034940111013730735,
+     "name": "벽산",
+     "entry_date": "2026-02-10"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.05335687313030257,
+     "name": "앱코",
+     "entry_date": "2026-04-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.12021945243421761,
+     "name": "에스엠벡셀",
+     "entry_date": "2026-05-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.10886155786818041,
+     "name": "아시아나항공",
+     "entry_date": "2026-06-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.04060014060014061,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-05"
+    },
+    {
+     "year": "2026",
+     "net": -0.12839874411302987,
+     "name": "옵티시스",
+     "entry_date": "2026-09-18"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "산돌",
+     "entry_date": "2026-11-12"
+    }
+   ]
+  },
+  "confirmed_l105|bottom_shape_attention|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 29,
+   "final_multiple": 0.4371568210676418,
+   "max_drawdown": 0.6772436732433447,
+   "years": {
+    "2022": {
+     "trades": 7,
+     "growth": 0.9919805253403823,
+     "targets": 2
+    },
+    "2023": {
+     "trades": 8,
+     "growth": 0.9657041732098837,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 4,
+     "growth": 0.8533089251906624,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 7,
+     "growth": 0.5136486692120139,
+     "targets": 0
+    },
+    "2026": {
+     "trades": 3,
+     "growth": 1.0411601791440628,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": -0.08347887323943659,
+     "name": "한화솔루션",
+     "entry_date": "2023-12-18"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.09885133642588917,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-04"
+    },
+    {
+     "year": "2024",
+     "net": -0.07862579281183923,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-15"
+    },
+    {
+     "year": "2024",
+     "net": 0.20000000000000018,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": -0.0945466711274674,
+     "name": "한화솔루션",
+     "entry_date": "2025-02-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.06431265206812653,
+     "name": "한국가스공사",
+     "entry_date": "2025-03-06"
+    },
+    {
+     "year": "2025",
+     "net": -0.10642711518858305,
+     "name": "한미반도체",
+     "entry_date": "2025-06-25"
+    },
+    {
+     "year": "2025",
+     "net": -0.09080733944954122,
+     "name": "삼천당제약",
+     "entry_date": "2025-07-24"
+    },
+    {
+     "year": "2025",
+     "net": -0.04931422407150565,
+     "name": "레인보우로보틱스",
+     "entry_date": "2025-09-25"
+    },
+    {
+     "year": "2025",
+     "net": -0.10065109153581009,
+     "name": "LK삼양",
+     "entry_date": "2025-10-31"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.047011111111111115,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.08956600361663647,
+     "name": "LG에너지솔루션",
+     "entry_date": "2026-10-12"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed_l105|bottom_shape_attention|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 25,
+   "final_multiple": 0.46462055911257005,
+   "max_drawdown": 0.612816200739525,
+   "years": {
+    "2022": {
+     "trades": 6,
+     "growth": 0.8271911231785893,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 7,
+     "growth": 1.0271942340635367,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 4,
+     "growth": 0.8533089251906624,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 5,
+     "growth": 0.7666856217854017,
+     "targets": 1
+    },
+    "2026": {
+     "trades": 3,
+     "growth": 0.835826965159735,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-16"
+    },
+    {
+     "year": "2023",
+     "net": -0.029534246575342427,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2023",
+     "net": -0.08347887323943659,
+     "name": "한화솔루션",
+     "entry_date": "2023-12-18"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.09885133642588917,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-04"
+    },
+    {
+     "year": "2024",
+     "net": -0.07862579281183923,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-15"
+    },
+    {
+     "year": "2024",
+     "net": 0.20000000000000018,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": -0.09898516783762701,
+     "name": "한화솔루션",
+     "entry_date": "2025-02-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.10642711518858305,
+     "name": "한미반도체",
+     "entry_date": "2025-06-25"
+    },
+    {
+     "year": "2025",
+     "net": -0.09080733944954122,
+     "name": "삼천당제약",
+     "entry_date": "2025-07-24"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "레인보우로보틱스",
+     "entry_date": "2025-09-25"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.23495555555555558,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.08956600361663647,
+     "name": "LG에너지솔루션",
+     "entry_date": "2026-10-12"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed_l105|bottom_shape_attention|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 23,
+   "final_multiple": 0.3893487707408906,
+   "max_drawdown": 0.7743283740438339,
+   "years": {
+    "2022": {
+     "trades": 6,
+     "growth": 1.6566043764784908,
+     "targets": 3
+    },
+    "2023": {
+     "trades": 5,
+     "growth": 0.7149988289843315,
+     "targets": 2
+    },
+    "2024": {
+     "trades": 5,
+     "growth": 0.6580299327422576,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 5,
+     "growth": 0.7666856217854017,
+     "targets": 1
+    },
+    "2026": {
+     "trades": 2,
+     "growth": 0.6515559346326435,
+     "targets": 0
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": -0.12097350993377476,
+     "name": "SFA넥셀",
+     "entry_date": "2023-03-30"
+    },
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-16"
+    },
+    {
+     "year": "2023",
+     "net": -0.2230821917808219,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2024",
+     "net": -0.11760208983311049,
+     "name": "LG디스플레이",
+     "entry_date": "2024-01-09"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.14406576414528705,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-04"
+    },
+    {
+     "year": "2024",
+     "net": -0.1522515856236787,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-15"
+    },
+    {
+     "year": "2024",
+     "net": 0.20000000000000018,
+     "name": "삼양식품",
+     "entry_date": "2024-12-10"
+    },
+    {
+     "year": "2025",
+     "net": -0.09898516783762701,
+     "name": "한화솔루션",
+     "entry_date": "2025-02-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.10642711518858305,
+     "name": "한미반도체",
+     "entry_date": "2025-06-25"
+    },
+    {
+     "year": "2025",
+     "net": -0.09080733944954122,
+     "name": "삼천당제약",
+     "entry_date": "2025-07-24"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "레인보우로보틱스",
+     "entry_date": "2025-09-25"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": -0.23495555555555558,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-22"
+    },
+    {
+     "year": "2026",
+     "net": -0.1483423749246534,
+     "name": "LG에너지솔루션",
+     "entry_date": "2026-10-12"
     }
    ]
   },
@@ -19153,381 +23075,6 @@
     }
    ]
   },
-  "confirmed_l103|weekly_shape_leader_volume|t20_w5": {
-   "policy": "t20_w5",
-   "trades": 56,
-   "final_multiple": 0.11761953613360115,
-   "max_drawdown": 0.921852787353736,
-   "years": {
-    "2022": {
-     "trades": 9,
-     "growth": 0.3126470485366869,
-     "targets": 0
-    },
-    "2023": {
-     "trades": 15,
-     "growth": 1.3178649044670194,
-     "targets": 7
-    },
-    "2024": {
-     "trades": 10,
-     "growth": 0.4165506359214339,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 17,
-     "growth": 0.8710835146199754,
-     "targets": 5
-    },
-    "2026": {
-     "trades": 5,
-     "growth": 0.7867316823877405,
-     "targets": 1
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": -0.09823158228636819,
-     "name": "레몬",
-     "entry_date": "2025-06-05"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": -0.07168900804289546,
-     "name": "심텍홀딩스",
-     "entry_date": "2025-07-17"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "코세스",
-     "entry_date": "2025-07-24"
-    },
-    {
-     "year": "2025",
-     "net": -0.0706238859180035,
-     "name": "제이엠티",
-     "entry_date": "2025-08-14"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "하나마이크론",
-     "entry_date": "2025-08-29"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "파두",
-     "entry_date": "2025-09-19"
-    },
-    {
-     "year": "2025",
-     "net": -0.08318800593456366,
-     "name": "LK삼양",
-     "entry_date": "2025-10-31"
-    },
-    {
-     "year": "2025",
-     "net": -0.06558548009367682,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2025",
-     "net": 0.24827272727272742,
-     "name": "서진오토모티브",
-     "entry_date": "2025-12-15"
-    },
-    {
-     "year": "2026",
-     "net": -0.08768440709617187,
-     "name": "모트렉스",
-     "entry_date": "2026-01-08"
-    },
-    {
-     "year": "2026",
-     "net": -0.0359420432704155,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-09"
-    },
-    {
-     "year": "2026",
-     "net": -0.11236030828516375,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": 0.3378316831683168,
-     "name": "코스맥스엔비티",
-     "entry_date": "2026-04-21"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    }
-   ]
-  },
-  "confirmed_l103|weekly_shape_leader_volume|t20_w7": {
-   "policy": "t20_w7",
-   "trades": 51,
-   "final_multiple": 0.029675024620503497,
-   "max_drawdown": 0.9705524340567047,
-   "years": {
-    "2022": {
-     "trades": 9,
-     "growth": 0.3079736995301594,
-     "targets": 0
-    },
-    "2023": {
-     "trades": 15,
-     "growth": 1.152505429762032,
-     "targets": 7
-    },
-    "2024": {
-     "trades": 10,
-     "growth": 0.38132189656226884,
-     "targets": 1
-    },
-    "2025": {
-     "trades": 12,
-     "growth": 0.38206126817105435,
-     "targets": 1
-    },
-    "2026": {
-     "trades": 5,
-     "growth": 0.573864976939957,
-     "targets": 1
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2025",
-     "net": -0.1462526096033403,
-     "name": "나라엠앤디",
-     "entry_date": "2025-03-27"
-    },
-    {
-     "year": "2025",
-     "net": -0.15756666666666663,
-     "name": "디모아",
-     "entry_date": "2025-04-03"
-    },
-    {
-     "year": "2025",
-     "net": -0.04540310942009973,
-     "name": "디에스엠",
-     "entry_date": "2025-05-16"
-    },
-    {
-     "year": "2025",
-     "net": -0.1062927927927928,
-     "name": "SK이터닉스",
-     "entry_date": "2025-05-21"
-    },
-    {
-     "year": "2025",
-     "net": -0.09823158228636819,
-     "name": "레몬",
-     "entry_date": "2025-06-05"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "비트플래닛",
-     "entry_date": "2025-07-10"
-    },
-    {
-     "year": "2025",
-     "net": -0.14798123324396784,
-     "name": "심텍홀딩스",
-     "entry_date": "2025-07-17"
-    },
-    {
-     "year": "2025",
-     "net": 0.009188948306595224,
-     "name": "제이엠티",
-     "entry_date": "2025-08-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.08318800593456366,
-     "name": "LK삼양",
-     "entry_date": "2025-10-31"
-    },
-    {
-     "year": "2025",
-     "net": -0.11801522248243557,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2026",
-     "net": -0.08768440709617187,
-     "name": "모트렉스",
-     "entry_date": "2026-01-08"
-    },
-    {
-     "year": "2026",
-     "net": -0.11685229904883954,
-     "name": "퀀텀레일",
-     "entry_date": "2026-02-09"
-    },
-    {
-     "year": "2026",
-     "net": -0.2932113037893386,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": 0.3378316831683168,
-     "name": "코스맥스엔비티",
-     "entry_date": "2026-04-21"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    }
-   ]
-  },
-  "confirmed_l103|weekly_shape_leader_volume|t20_w10": {
-   "policy": "t20_w10",
-   "trades": 43,
-   "final_multiple": 0.14233382273426867,
-   "max_drawdown": 0.8742225400664849,
-   "years": {
-    "2022": {
-     "trades": 9,
-     "growth": 0.37529210858021833,
-     "targets": 1
-    },
-    "2023": {
-     "trades": 13,
-     "growth": 1.9486931757702615,
-     "targets": 8
-    },
-    "2024": {
-     "trades": 7,
-     "growth": 0.37281964902034365,
-     "targets": 0
-    },
-    "2025": {
-     "trades": 10,
-     "growth": 0.8383819318699985,
-     "targets": 3
-    },
-    "2026": {
-     "trades": 4,
-     "growth": 0.6226650842035019,
-     "targets": 1
-    }
-   },
-   "last_trades": [
-    {
-     "year": "2024",
-     "net": -0.07986650485436886,
-     "name": "삼일기업공사",
-     "entry_date": "2024-12-17"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "씨앤지하이테크",
-     "entry_date": "2025-02-07"
-    },
-    {
-     "year": "2025",
-     "net": 0.19999999999999996,
-     "name": "포스코스틸리온",
-     "entry_date": "2025-02-20"
-    },
-    {
-     "year": "2025",
-     "net": -0.10846079077614046,
-     "name": "상신이디피",
-     "entry_date": "2025-02-25"
-    },
-    {
-     "year": "2025",
-     "net": -0.040616477272727214,
-     "name": "멤레이비티",
-     "entry_date": "2025-03-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.19226416950931524,
-     "name": "디에스엠",
-     "entry_date": "2025-05-16"
-    },
-    {
-     "year": "2025",
-     "net": -0.02609010886927765,
-     "name": "레몬",
-     "entry_date": "2025-06-05"
-    },
-    {
-     "year": "2025",
-     "net": 0.20000000000000018,
-     "name": "코세스",
-     "entry_date": "2025-07-24"
-    },
-    {
-     "year": "2025",
-     "net": 0.009188948306595224,
-     "name": "제이엠티",
-     "entry_date": "2025-08-14"
-    },
-    {
-     "year": "2025",
-     "net": -0.18989041880319635,
-     "name": "LK삼양",
-     "entry_date": "2025-10-31"
-    },
-    {
-     "year": "2025",
-     "net": -0.11801522248243557,
-     "name": "코오롱티슈진",
-     "entry_date": "2025-12-01"
-    },
-    {
-     "year": "2026",
-     "net": -0.12577497665732962,
-     "name": "모트렉스",
-     "entry_date": "2026-01-08"
-    },
-    {
-     "year": "2026",
-     "net": -0.2932113037893386,
-     "name": "태광산업",
-     "entry_date": "2026-02-26"
-    },
-    {
-     "year": "2026",
-     "net": 0.3378316831683168,
-     "name": "코스맥스엔비티",
-     "entry_date": "2026-04-21"
-    },
-    {
-     "year": "2026",
-     "net": -0.24674814814814816,
-     "name": "라온로보틱스",
-     "entry_date": "2026-11-03"
-    }
-   ]
-  },
   "confirmed_l103|weekly_shape_attention|t20_w5": {
    "policy": "t20_w5",
    "trades": 57,
@@ -19900,6 +23447,771 @@
      "net": -0.24674814814814816,
      "name": "라온로보틱스",
      "entry_date": "2026-11-03"
+    }
+   ]
+  },
+  "confirmed_l103|bottom_shape|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 79,
+   "final_multiple": 0.6256883768026418,
+   "max_drawdown": 0.6730286566236776,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.995,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 13,
+     "growth": 0.8408488706114908,
+     "targets": 2
+    },
+    "2023": {
+     "trades": 22,
+     "growth": 1.022949676322228,
+     "targets": 7
+    },
+    "2024": {
+     "trades": 17,
+     "growth": 0.8935069959362956,
+     "targets": 4
+    },
+    "2025": {
+     "trades": 15,
+     "growth": 1.1040737788275496,
+     "targets": 3
+    },
+    "2026": {
+     "trades": 11,
+     "growth": 0.7410828091853071,
+     "targets": 2
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2025",
+     "net": -0.059238721804511285,
+     "name": "네오위즈홀딩스",
+     "entry_date": "2025-11-11"
+    },
+    {
+     "year": "2025",
+     "net": -0.06219029017857136,
+     "name": "대동기어",
+     "entry_date": "2025-11-24"
+    },
+    {
+     "year": "2025",
+     "net": -0.0481315396113603,
+     "name": "코렌텍",
+     "entry_date": "2025-12-09"
+    },
+    {
+     "year": "2025",
+     "net": -0.060995670995670936,
+     "name": "유아이엘",
+     "entry_date": "2025-12-24"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "경창산업",
+     "entry_date": "2026-01-06"
+    },
+    {
+     "year": "2026",
+     "net": -0.05839262556517466,
+     "name": "제주항공",
+     "entry_date": "2026-01-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.22438934426229507,
+     "name": "코아시아씨엠",
+     "entry_date": "2026-02-03"
+    },
+    {
+     "year": "2026",
+     "net": -0.018438681793625067,
+     "name": "벽산",
+     "entry_date": "2026-02-10"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.037736789631106715,
+     "name": "앱코",
+     "entry_date": "2026-04-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.10313633500575581,
+     "name": "에스엠벡셀",
+     "entry_date": "2026-05-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.0893860759493671,
+     "name": "아시아나항공",
+     "entry_date": "2026-06-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.038484169552130854,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-04"
+    },
+    {
+     "year": "2026",
+     "net": 0.03134002057613161,
+     "name": "디와이덕양",
+     "entry_date": "2026-09-17"
+    },
+    {
+     "year": "2026",
+     "net": -0.07878651685393256,
+     "name": "남선알미우",
+     "entry_date": "2026-11-06"
+    }
+   ]
+  },
+  "confirmed_l103|bottom_shape|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 71,
+   "final_multiple": 1.0638657835132654,
+   "max_drawdown": 0.6366878317919485,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.995,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 13,
+     "growth": 0.8230349588619311,
+     "targets": 2
+    },
+    "2023": {
+     "trades": 17,
+     "growth": 0.7565244104355499,
+     "targets": 4
+    },
+    "2024": {
+     "trades": 15,
+     "growth": 2.087527041534904,
+     "targets": 7
+    },
+    "2025": {
+     "trades": 16,
+     "growth": 1.2542230566392079,
+     "targets": 5
+    },
+    "2026": {
+     "trades": 9,
+     "growth": 0.6558667916392452,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "코스모신소재",
+     "entry_date": "2025-08-06"
+    },
+    {
+     "year": "2025",
+     "net": -0.12032169626238742,
+     "name": "피엔티",
+     "entry_date": "2025-08-20"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "성호전자",
+     "entry_date": "2025-10-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.07729856115107914,
+     "name": "국영지앤엠",
+     "entry_date": "2025-10-16"
+    },
+    {
+     "year": "2025",
+     "net": -0.03422173274596185,
+     "name": "신대양제지",
+     "entry_date": "2025-11-04"
+    },
+    {
+     "year": "2025",
+     "net": -0.06000130757412303,
+     "name": "테라젠이텍스",
+     "entry_date": "2025-12-17"
+    },
+    {
+     "year": "2026",
+     "net": -0.22438934426229507,
+     "name": "코아시아씨엠",
+     "entry_date": "2026-02-03"
+    },
+    {
+     "year": "2026",
+     "net": -0.018438681793625067,
+     "name": "벽산",
+     "entry_date": "2026-02-10"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.037736789631106715,
+     "name": "앱코",
+     "entry_date": "2026-04-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.10313633500575581,
+     "name": "에스엠벡셀",
+     "entry_date": "2026-05-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.0893860759493671,
+     "name": "아시아나항공",
+     "entry_date": "2026-06-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.038484169552130854,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-04"
+    },
+    {
+     "year": "2026",
+     "net": 0.03134002057613161,
+     "name": "디와이덕양",
+     "entry_date": "2026-09-17"
+    },
+    {
+     "year": "2026",
+     "net": -0.07878651685393256,
+     "name": "남선알미우",
+     "entry_date": "2026-11-06"
+    }
+   ]
+  },
+  "confirmed_l103|bottom_shape|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 59,
+   "final_multiple": 0.3695567544828849,
+   "max_drawdown": 0.8004109246508494,
+   "years": {
+    "2021": {
+     "trades": 1,
+     "growth": 0.995,
+     "targets": 0
+    },
+    "2022": {
+     "trades": 10,
+     "growth": 0.6475425696428485,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 15,
+     "growth": 0.557419753577808,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 12,
+     "growth": 1.1083337015766008,
+     "targets": 4
+    },
+    "2025": {
+     "trades": 13,
+     "growth": 1.3011844747350565,
+     "targets": 4
+    },
+    "2026": {
+     "trades": 8,
+     "growth": 0.7135065631943086,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2025",
+     "net": -0.10660705882352939,
+     "name": "삼성SDI",
+     "entry_date": "2025-07-31"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "코스모신소재",
+     "entry_date": "2025-08-06"
+    },
+    {
+     "year": "2025",
+     "net": -0.12032169626238742,
+     "name": "피엔티",
+     "entry_date": "2025-08-20"
+    },
+    {
+     "year": "2025",
+     "net": 0.19999999999999996,
+     "name": "성호전자",
+     "entry_date": "2025-10-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.13885971223021576,
+     "name": "국영지앤엠",
+     "entry_date": "2025-10-16"
+    },
+    {
+     "year": "2025",
+     "net": -0.057368421052631624,
+     "name": "네오위즈홀딩스",
+     "entry_date": "2025-11-11"
+    },
+    {
+     "year": "2025",
+     "net": 0.0998124098124098,
+     "name": "유아이엘",
+     "entry_date": "2025-12-24"
+    },
+    {
+     "year": "2026",
+     "net": -0.018438681793625067,
+     "name": "벽산",
+     "entry_date": "2026-02-10"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "뉴보텍",
+     "entry_date": "2026-03-31"
+    },
+    {
+     "year": "2026",
+     "net": -0.037736789631106715,
+     "name": "앱코",
+     "entry_date": "2026-04-09"
+    },
+    {
+     "year": "2026",
+     "net": -0.10313633500575581,
+     "name": "에스엠벡셀",
+     "entry_date": "2026-05-28"
+    },
+    {
+     "year": "2026",
+     "net": -0.1057594936708861,
+     "name": "아시아나항공",
+     "entry_date": "2026-06-16"
+    },
+    {
+     "year": "2026",
+     "net": -0.038484169552130854,
+     "name": "제이에스코퍼레이션",
+     "entry_date": "2026-08-04"
+    },
+    {
+     "year": "2026",
+     "net": 0.03134002057613161,
+     "name": "디와이덕양",
+     "entry_date": "2026-09-17"
+    },
+    {
+     "year": "2026",
+     "net": -0.20847191011235955,
+     "name": "남선알미우",
+     "entry_date": "2026-11-06"
+    }
+   ]
+  },
+  "confirmed_l103|bottom_shape_attention|t20_w5": {
+   "policy": "t20_w5",
+   "trades": 28,
+   "final_multiple": 0.7772681720128972,
+   "max_drawdown": 0.5096281763955373,
+   "years": {
+    "2022": {
+     "trades": 7,
+     "growth": 1.0100335221821277,
+     "targets": 2
+    },
+    "2023": {
+     "trades": 8,
+     "growth": 0.9844557105537648,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 5,
+     "growth": 0.7237197717688014,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 5,
+     "growth": 0.8144322826517728,
+     "targets": 1
+    },
+    "2026": {
+     "trades": 3,
+     "growth": 1.3262136585365856,
+     "targets": 2
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": -0.029534246575342427,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2023",
+     "net": -0.08347887323943659,
+     "name": "한화솔루션",
+     "entry_date": "2023-12-18"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.08135330412347919,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-03"
+    },
+    {
+     "year": "2024",
+     "net": -0.16802155432712407,
+     "name": "HPSP",
+     "entry_date": "2024-07-12"
+    },
+    {
+     "year": "2024",
+     "net": -0.07862579281183923,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-15"
+    },
+    {
+     "year": "2024",
+     "net": 0.19999999999999996,
+     "name": "삼양식품",
+     "entry_date": "2024-12-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.08148973420340622,
+     "name": "한화솔루션",
+     "entry_date": "2025-02-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.06885874529965375,
+     "name": "한미반도체",
+     "entry_date": "2025-06-20"
+    },
+    {
+     "year": "2025",
+     "net": -0.09080733944954122,
+     "name": "삼천당제약",
+     "entry_date": "2025-07-24"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "레인보우로보틱스",
+     "entry_date": "2025-09-22"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-21"
+    },
+    {
+     "year": "2026",
+     "net": -0.07901829268292682,
+     "name": "LG에너지솔루션",
+     "entry_date": "2026-10-12"
+    },
+    {
+     "year": "2026",
+     "net": 0.20000000000000018,
+     "name": "루닛",
+     "entry_date": "2026-10-27"
+    }
+   ]
+  },
+  "confirmed_l103|bottom_shape_attention|t20_w7": {
+   "policy": "t20_w7",
+   "trades": 25,
+   "final_multiple": 0.5074424595630311,
+   "max_drawdown": 0.5313609166937843,
+   "years": {
+    "2022": {
+     "trades": 6,
+     "growth": 0.8422451271159532,
+     "targets": 1
+    },
+    "2023": {
+     "trades": 7,
+     "growth": 1.0271942340635367,
+     "targets": 3
+    },
+    "2024": {
+     "trades": 5,
+     "growth": 0.7237197717688014,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 5,
+     "growth": 0.7839285164880437,
+     "targets": 1
+    },
+    "2026": {
+     "trades": 2,
+     "growth": 1.0338292682926828,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-16"
+    },
+    {
+     "year": "2023",
+     "net": -0.029534246575342427,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2023",
+     "net": -0.08347887323943659,
+     "name": "한화솔루션",
+     "entry_date": "2023-12-18"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.08135330412347919,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-03"
+    },
+    {
+     "year": "2024",
+     "net": -0.16802155432712407,
+     "name": "HPSP",
+     "entry_date": "2024-07-12"
+    },
+    {
+     "year": "2024",
+     "net": -0.07862579281183923,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-15"
+    },
+    {
+     "year": "2024",
+     "net": 0.19999999999999996,
+     "name": "삼양식품",
+     "entry_date": "2024-12-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.08148973420340622,
+     "name": "한화솔루션",
+     "entry_date": "2025-02-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.08788319772258935,
+     "name": "한미반도체",
+     "entry_date": "2025-06-20"
+    },
+    {
+     "year": "2025",
+     "net": -0.10660705882352939,
+     "name": "삼성SDI",
+     "entry_date": "2025-07-31"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "레인보우로보틱스",
+     "entry_date": "2025-09-22"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-21"
+    },
+    {
+     "year": "2026",
+     "net": -0.13847560975609752,
+     "name": "LG에너지솔루션",
+     "entry_date": "2026-10-12"
+    }
+   ]
+  },
+  "confirmed_l103|bottom_shape_attention|t20_w10": {
+   "policy": "t20_w10",
+   "trades": 23,
+   "final_multiple": 0.4824234731286304,
+   "max_drawdown": 0.710394724137301,
+   "years": {
+    "2022": {
+     "trades": 6,
+     "growth": 1.4771704714533715,
+     "targets": 3
+    },
+    "2023": {
+     "trades": 5,
+     "growth": 0.7149988289843315,
+     "targets": 2
+    },
+    "2024": {
+     "trades": 6,
+     "growth": 0.5298442423166869,
+     "targets": 1
+    },
+    "2025": {
+     "trades": 4,
+     "growth": 0.8338644143352223,
+     "targets": 1
+    },
+    "2026": {
+     "trades": 2,
+     "growth": 1.0338292682926828,
+     "targets": 1
+    }
+   },
+   "last_trades": [
+    {
+     "year": "2023",
+     "net": -0.12097350993377476,
+     "name": "SFA넥셀",
+     "entry_date": "2023-03-30"
+    },
+    {
+     "year": "2023",
+     "net": 0.19999999999999996,
+     "name": "대성에너지",
+     "entry_date": "2023-10-16"
+    },
+    {
+     "year": "2023",
+     "net": -0.2230821917808219,
+     "name": "유유제약",
+     "entry_date": "2023-12-08"
+    },
+    {
+     "year": "2024",
+     "net": -0.11760208983311049,
+     "name": "LG디스플레이",
+     "entry_date": "2024-01-09"
+    },
+    {
+     "year": "2024",
+     "net": -0.14356866537717605,
+     "name": "이수스페셜티케미컬",
+     "entry_date": "2024-02-07"
+    },
+    {
+     "year": "2024",
+     "net": -0.17161754392737438,
+     "name": "금양그린파워",
+     "entry_date": "2024-04-03"
+    },
+    {
+     "year": "2024",
+     "net": -0.16802155432712407,
+     "name": "HPSP",
+     "entry_date": "2024-07-12"
+    },
+    {
+     "year": "2024",
+     "net": -0.1522515856236787,
+     "name": "필옵틱스",
+     "entry_date": "2024-10-15"
+    },
+    {
+     "year": "2024",
+     "net": 0.19999999999999996,
+     "name": "삼양식품",
+     "entry_date": "2024-12-05"
+    },
+    {
+     "year": "2025",
+     "net": -0.1321661626611491,
+     "name": "한화솔루션",
+     "entry_date": "2025-02-13"
+    },
+    {
+     "year": "2025",
+     "net": -0.08259862760510717,
+     "name": "한미반도체",
+     "entry_date": "2025-06-20"
+    },
+    {
+     "year": "2025",
+     "net": 0.20000000000000018,
+     "name": "레인보우로보틱스",
+     "entry_date": "2025-09-22"
+    },
+    {
+     "year": "2025",
+     "net": -0.1271929824561404,
+     "name": "한화갤러리아",
+     "entry_date": "2025-12-19"
+    },
+    {
+     "year": "2026",
+     "net": 0.19999999999999996,
+     "name": "이수페타시스",
+     "entry_date": "2026-04-21"
+    },
+    {
+     "year": "2026",
+     "net": -0.13847560975609752,
+     "name": "LG에너지솔루션",
+     "entry_date": "2026-10-12"
     }
    ]
   }

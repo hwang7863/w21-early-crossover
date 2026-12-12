@@ -82,7 +82,9 @@ COHORTS=(("all",lambda e:True),("leader",lambda e:e["kind"]=="leader"),("attenti
  ("weekly_shape",lambda e:e["weekly_shape"] is True),
  ("weekly_shape_leader",lambda e:e["weekly_shape"] is True and e["kind"]=="leader"),
  ("weekly_shape_leader_volume",lambda e:e["weekly_shape"] is True and e["kind"]=="leader" and e["volume_rebound"]),
- ("weekly_shape_attention",lambda e:e["weekly_shape"] is True and e["attention"]))
+ ("weekly_shape_attention",lambda e:e["weekly_shape"] is True and e["attention"]),
+ ("bottom_shape",lambda e:e["bottom_shape"] is True),
+ ("bottom_shape_attention",lambda e:e["bottom_shape"] is True and e["attention"]))
 
 def shape_at(b,week):
     """Owner's weekly picture at the last completed week before the breakout: 5w line flat at the bottom
@@ -96,6 +98,16 @@ def shape_at(b,week):
     m5=[ma(k,5) for k in range(i-8,i+1)];g=[ma(k,5)/ma(k,20)-1 for k in range(i-2,i+1)]
     flat=max(m5[:7])/min(m5[:7])-1<=.12 and m5[6]>=m5[0]*.95
     return flat and g[0]<g[1]<g[2] and m5[-1]>=ma(i,10)*.97
+
+def bottom_shape_at(b,week):
+    """Owner correction (2026-12-12, after 비나텍 was flagged): the flat 5w line must be AT THE BOTTOM, i.e. below the
+    20w line in every week from i-8 to i-1, not a plateau after an earlier rise. Same flat / narrowing / near-10w
+    test as shape_at. Completed weeks only."""
+    r=shape_at(b,week)
+    if not r:return r
+    idx={x["week"]:k for k,x in enumerate(b)};i=idx[week]
+    c=[x["close"] for x in b];ma=lambda k,n:sum(c[k-n+1:k+1])/n
+    return all(ma(k,5)<ma(k,20) for k in range(i-8,i))
 
 def sequential(events,calendar,policy="t20_w10",capital=1.0):
     """One position at a time, all capital, in entry-date order; a signal is taken only when no position is
@@ -150,6 +162,7 @@ def main():
             j=bisect_right(att,calendar[i-1]) if i>0 else 0
             base=dict(code=code,name=names.get(code),date=str(day),period=period_of(day),**{k:v for k,v in trig.items() if k!="index"},
                 kind=info(code,prev_week)["kind"],weekly_shape=shape_at(bars.get(code,[]),prev_week),
+                bottom_shape=bottom_shape_at(bars.get(code,[]),prev_week),
                 volume_rebound=volume_rebound(bars.get(code,[]),prev_week),attention=j>0 and att[j-1]>=window_start,**trend_at(trend,code.split(":")[0],calendar[i-1]))
             conf=t+1 if trig["closed_above"] else None
             for mode,start in (("intraday",t),("confirmed",conf),("confirmed_l105",conf),("confirmed_l103",conf)):
@@ -167,7 +180,7 @@ def main():
         parameters=dict(box_sessions=BOX,max_box_range=RANGE,min_bottom_drawdown=BOTTOM,surge=SURGE,limit=LIMIT,fill_window=WINDOW,cooldown=COOLDOWN,hold=HOLD,cost=COST),
         signal_counts={m:sum(e["mode"]==m for e in events) for m in MODES},groups=summarize(events),
         sequential={f"{m}|{c}|{p}":sequential([e for e in events if e["mode"]==m and keep(e)],calendar,p)
-            for m in MODES for c,keep in COHORTS if c in ("all","weekly_shape","weekly_shape_attention","weekly_shape_leader_volume")
+            for m in MODES for c,keep in COHORTS if c in ("all","weekly_shape","weekly_shape_attention","bottom_shape","bottom_shape_attention")
             for p in ("t20_w5","t20_w7","t20_w10")},recent_intraday_examples=recent[-200:],
         holdout_exposed=True,earnings_verified=False,sector_verified=False,
         warning="Owner-described breakout entry, compared separately. intraday mode uses the trigger day's full turnover (mild look-ahead); confirmed mode does not. Events overlap. Exploratory only, no recommendations.")

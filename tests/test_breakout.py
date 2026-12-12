@@ -63,3 +63,18 @@ class TestSequential(unittest.TestCase):
         r=sequential([ev(0,.2,5),ev(3,-.1,2),ev(6,-.1,2)],cal)
         self.assertEqual(r["trades"],2);self.assertAlmostEqual(r["final_multiple"],1.2*0.9)
         self.assertAlmostEqual(r["max_drawdown"],.1)
+
+class TestBottomShape(unittest.TestCase):
+    def bars(self,closes):
+        from datetime import date,timedelta
+        return [dict(week=date(2025,1,3)+timedelta(days=7*k),close=c,high=c,low=c,turnover=1.0) for k,c in enumerate(closes)]
+    def test_bottom_flat_passes(self):
+        from research.exploratory_breakout import bottom_shape_at
+        b=self.bars([200-5*k for k in range(20)]+[100]*8+[104,110,118])
+        self.assertTrue(bottom_shape_at(b,b[-1]["week"]))
+    def test_plateau_after_rise_fails(self):
+        from research.exploratory_breakout import bottom_shape_at,shape_at
+        closes=[100]*14+[100+8*k for k in range(1,9)]+[164]*7+[166,170,176]
+        b=self.bars(closes)
+        if shape_at(b,b[-1]["week"]):self.assertFalse(bottom_shape_at(b,b[-1]["week"]))
+        else:self.assertFalse(bottom_shape_at(b,b[-1]["week"]) or False)

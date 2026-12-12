@@ -59,3 +59,8 @@ from the weekday after its own rcept_no date (a corrected filing therefore count
 companies only (delisted missing), standard account names only, three-month vs cumulative interpretation checked in summary.
 The earnings study can use it with source=multi; results are labelled separately from the XBRL source.
 Forward log: breakout entries now also record the weekly picture flag before any entry (definitions unchanged).
+
+### 2026-12-12 — owner correction: the flat 5w line must be at the bottom
+Owner looked at 비나텍 (flagged by stack_x10_shape) and said it is not the weekly picture: it was a plateau after an
+October rise, not a bottom. New flag bottom_shape = weekly picture AND the 5w line below the 20w line in every one of the
+8 weeks before the signal week. Added as separate breakout cohorts and as an extra forward-log attribute; earlier flags kept.

@@ -100,29 +100,45 @@ def main():
     corps=sorted(json.loads(Path("research/status/industry_mapping.json").read_text())["companies"])
     batches=[corps[i:i+100] for i in range(0,len(corps),100)]
     FOLDER.mkdir(parents=True,exist_ok=True)
-    today=date.today();calls=errors=0
-    for year in range(FIRST_YEAR,today.year+1):
+    today=date.today();calls=errors=0;workers=int(os.environ.get("W21_MULTI_WORKERS",4))
+    from concurrent.futures import ThreadPoolExecutor
+    # Study window first (2021 onward), then the earlier years for the unseen 2019-2020 test.
+    years=list(range(2021,today.year+1))+list(range(FIRST_YEAR,2021))
+    stop=False;remaining=0
+    for year in years:
         for reprt,q in REPORTS:
             path=FOLDER/f"{year}_{q}.json"
             shard=json.loads(path.read_text()) if path.exists() else dict(year=year,quarter=q,reprt_code=reprt,done_batches=[],companies={})
-            recent=year>=today.year-1  # recent periods are re-asked so late filings arrive
-            todo=[i for i in range(len(batches)) if recent or i not in shard["done_batches"]]
-            for i in todo:
-                if time.monotonic()-start>budget:break
-                try:rows=fetch(batches[i],year,reprt,key);calls+=1
-                except RuntimeError as e:
-                    errors+=1;print("batch",year,q,i,str(e),flush=True)
-                    if "020" in str(e):raise SystemExit("daily limit reached")
-                    continue
-                shard["companies"].update(compact(rows))
-                if i not in shard["done_batches"]:shard["done_batches"].append(i)
-                time.sleep(.2)
+            todo=[i for i in range(len(batches)) if i not in shard["done_batches"]]
+            # recent periods are re-asked about once a day after completion, so late filings arrive
+            if not todo and year>=today.year-1:
+                last=shard.get("refreshed_at_utc")
+                if not last or datetime.now(timezone.utc)-datetime.fromisoformat(last)>timedelta(hours=20):
+                    todo=list(range(len(batches)));shard["refreshed_at_utc"]=datetime.now(timezone.utc).isoformat()
+            if stop or time.monotonic()-start>budget:
+                remaining+=len(todo);continue
+            def one(i):
+                try:return i,fetch(batches[i],year,reprt,key),None
+                except RuntimeError as e:return i,None,str(e)
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                futures=[];
+                for i in todo:futures.append(pool.submit(one,i))
+                for f in futures:
+                    i,rows,err=f.result()
+                    if err:
+                        errors+=1;print("batch",year,q,i,err,flush=True)
+                        if "020" in err:stop=True
+                        continue
+                    calls+=1;shard["companies"].update(compact(rows))
+                    if i not in shard["done_batches"]:shard["done_batches"].append(i)
+            remaining+=len(batches)-len(shard["done_batches"])
             shard["checked_at_utc"]=datetime.now(timezone.utc).isoformat();shard["batches_total"]=len(batches)
             path.write_text(json.dumps(shard,ensure_ascii=False,separators=(",",":"))+"\n")
-            print(year,q,len(shard["done_batches"]),"/",len(batches),"companies",len(shard["companies"]),flush=True)
+            print(year,q,len(shard["done_batches"]),"/",len(batches),"companies",len(shard["companies"]),f"elapsed {time.monotonic()-start:.0f}s",flush=True)
     records,checks=build(load())
     by=Counter(f'{x["year"]}Q{x["quarter"]}' for x in records if x["scope"]=="CFS")
-    summary=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),calls=calls,errors=errors,records=len(records),
+    summary=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),calls=calls,errors=errors,batches_remaining=remaining,
+        daily_limit_hit=stop,records=len(records),
         companies=len({x["code"] for x in records}),cfs_records_by_quarter=dict(sorted(by.items())),
         three_month_vs_cumulative=dict(checks),verified=False,
         warning="Exploratory; availability from each value's own receipt date; current companies only (survivorship gap).")

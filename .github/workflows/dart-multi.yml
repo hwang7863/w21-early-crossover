@@ -14,6 +14,7 @@ jobs:
     timeout-minutes: 40
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,3 +34,11 @@ jobs:
           git commit -m 'Update W21 major-account financials [skip ci]'
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Continue while batches remain
+        if: ${{ success() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(python3 -c "import json;d=json.load(open('research/status/dart_multi/summary.json'));print(0 if d.get('daily_limit_hit') or not d.get('calls') else d.get('batches_remaining',0))")
+          echo "batches remaining: $left"
+          if [ "$left" -gt 0 ]; then gh workflow run dart-multi.yml --ref main; fi

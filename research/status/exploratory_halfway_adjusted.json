@@ -1,0 +1,387 @@
+{
+ "checked_at_utc": "2026-12-13T14:52:13.210046+00:00",
+ "status": "exploratory_only",
+ "pattern": "uptrend_rebreak",
+ "mark": 0.15,
+ "target": 0.2,
+ "giveback": 0.05,
+ "hold_sessions": 30,
+ "uptrend_rebreak": {
+  "all": {
+   "n": 207,
+   "reach20": 0.782608695652174,
+   "reach20_before_giveback": 0.7053140096618358,
+   "giveback_first": 0.21256038647342995,
+   "sell_now_mean": 0.16431370331909398,
+   "hold_mean": 0.16352318255425174,
+   "hold_median": 0.2
+  },
+  "fast": {
+   "yes": {
+    "n": 38,
+    "reach20": 0.8421052631578947,
+    "reach20_before_giveback": 0.8421052631578947,
+    "giveback_first": 0.15789473684210525,
+    "sell_now_mean": 0.16247275771507258,
+    "hold_mean": 0.14618539048796753,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 169,
+    "reach20": 0.7692307692307693,
+    "reach20_before_giveback": 0.6745562130177515,
+    "giveback_first": 0.22485207100591717,
+    "sell_now_mean": 0.16472764375076743,
+    "hold_mean": 0.1674216210070257,
+    "hold_median": 0.2
+   }
+  },
+  "volume_surge": {
+   "yes": {
+    "n": 95,
+    "reach20": 0.8105263157894737,
+    "reach20_before_giveback": 0.7263157894736842,
+    "giveback_first": 0.21052631578947367,
+    "sell_now_mean": 0.16593325634010545,
+    "hold_mean": 0.16342600443057156,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 112,
+    "reach20": 0.7589285714285714,
+    "reach20_before_giveback": 0.6875,
+    "giveback_first": 0.21428571428571427,
+    "sell_now_mean": 0.1629399753102003,
+    "hold_mean": 0.16360561042701616,
+    "hold_median": 0.2
+   }
+  },
+  "strong_close": {
+   "yes": {
+    "n": 199,
+    "reach20": 0.7839195979899497,
+    "reach20_before_giveback": 0.7085427135678392,
+    "giveback_first": 0.20603015075376885,
+    "sell_now_mean": 0.1646921898319994,
+    "hold_mean": 0.16471270021661633,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 8,
+    "reach20": 0.75,
+    "reach20_before_giveback": 0.625,
+    "giveback_first": 0.375,
+    "sell_now_mean": 0.1548988513105714,
+    "hold_mean": 0.13393393070293247,
+    "hold_median": 0.2
+   }
+  },
+  "big_day": {
+   "yes": {
+    "n": 54,
+    "reach20": 0.8333333333333334,
+    "reach20_before_giveback": 0.6851851851851852,
+    "giveback_first": 0.2777777777777778,
+    "sell_now_mean": 0.16685613148702036,
+    "hold_mean": 0.1609504813104772,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 153,
+    "reach20": 0.7647058823529411,
+    "reach20_before_giveback": 0.7124183006535948,
+    "giveback_first": 0.1895424836601307,
+    "sell_now_mean": 0.16341637573041407,
+    "hold_mean": 0.16443119475793685,
+    "hold_median": 0.2
+   }
+  },
+  "leader": {
+   "yes": {
+    "n": 78,
+    "reach20": 0.8076923076923077,
+    "reach20_before_giveback": 0.6923076923076923,
+    "giveback_first": 0.2692307692307692,
+    "sell_now_mean": 0.16598778899976327,
+    "hold_mean": 0.15740556878389317,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 129,
+    "reach20": 0.7674418604651163,
+    "reach20_before_giveback": 0.7131782945736435,
+    "giveback_first": 0.17829457364341086,
+    "sell_now_mean": 0.163301465465666,
+    "hold_mean": 0.16722220483400344,
+    "hold_median": 0.2
+   }
+  },
+  "attention": {
+   "yes": {
+    "n": 50,
+    "reach20": 0.8,
+    "reach20_before_giveback": 0.7,
+    "giveback_first": 0.2,
+    "sell_now_mean": 0.16337672087045976,
+    "hold_mean": 0.17221837195351966,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 157,
+    "reach20": 0.7770700636942676,
+    "reach20_before_giveback": 0.7070063694267515,
+    "giveback_first": 0.21656050955414013,
+    "sell_now_mean": 0.16461210537279913,
+    "hold_mean": 0.16075401395575875,
+    "hold_median": 0.2
+   }
+  },
+  "earnings_improving": {
+   "yes": {
+    "n": 91,
+    "reach20": 0.8241758241758241,
+    "reach20_before_giveback": 0.7692307692307693,
+    "giveback_first": 0.17582417582417584,
+    "sell_now_mean": 0.16310923416867903,
+    "hold_mean": 0.1699496898917781,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 116,
+    "reach20": 0.75,
+    "reach20_before_giveback": 0.6551724137931034,
+    "giveback_first": 0.2413793103448276,
+    "sell_now_mean": 0.165258588600885,
+    "hold_mean": 0.15848169834981293,
+    "hold_median": 0.2
+   }
+  },
+  "market_up": {
+   "yes": {
+    "n": 132,
+    "reach20": 0.7803030303030303,
+    "reach20_before_giveback": 0.7121212121212122,
+    "giveback_first": 0.21212121212121213,
+    "sell_now_mean": 0.16476521734258232,
+    "hold_mean": 0.16029011221884817,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 75,
+    "reach20": 0.7866666666666666,
+    "reach20_before_giveback": 0.6933333333333334,
+    "giveback_first": 0.21333333333333335,
+    "sell_now_mean": 0.1635190386377545,
+    "hold_mean": 0.16921338634456198,
+    "hold_median": 0.2
+   }
+  }
+ },
+ "leader_attention": {
+  "all": {
+   "n": 13,
+   "reach20": 0.9230769230769231,
+   "reach20_before_giveback": 0.7692307692307693,
+   "giveback_first": 0.23076923076923078,
+   "sell_now_mean": 0.16573878011200624,
+   "hold_mean": 0.16749137801769381,
+   "hold_median": 0.2
+  },
+  "fast": {
+   "yes": {
+    "n": 3,
+    "reach20": 1,
+    "reach20_before_giveback": 1,
+    "giveback_first": 0,
+    "sell_now_mean": 0.16981330101907713,
+    "hold_mean": 0.2,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 10,
+    "reach20": 0.9,
+    "reach20_before_giveback": 0.7,
+    "giveback_first": 0.3,
+    "sell_now_mean": 0.16451642383988496,
+    "hold_mean": 0.15773879142300196,
+    "hold_median": 0.2
+   }
+  },
+  "volume_surge": {
+   "yes": {
+    "n": 4,
+    "reach20": 1,
+    "reach20_before_giveback": 0.75,
+    "giveback_first": 0.25,
+    "sell_now_mean": 0.16829062761302793,
+    "hold_mean": 0.2,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 9,
+    "reach20": 0.8888888888888888,
+    "reach20_before_giveback": 0.7777777777777778,
+    "giveback_first": 0.2222222222222222,
+    "sell_now_mean": 0.1646046256671077,
+    "hold_mean": 0.15304310158111328,
+    "hold_median": 0.2
+   }
+  },
+  "strong_close": {
+   "yes": {
+    "n": 12,
+    "reach20": 0.9166666666666666,
+    "reach20_before_giveback": 0.75,
+    "giveback_first": 0.25,
+    "sell_now_mean": 0.16643492946355154,
+    "hold_mean": 0.16478232618583497,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 1,
+    "reach20": 1,
+    "reach20_before_giveback": 1,
+    "giveback_first": 0,
+    "sell_now_mean": 0.15738498789346256,
+    "hold_mean": 0.2,
+    "hold_median": 0.2
+   }
+  },
+  "big_day": {
+   "yes": {
+    "n": 3,
+    "reach20": 1,
+    "reach20_before_giveback": 0.6666666666666666,
+    "giveback_first": 0.3333333333333333,
+    "sell_now_mean": 0.16093897541674887,
+    "hold_mean": 0.2,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 10,
+    "reach20": 0.9,
+    "reach20_before_giveback": 0.8,
+    "giveback_first": 0.2,
+    "sell_now_mean": 0.16717872152058344,
+    "hold_mean": 0.15773879142300196,
+    "hold_median": 0.2
+   }
+  },
+  "leader": {
+   "yes": {
+    "n": 13,
+    "reach20": 0.9230769230769231,
+    "reach20_before_giveback": 0.7692307692307693,
+    "giveback_first": 0.23076923076923078,
+    "sell_now_mean": 0.16573878011200624,
+    "hold_mean": 0.16749137801769381,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 0
+   }
+  },
+  "attention": {
+   "yes": {
+    "n": 13,
+    "reach20": 0.9230769230769231,
+    "reach20_before_giveback": 0.7692307692307693,
+    "giveback_first": 0.23076923076923078,
+    "sell_now_mean": 0.16573878011200624,
+    "hold_mean": 0.16749137801769381,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 0
+   }
+  },
+  "earnings_improving": {
+   "yes": {
+    "n": 5,
+    "reach20": 1,
+    "reach20_before_giveback": 0.8,
+    "giveback_first": 0.2,
+    "sell_now_mean": 0.17158182088265583,
+    "hold_mean": 0.2,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 8,
+    "reach20": 0.875,
+    "reach20_before_giveback": 0.75,
+    "giveback_first": 0.25,
+    "sell_now_mean": 0.16208687963035023,
+    "hold_mean": 0.14717348927875246,
+    "hold_median": 0.2
+   }
+  },
+  "market_up": {
+   "yes": {
+    "n": 9,
+    "reach20": 0.8888888888888888,
+    "reach20_before_giveback": 0.6666666666666666,
+    "giveback_first": 0.3333333333333333,
+    "sell_now_mean": 0.16583910037990715,
+    "hold_mean": 0.15304310158111328,
+    "hold_median": 0.2
+   },
+   "no": {
+    "n": 4,
+    "reach20": 1,
+    "reach20_before_giveback": 1,
+    "giveback_first": 0,
+    "sell_now_mean": 0.16551305950922918,
+    "hold_mean": 0.2,
+    "hold_median": 0.2
+   }
+  }
+ },
+ "by_year": {
+  "2022": {
+   "n": 1,
+   "reach20": 1,
+   "reach20_before_giveback": 1,
+   "giveback_first": 0,
+   "sell_now_mean": 0.15116279069767447,
+   "hold_mean": 0.2,
+   "hold_median": 0.2
+  },
+  "2023": {
+   "n": 34,
+   "reach20": 0.7352941176470589,
+   "reach20_before_giveback": 0.6470588235294118,
+   "giveback_first": 0.20588235294117646,
+   "sell_now_mean": 0.1661866528538356,
+   "hold_mean": 0.167499685445416,
+   "hold_median": 0.2
+  },
+  "2024": {
+   "n": 39,
+   "reach20": 0.6410256410256411,
+   "reach20_before_giveback": 0.5897435897435898,
+   "giveback_first": 0.2564102564102564,
+   "sell_now_mean": 0.16416062848201177,
+   "hold_mean": 0.14596301703773712,
+   "hold_median": 0.2
+  },
+  "2025": {
+   "n": 77,
+   "reach20": 0.8441558441558441,
+   "reach20_before_giveback": 0.7532467532467533,
+   "giveback_first": 0.19480519480519481,
+   "sell_now_mean": 0.163893632137347,
+   "hold_mean": 0.17411822706749203,
+   "hold_median": 0.2
+  },
+  "2026": {
+   "n": 56,
+   "reach20": 0.8214285714285714,
+   "reach20_before_giveback": 0.75,
+   "giveback_first": 0.21428571428571427,
+   "sell_now_mean": 0.16409559667768192,
+   "hold_mean": 0.15811872026638094,
+   "hold_median": 0.2
+  }
+ },
+ "warning": "Gross prices before costs; same-session order unknown (giveback counted first). Signals chosen before results but compared many ways at once; exploratory only."
+}

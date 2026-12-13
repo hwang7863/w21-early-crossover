@@ -122,3 +122,11 @@ while no high has reached +20%. Signals fixed before results, all known at that 
 that day's turnover at least 2x its 20-session average, close within 3% of the day's high, day gain at least 8%; plus the
 entry attributes leader / attention / earnings improving / market up. Outcome: reach +20% within the 30-session window,
 fall back to entry +5% first, and "sell now" vs "hold to +20% or window end". Exploratory; does not change the exit rule.
+
+### 2026-12-13 — owner's question: sell the held stock to switch to a new signal?
+research/exploratory_switch.py. While one uptrend_rebreak trade is held (up to 30 sessions), new same-cohort signals appear.
+Rules fixed before results: never (existing), always, losing (held trade below entry at the new signal's open), stagnant
+(below +5% after 10+ sessions), losing_or_stagnant, to_better_earnings (new one earnings improving, held one not). Switching
+sells at the new signal's entry open (cost 0.5%). Reported as overlapping pairs by held-trade state and as one-position
+compounding. Cohorts: all, earnings improving, leader + attention, leader + attention + earnings; stops w7 and w10.
+Exploratory; the owner decides any switching rule.

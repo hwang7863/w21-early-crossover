@@ -87,3 +87,9 @@ Success = ALL of: (a) out-of-sample mean net > 0 overall and in at least 2 of 3 
 out-of-sample trades; (c) out-of-sample mean beats at least 95% of random draws (p < 0.05); (d) the compounded path beats
 at least 95% of random paths. Anything less is reported as "not proven". A final check on unseen 2019-2020 follows once
 those prices are complete; it cannot change the rule.
+
+### 2026-12-13 — owner-requested exit comparison: half at +20%, trail the rest
+Owner asked to test selling half at +20% and trailing the other half (after the path study showed 61-65% of trades that
+reach +20% go on to +30%). Variants trail 10% / 15% from the highest high, inside the 30-session limit, plus a 60-session
+remainder variant (breaks the limit, comparison only) and a full-trail variant. The existing "sell all at +20%" rule is kept
+and compared on the same trades; the owner decides any change to the exit philosophy.

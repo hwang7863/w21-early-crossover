@@ -51,7 +51,7 @@ def compact(rows):
 def next_weekday(d):
     d=datetime.strptime(d,"%Y%m%d").date()+timedelta(days=1)
     while d.weekday()>=5:d+=timedelta(days=1)
-    return d
+    return d.strftime("%Y%m%d")  # same string form as xbrl_quarters, compared with YYYYMMDD as-of dates
 
 def build(shards):
     """shards: {(year, quarter): {corp: compact}} -> standalone-quarter records (fundamentals.features format)."""

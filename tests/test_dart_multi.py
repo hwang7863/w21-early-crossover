@@ -21,9 +21,17 @@ class TestMulti(unittest.TestCase):
     def test_available_after_receipt(self):
         recs,_=dm.build(self.shards())
         q={r["quarter"]:r for r in recs}
-        self.assertEqual(q[1]["available_on"],date(2024,5,16));self.assertEqual(q[4]["available_on"],date(2025,3,21))
+        self.assertEqual(q[1]["available_on"],"20240516");self.assertEqual(q[4]["available_on"],"20250321")
     def test_amount(self):
         self.assertEqual(dm.amount("1,234"),1234);self.assertIsNone(dm.amount("-"));self.assertIsNone(dm.amount(""))
     def test_unknown_account_ignored(self):
         self.assertEqual(dm.compact([row("C","자산총계","CFS","1","1","20240515000001")]),{})
 if __name__=="__main__":unittest.main()
+
+class TestWithFeatures(unittest.TestCase):
+    def test_lookup_works_with_fundamentals(self):
+        from research.exploratory_earnings import earnings_lookup
+        recs,_=dm.build(TestMulti().shards())
+        f=earnings_lookup(recs)("123456","20250401")
+        self.assertIsNotNone(f);self.assertEqual((f["year"],f["quarter"]),(2024,4))
+        self.assertIsNone(earnings_lookup(recs)("123456","20240501"))

@@ -71,3 +71,19 @@ curve slopes up), while 애니플러스 is weaker (the whole curve slopes down, 
 research/exploratory_pullback.py comparing uptrend_rebreak and bottom_first (tagged by the 60w line's 8-week slope), each
 with the major-account earnings filter (dart_multi, 97.9% three-month/cumulative agreement, unverified). Definitions written
 before results; data from 2021-06 so signals start about 2022-08.
+
+### 2026-12-13 — PRE-REGISTERED: proving the edge is not luck (written before any result of this test)
+Owner's goal: never lose the market's flow; combine the owner's hypotheses to find the best entry; show with numbers that
+the probability of profit exceeds the probability of loss and that results like "20M -> 200M" are not chance.
+Method (research/exploratory_proof.py):
+1. Rule menu, fixed now: pattern {uptrend_rebreak, bottom_first} x up to 3 filters from {leader, recent top-30 attention,
+   earnings improving, market up (equal-weight index above its 100-day mean), volume rebound} x stop {weekly -7%, -10%};
+   +20% target, 30 sessions, cost 0.5%, entry next session open.
+2. Walk-forward: for each test year Y in 2024, 2025, 2026 the rule is chosen ONLY from signals before Y (highest mean net
+   return with at least 30 past signals); its signals in year Y are the out-of-sample record. Nothing from Y is used to choose.
+3. Random-stock baseline: every out-of-sample trade is replaced by a random stock of the same market bought at the same
+   open with the same exits, 2,000 times; also the one-position compounded path.
+Success = ALL of: (a) out-of-sample mean net > 0 overall and in at least 2 of 3 years; (b) profitable trades > 50% of
+out-of-sample trades; (c) out-of-sample mean beats at least 95% of random draws (p < 0.05); (d) the compounded path beats
+at least 95% of random paths. Anything less is reported as "not proven". A final check on unseen 2019-2020 follows once
+those prices are complete; it cannot change the rule.

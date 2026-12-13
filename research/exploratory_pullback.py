@@ -55,7 +55,8 @@ def patterns(bars,cooldown=COOLDOWN):
                 out.append((i,name,dict(info,drawdown=dd)));last[name]=i
     return out
 
-def main():
+def build_events():
+    """Shared by exploratory_proof. Returns events, calendar, calendar positions and daily series by code."""
     folder=Path("research/status")
     mapping=json.loads((folder/"industry_mapping.json").read_text())
     rows,calendar,names,quality,unpaired=load()
@@ -67,6 +68,8 @@ def main():
     info=peer_kinds(rows,calendar,asof,mapping["membership"],bars)
     attention=attention_days(rows)
     look=earnings_lookup(dart_multi.build(dart_multi.load())[0])
+    from .exploratory_user_exits import index_trend,trend_at
+    trend=index_trend(rows,calendar)
     events=[]
     for code,b in bars.items():
         series=by[code];dix={x["date"]:k for k,x in enumerate(series)}
@@ -79,9 +82,15 @@ def main():
             f=look(code.split(":")[1],week.strftime("%Y%m%d"))
             e=dict(code=code,name=names.get(code),week=str(week),pattern=name,period=period_of(week),entry_date=str(series[k]["date"]),
                 surge=b[i]["turnover"],kind=info(code,week)["kind"],attention=recently_attended(attention.get(code,[]),calendar,week),
-                volume_rebound=volume_rebound(b,week),earnings=classify(f),**inf,
+                volume_rebound=volume_rebound(b,week),earnings=classify(f),market=code.split(":")[0],
+                **trend_at(trend,code.split(":")[0],week),**inf,
                 outcomes={n:simulate(series,k,entry,s,pos,calendar) for n,s in STOPS.items()})
             events.append(e)
+    return events,calendar,pos,by
+
+def main():
+    folder=Path("research/status")
+    events,calendar,pos,by=build_events()
     cohorts=(("all",lambda e:True),("leader",lambda e:e["kind"]=="leader"),
         ("earnings_improving",lambda e:e["earnings"]=="improving"),("earnings_not_improving",lambda e:e["earnings"]=="not_improving"),
         ("leader_earnings_improving",lambda e:e["kind"]=="leader" and e["earnings"]=="improving"),

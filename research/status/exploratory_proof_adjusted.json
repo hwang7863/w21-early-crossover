@@ -1,0 +1,116 @@
+{
+ "checked_at_utc": "2026-12-13T05:52:30.770277+00:00",
+ "status": "pre_registered_test",
+ "rules_considered": 104,
+ "walk_forward": [
+  {
+   "year": 2024,
+   "rule": {
+    "pattern": "uptrend_rebreak",
+    "filters": [
+     "leader",
+     "volume_rebound"
+    ],
+    "policy": "t20_w7"
+   },
+   "train_mean": 0.042993504918861974,
+   "train_n": 43,
+   "test": {
+    "n": 34,
+    "mean": 0.023333972920367582,
+    "profit_share": 0.4411764705882353,
+    "target_share": 0.38235294117647056,
+    "worst": -0.2001204128440367
+   }
+  },
+  {
+   "year": 2025,
+   "rule": {
+    "pattern": "uptrend_rebreak",
+    "filters": [
+     "attention",
+     "leader",
+     "volume_rebound"
+    ],
+    "policy": "t20_w7"
+   },
+   "train_mean": 0.0436086345280182,
+   "train_n": 42,
+   "test": {
+    "n": 19,
+    "mean": -0.0012251830910411377,
+    "profit_share": 0.42105263157894735,
+    "target_share": 0.2631578947368421,
+    "worst": -0.32458164642375176
+   }
+  },
+  {
+   "year": 2026,
+   "rule": {
+    "pattern": "uptrend_rebreak",
+    "filters": [
+     "attention",
+     "earnings_improving",
+     "market_up"
+    ],
+    "policy": "t20_w10"
+   },
+   "train_mean": 0.034286986191309196,
+   "train_n": 96,
+   "test": {
+    "n": 42,
+    "mean": 0.0030322565126021067,
+    "profit_share": 0.47619047619047616,
+    "target_share": 0.4523809523809524,
+    "worst": -0.2898895497026338
+   }
+  }
+ ],
+ "out_of_sample": {
+  "n": 95,
+  "mean": 0.009446646043073733,
+  "profit_share": 0.45263157894736844,
+  "target_share": 0.3894736842105263,
+  "worst": -0.32458164642375176
+ },
+ "out_of_sample_by_year": {
+  "2024": {
+   "n": 34,
+   "mean": 0.023333972920367582,
+   "profit_share": 0.4411764705882353,
+   "target_share": 0.38235294117647056,
+   "worst": -0.2001204128440367
+  },
+  "2025": {
+   "n": 19,
+   "mean": -0.0012251830910411377,
+   "profit_share": 0.42105263157894735,
+   "target_share": 0.2631578947368421,
+   "worst": -0.32458164642375176
+  },
+  "2026": {
+   "n": 42,
+   "mean": 0.0030322565126021067,
+   "profit_share": 0.47619047619047616,
+   "target_share": 0.4523809523809524,
+   "worst": -0.2898895497026338
+  }
+ },
+ "random_baseline": {
+  "reps": 2000,
+  "actual_mean": 0.009446646043073733,
+  "random_mean_median": -0.010013601352288869,
+  "p_mean": 0.06896551724137931,
+  "actual_compounded": 1.2440803846152464,
+  "random_compounded_median": 0.9008940681047977,
+  "p_compounded": 0.2723638180909545
+ },
+ "verdict": {
+  "a_mean_positive": true,
+  "b_profit_share_over_half": false,
+  "c_beats_random_mean": false,
+  "d_beats_random_compounded": false,
+  "proven": false
+ },
+ "warning": "Pre-registered 2026-12-13. Walk-forward on 2024-2026 with choices from earlier data only. Earnings unverified, current companies only. Not a recommendation."
+}

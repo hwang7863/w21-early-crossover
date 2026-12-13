@@ -1,12 +1,12 @@
 {
- "receipts": 4503,
- "records": 4562,
+ "receipts": 4782,
+ "records": 4564,
  "companies": 1277,
  "by_derivation": {
-  "three_month_context": 4562
+  "three_month_context": 4564
  },
  "cfs_records_by_quarter": {
-  "2015Q4": 2,
+  "2015Q4": 3,
   "2020Q1": 1002,
   "2020Q2": 1,
   "2021Q1": 1011

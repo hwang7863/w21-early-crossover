@@ -115,3 +115,10 @@ Owner chose option 1: keep the +20% sell-all exit; success = mean net > 0 AND me
 with a weekly stop wins less than half the time by design (40-45% so far). It is still reported for every rule.
 This changes the pass rule of the unseen-period test above; it was decided before any 2020-2022 signal was looked at.
 Earlier verdicts stay as written (the 2024-2026 walk-forward also failed c and d, so it remains "not proven").
+
+### 2026-12-13 — owner's question: at about +15%, was there a signal to keep holding?
+research/exploratory_halfway.py, uptrend_rebreak trades (and leader + attention). Moment = first close at +15% or more
+while no high has reached +20%. Signals fixed before results, all known at that close: reached +15% within 5 sessions,
+that day's turnover at least 2x its 20-session average, close within 3% of the day's high, day gain at least 8%; plus the
+entry attributes leader / attention / earnings improving / market up. Outcome: reach +20% within the 30-session window,
+fall back to entry +5% first, and "sell now" vs "hold to +20% or window end". Exploratory; does not change the exit rule.

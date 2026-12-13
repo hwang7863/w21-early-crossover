@@ -93,3 +93,7 @@ Owner asked to test selling half at +20% and trailing the other half (after the 
 reach +20% go on to +30%). Variants trail 10% / 15% from the highest high, inside the 30-session limit, plus a 60-session
 remainder variant (breaks the limit, comparison only) and a full-trail variant. The existing "sell all at +20%" rule is kept
 and compared on the same trades; the owner decides any change to the exit philosophy.
+Result (2026-12-13, owner's verdict "failure"): per-trade means barely change (whole set -0.2% vs -0.1%; profitable share
+identical 40-44% because pre-target stops are the same); the remainder is often trailed out near +10% by mid-run swings.
+Not adopted. The existing "sell all at +20%" exit stays; split variants are not added to the forward log. Results kept in
+research/status/exploratory_split_adjusted.json.

@@ -64,3 +64,10 @@ Forward log: breakout entries now also record the weekly picture flag before any
 Owner looked at 비나텍 (flagged by stack_x10_shape) and said it is not the weekly picture: it was a plateau after an
 October rise, not a bottom. New flag bottom_shape = weekly picture AND the 5w line below the 20w line in every one of the
 8 weeks before the signal week. Added as separate breakout cohorts and as an extra forward-log attribute; earlier flags kept.
+
+### 2026-12-13 — owner's two weekly patterns, with earnings
+Owner: 비나텍 is a good candidate (a leader that ran, rested above the 20w line and re-breaks; business is good; the whole
+curve slopes up), while 애니플러스 is weaker (the whole curve slopes down, it just popped up). Added
+research/exploratory_pullback.py comparing uptrend_rebreak and bottom_first (tagged by the 60w line's 8-week slope), each
+with the major-account earnings filter (dart_multi, 97.9% three-month/cumulative agreement, unverified). Definitions written
+before results; data from 2021-06 so signals start about 2022-08.

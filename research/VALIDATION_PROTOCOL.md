@@ -108,3 +108,10 @@ before 2021-06 have never been read by any study. Once prices reach 2019-01-02 t
 - Success for each rule = mean net > 0, profitable trades > 50%, and mean beats 95% of 2,000 random same-market draws.
   Also reported: count, hit rate, compounded path vs random. Fewer than 20 trades = "too few to judge", not a pass.
 - 2020 contains the COVID crash and rebound; results are reported by year as well, and nothing is excluded.
+
+### 2026-12-13 — OWNER DECISION: success criterion option 1 (recorded before any unseen-period result)
+Owner chose option 1: keep the +20% sell-all exit; success = mean net > 0 AND mean beats 95% of random same-market draws
+(compounded path vs random also reported). "Profitable trades > 50%" is no longer a pass condition, because a +20% target
+with a weekly stop wins less than half the time by design (40-45% so far). It is still reported for every rule.
+This changes the pass rule of the unseen-period test above; it was decided before any 2020-2022 signal was looked at.
+Earlier verdicts stay as written (the 2024-2026 walk-forward also failed c and d, so it remains "not proven").

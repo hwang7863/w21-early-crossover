@@ -97,3 +97,14 @@ Result (2026-12-13, owner's verdict "failure"): per-trade means barely change (w
 identical 40-44% because pre-target stops are the same); the remainder is often trailed out near +10% by mid-run swings.
 Not adopted. The existing "sell all at +20%" exit stays; split variants are not added to the forward log. Results kept in
 research/status/exploratory_split_adjusted.json.
+
+### 2026-12-13 — PRE-REGISTERED: unseen-period test (written before any 2019-2021 signal is looked at)
+D1 prices reached 2019-09-16 (backfill continuing toward 2019-01). No study has produced a signal before 2022-08; prices
+before 2021-06 have never been read by any study. Once prices reach 2019-01-02 the test runs ONCE:
+- Window: signals from the first week the 60-week line exists (about 2020-03) to 2022-07-31; earlier data only warms up lines.
+- Frozen rules, no re-tuning: (1) the rule the walk-forward chose last (uptrend_rebreak + attention + earnings improving +
+  market up, weekly -10%); (2) the owner cohort uptrend_rebreak + leader + attention (weekly -7%); (3) uptrend_rebreak alone.
+  Exit unchanged: +20% sell all, 30 sessions, cost 0.5%, next-session open entry; earnings point-in-time from dart_multi.
+- Success for each rule = mean net > 0, profitable trades > 50%, and mean beats 95% of 2,000 random same-market draws.
+  Also reported: count, hit rate, compounded path vs random. Fewer than 20 trades = "too few to judge", not a pass.
+- 2020 contains the COVID crash and rebound; results are reported by year as well, and nothing is excluded.

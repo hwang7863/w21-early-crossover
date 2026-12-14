@@ -146,3 +146,16 @@ result: (1) rule 3 names no stop, so weekly -10% (the pullback study's default) 
 (2) corporate-action factors for 2019-2022 are derived inside the window by the existing KRX base-price method, because the
 stored factors start in 2021-06. Prices loaded 2019-01-02..2022-10-31 so 30-session exits after 2022-07-31 can finish.
 The equal-weight index of all stocks (our own proxy, not the official index) is shown as a reference only.
+
+### 2026-12-14 — RESULT: unseen-period test (run once, as registered)
+Prices 2019-01-02..2022-10-31 complete (945 sessions, no unpaired dates); 1,370 corporate-action factors derived in-window.
+Signals 2020-04-24..2022-07-29; 1,689 uptrend_rebreak signals. Random baseline 2,000 draws each.
+- R1 attention + earnings + market up, w10: 145 trades, mean +1.2%, profitable 42%; random mean +2.3%, p 0.85; one-position
+  path x0.71 vs random median x1.16. FAIL. (2020 +7.0%, 2021 -2.4%, 2022 -6.5%)
+- R2 leader + attention, w7: 131 trades, mean -0.4%, profitable 37%; random +2.0%, p 0.99; path x0.39 vs x1.27. FAIL.
+- R3 uptrend_rebreak alone, w10: 1,684 trades, mean +2.9%, profitable 51%; random +2.2%, p 0.012 -> PASS on the
+  registered per-trade rule; but one-position path x0.87 vs random median x1.34 (p 0.77). w7: mean +2.7%, p 0.014, pass.
+- Reference: equal-weight index of all stocks 2020-04-27..2022-07-29: KOSDAQ +54%, KOSPI +64% (our proxy).
+Reading: the filters chosen on 2022-2026 data (leader, attention) did not carry over and were worse than random stocks;
+the owner's base pattern beat random stocks per trade in both periods, but one-position compounding lost and lagged the
+market. No rule changes follow from this; the forward log keeps recording all rules.

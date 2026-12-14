@@ -1,10 +1,10 @@
 {
- "checked_at_utc": "2026-12-13T07:59:12.000679+00:00",
+ "checked_at_utc": "2026-12-14T08:20:54.055729+00:00",
  "calls": 216,
  "errors": 0,
  "batches_remaining": 0,
  "daily_limit_hit": false,
- "records": 134725,
+ "records": 134727,
  "companies": 2627,
  "cfs_records_by_quarter": {
   "2018Q1": 1382,
@@ -42,7 +42,7 @@
   "2026Q1": 2056,
   "2026Q2": 2069,
   "2026Q3": 2078,
-  "2026Q4": 11
+  "2026Q4": 12
  },
  "three_month_vs_cumulative": {
   "agree": 132312,

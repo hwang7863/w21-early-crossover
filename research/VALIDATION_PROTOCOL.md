@@ -191,3 +191,8 @@ counted years (better in at least 5/7 of them, at least 4 years counted).
 - Reference (not a pass condition): on the equal-weight index itself, holding only on M5 "up" days gave KOSDAQ x1.05 vs
   x0.70 and KOSPI x1.38 vs x0.95 over 2022-08..2026-11, and slightly better in 2020-2022.
 No rule change. Owner decides whether to keep a market filter as a separately logged attribute.
+
+### 2026-12-14 — market caution recorded (owner agreed), no rule change
+The forward log now stores, for each new pending entry, the market state at its signal (market_m3, market_m5 from
+exploratory_market) and the current state per market (market_now); the holdings check shows it. It is a caution only:
+the market-direction test did not pass, so no entry or exit rule uses it. Forward results will show whether it helps.

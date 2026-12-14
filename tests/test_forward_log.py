@@ -25,4 +25,11 @@ class TestOutcome(unittest.TestCase):
         self.assertEqual(e["status"],"not_filled")
     def test_key_stable(self):
         self.assertEqual(fl.key(dict(rule="r",code="c",signal_date="d")),"r|c|d")
+class TestMarketCaution(unittest.TestCase):
+    def test_state_on(self):
+        days=[date(2026,12,7)+timedelta(days=i) for i in range(5)]
+        st=[dict(M3=i>2,M5=False) for i in range(5)]
+        self.assertTrue(fl.state_on((days,st,None),date(2026,12,13))["M3"])
+        self.assertFalse(fl.state_on((days,st,None),date(2026,12,8))["M3"])
+        self.assertIsNone(fl.state_on((days,st,None),date(2026,12,1)))
 if __name__=="__main__":unittest.main()

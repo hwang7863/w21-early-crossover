@@ -211,3 +211,7 @@ shown); the whole position leaves together. Variants:
 The add can happen from the entry session up to the session before the exit; if it never triggers, that half stays in cash
 (0%). Cost 0.5% round trip on each half. Reported: per-trade mean on total capital, profitable share, worst, by year, and
 the one-position compounded path. "Better" = higher mean AND higher compounded path AND better in both windows.
+Result (2026-12-14): neither variant is better. w10, 3,401 trades: per-trade mean full +1.39%, pyramid +0.99%, average
++1.00%; chained one-position path full x2.65, pyramid x1.23, average x2.32. Pyramid worse in both windows. Averaging down
+(bounded by the unchanged stop) raised the profitable share (44->47%, 51->54%) and lowered the worst drawdown, but lowered
+the mean in 2020-2022. w7: full x0.80, pyramid x0.48, average x1.00. The existing one-time entry stays.

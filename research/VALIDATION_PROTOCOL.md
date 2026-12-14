@@ -200,3 +200,14 @@ the market-direction test did not pass, so no entry or exit rule uses it. Forwar
 ### 2026-12-14 — owner's market view recorded (research/owner_views.json)
 "Further decline, then sideways", stated 2026-12-14 with data through 2026-12-11, while the system showed yellow (M5 up,
 M3 not). Scored on 2027-01-14 and 2027-03-15 against our equal-weight index; scoring rule written in the file now.
+
+### 2026-12-14 — PRE-REGISTERED: one-time entry vs pyramiding vs averaging down (owner question; written before results)
+research/exploratory_scaling.py, uptrend_rebreak signals 2020-04..2026-11 (same two windows as the market test).
+Exit rule unchanged and measured from the first entry price: +20% target, 30 sessions, weekly stop (-10% judged, -7%
+shown); the whole position leaves together. Variants:
+  full     all capital at the next-session open (existing rule)
+  pyramid  half at the open; the other half when price first reaches +5% (fill at +5%, or the open if it gaps above)
+  average  half at the open; the other half when price first falls to -5% (fill at -5%, or the open if it gaps below)
+The add can happen from the entry session up to the session before the exit; if it never triggers, that half stays in cash
+(0%). Cost 0.5% round trip on each half. Reported: per-trade mean on total capital, profitable share, worst, by year, and
+the one-position compounded path. "Better" = higher mean AND higher compounded path AND better in both windows.

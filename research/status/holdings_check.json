@@ -1,22 +1,22 @@
 {
- "checked_at_utc": "2026-12-14T03:00:31.244315+00:00",
+ "checked_at_utc": "2026-12-14T13:07:45.387955+00:00",
  "data_through": "2026-12-11",
  "holdings": [],
  "candidates_this_week": [
-  {
-   "name": "이엘씨",
-   "code": "KOSDAQ:041520",
-   "signal_week": "2026-12-11",
-   "kind": "middle",
-   "attention": false,
-   "earnings": "improving",
-   "leader_attention": false
-  },
   {
    "name": "매커스",
    "code": "KOSDAQ:093520",
    "signal_week": "2026-12-11",
    "kind": "leader",
+   "attention": false,
+   "earnings": "improving",
+   "leader_attention": false
+  },
+  {
+   "name": "이엘씨",
+   "code": "KOSDAQ:041520",
+   "signal_week": "2026-12-11",
+   "kind": "middle",
    "attention": false,
    "earnings": "improving",
    "leader_attention": false
@@ -49,5 +49,19 @@
    "leader_attention": false
   }
  ],
+ "market_now": {
+  "KOSDAQ": {
+   "date": "2026-12-11",
+   "M3": false,
+   "M5": true,
+   "caution": true
+  },
+  "KOSPI": {
+   "date": "2026-12-11",
+   "M3": false,
+   "M5": true,
+   "caution": true
+  }
+ },
  "warning": "Decision support from the owner's unproven rules; raw prices through the last close; no orders are placed."
 }

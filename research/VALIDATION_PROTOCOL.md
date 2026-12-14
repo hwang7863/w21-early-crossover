@@ -139,3 +139,10 @@ Exploratory; the owner decides any switching rule.
   the unchanged exit (+20% / 30 sessions / weekly stop). Default answer is hold; "switch review" only when the holding is
   stagnant (10+ sessions, below +5%) and a new signal is a leader with improving earnings — from the switch study, not
   proven. Each check is recorded so advice can later be scored against what happened.
+
+### 2026-12-14 — unseen-period test: implementation notes (written before running it)
+research/unseen_test.py runs the 2026-12-13 registration once. Two points the registration left open, fixed now before any
+result: (1) rule 3 names no stop, so weekly -10% (the pullback study's default) is the judged one and -7% is shown beside it;
+(2) corporate-action factors for 2019-2022 are derived inside the window by the existing KRX base-price method, because the
+stored factors start in 2021-06. Prices loaded 2019-01-02..2022-10-31 so 30-session exits after 2022-07-31 can finish.
+The equal-weight index of all stocks (our own proxy, not the official index) is shown as a reference only.

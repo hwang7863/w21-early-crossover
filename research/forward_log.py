@@ -8,6 +8,9 @@ Rules logged (definitions frozen as of 2026-12-11):
   breakout_conf    12-session bottom box broken on >=3x turnover, close above the box, entry next sessions at box high x1.10
 Weekly rules enter at the next session's open. Exits: +20% target, max 30 sessions, weekly-close -7% and
 -10% stops and no stop, cost 0.5%. Raw prices (recent corporate actions not adjusted; flagged by audit only).
+Added 2026-12-14 (definition frozen then, signals from the week ending 2026-12-11):
+  uptrend_rebreak  owner's main pattern, exactly exploratory_pullback.patterns, with leader / attention / volume
+                   rebound / point-in-time earnings class (dart_multi) recorded at the signal.
 """
 import json
 from datetime import datetime,timezone,timedelta,date
@@ -19,6 +22,8 @@ from .exploratory_ma_stack import stack_signals
 from .exploratory_leaders import volume_rebound,peer_kinds,attention_days,recently_attended
 from .exploratory_breakout import triggers,fill,simulate,LIMIT,WINDOW
 from .exploratory_user_exits import index_trend,trend_at
+from .exploratory_pullback import patterns
+from .exploratory_earnings import classify
 
 START="2026-12-11"
 STOPS={"t20_nostop":None,"t20_w7":("weekly",.07),"t20_w10":("weekly",.10)}
@@ -26,7 +31,7 @@ PATH=Path("research/status/forward_log.json")
 
 def key(e):return f'{e["rule"]}|{e["code"]}|{e["signal_date"]}'
 
-def new_signals(rows,calendar,names,membership,start=START):
+def new_signals(rows,calendar,names,membership,start=START,look=None):
     asof=calendar[-1]
     last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
     bars=weekly(rows,calendar,last_week)
@@ -50,6 +55,12 @@ def new_signals(rows,calendar,names,membership,start=START):
                     c=ctx(w)
                     if c["kind"]=="leader" and c["volume_rebound"]:
                         out.append(dict(rule="stack_x10_shape",code=code,name=names.get(code),signal_date=str(w),**x,**c))
+        for i,pname,inf in patterns(b):
+            w=b[i]["week"]
+            if pname!="uptrend_rebreak" or str(w)<start:continue
+            f=look(code.split(":")[1],w.strftime("%Y%m%d")) if look else None
+            out.append(dict(rule="uptrend_rebreak",code=code,name=names.get(code),signal_date=str(w),**inf,**ctx(w),
+                earnings=classify(f) if look else None))
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
         for trig in triggers(series,first=start):
@@ -78,12 +89,15 @@ def update_outcome(e,series,calendar,pos):
 
 def main():
     log=json.loads(PATH.read_text()) if PATH.exists() else dict(started=START,definitions_frozen="2026-12-11",entries={})
-    rows,calendar,names,asof,counts,quality=load_recent(weeks=70)
+    rows,calendar,names,asof,counts,quality=load_recent(weeks=80)
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
     membership=json.loads(Path("research/status/industry_mapping.json").read_text())["membership"]
     now=datetime.now(timezone.utc).isoformat();added=0
-    for e in new_signals(rows,calendar,names,membership):
+    from . import dart_multi
+    from .exploratory_earnings import earnings_lookup
+    look=earnings_lookup(dart_multi.build(dart_multi.load())[0])
+    for e in new_signals(rows,calendar,names,membership,look=look):
         k=key(e)
         if k not in log["entries"]:
             e.update(logged_at_utc=now,data_through=str(asof),status="pending");log["entries"][k]=e;added+=1

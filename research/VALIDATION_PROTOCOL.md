@@ -130,3 +130,12 @@ Rules fixed before results: never (existing), always, losing (held trade below e
 sells at the new signal's entry open (cost 0.5%). Reported as overlapping pairs by held-trade state and as one-position
 compounding. Cohorts: all, earnings improving, leader + attention, leader + attention + earnings; stops w7 and w10.
 Exploratory; the owner decides any switching rule.
+
+### 2026-12-14 — forward log gains the owner's main pattern; holdings check
+- forward_log adds rule uptrend_rebreak (exactly exploratory_pullback.patterns; leader / attention / volume rebound /
+  point-in-time earnings recorded at the signal). Definition frozen 2026-12-14; signals from the week ending 2026-12-11.
+  Price window widened from 70 to 80 weeks so the 60-week line exists; other rules unchanged.
+- research/holdings_check.py: the owner's real purchases (research/holdings.json, no amounts) are checked nightly against
+  the unchanged exit (+20% / 30 sessions / weekly stop). Default answer is hold; "switch review" only when the holding is
+  stagnant (10+ sessions, below +5%) and a new signal is a leader with improving earnings — from the switch study, not
+  proven. Each check is recorded so advice can later be scored against what happened.

@@ -1,0 +1,4 @@
+{
+ "_how": "Owner fills this in. One item per stock actually bought: name (or code like KOSDAQ:123456), buy_date YYYY-MM-DD, buy_price per share, stop w7 or w10. No quantities or amounts (the repository is public until made private).",
+ "holdings": []
+}

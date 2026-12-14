@@ -1,0 +1,53 @@
+{
+ "checked_at_utc": "2026-12-14T03:00:31.244315+00:00",
+ "data_through": "2026-12-11",
+ "holdings": [],
+ "candidates_this_week": [
+  {
+   "name": "이엘씨",
+   "code": "KOSDAQ:041520",
+   "signal_week": "2026-12-11",
+   "kind": "middle",
+   "attention": false,
+   "earnings": "improving",
+   "leader_attention": false
+  },
+  {
+   "name": "매커스",
+   "code": "KOSDAQ:093520",
+   "signal_week": "2026-12-11",
+   "kind": "leader",
+   "attention": false,
+   "earnings": "improving",
+   "leader_attention": false
+  },
+  {
+   "name": "나래나노텍",
+   "code": "KOSDAQ:137080",
+   "signal_week": "2026-12-11",
+   "kind": "middle",
+   "attention": false,
+   "earnings": "improving",
+   "leader_attention": false
+  },
+  {
+   "name": "지씨지놈",
+   "code": "KOSDAQ:340450",
+   "signal_week": "2026-12-11",
+   "kind": "middle",
+   "attention": false,
+   "earnings": "improving",
+   "leader_attention": false
+  },
+  {
+   "name": "동아지질",
+   "code": "KOSPI:028100",
+   "signal_week": "2026-12-11",
+   "kind": null,
+   "attention": false,
+   "earnings": "not_improving",
+   "leader_attention": false
+  }
+ ],
+ "warning": "Decision support from the owner's unproven rules; raw prices through the last close; no orders are placed."
+}

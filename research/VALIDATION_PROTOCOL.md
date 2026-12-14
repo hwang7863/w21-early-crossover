@@ -179,3 +179,5 @@ at least 5 of the 7 years 2020-2026 (years where either side has fewer than 10 t
 least 4 years must count); (b) the one-position compounded path using only allowed trades ends above the path without
 the rule; (c) (a)'s overall comparison holds in BOTH windows separately. Reported for every rule, pass or fail. Five rules
 are tested at once, so one pass could be luck; that is stated with the result. Unseen data is used up; this is in-sample.
+Clarification written before running: "5 of 7 years" with some years not counting is read as the same proportion of the
+counted years (better in at least 5/7 of them, at least 4 years counted).

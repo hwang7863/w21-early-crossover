@@ -196,3 +196,7 @@ No rule change. Owner decides whether to keep a market filter as a separately lo
 The forward log now stores, for each new pending entry, the market state at its signal (market_m3, market_m5 from
 exploratory_market) and the current state per market (market_now); the holdings check shows it. It is a caution only:
 the market-direction test did not pass, so no entry or exit rule uses it. Forward results will show whether it helps.
+
+### 2026-12-14 — owner's market view recorded (research/owner_views.json)
+"Further decline, then sideways", stated 2026-12-14 with data through 2026-12-11, while the system showed yellow (M5 up,
+M3 not). Scored on 2027-01-14 and 2027-03-15 against our equal-weight index; scoring rule written in the file now.

@@ -29,6 +29,21 @@ START="2026-12-11"
 STOPS={"t20_nostop":None,"t20_w7":("weekly",.07),"t20_w10":("weekly",.10)}
 PATH=Path("research/status/forward_log.json")
 
+def market_caution(by,calendar):
+    """Current market state per market (M3: index above a rising 50-session mean; M5: O'Neil uptrend), plus series."""
+    from .exploratory_market import market_series
+    ms=market_series(by,calendar);out={"_series":ms}
+    for m,(days,st,levels) in ms.items():
+        last=st[-1]
+        out[m]=dict(date=str(days[-1]),M3=last["M3"],M5=last["M5"],caution=not (last["M3"] and last["M5"]))
+    return out
+
+def state_on(series,day):
+    """Market state at the last session on or before day."""
+    from bisect import bisect_right
+    days,st,_=series;i=bisect_right(days,day)-1
+    return st[i] if i>=0 else None
+
 def key(e):return f'{e["rule"]}|{e["code"]}|{e["signal_date"]}'
 
 def new_signals(rows,calendar,names,membership,start=START,look=None):
@@ -118,6 +133,16 @@ def main():
     pos={d:i for i,d in enumerate(calendar)}
     by=defaultdict(list)
     for x in rows:by[x["code"]].append(x)
+    # Market caution (owner, 2026-12-14): index state recorded as an attribute only; no rule uses it.
+    for v in by.values():v.sort(key=lambda x:x["date"])
+    market_now=market_caution(by,calendar)
+    for e in log["entries"].values():
+        if e.get("status")=="pending" and "market_m3" not in e:
+            st=market_now["_series"].get(e["code"].split(":")[0])
+            if st:
+                x=state_on(st,date.fromisoformat(e["signal_date"]))
+                if x:e["market_m3"],e["market_m5"]=x["M3"],x["M5"]
+    log["market_now"]={m:v for m,v in market_now.items() if m!="_series"}
     for e in log["entries"].values():
         if e.get("status") in ("closed","not_filled"):continue
         s=sorted(by.get(e["code"],[]),key=lambda x:x["date"])

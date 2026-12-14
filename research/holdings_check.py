@@ -94,7 +94,7 @@ def main():
         earn=classify(look(h["code"].split(":")[1],asof.strftime("%Y%m%d")))
         checks.append(check(h,by.get(h["code"],[]),calendar,pos,asof,earn,switch,halfway))
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),data_through=str(asof),holdings=checks,
-        candidates_this_week=cands,
+        candidates_this_week=cands,market_now=log.get("market_now"),
         warning="Decision support from the owner's unproven rules; raw prices through the last close; no orders are placed.")
     OUT.write_text(json.dumps(report,ensure_ascii=False,default=str,indent=1)+"\n")
     print(json.dumps(report,ensure_ascii=False,default=str)[:2000])

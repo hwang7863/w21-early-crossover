@@ -1,0 +1,14 @@
+{
+ "_how": "Owner's market views, recorded when stated and never edited afterwards. Scored later against our equal-weight index (KOSPI / KOSDAQ proxy, research.exploratory_user_exits.index_trend) and the system's market caution state over the next 1 and 3 months.",
+ "views": [
+  {
+   "recorded_on": "2026-12-14",
+   "data_through": "2026-12-11",
+   "view_korean": "더 떨어지고 횡보장으로 갈 것 같다",
+   "view": "further decline, then a sideways market",
+   "system_state_then": {"KOSPI": {"M3": false, "M5": true, "caution": "yellow"}, "KOSDAQ": {"M3": false, "M5": true, "caution": "yellow"}},
+   "score_on": ["2027-01-14", "2027-03-15"],
+   "scoring": "decline = index below its 2026-12-11 level at the score date; sideways = 1-month and 3-month change within +-5% after any decline; reported as matched / partly / not matched, with the numbers"
+  }
+ ]
+}

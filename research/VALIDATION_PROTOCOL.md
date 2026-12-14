@@ -181,3 +181,13 @@ the rule; (c) (a)'s overall comparison holds in BOTH windows separately. Reporte
 are tested at once, so one pass could be luck; that is stated with the result. Unseen data is used up; this is in-sample.
 Clarification written before running: "5 of 7 years" with some years not counting is read as the same proportion of the
 counted years (better in at least 5/7 of them, at least 4 years counted).
+
+### 2026-12-14 — RESULT: market-direction rules (pre-registered, in-sample)
+3,401 uptrend_rebreak trades 2020-04..2026-11 (w10). None of M1-M5 met all three conditions -> NOT shown to work.
+- Closest: M3 (index above its 50-session mean and that mean rising): taken +2.0% vs skipped +0.1% per trade; one-position
+  path x5.65 vs x2.65 without it; better in both windows; but better in only 4 of 7 years (2020, 2022, 2026 worse) -> fail (a).
+- M2: path x3.38, both windows, but only 2 of 7 years. M1, M4: fail. M5 (O'Neil state): better in 5/7 years (w10) but path
+  x0.15 and worse in 2020-2022 -> fail.
+- Reference (not a pass condition): on the equal-weight index itself, holding only on M5 "up" days gave KOSDAQ x1.05 vs
+  x0.70 and KOSPI x1.38 vs x0.95 over 2022-08..2026-11, and slightly better in 2020-2022.
+No rule change. Owner decides whether to keep a market filter as a separately logged attribute.

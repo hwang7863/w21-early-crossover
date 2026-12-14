@@ -62,7 +62,7 @@ def candidates(log,asof):
     wk=str(week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7)))
     rows=[e for e in log.get("entries",{}).values() if e["rule"]=="uptrend_rebreak" and e["signal_date"]==wk]
     def rank(e):return (-(e["kind"]=="leader" and bool(e["attention"]) and e.get("earnings")=="improving"),
-        -(e["kind"]=="leader" and bool(e["attention"])),-(e.get("earnings")=="improving"))
+        -(e["kind"]=="leader" and bool(e["attention"])),-(e["kind"]=="leader" and e.get("earnings")=="improving"),-(e.get("earnings")=="improving"))
     out=[]
     for e in sorted(rows,key=rank):
         out.append(dict(name=e.get("name"),code=e["code"],signal_week=e["signal_date"],kind=e["kind"],attention=bool(e["attention"]),

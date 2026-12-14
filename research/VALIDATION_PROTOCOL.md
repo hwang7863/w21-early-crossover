@@ -159,3 +159,25 @@ Signals 2020-04-24..2022-07-29; 1,689 uptrend_rebreak signals. Random baseline 2
 Reading: the filters chosen on 2022-2026 data (leader, attention) did not carry over and were worse than random stocks;
 the owner's base pattern beat random stocks per trade in both periods, but one-position compounding lost and lagged the
 market. No rule changes follow from this; the forward log keeps recording all rules.
+
+### 2026-12-14 — PRE-REGISTERED: market-direction rules (owner request; written before any result)
+Owner asked whether checking the market's direction first (O'Neil) helps. research/exploratory_market.py.
+Index: our equal-weight index per market (KOSPI / KOSDAQ; daily returns clipped +-30%, >= 100 stocks), "volume" = the
+market's total turnover. A stock's signal uses its own market's state at the close BEFORE its entry session.
+Rules, fixed now:
+  M1 index above its 50-session mean
+  M2 index above its 200-session mean
+  M3 index above its 50-session mean AND that mean higher than 10 sessions earlier
+  M4 at most 4 distribution days (index down >= 0.2% on higher turnover than the day before) in the last 25 sessions
+  M5 O'Neil state: starts "down"; a rally day count starts at the lowest close since the state turned down (a new low
+     restarts it); a follow-through day (count >= 4, index +1.5% or more, turnover above the day before) turns it "up";
+     "up" ends when 5+ distribution days fall in the last 25 sessions or the index closes below the rally's low.
+Trades: uptrend_rebreak, +20% / 30 sessions / weekly -10% (judged) and -7% (shown), 0.5% cost. Signals 2020-04..2022-07
+from the unseen-test window (prices 2019-01..2022-10, in-window factors) and 2022-08..2026-11 from the standard window.
+A rule "works" only if ALL hold: (a) mean of trades taken when the rule says buy > mean of trades it skips, overall and in
+at least 5 of the 7 years 2020-2026 (years where either side has fewer than 10 trades do not count for or against, and at
+least 4 years must count); (b) the one-position compounded path using only allowed trades ends above the path without
+the rule; (c) (a)'s overall comparison holds in BOTH windows separately. Reported for every rule, pass or fail. Five rules
+are tested at once, so one pass could be luck; that is stated with the result. Unseen data is used up; this is in-sample.
+Clarification written before running: "5 of 7 years" with some years not counting is read as the same proportion of the
+counted years (better in at least 5/7 of them, at least 4 years counted).

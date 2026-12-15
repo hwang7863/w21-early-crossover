@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-15T12:51:31.889401+00:00",
+ "checked_at_utc": "2026-12-15T14:45:50.791460+00:00",
  "data_through": "2026-12-14",
  "holdings": [],
  "candidates_this_week": [
@@ -12,6 +12,7 @@
    "earnings": "improving",
    "leader_attention": false,
    "liquidity20": 7152240439.5,
+   "calm_trend": false,
    "priority": 1
   },
   {
@@ -23,6 +24,7 @@
    "earnings": "improving",
    "leader_attention": false,
    "liquidity20": 936972758.75,
+   "calm_trend": false,
    "priority": 2
   },
   {
@@ -34,6 +36,7 @@
    "earnings": "improving",
    "leader_attention": false,
    "liquidity20": 456369261.75,
+   "calm_trend": false,
    "priority": 2
   },
   {
@@ -45,6 +48,7 @@
    "earnings": "improving",
    "leader_attention": false,
    "liquidity20": 67647335.75,
+   "calm_trend": true,
    "priority": 2
   },
   {
@@ -56,6 +60,7 @@
    "earnings": "not_improving",
    "leader_attention": false,
    "liquidity20": 226517295.75,
+   "calm_trend": true,
    "priority": 2
   }
  ],

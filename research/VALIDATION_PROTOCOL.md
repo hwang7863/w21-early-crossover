@@ -349,3 +349,10 @@ p < 0.05/3. Caveat: 2022-26 was inspected in earlier studies of other rules, tho
 research/execution_audit.py: for uptrend_rebreak in the fair-test universe, both windows, the opening gap of the entry
 session vs the previous close in bands (<5%, 5-10%, 10-20%, 20-29%, 29%+ near the daily limit) with mean net per band
 and the mean without gaps over 10% and 20%. Diagnostic; no rule changes.
+
+### 2026-12-15 — discovery: holdout loader bug, corrected before reading a full holdout
+The discovery run's holdout used only 2022-08..2022-10 (12 weeks, 4,567 samples, all a falling market): the window
+loader for 2019-22 had changed exploratory_events' START/END, and the holdout load inherited them. The three frozen
+rules (each: low 60-session volatility <= 3.07% daily, plus 20w line slope >= -1.6% over 4 weeks, or close >= 2.8% above
+the 20w line, or 26-week return >= -7.9%) and their cut values stay exactly as discovered. They are re-evaluated once on
+the full 2022-08..2026-11 holdout (--holdout-only). The partial result is kept in the file as holdout_first_run_partial.

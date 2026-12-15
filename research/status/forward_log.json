@@ -40,7 +40,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.8755426917510856,
+   "pullback": 0.498238550578762,
+   "above_settle": 0.518555667001003,
+   "from_base": 1.191027496382055
   },
   "w21_cross21|KOSDAQ:010170|2026-12-11": {
    "rule": "w21_cross21",
@@ -80,7 +84,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.8755426917510856,
+   "pullback": 0.498238550578762,
+   "above_settle": 0.518555667001003,
+   "from_base": 1.191027496382055
   },
   "w21_cross20|KOSDAQ:016670|2026-12-11": {
    "rule": "w21_cross20",
@@ -120,7 +128,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4358452138492872,
+   "pullback": 0.30354609929078014,
+   "above_settle": 0.4358452138492872,
+   "from_base": 0.4358452138492872
   },
   "w21_cross21|KOSDAQ:016670|2026-12-11": {
    "rule": "w21_cross21",
@@ -160,7 +172,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4358452138492872,
+   "pullback": 0.30354609929078014,
+   "above_settle": 0.4358452138492872,
+   "from_base": 0.4358452138492872
   },
   "w21_cross20|KOSDAQ:027040|2026-12-11": {
    "rule": "w21_cross20",
@@ -200,7 +216,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8614864864864864,
+   "pullback": 0.4250453720508167,
+   "above_settle": 0.644570707070707,
+   "from_base": 0.7601351351351351
   },
   "w21_cross21|KOSDAQ:027040|2026-12-11": {
    "rule": "w21_cross21",
@@ -240,7 +260,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8614864864864864,
+   "pullback": 0.4250453720508167,
+   "above_settle": 0.644570707070707,
+   "from_base": 0.7601351351351351
   },
   "w21_cross21|KOSDAQ:039010|2026-12-11": {
    "rule": "w21_cross21",
@@ -280,7 +304,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6126126126126126,
+   "pullback": 0.2178770949720671,
+   "above_settle": 0.17428571428571438,
+   "from_base": 0.48108108108108105
   },
   "w21_cross20|KOSDAQ:040300|2026-12-11": {
    "rule": "w21_cross20",
@@ -320,7 +348,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7853107344632768,
+   "pullback": 0.42405063291139244,
+   "above_settle": 0.30494505494505497,
+   "from_base": 0.3418079096045197
   },
   "w21_cross21|KOSDAQ:040300|2026-12-11": {
    "rule": "w21_cross21",
@@ -360,7 +392,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7853107344632768,
+   "pullback": 0.42405063291139244,
+   "above_settle": 0.30494505494505497,
+   "from_base": 0.3418079096045197
   },
   "w21_cross20|KOSDAQ:048770|2026-12-11": {
    "rule": "w21_cross20",
@@ -400,7 +436,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.2583333333333333,
+   "pullback": 0.5129151291512914,
+   "above_settle": 0.5568181818181819,
+   "from_base": 0.7124999999999999
   },
   "w21_cross20|KOSDAQ:050890|2026-12-11": {
    "rule": "w21_cross20",
@@ -440,7 +480,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5571428571428572,
+   "pullback": 0.15412844036697249,
+   "above_settle": 0.09544468546637752,
+   "from_base": 0.44285714285714284
   },
   "w21_cross21|KOSDAQ:050890|2026-12-11": {
    "rule": "w21_cross21",
@@ -480,7 +524,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5571428571428572,
+   "pullback": 0.15412844036697249,
+   "above_settle": 0.09544468546637752,
+   "from_base": 0.44285714285714284
   },
   "w21_cross20|KOSDAQ:053610|2026-12-11": {
    "rule": "w21_cross20",
@@ -520,7 +568,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6831683168316831,
+   "pullback": 0.11372549019607847,
+   "above_settle": 0.04277286135693226,
+   "from_base": 0.5555555555555556
   },
   "w21_cross21|KOSDAQ:053610|2026-12-11": {
    "rule": "w21_cross21",
@@ -560,7 +612,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6831683168316831,
+   "pullback": 0.11372549019607847,
+   "above_settle": 0.04277286135693226,
+   "from_base": 0.5555555555555556
   },
   "w21_cross20|KOSDAQ:054920|2026-12-11": {
    "rule": "w21_cross20",
@@ -600,7 +656,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.2003577817531306,
+   "pullback": 0.3951219512195122,
+   "above_settle": 0.64247311827957,
+   "from_base": 1.1860465116279069
   },
   "w21_cross21|KOSDAQ:054920|2026-12-11": {
    "rule": "w21_cross21",
@@ -640,7 +700,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.2003577817531306,
+   "pullback": 0.3951219512195122,
+   "above_settle": 0.64247311827957,
+   "from_base": 1.1860465116279069
   },
   "w21_cross20|KOSDAQ:054930|2026-12-11": {
    "rule": "w21_cross20",
@@ -680,7 +744,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8426573426573427,
+   "pullback": 0.39203036053130935,
+   "above_settle": 0.17353308364544318,
+   "from_base": 0.3146853146853146
   },
   "w21_cross21|KOSDAQ:054930|2026-12-11": {
    "rule": "w21_cross21",
@@ -720,7 +788,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8426573426573427,
+   "pullback": 0.39203036053130935,
+   "above_settle": 0.17353308364544318,
+   "from_base": 0.3146853146853146
   },
   "w21_cross20|KOSDAQ:056190|2026-12-11": {
    "rule": "w21_cross20",
@@ -760,7 +832,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9347181008902077,
+   "pullback": 0.3098159509202454,
+   "above_settle": 0.2533333333333334,
+   "from_base": 0.6735905044510386
   },
   "w21_cross20|KOSDAQ:056360|2026-12-11": {
    "rule": "w21_cross20",
@@ -800,7 +876,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.1595092024539877,
+   "pullback": 0.4335227272727272,
+   "above_settle": 0.4463390170511534,
+   "from_base": 0.7693251533742331
   },
   "w21_cross21|KOSDAQ:056360|2026-12-11": {
    "rule": "w21_cross21",
@@ -840,7 +920,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.1595092024539877,
+   "pullback": 0.4335227272727272,
+   "above_settle": 0.4463390170511534,
+   "from_base": 0.7693251533742331
   },
   "w21_cross21|KOSDAQ:058630|2026-12-11": {
    "rule": "w21_cross21",
@@ -880,7 +964,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.3278688524590163,
+   "pullback": 0.14253647586980922,
+   "above_settle": 0.13089005235602102,
+   "from_base": 0.28763040238450066
   },
   "w21_cross20|KOSDAQ:059120|2026-12-11": {
    "rule": "w21_cross20",
@@ -920,7 +1008,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.0501193317422435,
+   "pullback": 0.15948777648428403,
+   "above_settle": 0.10110803324099726,
+   "from_base": 0.8973747016706444
   },
   "w21_cross21|KOSDAQ:059120|2026-12-11": {
    "rule": "w21_cross21",
@@ -960,7 +1052,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.0501193317422435,
+   "pullback": 0.15948777648428403,
+   "above_settle": 0.10110803324099726,
+   "from_base": 0.8973747016706444
   },
   "w21_cross20|KOSDAQ:059210|2026-12-11": {
    "rule": "w21_cross20",
@@ -1000,7 +1096,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6287215411558669,
+   "pullback": 0.29462365591397854,
+   "above_settle": 0.38414634146341453,
+   "from_base": 0.5901926444833625
   },
   "w21_cross21|KOSDAQ:059210|2026-12-11": {
    "rule": "w21_cross21",
@@ -1040,7 +1140,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6287215411558669,
+   "pullback": 0.29462365591397854,
+   "above_settle": 0.38414634146341453,
+   "from_base": 0.5901926444833625
   },
   "w21_cross20|KOSDAQ:065370|2026-12-11": {
    "rule": "w21_cross20",
@@ -1080,7 +1184,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.548596112311015,
+   "pullback": 0.2301255230125523,
+   "above_settle": 0.18297101449275366,
+   "from_base": 0.41036717062634986
   },
   "w21_cross21|KOSDAQ:065370|2026-12-11": {
    "rule": "w21_cross21",
@@ -1120,7 +1228,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.548596112311015,
+   "pullback": 0.2301255230125523,
+   "above_settle": 0.18297101449275366,
+   "from_base": 0.41036717062634986
   },
   "w21_cross20|KOSDAQ:066310|2026-12-11": {
    "rule": "w21_cross20",
@@ -1160,7 +1272,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8376865671641791,
+   "pullback": 0.30355329949238574,
+   "above_settle": 0.19679300291545188,
+   "from_base": 0.5317164179104477
   },
   "w21_cross21|KOSDAQ:066310|2026-12-11": {
    "rule": "w21_cross21",
@@ -1200,7 +1316,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8376865671641791,
+   "pullback": 0.30355329949238574,
+   "above_settle": 0.19679300291545188,
+   "from_base": 0.5317164179104477
   },
   "w21_cross20|KOSDAQ:078590|2026-12-11": {
    "rule": "w21_cross20",
@@ -1240,7 +1360,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.6842105263157894,
+   "pullback": 0.3578431372549019,
+   "above_settle": 0.0992366412213741,
+   "from_base": 0.894736842105263
   },
   "w21_cross20|KOSDAQ:078600|2026-12-11": {
    "rule": "w21_cross20",
@@ -1280,7 +1404,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.0439932318104908,
+   "pullback": 0.42052980132450335,
+   "above_settle": 0.45571428571428574,
+   "from_base": 0.72419627749577
   },
   "w21_cross21|KOSDAQ:078600|2026-12-11": {
    "rule": "w21_cross21",
@@ -1320,7 +1448,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.0439932318104908,
+   "pullback": 0.42052980132450335,
+   "above_settle": 0.45571428571428574,
+   "from_base": 0.72419627749577
   },
   "w21_cross20|KOSDAQ:082210|2026-12-11": {
    "rule": "w21_cross20",
@@ -1360,7 +1492,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8976631748589847,
+   "pullback": 0.3401273885350319,
+   "above_settle": 0.1647361647361647,
+   "from_base": 0.4585012087026592
   },
   "w21_cross20|KOSDAQ:086900|2026-12-11": {
    "rule": "w21_cross20",
@@ -1400,7 +1536,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.22058823529411775,
+   "pullback": 0.15930388219544844,
+   "above_settle": 0.2054140127388535,
+   "from_base": 0.23692810457516345
   },
   "w21_cross21|KOSDAQ:086900|2026-12-11": {
    "rule": "w21_cross21",
@@ -1440,7 +1580,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.22058823529411775,
+   "pullback": 0.15930388219544844,
+   "above_settle": 0.2054140127388535,
+   "from_base": 0.23692810457516345
   },
   "w21_cross21|KOSDAQ:086960|2026-12-11": {
    "rule": "w21_cross21",
@@ -1480,7 +1624,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6903225806451614,
+   "pullback": 0.3381679389312977,
+   "above_settle": 0.3379469434832756,
+   "from_base": 0.49677419354838714
   },
   "w21_cross20|KOSDAQ:090710|2026-12-11": {
    "rule": "w21_cross20",
@@ -1520,7 +1668,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8529062870699882,
+   "pullback": 0.45582586427656846,
+   "above_settle": 0.8023529411764705,
+   "from_base": 0.8173190984578884
   },
   "w21_cross21|KOSDAQ:090710|2026-12-11": {
    "rule": "w21_cross21",
@@ -1560,7 +1712,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8529062870699882,
+   "pullback": 0.45582586427656846,
+   "above_settle": 0.8023529411764705,
+   "from_base": 0.8173190984578884
   },
   "w21_cross20|KOSDAQ:094840|2026-12-11": {
    "rule": "w21_cross20",
@@ -1600,7 +1756,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5460852329038652,
+   "pullback": 0.3173076923076923,
+   "above_settle": 0.30610328638497664,
+   "from_base": 0.37859266600594643
   },
   "w21_cross21|KOSDAQ:094840|2026-12-11": {
    "rule": "w21_cross21",
@@ -1640,7 +1800,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5460852329038652,
+   "pullback": 0.3173076923076923,
+   "above_settle": 0.30610328638497664,
+   "from_base": 0.37859266600594643
   },
   "w21_cross20|KOSDAQ:096250|2026-12-11": {
    "rule": "w21_cross20",
@@ -1680,7 +1844,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6908344733242133,
+   "pullback": 0.14239482200647247,
+   "above_settle": 0.19811320754716988,
+   "from_base": 0.7373461012311902
   },
   "w21_cross21|KOSDAQ:096250|2026-12-11": {
    "rule": "w21_cross21",
@@ -1720,7 +1888,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6908344733242133,
+   "pullback": 0.14239482200647247,
+   "above_settle": 0.19811320754716988,
+   "from_base": 0.7373461012311902
   },
   "w21_cross20|KOSDAQ:099320|2026-12-11": {
    "rule": "w21_cross20",
@@ -1760,7 +1932,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.911578947368421,
+   "pullback": 0.1486784140969163,
+   "above_settle": 0.10996119016817585,
+   "from_base": 0.8063157894736843
   },
   "w21_cross21|KOSDAQ:099320|2026-12-11": {
    "rule": "w21_cross21",
@@ -1800,7 +1976,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.911578947368421,
+   "pullback": 0.1486784140969163,
+   "above_settle": 0.10996119016817585,
+   "from_base": 0.8063157894736843
   },
   "w21_cross20|KOSDAQ:100590|2026-12-11": {
    "rule": "w21_cross20",
@@ -1840,7 +2020,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.6411290322580645,
+   "pullback": 0.5114503816793894,
+   "above_settle": 0.4468749999999999,
+   "from_base": 0.8669354838709677
   },
   "w21_cross21|KOSDAQ:100590|2026-12-11": {
    "rule": "w21_cross21",
@@ -1880,7 +2064,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.6411290322580645,
+   "pullback": 0.5114503816793894,
+   "above_settle": 0.4468749999999999,
+   "from_base": 0.8669354838709677
   },
   "w21_cross20|KOSDAQ:100790|2026-12-11": {
    "rule": "w21_cross20",
@@ -1920,7 +2108,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.2999999999999998,
+   "pullback": 0.20695652173913048,
+   "above_settle": 0.009868421052631637,
+   "from_base": 0.8420000000000001
   },
   "w21_cross21|KOSDAQ:100790|2026-12-11": {
    "rule": "w21_cross21",
@@ -1960,7 +2152,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.2999999999999998,
+   "pullback": 0.20695652173913048,
+   "above_settle": 0.009868421052631637,
+   "from_base": 0.8420000000000001
   },
   "w21_cross20|KOSDAQ:101170|2026-12-11": {
    "rule": "w21_cross20",
@@ -2000,7 +2196,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7065972222222223,
+   "pullback": 0.39267548321464907,
+   "above_settle": 0.6582914572864322,
+   "from_base": 0.71875
   },
   "w21_cross21|KOSDAQ:101170|2026-12-11": {
    "rule": "w21_cross21",
@@ -2040,7 +2240,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7065972222222223,
+   "pullback": 0.39267548321464907,
+   "above_settle": 0.6582914572864322,
+   "from_base": 0.71875
   },
   "w21_cross20|KOSDAQ:101930|2026-12-11": {
    "rule": "w21_cross20",
@@ -2080,7 +2284,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.3610586011342154,
+   "pullback": 0.10416666666666663,
+   "above_settle": 0.10232558139534875,
+   "from_base": 0.34404536862003776
   },
   "w21_cross21|KOSDAQ:101930|2026-12-11": {
    "rule": "w21_cross21",
@@ -2120,7 +2328,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.3610586011342154,
+   "pullback": 0.10416666666666663,
+   "above_settle": 0.10232558139534875,
+   "from_base": 0.34404536862003776
   },
   "w21_cross20|KOSDAQ:104460|2026-12-11": {
    "rule": "w21_cross20",
@@ -2160,7 +2372,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.40608228980322014,
+   "pullback": 0.08778625954198471,
+   "above_settle": 0.08368200836820083,
+   "from_base": 0.38998211091234336
   },
   "w21_cross20|KOSDAQ:108490|2026-12-11": {
    "rule": "w21_cross20",
@@ -2200,7 +2416,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.270967741935484,
+   "pullback": 0.4460227272727273,
+   "above_settle": 0.48461538461538467,
+   "from_base": 0.8677419354838709
   },
   "w21_cross21|KOSDAQ:108490|2026-12-11": {
    "rule": "w21_cross21",
@@ -2240,7 +2460,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.270967741935484,
+   "pullback": 0.4460227272727273,
+   "above_settle": 0.48461538461538467,
+   "from_base": 0.8677419354838709
   },
   "w21_cross20|KOSDAQ:115440|2026-12-11": {
    "rule": "w21_cross20",
@@ -2280,7 +2504,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.5217391304347827,
+   "pullback": 0.5389805097451275,
+   "above_settle": 0.967479674796748,
+   "from_base": 1.287334593572779
   },
   "w21_cross21|KOSDAQ:115440|2026-12-11": {
    "rule": "w21_cross21",
@@ -2320,7 +2548,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.5217391304347827,
+   "pullback": 0.5389805097451275,
+   "above_settle": 0.967479674796748,
+   "from_base": 1.287334593572779
   },
   "w21_cross20|KOSDAQ:115500|2026-12-11": {
    "rule": "w21_cross20",
@@ -2360,7 +2592,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.9248366013071894,
+   "pullback": 0.5268156424581005,
+   "above_settle": 0.5466351829988194,
+   "from_base": 1.1405228758169934
   },
   "w21_cross21|KOSDAQ:115500|2026-12-11": {
    "rule": "w21_cross21",
@@ -2400,7 +2636,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.9248366013071894,
+   "pullback": 0.5268156424581005,
+   "above_settle": 0.5466351829988194,
+   "from_base": 1.1405228758169934
   },
   "w21_cross20|KOSDAQ:124560|2026-12-11": {
    "rule": "w21_cross20",
@@ -2440,7 +2680,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.46808510638297873,
+   "pullback": 0.12512077294685986,
+   "above_settle": 0.13749309773605733,
+   "from_base": 0.46099290780141855
   },
   "w21_cross21|KOSDAQ:124560|2026-12-11": {
    "rule": "w21_cross21",
@@ -2480,7 +2724,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.46808510638297873,
+   "pullback": 0.12512077294685986,
+   "above_settle": 0.13749309773605733,
+   "from_base": 0.46099290780141855
   },
   "w21_cross20|KOSDAQ:125490|2026-12-11": {
    "rule": "w21_cross20",
@@ -2520,7 +2768,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.3663366336633662,
+   "pullback": 0.16248256624825663,
+   "above_settle": 0.23646960865945044,
+   "from_base": 1.4504950495049505
   },
   "stack_x10_shape|KOSDAQ:126340|2026-12-11": {
    "rule": "stack_x10_shape",
@@ -2563,7 +2815,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 2.162037037037037,
+   "pullback": 0.35065885797950225,
+   "above_settle": 0.1465614430665163,
+   "from_base": 1.3541666666666665
   },
   "w21_cross20|KOSDAQ:127710|2026-12-11": {
    "rule": "w21_cross20",
@@ -2603,7 +2859,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9533333333333334,
+   "pullback": 0.30580204778156994,
+   "above_settle": 0.20943952802359878,
+   "from_base": 0.6399999999999999
   },
   "w21_cross21|KOSDAQ:127710|2026-12-11": {
    "rule": "w21_cross21",
@@ -2643,7 +2903,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9533333333333334,
+   "pullback": 0.30580204778156994,
+   "above_settle": 0.20943952802359878,
+   "from_base": 0.6399999999999999
   },
   "w21_cross20|KOSDAQ:199550|2026-12-11": {
    "rule": "w21_cross20",
@@ -2683,7 +2947,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9605263157894737,
+   "pullback": 0.297986577181208,
+   "above_settle": 0.19694072657743789,
+   "from_base": 0.6473684210526316
   },
   "w21_cross21|KOSDAQ:199550|2026-12-11": {
    "rule": "w21_cross21",
@@ -2723,7 +2991,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9605263157894737,
+   "pullback": 0.297986577181208,
+   "above_settle": 0.19694072657743789,
+   "from_base": 0.6473684210526316
   },
   "w21_cross20|KOSDAQ:206640|2026-12-11": {
    "rule": "w21_cross20",
@@ -2763,7 +3035,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4035087719298245,
+   "pullback": 0.13928571428571423,
+   "above_settle": 0.1275933609958506,
+   "from_base": 0.3621553884711779
   },
   "w21_cross21|KOSDAQ:206640|2026-12-11": {
    "rule": "w21_cross21",
@@ -2803,7 +3079,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4035087719298245,
+   "pullback": 0.13928571428571423,
+   "above_settle": 0.1275933609958506,
+   "from_base": 0.3621553884711779
   },
   "w21_cross20|KOSDAQ:212560|2026-12-11": {
    "rule": "w21_cross20",
@@ -2843,7 +3123,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6699999999999999,
+   "pullback": 0.1668092386655261,
+   "above_settle": 0.4887063655030801,
+   "from_base": 1.0714285714285716
   },
   "w21_cross21|KOSDAQ:212560|2026-12-11": {
    "rule": "w21_cross21",
@@ -2883,7 +3167,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6699999999999999,
+   "pullback": 0.1668092386655261,
+   "above_settle": 0.4887063655030801,
+   "from_base": 1.0714285714285716
   },
   "w21_cross20|KOSDAQ:240550|2026-12-11": {
    "rule": "w21_cross20",
@@ -2923,7 +3211,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6311111111111112,
+   "pullback": 0.3671662125340599,
+   "above_settle": 0.44886975242195915,
+   "from_base": 0.4955555555555555
   },
   "w21_cross21|KOSDAQ:240550|2026-12-11": {
    "rule": "w21_cross21",
@@ -2963,7 +3255,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6311111111111112,
+   "pullback": 0.3671662125340599,
+   "above_settle": 0.44886975242195915,
+   "from_base": 0.4955555555555555
   },
   "w21_cross20|KOSDAQ:274400|2026-12-11": {
    "rule": "w21_cross20",
@@ -3003,7 +3299,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5247410817031071,
+   "pullback": 0.31320754716981136,
+   "above_settle": 0.401098901098901,
+   "from_base": 0.4672036823935559
   },
   "w21_cross21|KOSDAQ:274400|2026-12-11": {
    "rule": "w21_cross21",
@@ -3043,7 +3343,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5247410817031071,
+   "pullback": 0.31320754716981136,
+   "above_settle": 0.401098901098901,
+   "from_base": 0.4672036823935559
   },
   "w21_cross20|KOSDAQ:277810|2026-12-11": {
    "rule": "w21_cross20",
@@ -3083,7 +3387,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9966722129783694,
+   "pullback": 0.15666666666666662,
+   "above_settle": 0.0889328063241106,
+   "from_base": 0.8336106489184691
   },
   "w21_cross21|KOSDAQ:277810|2026-12-11": {
    "rule": "w21_cross21",
@@ -3123,7 +3431,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9966722129783694,
+   "pullback": 0.15666666666666662,
+   "above_settle": 0.0889328063241106,
+   "from_base": 0.8336106489184691
   },
   "w21_cross20|KOSDAQ:290270|2026-12-11": {
    "rule": "w21_cross20",
@@ -3163,7 +3475,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.3875598086124401,
+   "pullback": 0.18620689655172418,
+   "above_settle": 0.7796610169491525,
+   "from_base": 1.0095693779904304
   },
   "w21_cross21|KOSDAQ:290270|2026-12-11": {
    "rule": "w21_cross21",
@@ -3203,7 +3519,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.3875598086124401,
+   "pullback": 0.18620689655172418,
+   "above_settle": 0.7796610169491525,
+   "from_base": 1.0095693779904304
   },
   "w21_cross21|KOSDAQ:304360|2026-12-11": {
    "rule": "w21_cross21",
@@ -3243,7 +3563,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7181883537023723,
+   "pullback": 0.28075313807531377,
+   "above_settle": 0.1413612565445026,
+   "from_base": 0.4104960460100646
   },
   "w21_cross20|KOSDAQ:310200|2026-12-11": {
    "rule": "w21_cross20",
@@ -3283,7 +3607,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8902439024390243,
+   "pullback": 0.33709677419354833,
+   "above_settle": 0.34793187347931864,
+   "from_base": 0.6890243902439024
   },
   "w21_cross21|KOSDAQ:310200|2026-12-11": {
    "rule": "w21_cross21",
@@ -3323,7 +3651,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8902439024390243,
+   "pullback": 0.33709677419354833,
+   "above_settle": 0.34793187347931864,
+   "from_base": 0.6890243902439024
   },
   "stack_x10_shape|KOSDAQ:310200|2026-12-11": {
    "rule": "stack_x10_shape",
@@ -3366,7 +3698,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8902439024390243,
+   "pullback": 0.33709677419354833,
+   "above_settle": 0.34793187347931864,
+   "from_base": 0.6890243902439024
   },
   "w21_cross20|KOSDAQ:310210|2026-12-11": {
    "rule": "w21_cross20",
@@ -3406,7 +3742,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8366666666666667,
+   "pullback": 0.147005444646098,
+   "above_settle": 0.2539007092198582,
+   "from_base": 0.9644444444444444
   },
   "w21_cross21|KOSDAQ:310210|2026-12-11": {
    "rule": "w21_cross21",
@@ -3446,7 +3786,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8366666666666667,
+   "pullback": 0.147005444646098,
+   "above_settle": 0.2539007092198582,
+   "from_base": 0.9644444444444444
   },
   "w21_cross20|KOSDAQ:318020|2026-12-11": {
    "rule": "w21_cross20",
@@ -3486,7 +3830,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7777777777777777,
+   "pullback": 0.375,
+   "above_settle": 0.5375000000000001,
+   "from_base": 0.7083333333333333
   },
   "w21_cross21|KOSDAQ:318020|2026-12-11": {
    "rule": "w21_cross21",
@@ -3526,7 +3874,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7777777777777777,
+   "pullback": 0.375,
+   "above_settle": 0.5375000000000001,
+   "from_base": 0.7083333333333333
   },
   "w21_cross20|KOSDAQ:331380|2026-12-11": {
    "rule": "w21_cross20",
@@ -3566,7 +3918,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7767653758542141,
+   "pullback": 0.27350427350427353,
+   "above_settle": 0.29117647058823537,
+   "from_base": 0.6666666666666667
   },
   "w21_cross21|KOSDAQ:331380|2026-12-11": {
    "rule": "w21_cross21",
@@ -3606,7 +3962,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7767653758542141,
+   "pullback": 0.27350427350427353,
+   "above_settle": 0.29117647058823537,
+   "from_base": 0.6666666666666667
   },
   "w21_cross20|KOSDAQ:338840|2026-12-11": {
    "rule": "w21_cross20",
@@ -3646,7 +4006,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6556082148499209,
+   "pullback": 0.3330152671755725,
+   "above_settle": 0.7525035765379113,
+   "from_base": 0.9352290679304898
   },
   "w21_cross21|KOSDAQ:338840|2026-12-11": {
    "rule": "w21_cross21",
@@ -3686,7 +4050,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6556082148499209,
+   "pullback": 0.3330152671755725,
+   "above_settle": 0.7525035765379113,
+   "from_base": 0.9352290679304898
   },
   "w21_cross20|KOSDAQ:354320|2026-12-11": {
    "rule": "w21_cross20",
@@ -3726,7 +4094,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 2.7745098039215685,
+   "pullback": 0.6558441558441559,
+   "above_settle": 0.9849056603773585,
+   "from_base": 1.5784313725490198
   },
   "w21_cross21|KOSDAQ:354320|2026-12-11": {
    "rule": "w21_cross21",
@@ -3766,7 +4138,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 2.7745098039215685,
+   "pullback": 0.6558441558441559,
+   "above_settle": 0.9849056603773585,
+   "from_base": 1.5784313725490198
   },
   "w21_cross20|KOSDAQ:356890|2026-12-11": {
    "rule": "w21_cross20",
@@ -3806,7 +4182,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.632596685082873,
+   "pullback": 0.34179357021996615,
+   "above_settle": 0.480719794344473,
+   "from_base": 0.5911602209944751
   },
   "w21_cross21|KOSDAQ:356890|2026-12-11": {
    "rule": "w21_cross21",
@@ -3846,7 +4226,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.632596685082873,
+   "pullback": 0.34179357021996615,
+   "above_settle": 0.480719794344473,
+   "from_base": 0.5911602209944751
   },
   "w21_cross20|KOSDAQ:358570|2026-12-11": {
    "rule": "w21_cross20",
@@ -3886,7 +4270,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7425569176882663,
+   "pullback": 0.11557788944723613,
+   "above_settle": 0.13181818181818183,
+   "from_base": 0.74430823117338
   },
   "w21_cross21|KOSDAQ:358570|2026-12-11": {
    "rule": "w21_cross21",
@@ -3926,7 +4314,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7425569176882663,
+   "pullback": 0.11557788944723613,
+   "above_settle": 0.13181818181818183,
+   "from_base": 0.74430823117338
   },
   "w21_cross20|KOSDAQ:372320|2026-12-11": {
    "rule": "w21_cross20",
@@ -3966,7 +4358,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.38177339901477825,
+   "pullback": 0.10338680926916222,
+   "above_settle": -0.041749502982107334,
+   "from_base": 0.18719211822660098
   },
   "w21_cross21|KOSDAQ:372320|2026-12-11": {
    "rule": "w21_cross21",
@@ -4006,7 +4402,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.38177339901477825,
+   "pullback": 0.10338680926916222,
+   "above_settle": -0.041749502982107334,
+   "from_base": 0.18719211822660098
   },
   "w21_cross20|KOSDAQ:377450|2026-12-11": {
    "rule": "w21_cross20",
@@ -4046,7 +4446,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.0475059382422804,
+   "pullback": 0.3039443155452436,
+   "above_settle": 0.26416666666666666,
+   "from_base": 0.8016627078384797
   },
   "w21_cross20|KOSDAQ:389500|2026-12-11": {
    "rule": "w21_cross20",
@@ -4086,7 +4490,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8767676767676769,
+   "pullback": 0.1603875134553283,
+   "above_settle": 0.28076923076923066,
+   "from_base": 1.018181818181818
   },
   "w21_cross21|KOSDAQ:389500|2026-12-11": {
    "rule": "w21_cross21",
@@ -4126,7 +4534,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8767676767676769,
+   "pullback": 0.1603875134553283,
+   "above_settle": 0.28076923076923066,
+   "from_base": 1.018181818181818
   },
   "w21_cross20|KOSDAQ:417010|2026-12-11": {
    "rule": "w21_cross20",
@@ -4166,7 +4578,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.3423423423423424,
+   "pullback": 0.4455128205128205,
+   "above_settle": 0.4589595375722544,
+   "from_base": 0.8948948948948949
   },
   "w21_cross21|KOSDAQ:417010|2026-12-11": {
    "rule": "w21_cross21",
@@ -4206,7 +4622,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.3423423423423424,
+   "pullback": 0.4455128205128205,
+   "above_settle": 0.4589595375722544,
+   "from_base": 0.8948948948948949
   },
   "w21_cross20|KOSDAQ:448900|2026-12-11": {
    "rule": "w21_cross20",
@@ -4246,7 +4666,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.0244648318042815,
+   "pullback": 0.20392749244712993,
+   "above_settle": 0.6015180265654649,
+   "from_base": 1.5810397553516822
   },
   "w21_cross21|KOSDAQ:448900|2026-12-11": {
    "rule": "w21_cross21",
@@ -4286,7 +4710,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.0244648318042815,
+   "pullback": 0.20392749244712993,
+   "above_settle": 0.6015180265654649,
+   "from_base": 1.5810397553516822
   },
   "w21_cross20|KOSDAQ:451250|2026-12-11": {
    "rule": "w21_cross20",
@@ -4326,7 +4754,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6799999999999999,
+   "pullback": 0.1742424242424242,
+   "above_settle": 0.0183486238532109,
+   "from_base": 0.41272727272727283
   },
   "w21_cross21|KOSDAQ:451250|2026-12-11": {
    "rule": "w21_cross21",
@@ -4366,7 +4798,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6799999999999999,
+   "pullback": 0.1742424242424242,
+   "above_settle": 0.0183486238532109,
+   "from_base": 0.41272727272727283
   },
   "w21_cross21|KOSDAQ:452190|2026-12-11": {
    "rule": "w21_cross21",
@@ -4406,7 +4842,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.7074569789674952,
+   "pullback": 0.536723163841808,
+   "above_settle": 0.49695121951219523,
+   "from_base": 0.8776290630975143
   },
   "w21_cross20|KOSDAQ:465480|2026-12-11": {
    "rule": "w21_cross20",
@@ -4446,7 +4886,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6538461538461537,
+   "pullback": 0.36046511627906974,
+   "above_settle": 1.2254545454545456,
+   "from_base": 1.353846153846154
   },
   "w21_cross21|KOSDAQ:465480|2026-12-11": {
    "rule": "w21_cross21",
@@ -4486,7 +4930,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6538461538461537,
+   "pullback": 0.36046511627906974,
+   "above_settle": 1.2254545454545456,
+   "from_base": 1.353846153846154
   },
   "w21_cross20|KOSDAQ:475400|2026-12-11": {
    "rule": "w21_cross20",
@@ -4526,7 +4974,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9805447470817121,
+   "pullback": 0.2628683693516699,
+   "above_settle": 0.39658848614072495,
+   "from_base": 1.0389105058365757
   },
   "w21_cross21|KOSDAQ:475400|2026-12-11": {
    "rule": "w21_cross21",
@@ -4566,7 +5018,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9805447470817121,
+   "pullback": 0.2628683693516699,
+   "above_settle": 0.39658848614072495,
+   "from_base": 1.0389105058365757
   },
   "w21_cross20|KOSPI:003030|2026-12-11": {
    "rule": "w21_cross20",
@@ -4606,7 +5062,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.3054945054945055,
+   "pullback": 0.2154882154882155,
+   "above_settle": 0.3412017167381973,
+   "from_base": 0.37362637362637363
   },
   "w21_cross21|KOSPI:003030|2026-12-11": {
    "rule": "w21_cross21",
@@ -4646,7 +5106,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.3054945054945055,
+   "pullback": 0.2154882154882155,
+   "above_settle": 0.3412017167381973,
+   "from_base": 0.37362637362637363
   },
   "w21_cross20|KOSPI:003350|2026-12-11": {
    "rule": "w21_cross20",
@@ -4686,7 +5150,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.6533333333333333,
+   "pullback": 0.4276940256839754,
+   "above_settle": 0.3317073170731708,
+   "from_base": 1.0222222222222221
   },
   "w21_cross20|KOSPI:003570|2026-12-11": {
    "rule": "w21_cross20",
@@ -4726,7 +5194,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.40215053763440856,
+   "pullback": 0.07822085889570551,
+   "above_settle": 0.04159733777038266,
+   "from_base": 0.3462365591397849
   },
   "w21_cross21|KOSPI:003570|2026-12-11": {
    "rule": "w21_cross21",
@@ -4766,7 +5238,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.40215053763440856,
+   "pullback": 0.07822085889570551,
+   "above_settle": 0.04159733777038266,
+   "from_base": 0.3462365591397849
   },
   "w21_cross20|KOSPI:003670|2026-12-11": {
    "rule": "w21_cross20",
@@ -4806,7 +5282,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7959895379250217,
+   "pullback": 0.2825242718446602,
+   "above_settle": 0.22462787550744245,
+   "from_base": 0.5780296425457716
   },
   "w21_cross20|KOSPI:006880|2026-12-11": {
    "rule": "w21_cross20",
@@ -4846,7 +5326,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.17368421052631589,
+   "pullback": 0.030269058295964157,
+   "above_settle": 0.10751445086705202,
+   "from_base": 0.2605263157894737
   },
   "w21_cross21|KOSPI:006880|2026-12-11": {
    "rule": "w21_cross21",
@@ -4886,7 +5370,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.17368421052631589,
+   "pullback": 0.030269058295964157,
+   "above_settle": 0.10751445086705202,
+   "from_base": 0.2605263157894737
   },
   "w21_cross21|KOSPI:0126Z0|2026-12-11": {
    "rule": "w21_cross21",
@@ -4926,7 +5414,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.34453781512605053,
+   "pullback": 0.07999999999999996,
+   "above_settle": -0.009510869565217406,
+   "from_base": 0.22521008403361353
   },
   "w21_cross20|KOSPI:015860|2026-12-11": {
    "rule": "w21_cross20",
@@ -4966,7 +5458,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5894736842105264,
+   "pullback": 0.13245033112582782,
+   "above_settle": 0.11603053435114496,
+   "from_base": 0.5389473684210526
   },
   "w21_cross21|KOSPI:015860|2026-12-11": {
    "rule": "w21_cross21",
@@ -5006,7 +5502,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5894736842105264,
+   "pullback": 0.13245033112582782,
+   "above_settle": 0.11603053435114496,
+   "from_base": 0.5389473684210526
   },
   "w21_cross20|KOSPI:020150|2026-12-11": {
    "rule": "w21_cross20",
@@ -5046,7 +5546,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.6858407079646018,
+   "pullback": 0.5,
+   "above_settle": 0.4711696869851729,
+   "from_base": 0.9756637168141593
   },
   "w21_cross21|KOSPI:020150|2026-12-11": {
    "rule": "w21_cross21",
@@ -5086,7 +5590,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.6858407079646018,
+   "pullback": 0.5,
+   "above_settle": 0.4711696869851729,
+   "from_base": 0.9756637168141593
   },
   "w21_cross20|KOSPI:03473K|2026-12-11": {
    "rule": "w21_cross20",
@@ -5126,7 +5634,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5913200723327305,
+   "pullback": 0.3136363636363636,
+   "above_settle": 0.2814569536423841,
+   "from_base": 0.39963833634719714
   },
   "w21_cross21|KOSPI:03473K|2026-12-11": {
    "rule": "w21_cross21",
@@ -5166,7 +5678,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.5913200723327305,
+   "pullback": 0.3136363636363636,
+   "above_settle": 0.2814569536423841,
+   "from_base": 0.39963833634719714
   },
   "w21_cross20|KOSPI:035510|2026-12-11": {
    "rule": "w21_cross20",
@@ -5206,7 +5722,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6517943743937924,
+   "pullback": 0.2894891368173811,
+   "above_settle": 0.35041322314049594,
+   "from_base": 0.5848690591658583
   },
   "w21_cross21|KOSPI:035510|2026-12-11": {
    "rule": "w21_cross21",
@@ -5246,7 +5766,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.6517943743937924,
+   "pullback": 0.2894891368173811,
+   "above_settle": 0.35041322314049594,
+   "from_base": 0.5848690591658583
   },
   "w21_cross21|KOSPI:037270|2026-12-11": {
    "rule": "w21_cross21",
@@ -5286,7 +5810,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4317757009345795,
+   "pullback": 0.22976501305483032,
+   "above_settle": 0.07288135593220346,
+   "from_base": 0.18317757009345792
   },
   "w21_cross20|KOSPI:123690|2026-12-11": {
    "rule": "w21_cross20",
@@ -5326,7 +5854,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7708333333333333,
+   "pullback": 0.24235294117647055,
+   "above_settle": 0.02795031055900621,
+   "from_base": 0.37916666666666665
   },
   "w21_cross21|KOSPI:123690|2026-12-11": {
    "rule": "w21_cross21",
@@ -5366,7 +5898,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.7708333333333333,
+   "pullback": 0.24235294117647055,
+   "above_settle": 0.02795031055900621,
+   "from_base": 0.37916666666666665
   },
   "w21_cross20|KOSPI:281820|2026-12-11": {
    "rule": "w21_cross20",
@@ -5406,7 +5942,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.2537764350453173,
+   "pullback": 0.25022341376228774,
+   "above_settle": 0.1406436233611441,
+   "from_base": 0.9274924471299093
   },
   "w21_cross21|KOSPI:281820|2026-12-11": {
    "rule": "w21_cross21",
@@ -5446,7 +5986,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.2537764350453173,
+   "pullback": 0.25022341376228774,
+   "above_settle": 0.1406436233611441,
+   "from_base": 0.9274924471299093
   },
   "w21_cross20|KOSPI:298050|2026-12-11": {
    "rule": "w21_cross20",
@@ -5486,7 +6030,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.39629629629629637,
+   "pullback": 0.273209549071618,
+   "above_settle": 0.302919708029197,
+   "from_base": 0.3222222222222222
   },
   "w21_cross21|KOSPI:298050|2026-12-11": {
    "rule": "w21_cross21",
@@ -5526,7 +6074,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.39629629629629637,
+   "pullback": 0.273209549071618,
+   "above_settle": 0.302919708029197,
+   "from_base": 0.3222222222222222
   },
   "w21_cross20|KOSPI:352820|2026-12-11": {
    "rule": "w21_cross20",
@@ -5566,7 +6118,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4358974358974359,
+   "pullback": 0.10459183673469385,
+   "above_settle": 0.002849002849002913,
+   "from_base": 0.28937728937728946
   },
   "w21_cross21|KOSPI:352820|2026-12-11": {
    "rule": "w21_cross21",
@@ -5606,7 +6162,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4358974358974359,
+   "pullback": 0.10459183673469385,
+   "above_settle": 0.002849002849002913,
+   "from_base": 0.28937728937728946
   },
   "breakout_conf|KOSDAQ:060250|2026-12-11": {
    "rule": "breakout_conf",
@@ -5648,7 +6208,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.16332378223495692,
+   "pullback": 0.14039408866995073,
+   "above_settle": 0.12989493791786066,
+   "from_base": 0.12989493791786066
   },
   "breakout_conf|KOSDAQ:453450|2026-12-11": {
    "rule": "breakout_conf",
@@ -5822,7 +6386,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 4.835889570552148,
+   "pullback": 0.6846254927726676,
+   "above_settle": 0.10250000000000004,
+   "from_base": 1.0291411042944785
   },
   "breakout_conf|KOSDAQ:136410|2026-12-11": {
    "rule": "breakout_conf",
@@ -5930,7 +6498,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 2.6333333333333333,
+   "pullback": 0.5218348623853211,
+   "above_settle": 0.3798925556408288,
+   "from_base": 1.3973333333333335
   },
   "breakout_conf|KOSDAQ:344860|2026-12-11": {
    "rule": "breakout_conf",
@@ -6038,7 +6610,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.3619271445358403,
+   "pullback": 0.4159203980099503,
+   "above_settle": 0.35008517887563895,
+   "from_base": 0.862514688601645
   },
   "breakout_conf|KOSDAQ:123410|2026-12-11": {
    "rule": "breakout_conf",
@@ -6212,7 +6788,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.27562642369020507,
+   "pullback": 0.21607142857142858,
+   "above_settle": 0.17084282460136668,
+   "from_base": 0.17084282460136668
   },
   "breakout_conf|KOSPI:058730|2026-12-11": {
    "rule": "breakout_conf",
@@ -6353,7 +6933,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.19090909090909092,
+   "pullback": 0.16030534351145043,
+   "above_settle": 0.2393939393939395,
+   "from_base": 0.2393939393939395
   },
   "breakout_conf|KOSPI:004560|2026-12-11": {
    "rule": "breakout_conf",
@@ -6461,7 +7045,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.2560386473429952,
+   "pullback": 0.2038461538461539,
+   "above_settle": 0.3526570048309179,
+   "from_base": 0.3526570048309179
   },
   "breakout_conf|KOSDAQ:468670|2026-12-11": {
    "rule": "breakout_conf",
@@ -6576,7 +7164,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.8783783783783783,
+   "pullback": 0.20791366906474817,
+   "above_settle": 0.20617620345140786,
+   "from_base": 0.7945945945945947
   },
   "uptrend_rebreak|KOSDAQ:093520|2026-12-11": {
    "rule": "uptrend_rebreak",
@@ -6617,7 +7209,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9312499999999999,
+   "pullback": 0.10517799352750812,
+   "above_settle": 0.11392405063291133,
+   "from_base": 0.925
   },
   "uptrend_rebreak|KOSDAQ:137080|2026-12-11": {
    "rule": "uptrend_rebreak",
@@ -6658,7 +7254,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.9658344283837057,
+   "pullback": 0.22192513368983957,
+   "above_settle": 0.18556701030927836,
+   "from_base": 0.8134034165571615
   },
   "uptrend_rebreak|KOSDAQ:340450|2026-12-11": {
    "rule": "uptrend_rebreak",
@@ -6699,7 +7299,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 1.9170731707317072,
+   "pullback": 0.17725752508361203,
+   "above_settle": 0.07520325203252032,
+   "from_base": 1.5804878048780489
   },
   "uptrend_rebreak|KOSPI:028100|2026-12-11": {
    "rule": "uptrend_rebreak",
@@ -6740,7 +7344,11 @@
     "t20_w10": {
      "status": "incomplete_horizon"
     }
-   }
+   },
+   "pop": 0.4664310954063604,
+   "pullback": 0.1971084337349398,
+   "above_settle": 0.15846338535414173,
+   "from_base": 0.3639575971731448
   },
   "breakout_conf|KOSDAQ:418620|2026-12-14": {
    "rule": "breakout_conf",
@@ -7764,7 +8372,7 @@
    "earnings_accel": true
   }
  },
- "checked_at_utc": "2026-12-15T03:58:46.315713+00:00",
+ "checked_at_utc": "2026-12-15T04:02:14.207333+00:00",
  "data_through": "2026-12-14",
  "entry_count": 203,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",

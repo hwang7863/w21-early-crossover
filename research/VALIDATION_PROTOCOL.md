@@ -331,3 +331,16 @@ on 지씨지놈 in 2026-09: the 5w line likely never fell below the 10w line dur
 owner's point (a translation error in the trigger, recorded, not re-tuned).
 Observed, NOT pre-registered (hypothesis for the forward log only): the highest-rise third was the worst group in both
 windows, and the middle third beat its controls in both (w7 p 0.004 / 0.002). Pop is already a forward-log field.
+
+### 2026-12-15 — PRE-REGISTERED: data-led discovery, then one holdout test (written before any result)
+Owner asked to find the pattern again. To avoid fitting numbers by eye, research/exploratory_discovery.py lets the data
+choose and tests the choice once. Sample: every liquid common share (20-session turnover >= 3bn KRW) in every week with
+64+ weeks of history; entry next session's open; exit +20% / weekly-close -10% / 30 sessions; cost 0.5%.
+Excess = net minus the mean net of all samples entering the same day (removes the market's move).
+14 point-in-time weekly features: pop, pullback, above_settle, from_base, weeks_since_peak, rest_depth, tight3, dryup,
+rebreak_volume, 26-week return, close vs 20w and 60w lines, 4-week slope of the 20w line, 60-session daily volatility.
+Discovery window: signal weeks 2020-04..2022-07 only (in-window corporate-action adjustment). Quintile cuts from that
+window; candidates = every single-feature range and every two-feature combination of contiguous quintile ranges with
+n >= 300; ranked by the t-value of mean excess; the top 3 (distinct feature sets) are frozen with their cut values.
+Holdout: 2022-08..2026-11, used once. A rule PASSES if mean net > 0 and mean excess > 0 with week-block bootstrap
+p < 0.05/3. Caveat: 2022-26 was inspected in earlier studies of other rules, though never for these combinations.

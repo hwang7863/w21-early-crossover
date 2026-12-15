@@ -215,3 +215,15 @@ Result (2026-12-14): neither variant is better. w10, 3,401 trades: per-trade mea
 +1.00%; chained one-position path full x2.65, pyramid x1.23, average x2.32. Pyramid worse in both windows. Averaging down
 (bounded by the unchanged stop) raised the profitable share (44->47%, 51->54%) and lowered the worst drawdown, but lowered
 the mean in 2020-2022. w7: full x0.80, pyramid x0.48, average x1.00. The existing one-time entry stays.
+
+### 2026-12-15 — PRE-REGISTERED: splitting money across several signals (written before any result)
+research/exploratory_portfolio_split.py. uptrend_rebreak signals, both windows (2020-04..2022-07 and 2022-08..2026-11),
+exit unchanged (+20% / 30 sessions / weekly -10% judged, -7% shown), cost 0.5%.
+Portfolio with N slots (N = 1, 5, 10): on each entry day, signals are taken in order of larger turnover surge while slots
+are free; each new position gets (current portfolio value / N) at the open; unused money stays in cash at 0%. Value is
+marked daily at closes. Reported per window: final multiple, max drawdown (daily), yearly returns, and the share of start
+days whose value one year later is higher (one-year success rate) with its worst 5%.
+Baseline: the same portfolio rules on random stocks of the same market entered on the same days with the same exits,
+200 repetitions; reference: equal-weight index held.
+Success for N = 10 (and separately N = 5) = in BOTH windows: (a) final multiple above 95% of the random portfolios,
+(b) one-year success rate above the random portfolios' median and above 60%. Anything less is "not proven".

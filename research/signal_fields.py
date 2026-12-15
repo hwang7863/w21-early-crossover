@@ -59,3 +59,14 @@ def pop_settle(b,i):
     p=max(range(lo,i),key=lambda k:b[k]["high"]);peak=b[p]["high"]
     settle=min(b[k]["low"] for k in range(p,i))
     return dict(pop=peak/base-1,pullback=1-settle/peak,above_settle=b[i]["close"]/settle-1,from_base=b[i]["close"]/base-1)
+
+LOWVOL_CUT=0.030719569004857512;SLOPE_CUT=-0.016447014053948217   # frozen 2026-12-15 from exploratory_discovery
+def calm_trend(s,day,b,i):
+    """Discovery rule 1: 60-session daily volatility <= 3.07% and 20w line not falling more than 1.6% over 4 weeks."""
+    from statistics import pstdev
+    xs=[x for x in s if x["date"]<=day][-61:]
+    if len(xs)<61 or i is None or i<23:return {}
+    c=[x["close"] for x in xs];vol=pstdev([c[k]/c[k-1]-1 for k in range(1,61)])
+    w=[x["close"] for x in b];m=lambda k:sum(w[k-19:k+1])/20
+    slope=m(i)/m(i-4)-1
+    return dict(volatility60=vol,slope_20w=slope,calm_trend=bool(vol<=LOWVOL_CUT and slope>=SLOPE_CUT))

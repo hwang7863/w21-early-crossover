@@ -39,3 +39,12 @@ class PopSettle(unittest.TestCase):
         self.assertAlmostEqual(f["pop"],130/80-1);self.assertAlmostEqual(f["pullback"],1-104/130)
         self.assertAlmostEqual(f["above_settle"],117/104-1);self.assertAlmostEqual(f["from_base"],117/80-1)
         self.assertEqual(pop_settle(b,10),{})
+
+class Calm(unittest.TestCase):
+    def test_calm(self):
+        from research.signal_fields import calm_trend
+        s=[dict(date=k,close=100*(1.001**k)) for k in range(80)]
+        b=[dict(close=100+i) for i in range(30)]
+        f=calm_trend(s,79,b,29);self.assertTrue(f["calm_trend"]);self.assertLess(f["volatility60"],0.01)
+        s2=[dict(date=k,close=100*(1.1 if k%2 else 1)) for k in range(80)]
+        self.assertFalse(calm_trend(s2,79,b,29)["calm_trend"])

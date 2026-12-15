@@ -359,3 +359,13 @@ the full 2022-08..2026-11 holdout (--holdout-only). The partial result is kept i
 Result (execution_audit_adjusted.json): entries opening >= 5% above the previous close are 3.1% (2022-26) and 2.3%
 (2020-22) of trades; none at the daily limit; removing gaps over 10% or 20% moves the mean net by <= 0.05%p
 (2022-26 -0.07% -> -0.09%; 2020-22 +1.51% -> +1.47%). Entry-price realism does not change the conclusions.
+
+### 2026-12-15 — result: data-led discovery — ALL THREE FROZEN RULES PASS the full holdout (2022-08..2026-11)
+Holdout: 120,994 weekly samples, mean net -0.48%. Each rule = 60-session daily volatility <= 3.07% plus:
+  20w line slope >= -1.6% (4 weeks)   n 29,285  net +0.88%  excess +0.84%p  p 0.0005  excess > 0 in 5/5 years
+  close >= 2.8% above the 20w line    n 18,091  net +0.81%  excess +0.82%p  p 0.0005  5/5 years
+  26-week return >= -7.9%             n 28,550  net +0.74%  excess +0.75%p  p 0.0005  5/5 years
+Hit rate ~46%; the edge is small (about +0.8%p per trade after the 0.5% cost) and resembles the published low-volatility
+and trend effects, not the owner's rise-and-settle measures (none ranked in the top 3). Caveats: overlapping weekly
+samples (30-session holds) make p optimistic; 2022-26 was seen in other studies. Next: the flag is recorded on every
+forward-log entry (frozen now: volatility <= 3.07% and 20w slope >= -1.6%), and the briefing shows it.

@@ -5677,7 +5677,11 @@
    "dryup": 0.17542385866000604,
    "rebreak_volume": 0.9067348197513659,
    "liquidity20": 215829306.75,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.1625000000000001,
+   "pullback": 0.13978494623655913,
+   "above_settle": 0.21625000000000005,
+   "from_base": 0.21625000000000005
   },
   "breakout_conf|KOSDAQ:348340|2026-12-11": {
    "rule": "breakout_conf",
@@ -5706,7 +5710,11 @@
    "dryup": 0.6192576848228568,
    "rebreak_volume": 1.9243856377087263,
    "liquidity20": 8121337642.75,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.3620414673046253,
+   "pullback": 0.26580796252927397,
+   "above_settle": 0.36602870813397126,
+   "from_base": 0.36602870813397126
   },
   "breakout_conf|KOSDAQ:060570|2026-12-11": {
    "rule": "breakout_conf",
@@ -5735,7 +5743,11 @@
    "dryup": 0.28110748990748696,
    "rebreak_volume": 0.8404225406617313,
    "liquidity20": 73923662.15,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 6.333333333333333,
+   "pullback": 0.4,
+   "above_settle": 0.1227272727272728,
+   "from_base": 3.9400000000000004
   },
   "breakout_conf|KOSDAQ:014470|2026-12-11": {
    "rule": "breakout_conf",
@@ -5764,7 +5776,11 @@
    "dryup": 0.41121428103213575,
    "rebreak_volume": 0.9087574690149589,
    "liquidity20": 66609521.45,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.46399999999999997,
+   "pullback": 0.17577413479052828,
+   "above_settle": 0.11270718232044197,
+   "from_base": 0.3426666666666667
   },
   "breakout_conf|KOSDAQ:066910|2026-12-11": {
    "rule": "breakout_conf",
@@ -5835,7 +5851,11 @@
    "dryup": 0.6157456245353957,
    "rebreak_volume": 0.8380016112584933,
    "liquidity20": 85116654.3,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.14097744360902253,
+   "pullback": 0.12355848434925865,
+   "above_settle": 0.13157894736842102,
+   "from_base": 0.13157894736842102
   },
   "breakout_conf|KOSDAQ:209640|2026-12-11": {
    "rule": "breakout_conf",
@@ -5864,7 +5884,11 @@
    "dryup": 3.0184804164553714,
    "rebreak_volume": 1.1100990697748114,
    "liquidity20": 6490538898.3,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.8615702479338843,
+   "pullback": 0.4506104328523862,
+   "above_settle": 0.509090909090909,
+   "from_base": 0.5433884297520661
   },
   "breakout_conf|KOSDAQ:043590|2026-12-11": {
    "rule": "breakout_conf",
@@ -5935,7 +5959,11 @@
    "dryup": 0.14620900289556013,
    "rebreak_volume": 0.4456737432585842,
    "liquidity20": 45346880.55,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.1342592592592593,
+   "pullback": 0.11836734693877549,
+   "above_settle": 0.11944444444444446,
+   "from_base": 0.11944444444444446
   },
   "breakout_conf|KOSDAQ:099750|2026-12-11": {
    "rule": "breakout_conf",
@@ -5964,7 +5992,11 @@
    "dryup": 0.14747457304240733,
    "rebreak_volume": 0.16640674258984228,
    "liquidity20": 86297265.75,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.17491166077738507,
+   "pullback": 0.11127819548872175,
+   "above_settle": 0.06598984771573613,
+   "from_base": 0.11307420494699638
   },
   "breakout_conf|KOSDAQ:199430|2026-12-11": {
    "rule": "breakout_conf",
@@ -6035,7 +6067,11 @@
    "dryup": 0.45317061356540145,
    "rebreak_volume": 0.8997694121663663,
    "liquidity20": 788234595.0,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.12249443207126953,
+   "pullback": 0.10317460317460314,
+   "above_settle": 0.0829646017699115,
+   "from_base": 0.09020044543429839
   },
   "breakout_conf|KOSDAQ:484810|2026-12-11": {
    "rule": "breakout_conf",
@@ -6064,7 +6100,11 @@
    "dryup": 0.20754878062733734,
    "rebreak_volume": 1.2903876411397468,
    "liquidity20": 1472936429.75,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.2894736842105263,
+   "pullback": 0.22448979591836737,
+   "above_settle": 0.24099722991689743,
+   "from_base": 0.24099722991689743
   },
   "breakout_conf|KOSDAQ:106240|2026-12-11": {
    "rule": "breakout_conf",
@@ -6093,7 +6133,11 @@
    "dryup": 0.19841795665046738,
    "rebreak_volume": 0.48317762810326037,
    "liquidity20": 21916026.85,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.266,
+   "pullback": 0.21011058451816744,
+   "above_settle": 0.08099999999999996,
+   "from_base": 0.08099999999999996
   },
   "breakout_conf|KOSDAQ:290720|2026-12-11": {
    "rule": "breakout_conf",
@@ -6122,7 +6166,11 @@
    "dryup": 0.21928911982480961,
    "rebreak_volume": 0.05478753291560053,
    "liquidity20": 432549814.6,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.26943005181347157,
+   "pullback": 0.21224489795918366,
+   "above_settle": 0.11010362694300513,
+   "from_base": 0.11010362694300513
   },
   "breakout_conf|KOSDAQ:126640|2026-12-11": {
    "rule": "breakout_conf",
@@ -6193,7 +6241,11 @@
    "dryup": 0.1087590479154965,
    "rebreak_volume": 0.18044184972081562,
    "liquidity20": 1689664036.15,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 1.555066079295154,
+   "pullback": 0.6017241379310345,
+   "above_settle": 0.15367965367965364,
+   "from_base": 0.17400881057268713
   },
   "breakout_conf|KOSPI:200880|2026-12-11": {
    "rule": "breakout_conf",
@@ -6222,7 +6274,11 @@
    "dryup": 0.5634490330073235,
    "rebreak_volume": 1.3608466309665175,
    "liquidity20": 980056150.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.09937106918238992,
+   "pullback": 0.09038901601830662,
+   "above_settle": 0.08176100628930816,
+   "from_base": 0.08176100628930816
   },
   "breakout_conf|KOSPI:134790|2026-12-11": {
    "rule": "breakout_conf",
@@ -6251,7 +6307,11 @@
    "dryup": 0.5643830496716848,
    "rebreak_volume": 2.2749205278814975,
    "liquidity20": 22916861.75,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.38888888888888884,
+   "pullback": 0.2564705882352941,
+   "above_settle": 0.11012658227848093,
+   "from_base": 0.14640522875816986
   },
   "breakout_conf|KOSPI:005850|2026-12-11": {
    "rule": "breakout_conf",
@@ -6322,7 +6382,11 @@
    "dryup": 0.4095623323264374,
    "rebreak_volume": 0.8680521057856224,
    "liquidity20": 271894450.25,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.4270270270270271,
+   "pullback": 0.28787878787878785,
+   "above_settle": 0.09468085106382973,
+   "from_base": 0.1124324324324324
   },
   "breakout_conf|KOSPI:017800|2026-12-11": {
    "rule": "breakout_conf",
@@ -6351,7 +6415,11 @@
    "dryup": 1.2816557401961168,
    "rebreak_volume": 0.9497931709693391,
    "liquidity20": 9262830377.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.08747855917667247,
+   "pullback": 0.08044164037854895,
+   "above_settle": 0.15780445969125223,
+   "from_base": 0.15780445969125223
   },
   "breakout_conf|KOSDAQ:486990|2026-12-11": {
    "rule": "breakout_conf",
@@ -6701,7 +6769,11 @@
    "dryup": 0.173944045892412,
    "rebreak_volume": 0.09728482421076905,
    "liquidity20": 193170047.1,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 3.992424242424242,
+   "pullback": 0.3930197268588771,
+   "above_settle": 0.14833333333333343,
+   "from_base": 2.4797979797979797
   },
   "breakout_conf|KOSDAQ:255220|2026-12-14": {
    "rule": "breakout_conf",
@@ -6759,7 +6831,11 @@
    "dryup": 0.028735348346842913,
    "rebreak_volume": 0.06380604584172692,
    "liquidity20": 381591769.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 1.3358024691358024,
+   "pullback": 0.4968287526427061,
+   "above_settle": 0.23949579831932777,
+   "from_base": 0.45679012345679015
   },
   "breakout_conf|KOSDAQ:199550|2026-12-14": {
    "rule": "breakout_conf",
@@ -6788,7 +6864,11 @@
    "dryup": 0.865884740635387,
    "rebreak_volume": 2.626864182360666,
    "liquidity20": 149343283.2,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.9605263157894737,
+   "pullback": 0.297986577181208,
+   "above_settle": 0.19694072657743789,
+   "from_base": 0.6473684210526316
   },
   "breakout_conf|KOSDAQ:042500|2026-12-14": {
    "rule": "breakout_conf",
@@ -6817,7 +6897,11 @@
    "dryup": 1.0854658074586372,
    "rebreak_volume": 6.493504989233399,
    "liquidity20": 1592954774.65,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.2539473684210527,
+   "pullback": 0.1059811122770199,
+   "above_settle": 0.19718309859154926,
+   "from_base": 0.3421052631578947
   },
   "breakout_conf|KOSDAQ:012860|2026-12-14": {
    "rule": "breakout_conf",
@@ -6846,7 +6930,11 @@
    "dryup": 11.451115718300848,
    "rebreak_volume": 1.1353397505083547,
    "liquidity20": 11313685268.05,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.533724340175953,
+   "pullback": 0.12619502868068833,
+   "above_settle": 0.04814004376367609,
+   "from_base": 0.40469208211143703
   },
   "breakout_conf|KOSDAQ:413640|2026-12-14": {
    "rule": "breakout_conf",
@@ -6875,7 +6963,11 @@
    "dryup": 0.8949984111123355,
    "rebreak_volume": 1.2371687774898925,
    "liquidity20": 87191190.25,
-   "earnings_accel": null
+   "earnings_accel": null,
+   "pop": 0.23326572008113589,
+   "pullback": 0.14473684210526316,
+   "above_settle": 0.1499999999999999,
+   "from_base": 0.21298174442190665
   },
   "breakout_conf|KOSDAQ:298830|2026-12-14": {
    "rule": "breakout_conf",
@@ -6904,7 +6996,11 @@
    "dryup": 0.9175608989411408,
    "rebreak_volume": 2.575484494626244,
    "liquidity20": 1608910645.7,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.5366666666666666,
+   "pullback": 0.3318872017353579,
+   "above_settle": 0.46103896103896114,
+   "from_base": 0.5
   },
   "breakout_conf|KOSDAQ:074430|2026-12-14": {
    "rule": "breakout_conf",
@@ -6933,7 +7029,11 @@
    "dryup": 0.6641633883861018,
    "rebreak_volume": 0.8184816374762615,
    "liquidity20": 83895947.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.10795454545454541,
+   "pullback": 0.09641025641025636,
+   "above_settle": 0.0669693530079456,
+   "from_base": 0.06818181818181812
   },
   "breakout_conf|KOSDAQ:460470|2026-12-14": {
    "rule": "breakout_conf",
@@ -6991,7 +7091,11 @@
    "dryup": 0.5255519955344136,
    "rebreak_volume": 0.4250927225924954,
    "liquidity20": 69536822.85,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.8623024830699775,
+   "pullback": 0.463030303030303,
+   "above_settle": 0.35665914221218964,
+   "from_base": 0.35665914221218964
   },
   "breakout_conf|KOSDAQ:419080|2026-12-14": {
    "rule": "breakout_conf",
@@ -7020,7 +7124,11 @@
    "dryup": 0.9793103793791922,
    "rebreak_volume": 1.566780726888913,
    "liquidity20": 216004541.8,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 1.1833333333333331,
+   "pullback": 0.4419847328244275,
+   "above_settle": 0.414500683994528,
+   "from_base": 0.7233333333333334
   },
   "breakout_conf|KOSDAQ:045060|2026-12-14": {
    "rule": "breakout_conf",
@@ -7049,7 +7157,11 @@
    "dryup": 0.750607327046939,
    "rebreak_volume": 0.6670394693101271,
    "liquidity20": 42178906.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.07396622015142684,
+   "pullback": 0.061279826464208265,
+   "above_settle": 0.10398613518197575,
+   "from_base": 0.11298776936517174
   },
   "breakout_conf|KOSDAQ:039830|2026-12-14": {
    "rule": "breakout_conf",
@@ -7078,7 +7190,11 @@
    "dryup": 1.156167296142805,
    "rebreak_volume": 0.9631193692392659,
    "liquidity20": 2092815006.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.405128205128205,
+   "pullback": 0.18491484184914841,
+   "above_settle": 0.2156716417910447,
+   "from_base": 0.39230769230769225
   },
   "breakout_conf|KOSDAQ:065500|2026-12-14": {
    "rule": "breakout_conf",
@@ -7131,7 +7247,11 @@
    "dryup": 0.416658904558486,
    "rebreak_volume": 0.42023243647096203,
    "liquidity20": 52697614.85,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.5011600928074247,
+   "pullback": 0.2874806800618238,
+   "above_settle": 0.18438177874186557,
+   "from_base": 0.2668213457076567
   },
   "breakout_conf|KOSDAQ:110020|2026-12-14": {
    "rule": "breakout_conf",
@@ -7160,7 +7280,11 @@
    "dryup": 0.9037801742108774,
    "rebreak_volume": 1.050629797051881,
    "liquidity20": 37372805.5,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.5384615384615385,
+   "pullback": 0.23114035087719298,
+   "above_settle": 0.1409013120365088,
+   "from_base": 0.3495276653171391
   },
   "breakout_conf|KOSDAQ:204270|2026-12-14": {
    "rule": "breakout_conf",
@@ -7189,7 +7313,11 @@
    "dryup": 0.4294965495759874,
    "rebreak_volume": 0.2625766694278871,
    "liquidity20": 7204143044.0,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 1.495511669658887,
+   "pullback": 0.5086330935251799,
+   "above_settle": 0.2584187408491947,
+   "from_base": 0.5430879712746859
   },
   "breakout_conf|KOSDAQ:294570|2026-12-14": {
    "rule": "breakout_conf",
@@ -7218,7 +7346,11 @@
    "dryup": 0.6145627259908059,
    "rebreak_volume": 2.366238834441106,
    "liquidity20": 2392729633.75,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 1.4846153846153847,
+   "pullback": 0.4297213622291022,
+   "above_settle": 0.2920738327904451,
+   "from_base": 0.8307692307692307
   },
   "breakout_conf|KOSDAQ:214150|2026-12-14": {
    "rule": "breakout_conf",
@@ -7247,7 +7379,11 @@
    "dryup": 1.1080591592508997,
    "rebreak_volume": 0.597858323745299,
    "liquidity20": 8670064790.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.20384420839656037,
+   "pullback": 0.07352941176470584,
+   "above_settle": -0.0022675736961451642,
+   "from_base": 0.11279716742539203
   },
   "breakout_conf|KOSDAQ:214180|2026-12-14": {
    "rule": "breakout_conf",
@@ -7276,7 +7412,11 @@
    "dryup": 1.5212591715840997,
    "rebreak_volume": 3.846586901456923,
    "liquidity20": 1818009148.5,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.3940714908456844,
+   "pullback": 0.09505941213258284,
+   "above_settle": 0.15894955079474782,
+   "from_base": 0.46207497820401056
   },
   "breakout_conf|KOSPI:214330|2026-12-14": {
    "rule": "breakout_conf",
@@ -7305,7 +7445,11 @@
    "dryup": 0.21618298153927035,
    "rebreak_volume": 0.2810048302768164,
    "liquidity20": 280434433.0,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 3.0,
+   "pullback": 0.5095000000000001,
+   "above_settle": 0.43730886850152895,
+   "from_base": 1.8199999999999998
   },
   "breakout_conf|KOSPI:006040|2026-12-14": {
    "rule": "breakout_conf",
@@ -7334,7 +7478,11 @@
    "dryup": 1.0703005064644269,
    "rebreak_volume": 1.132940465650115,
    "liquidity20": 1682083116.25,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.31155778894472363,
+   "pullback": 0.22860791826309068,
+   "above_settle": 0.13079470198675502,
+   "from_base": 0.14405360134003353
   },
   "breakout_conf|KOSPI:003960|2026-12-14": {
    "rule": "breakout_conf",
@@ -7363,7 +7511,11 @@
    "dryup": 0.30236926542752063,
    "rebreak_volume": 0.6844752536873615,
    "liquidity20": 100957688.75,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.09512195121951228,
+   "pullback": 0.057906458797327365,
+   "above_settle": 0.10165484633569744,
+   "from_base": 0.13658536585365844
   },
   "breakout_conf|KOSPI:009320|2026-12-14": {
    "rule": "breakout_conf",
@@ -7392,7 +7544,11 @@
    "dryup": 0.4987205563068458,
    "rebreak_volume": 0.8315974160490969,
    "liquidity20": 58920272.95,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.20023014959723828,
+   "pullback": 0.15148609779482258,
+   "above_settle": 0.09604519774011289,
+   "from_base": 0.1162255466052935
   },
   "breakout_conf|KOSPI:484870|2026-12-14": {
    "rule": "breakout_conf",
@@ -7421,7 +7577,11 @@
    "dryup": 0.6668951546281048,
    "rebreak_volume": 0.8634908596864772,
    "liquidity20": 1422907135.75,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.3420289855072465,
+   "pullback": 0.10943124550035999,
+   "above_settle": -0.0808407437348424,
+   "from_base": 0.09855072463768111
   },
   "breakout_conf|KOSPI:006490|2026-12-14": {
    "rule": "breakout_conf",
@@ -7474,7 +7634,11 @@
    "dryup": 0.6651025827461146,
    "rebreak_volume": 1.0464736598609559,
    "liquidity20": 7198865573.75,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.23190789473684204,
+   "pullback": 0.10814419225634175,
+   "above_settle": 0.026946107784431073,
+   "from_base": 0.12828947368421062
   },
   "breakout_conf|KOSPI:091810|2026-12-14": {
    "rule": "breakout_conf",
@@ -7503,7 +7667,11 @@
    "dryup": 0.6785797875893077,
    "rebreak_volume": 1.296685972694016,
    "liquidity20": 540661699.4,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 5.683569979716024,
+   "pullback": 0.3933232169954477,
+   "above_settle": 0.3506753376688345,
+   "from_base": 4.476673427991886
   },
   "breakout_conf|KOSPI:071090|2026-12-14": {
    "rule": "breakout_conf",
@@ -7532,7 +7700,11 @@
    "dryup": 0.09908965298645361,
    "rebreak_volume": 0.08931461348685125,
    "liquidity20": 663021514.35,
-   "earnings_accel": true
+   "earnings_accel": true,
+   "pop": 0.18297872340425525,
+   "pullback": 0.07913669064748197,
+   "above_settle": 0.052734375,
+   "from_base": 0.14680851063829792
   },
   "breakout_conf|KOSPI:025540|2026-12-14": {
    "rule": "breakout_conf",
@@ -7561,7 +7733,11 @@
    "dryup": 0.9168883507466332,
    "rebreak_volume": 1.235573756346348,
    "liquidity20": 1355369952.5,
-   "earnings_accel": false
+   "earnings_accel": false,
+   "pop": 0.1831683168316831,
+   "pullback": 0.06903765690376573,
+   "above_settle": 0.12808988764044948,
+   "from_base": 0.24257425742574257
   },
   "breakout_conf|KOSDAQ:475040|2026-12-14": {
    "rule": "breakout_conf",
@@ -7588,7 +7764,7 @@
    "earnings_accel": true
   }
  },
- "checked_at_utc": "2026-12-15T01:37:55.654168+00:00",
+ "checked_at_utc": "2026-12-15T03:58:46.315713+00:00",
  "data_through": "2026-12-14",
  "entry_count": 203,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",

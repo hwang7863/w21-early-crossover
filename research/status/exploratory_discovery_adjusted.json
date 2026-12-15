@@ -7,8 +7,10 @@
   "mean_net": 0.006574102665416843
  },
  "holdout_base": {
-  "n": 4567,
-  "mean_net": -0.08333880215938388
+  "n": 120994,
+  "mean_net": -0.004766497487171562,
+  "first": "2022-08-26",
+  "last": "2026-11-20"
  },
  "alpha": 0.016666666666666666,
  "quintile_cuts": {
@@ -170,7 +172,19 @@
      }
     ]
    },
-   "holdout": {
+   "description": [
+    {
+     "feature": "slope_20w",
+     "low": -0.016447014053948217,
+     "high": null
+    },
+    {
+     "feature": "volatility",
+     "low": null,
+     "high": 0.030719569004857512
+    }
+   ],
+   "holdout_first_run_partial": {
     "n": 758,
     "weeks": 12,
     "mean_net": -0.07346433341273652,
@@ -212,19 +226,69 @@
      }
     ]
    },
-   "passes": false,
-   "description": [
-    {
-     "feature": "slope_20w",
-     "low": -0.016447014053948217,
-     "high": null
+   "holdout": {
+    "n": 29285,
+    "weeks": 222,
+    "mean_net": 0.00880191122140644,
+    "mean_excess": 0.008370204832244692,
+    "hit_rate": 0.4611234420351716,
+    "p_block": 0.0004997501249375312,
+    "by_year": {
+     "2022": {
+      "n": 1642,
+      "mean_net": -0.01510585279399892,
+      "mean_excess": 0.010723020204138655
+     },
+     "2023": {
+      "n": 9978,
+      "mean_net": 0.0028977257327941724,
+      "mean_excess": 0.004745467578910762
+     },
+     "2024": {
+      "n": 7734,
+      "mean_net": -0.005206309156885963,
+      "mean_excess": 0.009285300613089142
+     },
+     "2025": {
+      "n": 7632,
+      "mean_net": 0.032983041794784194,
+      "mean_excess": 0.0106725503590596
+     },
+     "2026": {
+      "n": 2299,
+      "mean_net": 0.018352889554752793,
+      "mean_excess": 0.011700110723246743
+     }
     },
-    {
-     "feature": "volatility",
-     "low": null,
-     "high": 0.030719569004857512
-    }
-   ]
+    "recent": [
+     {
+      "name": "KT",
+      "week": "2026-11-13",
+      "net": -0.11837917485265237
+     },
+     {
+      "name": "미스토홀딩스",
+      "week": "2026-11-13",
+      "net": -0.18263087248322152
+     },
+     {
+      "name": "아모레퍼시픽",
+      "week": "2026-11-13",
+      "net": 0.19999999999999996
+     },
+     {
+      "name": "KB금융",
+      "week": "2026-11-13",
+      "net": -0.09394882860665843
+     },
+     {
+      "name": "오스코텍",
+      "week": "2026-11-20",
+      "net": 0.19999999999999996
+     }
+    ]
+   },
+   "passes": true
   },
   {
    "rule": [
@@ -298,7 +362,19 @@
      }
     ]
    },
-   "holdout": {
+   "description": [
+    {
+     "feature": "close_vs_20w",
+     "low": 0.028440832910106684,
+     "high": null
+    },
+    {
+     "feature": "volatility",
+     "low": null,
+     "high": 0.030719569004857512
+    }
+   ],
+   "holdout_first_run_partial": {
     "n": 418,
     "weeks": 12,
     "mean_net": -0.07189454683710922,
@@ -340,19 +416,69 @@
      }
     ]
    },
-   "passes": false,
-   "description": [
-    {
-     "feature": "close_vs_20w",
-     "low": 0.028440832910106684,
-     "high": null
+   "holdout": {
+    "n": 18091,
+    "weeks": 221,
+    "mean_net": 0.008071448583992577,
+    "mean_excess": 0.00824141925140482,
+    "hit_rate": 0.45774141838483223,
+    "p_block": 0.0004997501249375312,
+    "by_year": {
+     "2022": {
+      "n": 972,
+      "mean_net": -0.018267848747234135,
+      "mean_excess": 0.008770028555893993
+     },
+     "2023": {
+      "n": 6030,
+      "mean_net": 0.00417831948562572,
+      "mean_excess": 0.0068004839788092285
+     },
+     "2024": {
+      "n": 4434,
+      "mean_net": -0.007419243763107277,
+      "mean_excess": 0.006888786982163502
+     },
+     "2025": {
+      "n": 5098,
+      "mean_net": 0.029954925014207042,
+      "mean_excess": 0.010654641672882176
+     },
+     "2026": {
+      "n": 1557,
+      "mean_net": 0.012054192639812682,
+      "mean_excess": 0.009442443674598391
+     }
     },
-    {
-     "feature": "volatility",
-     "low": null,
-     "high": 0.030719569004857512
-    }
-   ]
+    "recent": [
+     {
+      "name": "코웨이",
+      "week": "2026-11-06",
+      "net": -0.10992727272727276
+     },
+     {
+      "name": "LG유플러스",
+      "week": "2026-11-06",
+      "net": -0.1116071428571428
+     },
+     {
+      "name": "메리츠금융지주",
+      "week": "2026-11-06",
+      "net": -0.12258414360508607
+     },
+     {
+      "name": "아시아나IDT",
+      "week": "2026-11-06",
+      "net": 0.4418246235606733
+     },
+     {
+      "name": "삼성에스디에스",
+      "week": "2026-11-13",
+      "net": -0.15045550847457634
+     }
+    ]
+   },
+   "passes": true
   },
   {
    "rule": [
@@ -426,7 +552,19 @@
      }
     ]
    },
-   "holdout": {
+   "description": [
+    {
+     "feature": "r26",
+     "low": -0.07863501483679525,
+     "high": null
+    },
+    {
+     "feature": "volatility",
+     "low": null,
+     "high": 0.030719569004857512
+    }
+   ],
+   "holdout_first_run_partial": {
     "n": 898,
     "weeks": 12,
     "mean_net": -0.07513505957627431,
@@ -468,20 +606,72 @@
      }
     ]
    },
-   "passes": false,
-   "description": [
-    {
-     "feature": "r26",
-     "low": -0.07863501483679525,
-     "high": null
+   "holdout": {
+    "n": 28550,
+    "weeks": 221,
+    "mean_net": 0.007410467365507897,
+    "mean_excess": 0.007515090698244502,
+    "hit_rate": 0.4578283712784588,
+    "p_block": 0.0004997501249375312,
+    "by_year": {
+     "2022": {
+      "n": 1523,
+      "mean_net": -0.019497134872005082,
+      "mean_excess": 0.00807347613428158
+     },
+     "2023": {
+      "n": 9809,
+      "mean_net": 0.0012068627441519362,
+      "mean_excess": 0.003943877713034917
+     },
+     "2024": {
+      "n": 7346,
+      "mean_net": -0.004898686614842478,
+      "mean_excess": 0.009265212490436405
+     },
+     "2025": {
+      "n": 7619,
+      "mean_net": 0.030546388471585202,
+      "mean_excess": 0.009074670029396898
+     },
+     "2026": {
+      "n": 2253,
+      "mean_net": 0.014504075075700413,
+      "mean_excess": 0.011705404743226537
+     }
     },
-    {
-     "feature": "volatility",
-     "low": null,
-     "high": 0.030719569004857512
-    }
-   ]
+    "recent": [
+     {
+      "name": "아시아나IDT",
+      "week": "2026-11-06",
+      "net": 0.4418246235606733
+     },
+     {
+      "name": "삼성에스디에스",
+      "week": "2026-11-13",
+      "net": -0.15045550847457634
+     },
+     {
+      "name": "미스토홀딩스",
+      "week": "2026-11-13",
+      "net": -0.18263087248322152
+     },
+     {
+      "name": "아모레퍼시픽",
+      "week": "2026-11-13",
+      "net": 0.19999999999999996
+     },
+     {
+      "name": "KB금융",
+      "week": "2026-11-13",
+      "net": -0.09394882860665843
+     }
+    ]
+   },
+   "passes": true
   }
  ],
- "warning": "Discovery on 2020-22 only; 2022-26 used once. 2022-26 was inspected in earlier studies of other rules. Not a recommendation."
+ "warning": "Discovery on 2020-22 only; 2022-26 used once. 2022-26 was inspected in earlier studies of other rules. Not a recommendation.",
+ "holdout_rerun_utc": "2026-12-15T14:41:56.239838+00:00",
+ "correction": "First holdout covered only 2022-08..10 (loader bug); rules and cuts unchanged; full holdout re-evaluated once."
 }

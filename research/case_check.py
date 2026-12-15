@@ -27,9 +27,9 @@ def main():
     fired={i:p for i,p,_ in patterns(wb)}
     out=[]
     for i,x in enumerate(wb):
-        if str(x["week"])<"2026-07-01":continue
+        if str(x["week"])<os.environ.get("CASE_FROM","2025-01-01"):continue
         f=weekly_fields(wb,i) or {}
-        out.append(dict(week=str(x["week"]),close=x["close"],turnover_bn=round(x["turnover"]/1e9,1),pattern=fired.get(i),
+        out.append(dict(week=str(x["week"]),high=x["high"],low=x["low"],close=x["close"],turnover_bn=round(x["turnover"]/1e9,1),pattern=fired.get(i),
             extension=round(f["extension"],3) if f else None,rest_depth=round(f["rest_depth"],3) if f else None,
             history_weeks=i+1,**(parts(wb,i) if i>=68 else {})))
     Path("research/status/case_check.json").write_text(json.dumps(dict(name=name,code=code,data_through=str(asof),first_week=str(wb[0]["week"]),loaded_weeks=len(wb),

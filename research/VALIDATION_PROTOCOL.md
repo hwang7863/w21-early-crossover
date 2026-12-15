@@ -291,3 +291,16 @@ our price history for this code starts 2025-06-20, so the pattern (needs 68 week
 pattern cannot see stocks with short history; (2) the owner's preferred point already measured +34% above the 8-week
 rest low, so a 30% "late" cut would have excluded it — no extension threshold is registered; the briefing shows the
 number without a label; (3) that point was illiquid. One hindsight example; proves nothing.
+
+### 2026-12-15 — owner correction: "late" means measured from the first rise and settle, not from an 8-week low
+Owner: his criterion is literally "rose once, then settled back down" (the 2026-12-13 pattern: ran, rested, re-breaks).
+The 8-week rest low used above mixes the pre-rise base into the rest. Forward log adds, frozen now, for pending entries
+(weekly bars up to the signal week i):
+  pop           highest high from the base week to i-1 / base - 1, base = lowest weekly low of weeks i-25..i
+  pullback      1 - lowest low from the peak week to i-1 / peak
+  above_settle  close of week i / that settle low - 1
+  from_base     close of week i / base - 1
+지씨지놈 with these (raw weekly): 2026-09-04 (owner's point) pop +48%, pullback 15%, above_settle +8%, from_base +34%;
+2026-12-11 (rule signal) pop +192%, pullback 18%, above_settle +8%, from_base +158%. The distance from the settle low is
+the same; what separates the owner's point is the size of the rise before it (first rise vs a second, much larger one).
+No threshold is registered; the 30% "late" remark above is withdrawn. Tested only after 30+ closed entries.

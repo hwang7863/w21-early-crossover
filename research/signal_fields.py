@@ -48,3 +48,14 @@ def earnings_accel(records,code,asof):
         g1,g0=yoy((y,qq)),yoy(prev(y,qq))
         return None if g1 is None or g0 is None else g1>g0
     return None
+
+def pop_settle(b,i):
+    """Owner's 'rose once, then settled back' measured at week i (definitions frozen 2026-12-15):
+    base = lowest weekly low of weeks i-25..i; peak = highest high from the base week to week i-1;
+    settle_low = lowest low from the peak week to week i-1."""
+    if i is None or i<25:return {}
+    lo=min(range(i-25,i+1),key=lambda k:b[k]["low"]);base=b[lo]["low"]
+    if lo>=i or not base:return {}
+    p=max(range(lo,i),key=lambda k:b[k]["high"]);peak=b[p]["high"]
+    settle=min(b[k]["low"] for k in range(p,i))
+    return dict(pop=peak/base-1,pullback=1-settle/peak,above_settle=b[i]["close"]/settle-1,from_base=b[i]["close"]/base-1)

@@ -356,3 +356,6 @@ loader for 2019-22 had changed exploratory_events' START/END, and the holdout lo
 rules (each: low 60-session volatility <= 3.07% daily, plus 20w line slope >= -1.6% over 4 weeks, or close >= 2.8% above
 the 20w line, or 26-week return >= -7.9%) and their cut values stay exactly as discovered. They are re-evaluated once on
 the full 2022-08..2026-11 holdout (--holdout-only). The partial result is kept in the file as holdout_first_run_partial.
+Result (execution_audit_adjusted.json): entries opening >= 5% above the previous close are 3.1% (2022-26) and 2.3%
+(2020-22) of trades; none at the daily limit; removing gaps over 10% or 20% moves the mean net by <= 0.05%p
+(2022-26 -0.07% -> -0.09%; 2020-22 +1.51% -> +1.47%). Entry-price realism does not change the conclusions.

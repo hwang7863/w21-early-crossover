@@ -1,8 +1,19 @@
 {
- "checked_at_utc": "2026-12-15T01:35:02.669500+00:00",
+ "checked_at_utc": "2026-12-15T01:38:31.239313+00:00",
  "data_through": "2026-12-14",
  "holdings": [],
  "candidates_this_week": [
+  {
+   "name": "지씨지놈",
+   "code": "KOSDAQ:340450",
+   "signal_week": "2026-12-11",
+   "kind": "middle",
+   "attention": false,
+   "earnings": "improving",
+   "leader_attention": false,
+   "liquidity20": 7152240439.5,
+   "priority": 1
+  },
   {
    "name": "매커스",
    "code": "KOSDAQ:093520",
@@ -10,7 +21,9 @@
    "kind": "leader",
    "attention": false,
    "earnings": "improving",
-   "leader_attention": false
+   "leader_attention": false,
+   "liquidity20": 936972758.75,
+   "priority": 2
   },
   {
    "name": "이엘씨",
@@ -19,7 +32,9 @@
    "kind": "middle",
    "attention": false,
    "earnings": "improving",
-   "leader_attention": false
+   "leader_attention": false,
+   "liquidity20": 456369261.75,
+   "priority": 2
   },
   {
    "name": "나래나노텍",
@@ -28,16 +43,9 @@
    "kind": "middle",
    "attention": false,
    "earnings": "improving",
-   "leader_attention": false
-  },
-  {
-   "name": "지씨지놈",
-   "code": "KOSDAQ:340450",
-   "signal_week": "2026-12-11",
-   "kind": "middle",
-   "attention": false,
-   "earnings": "improving",
-   "leader_attention": false
+   "leader_attention": false,
+   "liquidity20": 67647335.75,
+   "priority": 2
   },
   {
    "name": "동아지질",
@@ -46,7 +54,9 @@
    "kind": null,
    "attention": false,
    "earnings": "not_improving",
-   "leader_attention": false
+   "leader_attention": false,
+   "liquidity20": 226517295.75,
+   "priority": 2
   }
  ],
  "market_now": {
@@ -62,6 +72,17 @@
    "M5": true,
    "caution": true
   }
+ },
+ "freshness": {
+  "data_through": "2026-12-14",
+  "missing_weekdays": 0,
+  "ok": true
+ },
+ "scorecard": {
+  "rule": "uptrend_rebreak",
+  "policy": "t20_w10",
+  "closed": 0,
+  "minimum": 30
  },
  "warning": "Decision support from the owner's unproven rules; raw prices through the last close; no orders are placed."
 }

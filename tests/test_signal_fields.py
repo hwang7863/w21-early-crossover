@@ -26,3 +26,16 @@ class T(unittest.TestCase):
         recs[-1]=r(2026,3,20,"20261201")   # not yet available -> latest is 2026Q2, prior 2026Q1 missing
         self.assertIsNone(earnings_accel(recs,"1","20260201"))
         self.assertFalse(earnings_accel([r(2025,2,10),r(2025,3,10),r(2026,2,20),r(2026,3,11)],"1","20260201"))
+
+class PopSettle(unittest.TestCase):
+    def test_owner_case(self):
+        from research.signal_fields import pop_settle
+        b=[dict(high=110,low=100,close=105) for _ in range(30)]
+        b[25]=dict(high=120,low=80,close=90)     # base 80
+        b[27]=dict(high=130,low=110,close=125)   # first rise, peak 130
+        b[28]=dict(high=125,low=104,close=106)   # settles to 104
+        b[29]=dict(high=118,low=108,close=117)   # re-break week
+        f=pop_settle(b,29)
+        self.assertAlmostEqual(f["pop"],130/80-1);self.assertAlmostEqual(f["pullback"],1-104/130)
+        self.assertAlmostEqual(f["above_settle"],117/104-1);self.assertAlmostEqual(f["from_base"],117/80-1)
+        self.assertEqual(pop_settle(b,10),{})

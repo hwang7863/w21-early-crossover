@@ -255,3 +255,18 @@ resamples): p = share of resampled mean differences <= 0.
 The base pattern "beats" a control if the mean difference > 0 with p < 0.05 in BOTH windows. Matched is the judged
 control; trend_only is reported as a separate question (does the 5w/10w re-break timing add anything over the trend).
 Also reported: how many signals the universe filter removed, and results by year.
+
+### 2026-12-15 — forward log: extra attributes frozen now (recorded at signal time, used by no rule)
+From the audit's practitioner review; recorded for every new pending entry so live results can test them later. Weekly
+bars of the stock up to the signal week i (breakout signals: the last completed week before the signal day):
+  rs_pct            percentile (0-100) within its market of 2 x (126-session return) + (252-session return) at the last
+                    session on or before the signal date, among stocks with 253+ sessions
+  extension         signal-week close / lowest low of weeks i-8..i-1 - 1
+  rest_depth        (highest high - lowest low) / highest high over weeks i-8..i-1
+  tight3            highest / lowest of the weekly closes of weeks i-2..i - 1
+  dryup             mean turnover of weeks i-3..i-1 / mean turnover of weeks i-23..i-4
+  rebreak_volume    turnover of week i / mean turnover of weeks i-10..i-1
+  liquidity20       mean daily turnover of the 20 sessions up to the signal date (KRW)
+  earnings_accel    consolidated (else separate) standalone-quarter operating profit, values available by the signal
+                    date: YoY growth of the latest quarter > YoY growth of the quarter before (None if not computable)
+None where history is too short. Not used for grading until 30+ closed entries exist.

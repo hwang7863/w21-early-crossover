@@ -44,6 +44,22 @@ def state_on(series,day):
     days,st,_=series;i=bisect_right(days,day)-1
     return st[i] if i>=0 else None
 
+def add_signal_fields(log,by,calendar,wb,records):
+    """Frozen 2026-12-15 extra attributes for new pending entries (no rule uses them)."""
+    from .signal_fields import rs_table,weekly_fields,liquidity20,earnings_accel
+    todo=[e for e in log["entries"].values() if e.get("status")=="pending" and "rs_pct" not in e]
+    tables={}
+    for e in todo:
+        d=date.fromisoformat(e["signal_date"])
+        if d not in tables:tables[d]=rs_table(by,calendar,d)
+        b=wb.get(e["code"],[])
+        w=week_end(d)-timedelta(days=7) if e["rule"]=="breakout_conf" else week_end(d)
+        i=next((k for k,x in enumerate(b) if x["week"]==w),None)
+        e["rs_pct"]=tables[d].get(e["code"])
+        e.update(weekly_fields(b,i))
+        e["liquidity20"]=liquidity20(by.get(e["code"],[]),d)
+        e["earnings_accel"]=earnings_accel(records,e["code"].split(":")[1],d.strftime("%Y%m%d"))
+
 def key(e):return f'{e["rule"]}|{e["code"]}|{e["signal_date"]}'
 
 def new_signals(rows,calendar,names,membership,start=START,look=None):
@@ -111,7 +127,8 @@ def main():
     now=datetime.now(timezone.utc).isoformat();added=0
     from . import dart_multi
     from .exploratory_earnings import earnings_lookup
-    look=earnings_lookup(dart_multi.build(dart_multi.load())[0])
+    records=dart_multi.build(dart_multi.load())[0]
+    look=earnings_lookup(records)
     for e in new_signals(rows,calendar,names,membership,look=look):
         k=key(e)
         if k not in log["entries"]:
@@ -143,6 +160,7 @@ def main():
                 x=state_on(st,date.fromisoformat(e["signal_date"]))
                 if x:e["market_m3"],e["market_m5"]=x["M3"],x["M5"]
     log["market_now"]={m:v for m,v in market_now.items() if m!="_series"}
+    add_signal_fields(log,by,calendar,wb,records)
     for e in log["entries"].values():
         if e.get("status") in ("closed","not_filled"):continue
         s=sorted(by.get(e["code"],[]),key=lambda x:x["date"])

@@ -270,3 +270,15 @@ bars of the stock up to the signal week i (breakout signals: the last completed 
   earnings_accel    consolidated (else separate) standalone-quarter operating profit, values available by the signal
                     date: YoY growth of the latest quarter > YoY growth of the quarter before (None if not computable)
 None where history is too short. Not used for grading until 30+ closed entries exist.
+
+### 2026-12-15 — result: fair re-test of the base pattern (uptrend_rebreak) — NOT PASSED
+research/status/exploratory_fair_adjusted.json (run 2026-12-15 01:44 UTC). Universe: common shares, 20-session turnover
+>= 3bn KRW (removed 672-739 signals per window). Mean net / difference vs control / week-block p:
+  2022-08..2026-11  w10: mean -0.07%; matched +0.87%p p 0.064; trend_only -0.30%p p 0.73
+                    w7 : mean -0.20%; matched +0.77%p p 0.071; trend_only -0.30%p p 0.73
+  2020-04..2022-07  w10: mean +1.51%; matched +0.95%p p 0.031; trend_only +0.88%p p 0.058
+                    w7 : mean +1.38%; matched +1.07%p p 0.019; trend_only +0.81%p p 0.054
+Verdict: no policy/control passes in both windows. In liquid stocks the 2022-26 mean is about zero, and versus the same
+trend without that week's re-break the signal adds nothing (2022-26) or is not significant (2020-22). The earlier R3 pass
+is therefore not robust to a liquidity floor, matched volatility/turnover controls and week clustering. Best reading: the
+re-break week itself is not shown to add an edge beyond being in an uptrend. Forward log continues unchanged.

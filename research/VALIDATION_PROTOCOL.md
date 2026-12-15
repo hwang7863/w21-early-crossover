@@ -232,3 +232,26 @@ one-year success 75%, random portfolios median x0.98 (p 0.010) -> passes there; 
 N10 x1.38, one-year success 47%, random portfolios median x1.50 and success 68% -> fails (worse than random in a rising
 market). Splitting lowered max drawdown in both windows (N1 55-59% -> N10 24-32%). Equal-weight index: 2020-22 KOSDAQ +52%,
 KOSPI +62%; 2022-26 KOSDAQ -14%, KOSPI +20%. No rule change.
+
+### 2026-12-15 — three-reviewer audit; owner drops the multi-position work
+An audit (validation, practitioner, risk) found: timing clean; filter failures robust; the base-pattern edge may be
+volatility/size (random pool included SPACs, preferreds, illiquid names) and its p-value is overstated by week
+clustering; and a deviation from the 2026-12-15 registration: portfolio and sequential tie-breaks used absolute weekly
+turnover (exploratory_pullback.py surge = weekly turnover), not a surge ratio, so N1/N5/N10 path results are confounded.
+Owner decision (2026-12-15): drop the multi-position ("splitting") line of research; its results stay as recorded, with
+this caveat.
+
+### 2026-12-15 — PRE-REGISTERED: fair re-test of the base pattern (written before any result)
+research/exploratory_fair.py. uptrend_rebreak signals in both windows (2020-04..2022-07, 2022-08..2026-11), existing exit
+(+20% / 30 sessions / weekly -10% judged, -7% shown), cost 0.5%.
+Universe for signals AND controls: common shares only (code ending in 0, name without 스팩), 20-session average turnover
+before entry >= 3bn KRW. Controls, drawn per signal from the same market on the same entry day, 20 draws each:
+  matched     same decile of 60-session daily-return volatility AND same decile of 20-session average turnover
+              (deciles among that day's eligible stocks; if the cell is empty, same volatility decile only)
+  trend_only  stocks meeting the trend part of the pattern at the same week (60w line up over 8 weeks, 20w above 60w,
+              close above 60w) but without that week's signal
+Per trade, difference = actual net - mean of its 20 control nets. Significance by bootstrapping signal WEEKS (2,000
+resamples): p = share of resampled mean differences <= 0.
+The base pattern "beats" a control if the mean difference > 0 with p < 0.05 in BOTH windows. Matched is the judged
+control; trend_only is reported as a separate question (does the 5w/10w re-break timing add anything over the trend).
+Also reported: how many signals the universe filter removed, and results by year.

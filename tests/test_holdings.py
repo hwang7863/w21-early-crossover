@@ -39,3 +39,17 @@ class TestHoldings(unittest.TestCase):
             "c":dict(rule="uptrend_rebreak",code="C",signal_date="2026-12-04",kind="leader",attention=True,earnings="improving")})
         c=candidates(log,date(2026,12,14));self.assertEqual([x["code"] for x in c],["B","A"])
 if __name__=="__main__":unittest.main()
+
+class FreshScore(unittest.TestCase):
+    def test_freshness(self):
+        from datetime import datetime,date
+        from research.holdings_check import freshness
+        self.assertTrue(freshness(date(2026,12,11),datetime(2026,12,14,10,0))["ok"])        # Monday morning, Friday data
+        self.assertEqual(freshness(date(2026,12,11),datetime(2026,12,15,10,0))["missing_weekdays"],1)
+        self.assertEqual(freshness(date(2026,12,11),datetime(2026,12,15,20,0))["missing_weekdays"],2)
+    def test_scorecard(self):
+        from research.holdings_check import scorecard
+        e=lambda n:dict(rule="uptrend_rebreak",status="closed",outcomes={"t20_w10":dict(status="measured",net=n)})
+        log={"entries":{str(i):e(0.1 if i%2 else -0.05) for i in range(30)}}
+        s=scorecard(log);self.assertEqual(s["closed"],30);self.assertAlmostEqual(s["hit_rate"],0.5);self.assertAlmostEqual(s["mean_net"],0.025)
+        self.assertNotIn("hit_rate",scorecard({"entries":{"a":e(0.1)}}))

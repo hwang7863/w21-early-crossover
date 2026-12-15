@@ -24,7 +24,7 @@ jobs:
         run: python3 -m pip install --quiet numpy
       - name: Discovery
         timeout-minutes: 290
-        run: python3 -u -m research.exploratory_discovery
+        run: python3 -u -m research.exploratory_discovery --holdout-only
       - name: Publish private report
         if: ${{ !cancelled() }}
         run: |

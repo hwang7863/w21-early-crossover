@@ -140,7 +140,10 @@ def main():
     for c in chosen:c["train"]=evaluate(train,c["rule"],cuts)
     base_train=dict(n=len(train),mean_net=mean(r["net"] for r in train))
     del train
-    b=load();test=sample(b[0],b[1],b[2],"2022-08-01","2026-11-30");del b
+    from . import exploratory_events as ev
+    from datetime import date as _d
+    ev.START,ev.END,ev.LAST=_d(2021,6,1),_d(2026,11,30),_d(2026,11,30)   # undo the discovery loader's window
+    b=ev.load();test=sample(b[0],b[1],b[2],"2022-08-01","2026-11-30");del b
     alpha=.05/TOP
     for c in chosen:
         c["holdout"]=h=evaluate(test,c["rule"],cuts)
@@ -152,4 +155,26 @@ def main():
         warning="Discovery on 2020-22 only; 2022-26 used once. 2022-26 was inspected in earlier studies of other rules. Not a recommendation.")
     Path("research/status/exploratory_discovery_adjusted.json").write_text(json.dumps(report,ensure_ascii=False,default=str,indent=1)+"\n")
     print(json.dumps([dict(d=c["description"],tr=c["train"]["mean_excess"],ho=c["holdout"],ok=c["passes"]) for c in chosen],ensure_ascii=False,default=str)[:3000])
-if __name__=="__main__":main()
+def holdout_only():
+    """Correction (2026-12-15): the first run's holdout loaded only 2022-08..10, because the discovery loader had moved
+    exploratory_events' window globals. Re-evaluate the FROZEN rules and cuts from that run on the full holdout."""
+    import os
+    from . import exploratory_events as ev
+    from datetime import date as _d
+    path=Path("research/status/exploratory_discovery_adjusted.json");rep=json.loads(path.read_text())
+    ev.START,ev.END,ev.LAST=_d(2021,6,1),_d(2026,11,30),_d(2026,11,30)
+    b=ev.load();test=sample(b[0],b[1],b[2],"2022-08-01","2026-11-30");del b
+    alpha=.05/TOP;cuts=rep["quintile_cuts"]
+    for c in rep["rules"]:
+        c["holdout_first_run_partial"]=c.pop("holdout");c.pop("passes",None)
+        c["holdout"]=h=evaluate(test,c["rule"],cuts)
+        c["passes"]=bool(h.get("n") and h["mean_net"]>0 and h["mean_excess"]>0 and h["p_block"]<alpha)
+    rep["holdout_base"]=dict(n=len(test),mean_net=mean(r["net"] for r in test),first=min(r["week"] for r in test),last=max(r["week"] for r in test))
+    rep["holdout_rerun_utc"]=datetime.now(timezone.utc).isoformat()
+    rep["correction"]="First holdout covered only 2022-08..10 (loader bug); rules and cuts unchanged; full holdout re-evaluated once."
+    path.write_text(json.dumps(rep,ensure_ascii=False,default=str,indent=1)+"\n")
+    print(json.dumps([dict(d=c["description"],ho={k:c["holdout"].get(k) for k in ("n","mean_net","mean_excess","p_block")},ok=c["passes"]) for c in rep["rules"]],ensure_ascii=False,default=str))
+
+if __name__=="__main__":
+    import sys
+    holdout_only() if "--holdout-only" in sys.argv else main()

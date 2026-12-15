@@ -227,3 +227,8 @@ Baseline: the same portfolio rules on random stocks of the same market entered o
 200 repetitions; reference: equal-weight index held.
 Success for N = 10 (and separately N = 5) = in BOTH windows: (a) final multiple above 95% of the random portfolios,
 (b) one-year success rate above the random portfolios' median and above 60%. Anything less is "not proven".
+Result (2026-12-15): NOT proven for N=5 or N=10 (both stops). 2022-08..2026-11 (w10): N10 x1.93, max drawdown 24%,
+one-year success 75%, random portfolios median x0.98 (p 0.010) -> passes there; N5 x1.58 (p 0.060). 2020-04..2022-07 (w10):
+N10 x1.38, one-year success 47%, random portfolios median x1.50 and success 68% -> fails (worse than random in a rising
+market). Splitting lowered max drawdown in both windows (N1 55-59% -> N10 24-32%). Equal-weight index: 2020-22 KOSDAQ +52%,
+KOSPI +62%; 2022-26 KOSDAQ -14%, KOSPI +20%. No rule change.

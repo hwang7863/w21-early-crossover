@@ -317,3 +317,17 @@ i-25..i-3; peak after it up to i-1 with 30% <= pop <= 100%; >= 2 weeks since the
 and keeping at least half of the rise; 8-week cooldown. PASS if in BOTH windows mean net > 0 and it beats matched
 controls (block p < 0.05). The 30-100% limits come from one owner example (지씨지놈, pop 48% in 2026-09) and are fixed now.
 Caveat: both windows were inspected before, so a pass means "promising", confirmed only by the forward log.
+
+### 2026-12-15 — result: owner's "rose once, then settled" — NEITHER TEST PASSED
+research/status/exploratory_first_rise_adjusted.json. Pop thirds of uptrend_rebreak (cuts ~74% and ~130% in both windows).
+Mean net / difference vs matched controls (block p), weekly -10%:
+                     2022-08..2026-11              2020-04..2022-07
+  low  (<74%)        +0.7% / -0.0%p (0.50)         +2.1% / +1.3%p (0.04)
+  mid  (74-130%)     +0.5% / +2.3%p (0.01)         +2.3% / +1.9%p (0.007)
+  high (>=130%)      -1.4% / +0.3%p (0.36)         +0.1% / -0.4%p (0.66)
+  first_rise_settle  -0.6% / -1.3%p (0.87), n 220  +3.2% / +0.5%p (0.25), n 352
+Test 1 fails (low third does not beat controls in 2022-26); test 2 fails in both windows. first_rise_settle did not fire
+on 지씨지놈 in 2026-09: the 5w line likely never fell below the 10w line during that rest, so the cross trigger misses the
+owner's point (a translation error in the trigger, recorded, not re-tuned).
+Observed, NOT pre-registered (hypothesis for the forward log only): the highest-rise third was the worst group in both
+windows, and the middle third beat its controls in both (w7 p 0.004 / 0.002). Pop is already a forward-log field.

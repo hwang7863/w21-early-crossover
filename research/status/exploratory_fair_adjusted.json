@@ -1,0 +1,248 @@
+{
+ "checked_at_utc": "2026-12-15T01:44:36.477961+00:00",
+ "status": "pre_registered_in_sample",
+ "liquidity_floor_krw": 3000000000.0,
+ "draws": 20,
+ "bootstrap": 2000,
+ "windows": {
+  "2022-08..2026-11": {
+   "t20_w10": {
+    "signals": 979,
+    "removed_by_universe": 738,
+    "mean": -0.0006676220395403205,
+    "matched": {
+     "n": 978,
+     "weeks": 188,
+     "control_mean": -0.009455406566938525,
+     "mean_difference": 0.008713536788434804,
+     "p_block": 0.063968015992004,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 19,
+       "mean_difference": -0.007016130056770548
+      },
+      "2023": {
+       "n": 209,
+       "mean_difference": 0.012333758057558564
+      },
+      "2024": {
+       "n": 174,
+       "mean_difference": 0.026713378987821588
+      },
+      "2025": {
+       "n": 253,
+       "mean_difference": 0.005675777477784829
+      },
+      "2026": {
+       "n": 323,
+       "mean_difference": -2.077284712811035e-05
+      }
+     }
+    },
+    "trend_only": {
+     "n": 979,
+     "weeks": 188,
+     "control_mean": 0.0023671508125970944,
+     "mean_difference": -0.0030347728521374147,
+     "p_block": 0.7271364317841079,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 19,
+       "mean_difference": 0.0002928623271609052
+      },
+      "2023": {
+       "n": 209,
+       "mean_difference": -0.003070796658117384
+      },
+      "2024": {
+       "n": 174,
+       "mean_difference": 0.008813079222220428
+      },
+      "2025": {
+       "n": 254,
+       "mean_difference": -0.002396059421111262
+      },
+      "2026": {
+       "n": 323,
+       "mean_difference": -0.010091910825436987
+      }
+     }
+    }
+   },
+   "t20_w7": {
+    "signals": 979,
+    "removed_by_universe": 739,
+    "mean": -0.0020350146321965537,
+    "matched": {
+     "n": 978,
+     "weeks": 188,
+     "control_mean": -0.009780111286161164,
+     "mean_difference": 0.007669450763065975,
+     "p_block": 0.07096451774112944,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 19,
+       "mean_difference": 0.005701502904871709
+      },
+      "2023": {
+       "n": 209,
+       "mean_difference": 0.010868886485052378
+      },
+      "2024": {
+       "n": 174,
+       "mean_difference": 0.022742945047368384
+      },
+      "2025": {
+       "n": 253,
+       "mean_difference": 0.0068824035012354685
+      },
+      "2026": {
+       "n": 323,
+       "mean_difference": -0.001788617672893678
+      }
+     }
+    },
+    "trend_only": {
+     "n": 979,
+     "weeks": 188,
+     "control_mean": 0.0009548544704784363,
+     "mean_difference": -0.00298986910267499,
+     "p_block": 0.7311344327836082,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 19,
+       "mean_difference": 0.01367959986863842
+      },
+      "2023": {
+       "n": 209,
+       "mean_difference": 0.0019680959617961245
+      },
+      "2024": {
+       "n": 174,
+       "mean_difference": 0.0016840037597069578
+      },
+      "2025": {
+       "n": 254,
+       "mean_difference": -0.00031441572020780037
+      },
+      "2026": {
+       "n": 323,
+       "mean_difference": -0.011800251908032708
+      }
+     }
+    }
+   }
+  },
+  "2020-04..2022-07": {
+   "t20_w10": {
+    "signals": 1012,
+    "removed_by_universe": 672,
+    "mean": 0.015118238958283858,
+    "matched": {
+     "n": 1012,
+     "weeks": 107,
+     "control_mean": 0.005577941494752218,
+     "mean_difference": 0.00954029746353164,
+     "p_block": 0.031484257871064465,
+     "beats": true,
+     "by_year": {
+      "2020": {
+       "n": 327,
+       "mean_difference": 0.009590197238692283
+      },
+      "2021": {
+       "n": 611,
+       "mean_difference": 0.01054438841397413
+      },
+      "2022": {
+       "n": 74,
+       "mean_difference": 0.0010292596635601402
+      }
+     }
+    },
+    "trend_only": {
+     "n": 1012,
+     "weeks": 107,
+     "control_mean": 0.006349691875308463,
+     "mean_difference": 0.008768547082975394,
+     "p_block": 0.05847076461769116,
+     "beats": false,
+     "by_year": {
+      "2020": {
+       "n": 327,
+       "mean_difference": 0.01387281033129647
+      },
+      "2021": {
+       "n": 611,
+       "mean_difference": 0.007658592175508811
+      },
+      "2022": {
+       "n": 74,
+       "mean_difference": -0.004622150670253116
+      }
+     }
+    }
+   },
+   "t20_w7": {
+    "signals": 1012,
+    "removed_by_universe": 672,
+    "mean": 0.013777747145208132,
+    "matched": {
+     "n": 1012,
+     "weeks": 107,
+     "control_mean": 0.003103751474664552,
+     "mean_difference": 0.010673995670543581,
+     "p_block": 0.01899050474762619,
+     "beats": true,
+     "by_year": {
+      "2020": {
+       "n": 327,
+       "mean_difference": 0.011746725499129019
+      },
+      "2021": {
+       "n": 611,
+       "mean_difference": 0.011082665734700866
+      },
+      "2022": {
+       "n": 74,
+       "mean_difference": 0.0025594002226038332
+      }
+     }
+    },
+    "trend_only": {
+     "n": 1012,
+     "weeks": 107,
+     "control_mean": 0.005669723426172589,
+     "mean_difference": 0.008108023719035542,
+     "p_block": 0.0544727636181909,
+     "beats": false,
+     "by_year": {
+      "2020": {
+       "n": 327,
+       "mean_difference": 0.010872144267779797
+      },
+      "2021": {
+       "n": 611,
+       "mean_difference": 0.008306926360953926
+      },
+      "2022": {
+       "n": 74,
+       "mean_difference": -0.005748691600579375
+      }
+     }
+    }
+   }
+  }
+ },
+ "verdict": {
+  "t20_w10|matched": false,
+  "t20_w10|trend_only": false,
+  "t20_w7|matched": false,
+  "t20_w7|trend_only": false
+ },
+ "warning": "In-sample; current names used to drop SPACs. Week-block bootstrap. Not a recommendation."
+}

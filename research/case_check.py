@@ -19,7 +19,7 @@ def parts(b,i):
 
 def main():
     name=os.environ.get("CASE_NAME","지씨지놈")
-    rows,calendar,names,asof,counts,quality=load_recent(weeks=90)
+    rows,calendar,names,asof,counts,quality=load_recent(weeks=int(os.environ.get("CASE_WEEKS","120")))
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
     code=next(k for k,v in names.items() if v==name)
@@ -27,7 +27,7 @@ def main():
     fired={i:p for i,p,_ in patterns(wb)}
     out=[]
     for i,x in enumerate(wb):
-        if i<68 or str(x["week"])<"2026-06-01":continue
+        if i<68 or str(x["week"])<"2026-07-01":continue
         f=weekly_fields(wb,i)
         out.append(dict(week=str(x["week"]),close=x["close"],turnover_bn=round(x["turnover"]/1e9,1),pattern=fired.get(i),
             extension=round(f["extension"],3),rest_depth=round(f["rest_depth"],3),**parts(wb,i)))

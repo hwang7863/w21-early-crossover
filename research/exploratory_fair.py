@@ -41,12 +41,12 @@ def block_p(diffs_by_week,boot=BOOT,seed=5):
         le+=tot([rng.choice(weeks) for _ in weeks])<=0
     return actual,(le+1)/(boot+1)
 
-def run_window(events,calendar,by,pos,names,keep,seed=3):
+def run_window(events,calendar,by,pos,names,keep,seed=3,pattern="uptrend_rebreak"):
     from .weekly import weekly
     from .exploratory_pullback import STOPS
     rng=random.Random(seed)
     dix={c:{x["date"]:k for k,x in enumerate(s)} for c,s in by.items()}
-    sig=[e for e in events if e["pattern"]=="uptrend_rebreak" and keep(e)]
+    sig=[e for e in events if e["pattern"]==pattern and keep(e)]
     asof=max(calendar)
     bars=weekly([x for s in by.values() for x in s],calendar,asof)
     bidx={c:{b["week"]:i for i,b in enumerate(bs)} for c,bs in bars.items()}

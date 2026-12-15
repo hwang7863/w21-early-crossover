@@ -304,3 +304,16 @@ The 8-week rest low used above mixes the pre-rise base into the rest. Forward lo
 2026-12-11 (rule signal) pop +192%, pullback 18%, above_settle +8%, from_base +158%. The distance from the settle low is
 the same; what separates the owner's point is the size of the rise before it (first rise vs a second, much larger one).
 No threshold is registered; the 30% "late" remark above is withdrawn. Tested only after 30+ closed entries.
+
+### 2026-12-15 — PRE-REGISTERED: the owner's "rose once, then settled" (written before any result of these tests)
+research/exploratory_first_rise.py, both windows (2020-04..2022-07 and 2022-08..2026-11), adjusted prices, the fair
+re-test universe (common shares, 20-session turnover >= 3bn), its matched controls (20 draws, same volatility and
+turnover deciles) and week-block bootstrap. Exit +20% / 30 sessions; weekly -10% primary, -7% reported.
+Test 1 — uptrend_rebreak split into thirds by pop (rise before the signal, signal_fields.pop_settle), cut points from the
+liquid common-share signals of each window. PASS in a policy if in BOTH windows the lowest third has mean net > 0,
+beats its matched controls (block p < 0.05) and has a higher mean than the highest third.
+Test 2 — first_rise_settle (26 weeks of history only): 5w crosses above 10w at week i; base = lowest low of weeks
+i-25..i-3; peak after it up to i-1 with 30% <= pop <= 100%; >= 2 weeks since the peak; settle low >= 10% below the peak
+and keeping at least half of the rise; 8-week cooldown. PASS if in BOTH windows mean net > 0 and it beats matched
+controls (block p < 0.05). The 30-100% limits come from one owner example (지씨지놈, pop 48% in 2026-09) and are fixed now.
+Caveat: both windows were inspected before, so a pass means "promising", confirmed only by the forward log.

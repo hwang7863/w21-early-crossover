@@ -47,7 +47,7 @@ def state_on(series,day):
 def add_signal_fields(log,by,calendar,wb,records):
     """Frozen 2026-12-15 extra attributes for new pending entries (no rule uses them)."""
     from .signal_fields import rs_table,weekly_fields,liquidity20,earnings_accel,pop_settle
-    todo=[e for e in log["entries"].values() if e.get("status")=="pending" and ("rs_pct" not in e or "pop" not in e)]
+    todo=[e for e in log["entries"].values() if e.get("status")=="pending" and "rs_pct" not in e or "pop" not in e]  # signal-week data only, so safe after entry
     tables={}
     for e in todo:
         d=date.fromisoformat(e["signal_date"])

@@ -67,7 +67,7 @@ def candidates(log,asof):
     for e in sorted(rows,key=lambda e:(-((e.get("liquidity20") or 0)>=3e9),)+rank(e)):
         out.append(dict(name=e.get("name"),code=e["code"],signal_week=e["signal_date"],kind=e["kind"],attention=bool(e["attention"]),
             earnings=e.get("earnings"),leader_attention=e["kind"]=="leader" and bool(e["attention"]),
-            liquidity20=e.get("liquidity20"),priority=1 if (e.get("liquidity20") or 0)>=3e9 else 2))
+            liquidity20=e.get("liquidity20"),calm_trend=e.get("calm_trend"),priority=1 if (e.get("liquidity20") or 0)>=3e9 else 2))
     return out
 
 def freshness(asof,now_kst):

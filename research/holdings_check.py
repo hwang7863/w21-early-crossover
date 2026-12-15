@@ -64,9 +64,28 @@ def candidates(log,asof):
     def rank(e):return (-(e["kind"]=="leader" and bool(e["attention"]) and e.get("earnings")=="improving"),
         -(e["kind"]=="leader" and bool(e["attention"])),-(e["kind"]=="leader" and e.get("earnings")=="improving"),-(e.get("earnings")=="improving"))
     out=[]
-    for e in sorted(rows,key=rank):
+    for e in sorted(rows,key=lambda e:(-((e.get("liquidity20") or 0)>=3e9),)+rank(e)):
         out.append(dict(name=e.get("name"),code=e["code"],signal_week=e["signal_date"],kind=e["kind"],attention=bool(e["attention"]),
-            earnings=e.get("earnings"),leader_attention=e["kind"]=="leader" and bool(e["attention"])))
+            earnings=e.get("earnings"),leader_attention=e["kind"]=="leader" and bool(e["attention"]),
+            liquidity20=e.get("liquidity20"),priority=1 if (e.get("liquidity20") or 0)>=3e9 else 2))
+    return out
+
+def freshness(asof,now_kst):
+    """Weekdays whose close should be in the data (after 19:30 KST) but is not. Holidays are not known, so >0 means 'check'."""
+    d=now_kst.date() if (now_kst.hour,now_kst.minute)>=(19,30) else now_kst.date()-timedelta(days=1)
+    missing=0
+    while d>asof:
+        if d.weekday()<5:missing+=1
+        d-=timedelta(days=1)
+    return dict(data_through=str(asof),missing_weekdays=missing,ok=missing==0)
+
+def scorecard(log,rule="uptrend_rebreak",policy="t20_w10",minimum=30):
+    """Live result of closed forward-log entries. Shown only from `minimum` closed entries on."""
+    nets=[e["outcomes"][policy]["net"] for e in log.get("entries",{}).values()
+          if e["rule"]==rule and e.get("status")=="closed" and e.get("outcomes",{}).get(policy,{}).get("status")=="measured"]
+    out=dict(rule=rule,policy=policy,closed=len(nets),minimum=minimum)
+    if len(nets)>=minimum:
+        out.update(hit_rate=sum(n>0 for n in nets)/len(nets),mean_net=sum(nets)/len(nets),worst=min(nets))
     return out
 
 def main():
@@ -95,6 +114,7 @@ def main():
         checks.append(check(h,by.get(h["code"],[]),calendar,pos,asof,earn,switch,halfway))
     report=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),data_through=str(asof),holdings=checks,
         candidates_this_week=cands,market_now=log.get("market_now"),
+        freshness=freshness(asof,datetime.now(timezone(timedelta(hours=9)))),scorecard=scorecard(log),
         warning="Decision support from the owner's unproven rules; raw prices through the last close; no orders are placed.")
     OUT.write_text(json.dumps(report,ensure_ascii=False,default=str,indent=1)+"\n")
     print(json.dumps(report,ensure_ascii=False,default=str)[:2000])

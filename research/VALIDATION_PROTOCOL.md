@@ -282,3 +282,12 @@ Verdict: no policy/control passes in both windows. In liquid stocks the 2022-26 
 trend without that week's re-break the signal adds nothing (2022-26) or is not significant (2020-22). The earlier R3 pass
 is therefore not robust to a liquidity floor, matched volatility/turnover controls and week clustering. Best reading: the
 re-break week itself is not shown to add an edge beyond being in an uptrend. Forward log continues unchanged.
+
+### 2026-12-15 — diagnostic: owner's own entry point on 지씨지놈 (KOSDAQ:340450), research/case_check.py
+Owner: the pattern he likes was around 2026-09-07; by the 2026-12-11 signal it had risen too far. Raw weekly data:
+our price history for this code starts 2025-06-20, so the pattern (needs 68 weeks) could not be evaluated before
+2026-10-02; it first fired in the week ending 2026-12-11 (close 10,580, extension 76%). Week ending 2026-09-04: close
+5,510, extension 34%, weekly turnover 1.6bn KRW (below the 3bn/day liquidity floor). Lessons, not rules: (1) the
+pattern cannot see stocks with short history; (2) the owner's preferred point already measured +34% above the 8-week
+rest low, so a 30% "late" cut would have excluded it — no extension threshold is registered; the briefing shows the
+number without a label; (3) that point was illiquid. One hindsight example; proves nothing.

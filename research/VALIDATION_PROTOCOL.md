@@ -344,3 +344,8 @@ window; candidates = every single-feature range and every two-feature combinatio
 n >= 300; ranked by the t-value of mean excess; the top 3 (distinct feature sets) are frozen with their cut values.
 Holdout: 2022-08..2026-11, used once. A rule PASSES if mean net > 0 and mean excess > 0 with week-block bootstrap
 p < 0.05/3. Caveat: 2022-26 was inspected in earlier studies of other rules, though never for these combinations.
+
+### 2026-12-15 — execution audit (reviewer gap: can the backtest's entry price really be bought?)
+research/execution_audit.py: for uptrend_rebreak in the fair-test universe, both windows, the opening gap of the entry
+session vs the previous close in bands (<5%, 5-10%, 10-20%, 20-29%, 29%+ near the daily limit) with mean net per band
+and the mean without gaps over 10% and 20%. Diagnostic; no rule changes.

@@ -383,3 +383,12 @@ Test: fair re-test universe and matched controls, both windows. PASS if in BOTH 
 matched controls (block p < 0.05); weekly -10% primary, -7% reported.
 Caveats: the rule is drawn from five 2026 examples that all follow the same market low (late July 2026), and 2022-26
 contains them; 2020-22 is the cleaner check. Liquidity floor 3bn/day excludes small cases such as 지씨지놈 in 2026-09.
+
+### 2026-12-16 — result: rise_settle_reignite — NOT PASSED
+research/status/exploratory_reignite_adjusted.json (liquid universe, weekly -10%):
+  2022-08..2026-11  n 2,984  mean -0.91%  vs matched controls -0.11%p (p 0.62); by year -1.5, -0.1, +0.4, -1.5, +1.5 %p
+  2020-04..2022-07  n 2,729  mean -0.02%  vs matched controls +0.18%p (p 0.35)
+(-7% stop similar.) The pattern fires often (about 13 per week in liquid stocks) and does no better than stocks with the
+same volatility and turnover; only 2026 is positive, consistent with the examples reflecting this year's market.
+Past outcomes of the rule on the example stocks: 지씨지놈 2026-09-18 +20%, 한라캐스트 2026-09-18 -20.7%, 클로봇
+2025-05-16 -15.1% and 2025-08-29 +20%, 미래에셋벤처투자 2026-01-30 +20%.

@@ -403,3 +403,11 @@ liquid stocks (weekly-return correlation over the previous 26 weeks, refreshed e
 median 8-week return >= +10%. Primary rule theme_quiet; quiet_after_rise (no theme condition) reported. Same universe,
 controls and PASS rule as the fair re-test (both windows: mean net > 0 and beats matched controls, block p < 0.05).
 Numbers (30%, 5 weeks, half, 12%, 5%, 10 peers, +10%) set from the owner's description, not from data.
+
+### 2026-12-16 — result: theme rise then quiet — NOT PASSED (passes 2020-22 only)
+research/status/exploratory_theme_quiet_adjusted.json (liquid universe, weekly -10%; mean net / vs matched controls / p):
+  theme_quiet       2022-08..2026-11  n 1,261  -1.75%  +0.10%p (0.42)    2020-04..2022-07  n 1,293  +1.61%  +1.02%p (0.013)
+  quiet_after_rise  2022-08..2026-11  n 4,582  -0.87%  +0.06%p (0.41)    2020-04..2022-07  n 4,981  +0.59%  +0.25%p (0.16)
+The theme condition quadrupled the edge over quiet-alone in 2020-22 but neither works in 2022-26. Recorded as a
+forward-log candidate only; named-theme screenshots (research/theme_log.json) will be compared going forward.
+Also added 2026-12-16: research/theme_log.json, owner-supplied named daily themes (first day 2026-12-14).

@@ -392,3 +392,14 @@ research/status/exploratory_reignite_adjusted.json (liquid universe, weekly -10%
 same volatility and turnover; only 2026 is positive, consistent with the examples reflecting this year's market.
 Past outcomes of the rule on the example stocks: 지씨지놈 2026-09-18 +20%, 한라캐스트 2026-09-18 -20.7%, 클로봇
 2025-05-16 -15.1% and 2025-08-29 +20%, 미래에셋벤처투자 2026-01-30 +20%.
+
+### 2026-12-16 — PRE-REGISTERED: owner's "theme rise, then quiet within a month" (written before results)
+Owner: e.g. the robot theme this week; a stock rises with its theme and within a month goes quiet — the quiet state
+itself is the signal (not the later volume burst, which rise_settle_reignite tested). research/exploratory_theme_quiet.py:
+rise >= 30% from the lowest low of weeks i-12..i-3 to a peak at most 5 weeks before week i; quiet = mean turnover of
+weeks i-1..i at most half the largest weekly turnover of the rise, week i range <= 12% of the close and close within
++-5% of the prior week; holds at least half of the rise. Theme (no named-theme history exists): the 10 most co-moving
+liquid stocks (weekly-return correlation over the previous 26 weeks, refreshed every 13 weeks, past data only) have a
+median 8-week return >= +10%. Primary rule theme_quiet; quiet_after_rise (no theme condition) reported. Same universe,
+controls and PASS rule as the fair re-test (both windows: mean net > 0 and beats matched controls, block p < 0.05).
+Numbers (30%, 5 weeks, half, 12%, 5%, 10 peers, +10%) set from the owner's description, not from data.

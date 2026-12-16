@@ -433,3 +433,13 @@ drawdown, log base turnover, 60-session volatility, prior 60-session return, upp
 close vs 60-session average. Discovery on 2020-04..2022-07 (quintiles, single ranges and pairs, n >= 150, top 3 by t),
 frozen, then 2022-08..2026-11 once. Pass: mean net > 0, mean excess > 0, week-block bootstrap p < 0.05/3.
 Caveat: 2022-26 breakouts were seen in earlier owner-rule studies (not these features). The forward log stays the judge.
+
+### 2026-12-16 — long-cycle rise / settle / re-ignite (pre-registered, written before any run)
+Owner sent the 한국피아이엠 weekly chart (low 11,300 2025-09-01, high 178,400 2026-03-09, ~9 quiet months, volume
+breakout 2026-11, 104,500 on 12/16 15:15). The 26-week rise_settle_reignite rule cannot see a first rise that long ago.
+research/exploratory_reignite_long.py, weekly bars, week i: base = lowest low of weeks i-78..i-20; peak = highest high
+after the base up to week i-12, rise >= 100%; gave back 50%..<100% of the rise (settle stays above the base); week i
+turnover >= 3x the mean of weeks i-3..i-1 and close >= +10% on the week; close <= peak; 8-week cooldown. Entry next open,
+same exits, liquid universe, matched / trend_only controls and block bootstrap as rise_settle_reignite, both windows.
+Pass as before: mean > 0 and beats matched controls in both windows. Thresholds are round numbers chosen from one chart,
+in-sample for 2026; signals need 79 weeks of history so each window's first ~1.5 years have none.

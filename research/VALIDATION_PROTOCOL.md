@@ -456,3 +456,9 @@ optimistic, and it is not what 한국피아이엠 looked like (its 2025-09 base 
 Big-turnover breakouts were not selected, i.e. they did not beat random in 2020-22.
 Forward log: rules 2 and 3 added as breakout_small_calm / breakout_small_near, cuts frozen, signals from 2026-12-16,
 entry next session's open, same exits.
+
+### 2026-12-16 — long-cycle rise / settle / re-ignite result: fails
+2022-26: n ~1,140, mean -0.81% (w10), matched difference +0.03%p (p 0.49), trend_only -0.56%p.
+2020-22: n ~1,180, mean -1.00%, matched -0.09%p (p 0.57), trend_only +0.06%p. w7 the same. No year stands out.
+한국피아이엠 fired on the week of 2026-10-30 (-19.3%, weekly stop); the 11/27 breakout that worked was blocked by the
+8-week cooldown. 클로봇 2026-08-07 -15.3%, 미래에셋벤처투자 2026-08-14 +0.1%. Recorded, not re-tuned.

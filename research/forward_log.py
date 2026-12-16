@@ -47,13 +47,16 @@ def state_on(series,day):
 def add_signal_fields(log,by,calendar,wb,records):
     """Frozen 2026-12-15 extra attributes for new pending entries (no rule uses them)."""
     from .signal_fields import rs_table,weekly_fields,liquidity20,earnings_accel,pop_settle,calm_trend
-    todo=[e for e in log["entries"].values() if e.get("status")=="pending" and "rs_pct" not in e or "pop" not in e or "calm_trend" not in e]  # signal-week data only, so safe after entry
+    todo=[e for e in log["entries"].values() if e.get("status")=="pending" and "rs_pct" not in e or "pop" not in e or "calm_trend" not in e
+          or e.get("rule")=="owner_pick" and e.get("pop") is None and e.get("volatility60") is None]  # signal-week data only, so safe after entry
     tables={}
     for e in todo:
         d=date.fromisoformat(e["signal_date"])
         if d not in tables:tables[d]=rs_table(by,calendar,d)
         b=wb.get(e["code"],[])
         w=week_end(d)-timedelta(days=7) if e["rule"]=="breakout_conf" else week_end(d)
+        if e["rule"]=="owner_pick" and d<week_end(d):w=week_end(d)-timedelta(days=7)  # mid-week pick: last finished week only (no look-ahead)
+        if e["rule"]=="owner_pick":e.pop("pop",None);e.pop("calm_trend",None)
         i=next((k for k,x in enumerate(b) if x["week"]==w),None)
         e["rs_pct"]=tables[d].get(e["code"])
         e.update(weekly_fields(b,i))

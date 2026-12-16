@@ -411,3 +411,13 @@ research/status/exploratory_theme_quiet_adjusted.json (liquid universe, weekly -
 The theme condition quadrupled the edge over quiet-alone in 2020-22 but neither works in 2022-26. Recorded as a
 forward-log candidate only; named-theme screenshots (research/theme_log.json) will be compared going forward.
 Also added 2026-12-16: research/theme_log.json, owner-supplied named daily themes (first day 2026-12-14).
+
+### 2026-12-16 — forward log: owner's own picks, two owner-described rules, named-theme flag
+Owner agreed to log the new rules but worried his concept could be diluted by translation. So the forward log now has:
+  owner_pick            stocks the owner names as candidates (research/owner_picks.json, with the date named);
+                        entry next session's open, same exits. This tests his eye directly, untranslated.
+  rise_settle_reignite  exactly exploratory_reignite.check; signals from the week ending 2026-12-18
+  quiet_after_rise      exactly exploratory_theme_quiet.quiet_check; same start (the co-movement theme is not computed
+                        live; instead every new pending entry records named_theme = owner-supplied themes that listed
+                        the stock within the previous 30 days, from research/theme_log.json)
+Comparison later: owner_pick vs these rules vs random stocks, once each has 30+ closed entries.

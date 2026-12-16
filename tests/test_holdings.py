@@ -53,3 +53,10 @@ class FreshScore(unittest.TestCase):
         log={"entries":{str(i):e(0.1 if i%2 else -0.05) for i in range(30)}}
         s=scorecard(log);self.assertEqual(s["closed"],30);self.assertAlmostEqual(s["hit_rate"],0.5);self.assertAlmostEqual(s["mean_net"],0.025)
         self.assertNotIn("hit_rate",scorecard({"entries":{"a":e(0.1)}}))
+
+class OwnerPicks(unittest.TestCase):
+    def test_named_theme_window(self):
+        from research.forward_log import named_theme
+        self.assertIn("퓨리오사AI / 창투사",named_theme("미래에셋벤처투자","2026-12-20"))
+        self.assertEqual(named_theme("미래에셋벤처투자","2027-02-01"),[])
+        self.assertEqual(named_theme("미래에셋벤처투자","2026-12-10"),[])

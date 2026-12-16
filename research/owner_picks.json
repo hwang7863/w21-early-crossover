@@ -1,4 +1,12 @@
 {
  "about": "Stocks the owner himself names as candidates, recorded with the date he named them, before any outcome. Entry at the next session's open; same exits as every forward-log rule. This tests the owner's own eye directly, with no translation into a rule.",
- "picks": []
+ "picks": [
+  {
+   "name": "두산테스나",
+   "picked_on": "2026-12-16",
+   "strength": "forming",
+   "note": "Owner, 2026-12-16 12:23 KST weekly chart: '곧 좋은 신호를 보이는 중' (good signal forming soon). Intraday price on his screen 67,600. Entry by rule: next session's open (2026-12-17).",
+   "received_utc": "2026-12-16T03:23:00Z"
+  }
+ ]
 }

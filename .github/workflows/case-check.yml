@@ -1,6 +1,11 @@
 name: W21 one-stock case check
 on:
   workflow_dispatch:
+    inputs:
+      name:
+        description: stock name
+        required: false
+        default: 지씨지놈
 permissions:
   contents: read
 concurrency:
@@ -15,6 +20,7 @@ jobs:
     env:
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+      CASE_NAME: ${{ inputs.name }}
     steps:
       - uses: actions/checkout@v4
         with:

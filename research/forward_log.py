@@ -62,6 +62,27 @@ def add_signal_fields(log,by,calendar,wb,records):
         e["liquidity20"]=liquidity20(by.get(e["code"],[]),d)
         e["earnings_accel"]=earnings_accel(records,e["code"].split(":")[1],d.strftime("%Y%m%d"))
 
+NEW_RULES_START="2026-12-18"
+OWNER_PICKS=Path("research/owner_picks.json");THEME_LOG=Path("research/theme_log.json")
+
+def owner_pick_signals(names):
+    """Stocks the owner names as candidates, logged with the date he named them; entry next session's open."""
+    if not OWNER_PICKS.exists():return []
+    byname={v:k for k,v in names.items()};out=[]
+    for p in json.loads(OWNER_PICKS.read_text()).get("picks",[]):
+        code=byname.get(p["name"])
+        if code:out.append(dict(rule="owner_pick",code=code,name=p["name"],signal_date=p["picked_on"],strength=p.get("strength"),note=p.get("note")))
+    return out
+
+def named_theme(name,day,days=30):
+    """Named themes (owner screenshots) that listed this stock within `days` before day."""
+    if not THEME_LOG.exists():return []
+    out=[]
+    for d in json.loads(THEME_LOG.read_text()).get("days",[]):
+        if timedelta(0)<=date.fromisoformat(str(day))-date.fromisoformat(d["date"])<=timedelta(days=days):
+            out+=[t["theme"] for t in d["themes"] if any(st[0]==name for st in t["stocks"])]
+    return out
+
 def key(e):return f'{e["rule"]}|{e["code"]}|{e["signal_date"]}'
 
 def new_signals(rows,calendar,names,membership,start=START,look=None):
@@ -94,6 +115,16 @@ def new_signals(rows,calendar,names,membership,start=START,look=None):
             f=look(code.split(":")[1],w.strftime("%Y%m%d")) if look else None
             out.append(dict(rule="uptrend_rebreak",code=code,name=names.get(code),signal_date=str(w),**inf,**ctx(w),
                 earnings=classify(f) if look else None))
+        # Added 2026-12-16 (definitions frozen then, signals from the week ending 2026-12-18): the owner's
+        # rise-settle-reignite and quiet-after-rise as tested in exploratory_reignite / exploratory_theme_quiet.
+        from .exploratory_reignite import check as reignite_check
+        from .exploratory_theme_quiet import quiet_check
+        for i in range(26,len(b)):
+            w=b[i]["week"]
+            if str(w)<NEW_RULES_START or any((b[k]["week"]-b[k-1]["week"]).days!=7 for k in range(i-25,i+1)):continue
+            for rname,fn in (("rise_settle_reignite",reignite_check),("quiet_after_rise",quiet_check)):
+                x=fn(b,i)
+                if x:out.append(dict(rule=rname,code=code,name=names.get(code),signal_date=str(w),**x,**ctx(w)))
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
         for trig in triggers(series,first=start):
@@ -131,7 +162,7 @@ def main():
     from .exploratory_earnings import earnings_lookup
     records=dart_multi.build(dart_multi.load())[0]
     look=earnings_lookup(records)
-    for e in new_signals(rows,calendar,names,membership,look=look):
+    for e in new_signals(rows,calendar,names,membership,look=look)+owner_pick_signals(names):
         k=key(e)
         if k not in log["entries"]:
             e.update(logged_at_utc=now,data_through=str(asof),status="pending");log["entries"][k]=e;added+=1
@@ -163,6 +194,8 @@ def main():
                 if x:e["market_m3"],e["market_m5"]=x["M3"],x["M5"]
     log["market_now"]={m:v for m,v in market_now.items() if m!="_series"}
     add_signal_fields(log,by,calendar,wb,records)
+    for e in log["entries"].values():
+        if e.get("status")=="pending" and "named_theme" not in e:e["named_theme"]=named_theme(e.get("name"),e["signal_date"])
     for e in log["entries"].values():
         if e.get("status") in ("closed","not_filled"):continue
         s=sorted(by.get(e["code"],[]),key=lambda x:x["date"])

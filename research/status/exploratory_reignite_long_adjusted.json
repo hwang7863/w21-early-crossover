@@ -1,0 +1,270 @@
+{
+ "checked_at_utc": "2026-12-16T06:32:47.615809+00:00",
+ "status": "pre_registered_in_sample",
+ "windows": {
+  "2022-08..2026-11": {
+   "t20_w10": {
+    "signals": 1141,
+    "removed_by_universe": 778,
+    "mean": -0.008117181494311634,
+    "matched": {
+     "n": 1140,
+     "weeks": 196,
+     "control_mean": -0.008598985414245978,
+     "mean_difference": 0.00029924498879898187,
+     "p_block": 0.4947526236881559,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 5,
+       "mean_difference": 0.06845248981410516
+      },
+      "2023": {
+       "n": 257,
+       "mean_difference": 0.010040066283599972
+      },
+      "2024": {
+       "n": 354,
+       "mean_difference": -0.0006620637112776541
+      },
+      "2025": {
+       "n": 260,
+       "mean_difference": -0.011583217932931595
+      },
+      "2026": {
+       "n": 264,
+       "mean_difference": 0.0025173750743546406
+      }
+     }
+    },
+    "trend_only": {
+     "n": 1141,
+     "weeks": 196,
+     "control_mean": -0.0025278258561243563,
+     "mean_difference": -0.005589355638187279,
+     "p_block": 0.863568215892054,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 5,
+       "mean_difference": 0.06609377533318132
+      },
+      "2023": {
+       "n": 257,
+       "mean_difference": -0.0010918369338877598
+      },
+      "2024": {
+       "n": 355,
+       "mean_difference": -0.005489607252146795
+      },
+      "2025": {
+       "n": 260,
+       "mean_difference": -0.014774511009712117
+      },
+      "2026": {
+       "n": 264,
+       "mean_difference": -0.0024134020105726294
+      }
+     }
+    }
+   },
+   "t20_w7": {
+    "signals": 1142,
+    "removed_by_universe": 780,
+    "mean": -0.008211907564966103,
+    "matched": {
+     "n": 1141,
+     "weeks": 196,
+     "control_mean": -0.008334414823366389,
+     "mean_difference": -5.9974693891533905e-05,
+     "p_block": 0.5157421289355323,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 5,
+       "mean_difference": 0.0157663772291343
+      },
+      "2023": {
+       "n": 257,
+       "mean_difference": 0.005029080859251758
+      },
+      "2024": {
+       "n": 354,
+       "mean_difference": -0.002542094283613285
+      },
+      "2025": {
+       "n": 260,
+       "mean_difference": -0.005514692495431475
+      },
+      "2026": {
+       "n": 265,
+       "mean_difference": 0.0033735269151232926
+      }
+     }
+    },
+    "trend_only": {
+     "n": 1142,
+     "weeks": 196,
+     "control_mean": -0.0007347491784663252,
+     "mean_difference": -0.007477158386499778,
+     "p_block": 0.9475262368815592,
+     "beats": false,
+     "by_year": {
+      "2022": {
+       "n": 5,
+       "mean_difference": -0.003266821055431607
+      },
+      "2023": {
+       "n": 257,
+       "mean_difference": -0.0030373099096519178
+      },
+      "2024": {
+       "n": 355,
+       "mean_difference": -0.012018732444395993
+      },
+      "2025": {
+       "n": 260,
+       "mean_difference": -0.006496957891518838
+      },
+      "2026": {
+       "n": 265,
+       "mean_difference": -0.006740124738753096
+      }
+     }
+    }
+   }
+  },
+  "2020-04..2022-07": {
+   "t20_w10": {
+    "signals": 1183,
+    "removed_by_universe": 691,
+    "mean": -0.010035879497243721,
+    "matched": {
+     "n": 1182,
+     "weeks": 108,
+     "control_mean": -0.009325577468830091,
+     "mean_difference": -0.0008879973579375258,
+     "p_block": 0.5692153923038481,
+     "beats": false,
+     "by_year": {
+      "2020": {
+       "n": 225,
+       "mean_difference": 0.008557898685136449
+      },
+      "2021": {
+       "n": 646,
+       "mean_difference": -0.0044092174612686994
+      },
+      "2022": {
+       "n": 311,
+       "mean_difference": -0.00040767074359574277
+      }
+     }
+    },
+    "trend_only": {
+     "n": 1183,
+     "weeks": 108,
+     "control_mean": -0.010611984395281427,
+     "mean_difference": 0.0005761048980377049,
+     "p_block": 0.44227886056971516,
+     "beats": false,
+     "by_year": {
+      "2020": {
+       "n": 225,
+       "mean_difference": 0.010392250467715195
+      },
+      "2021": {
+       "n": 647,
+       "mean_difference": -0.0021606623610659196
+      },
+      "2022": {
+       "n": 311,
+       "mean_difference": -0.000832076248384772
+      }
+     }
+    }
+   },
+   "t20_w7": {
+    "signals": 1183,
+    "removed_by_universe": 691,
+    "mean": -0.009824238721526261,
+    "matched": {
+     "n": 1182,
+     "weeks": 108,
+     "control_mean": -0.008238084517018594,
+     "mean_difference": -0.0017636704809218175,
+     "p_block": 0.6476761619190404,
+     "beats": false,
+     "by_year": {
+      "2020": {
+       "n": 225,
+       "mean_difference": 0.007962586975755246
+      },
+      "2021": {
+       "n": 646,
+       "mean_difference": -0.0044879139285772945
+      },
+      "2022": {
+       "n": 311,
+       "mean_difference": -0.0031416340197221427
+      }
+     }
+    },
+    "trend_only": {
+     "n": 1183,
+     "weeks": 108,
+     "control_mean": -0.008352737784711248,
+     "mean_difference": -0.0014715009368150137,
+     "p_block": 0.6196901549225388,
+     "beats": false,
+     "by_year": {
+      "2020": {
+       "n": 225,
+       "mean_difference": 0.007960730070696103
+      },
+      "2021": {
+       "n": 647,
+       "mean_difference": -0.004911357743374663
+      },
+      "2022": {
+       "n": 311,
+       "mean_difference": -0.0011392328430719532
+      }
+     }
+    }
+   }
+  }
+ },
+ "verdict": {
+  "t20_w10": false,
+  "t20_w7": false
+ },
+ "owner_examples_found": [
+  {
+   "name": "미래에셋벤처투자",
+   "week": "2026-08-14",
+   "net_w10": 0.001211691259931813
+  },
+  {
+   "name": "미래에셋벤처투자",
+   "week": "2026-11-27",
+   "net_w10": null
+  },
+  {
+   "name": "한국피아이엠",
+   "week": "2026-10-30",
+   "net_w10": -0.19293163383545775
+  },
+  {
+   "name": "클로봇",
+   "week": "2026-08-07",
+   "net_w10": -0.1533229813664596
+  },
+  {
+   "name": "클로봇",
+   "week": "2026-11-27",
+   "net_w10": null
+  }
+ ],
+ "warning": "Rule drawn from the owner 한국피아이엠 chart; 2022-26 contains it. Needs 79 weeks of history, so the first weeks of each window have no signals. Not a recommendation."
+}

@@ -1,0 +1,23 @@
+{
+ "about": "Named daily themes the owner supplies (screenshots), transcribed as given. Used only as recorded attributes: to check the automatic co-movement theme groups against named themes and, going forward, to mark forward-log signals whose stock was in a named theme within the previous month. No rule uses it yet.",
+ "days": [
+  {
+   "date": "2026-12-14",
+   "source": "owner screenshot of a Naver blog daily hot-theme post (KRX close basis), posted 2026-12-14 16:12, received 2026-12-16",
+   "themes": [
+    {"theme": "정보보안 / 양자암호", "reason": "글로벌 해킹 사태 여파 지속 속 정보보호 공시 의무화에 장기 수혜 기대",
+     "stocks": [["엔키화이트햇", 30.00], ["휴네시온", 30.00], ["샌즈랩", 29.97], ["한국전자인증", 29.88], ["안랩", 23.95]]},
+    {"theme": "제약/바이오", "reason": "美 바이오시밀러 규제완화 법안 상원 통과 소식 등에 상승",
+     "stocks": [["에이비엘바이오", 22.52], ["지투지바이오", 14.55], ["디앤디파마텍", 14.54], ["리가켐바이오", 14.19], ["삼양바이오팜", 14.06]]},
+    {"theme": "퓨리오사AI / 창투사", "reason": "삼성전자, 리벨리온에 2억 달러 규모 투자 소식 등에 상승",
+     "stocks": [["SV인베스트먼트", 21.37], ["포바이포", 17.75], ["스톤브릿지벤처스", 14.82], ["엑스페릭스", 10.85], ["미래에셋벤처투자", 8.85]]},
+    {"theme": "반도체 관련주", "reason": "AI 투자 우려 완화 속 美 필라델피아 반도체지수 상승 영향",
+     "stocks": [["제이앤티씨", 15.65], ["펨트론", 13.01], ["오픈엣지테크놀로지", 11.72], ["에이디테크놀로지", 11.49], ["티이엠씨", 10.64]]},
+    {"theme": "항공/저가항공사(LCC)", "reason": "국제유가 폭락 영향 및 올해 한중 노선 이용객 역대 최대 소식",
+     "stocks": [["트리니티항공", 17.41], ["에어부산", 16.55], ["진에어", 10.84], ["제주항공", 8.38], ["대한항공", 5.11]]},
+    {"theme": "전후 재건", "reason": "미-이란 및 러-우 전쟁 종전 기대감 등에 상승",
+     "stocks": [["에스와이스틸", 13.39], ["SG", 12.82], ["에스와이", 10.60], ["대모", 9.26], ["HD건설기계", 7.09]]}
+   ]
+  }
+ ]
+}

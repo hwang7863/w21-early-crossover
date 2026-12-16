@@ -443,3 +443,16 @@ turnover >= 3x the mean of weeks i-3..i-1 and close >= +10% on the week; close <
 same exits, liquid universe, matched / trend_only controls and block bootstrap as rise_settle_reignite, both windows.
 Pass as before: mean > 0 and beats matched controls in both windows. Thresholds are round numbers chosen from one chart,
 in-sample for 2026; signals need 79 weeks of history so each window's first ~1.5 years have none.
+
+### 2026-12-16 — "한국피아이엠형" discovery result
+All confirmed breakouts: 2020-22 n 9,176, mean net +0.75%, excess +0.01%p; 2022-26 n 17,975, -0.83%, excess -0.30%p.
+Frozen rules (2020-22 cuts) on 2022-26, alpha 0.0167:
+1. base 20-session turnover <= 10^8.484 (~3.05억) and prior 60-session return -9.2%..+9.9%: n 3,217, +0.08%, excess +0.38%p, p 0.124 — fails.
+2. base turnover <= ~3.05억 and trigger-day return <= +13.0%: n 5,372, +0.70%, excess +1.14%p, p 0.0005 — passes.
+3. base turnover <= ~3.05억 and close <= box high +7.5%: n 5,410, +0.62%, excess +1.05%p, p 0.0005 — passes.
+Rules 2 and 3 overlap heavily. Net by year (rule 2): 2022 -0.8%, 2023 +1.7%, 2024 -0.8%, 2025 +2.8%, 2026 -1.1%;
+excess positive every year (2026 +0.2%p). Hit rate ~42%. The edge sits in very thin stocks where a 0.5% cost is
+optimistic, and it is not what 한국피아이엠 looked like (its 2025-09 base turnover ~10.7억, big-money breakout).
+Big-turnover breakouts were not selected, i.e. they did not beat random in 2020-22.
+Forward log: rules 2 and 3 added as breakout_small_calm / breakout_small_near, cuts frozen, signals from 2026-12-16,
+entry next session's open, same exits.

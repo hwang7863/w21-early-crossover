@@ -66,6 +66,7 @@ def add_signal_fields(log,by,calendar,wb,records):
         e["earnings_accel"]=earnings_accel(records,e["code"].split(":")[1],d.strftime("%Y%m%d"))
 
 NEW_RULES_START="2026-12-18"
+KPI_RULES_START="2026-12-16";KPI_BASE_TURNOVER=10**8.484142658529297;KPI_DAY_RETURN=0.13025210084033612;KPI_CLOSE_VS_BOX=0.07471264367816088
 OWNER_PICKS=Path("research/owner_picks.json");THEME_LOG=Path("research/theme_log.json")
 
 def owner_pick_signals(names):
@@ -135,6 +136,15 @@ def new_signals(rows,calendar,names,membership,start=START,look=None):
             day=series[trig["index"]]["date"]
             out.append(dict(rule="breakout_conf",code=code,name=names.get(code),signal_date=str(day),box_high=trig["box_high"],
                 surge=trig["surge"],limit=trig["box_high"]*LIMIT,**{k:v for k,v in ctx(week_end(day)-timedelta(days=7)).items()}))
+            # Added 2026-12-16 (exploratory_kpi_like holdout passes, cuts frozen from the 2020-22 discovery): quiet small
+            # breakouts, entry next session's open. Signals from 2026-12-16 (that day's data not yet collected when frozen).
+            if str(day)>=KPI_RULES_START:
+                t=trig["index"];base=sum(x["turnover"] for x in series[t-20:t])/20;prev=series[t-1]["close"]
+                if base<=KPI_BASE_TURNOVER and prev>0:
+                    dr=series[t]["close"]/prev-1;cb=series[t]["close"]/trig["box_high"]-1
+                    for rname,ok in (("breakout_small_calm",dr<=KPI_DAY_RETURN),("breakout_small_near",cb<=KPI_CLOSE_VS_BOX)):
+                        if ok:out.append(dict(rule=rname,code=code,name=names.get(code),signal_date=str(day),box_high=trig["box_high"],
+                            surge=trig["surge"],day_return=dr,close_vs_box=cb,base_turnover=base))
     return out
 
 def update_outcome(e,series,calendar,pos):

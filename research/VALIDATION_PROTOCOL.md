@@ -369,3 +369,17 @@ Hit rate ~46%; the edge is small (about +0.8%p per trade after the 0.5% cost) an
 and trend effects, not the owner's rise-and-settle measures (none ranked in the top 3). Caveats: overlapping weekly
 samples (30-session holds) make p optimistic; 2022-26 was seen in other studies. Next: the flag is recorded on every
 forward-log entry (frozen now: volatility <= 3.07% and 20w slope >= -1.6%), and the briefing shows it.
+
+### 2026-12-16 — PRE-REGISTERED: owner's "rise, settle, re-ignite" (from five chart examples; written before results)
+Owner pointed to weekly charts: 지씨지놈 (2026-09), 한라캐스트, 클로봇, 미래에셋벤처투자 (week ending 2026-11-27), and
+삼성전기 as "only slightly" a candidate. Common features measured on raw weekly data: one rise of 45-133% from a low,
+a settle that gave back 40-132% of it, then a week with turnover 3.6-7.1x the prior three weeks, a close up >= 10%,
+and the close between -32% and +13% of the earlier peak. 삼성전기's turnover was only 1.7x.
+Rule rise_settle_reignite (research/exploratory_reignite.py): base = lowest low of weeks i-25..i-10; peak after it up to
+i-1 with rise >= 40%; lowest low after the peak gives back >= 35% of the rise; week i turnover >= 3x the mean of weeks
+i-3..i-1 and close >= 1.10 x week i-1 close; close <= 1.15 x peak; 8-week cooldown. On the case data it fires on the
+four strong examples in exactly the owner's weeks and not on 삼성전기 (checked before any outcome was looked at).
+Test: fair re-test universe and matched controls, both windows. PASS if in BOTH windows mean net > 0 and it beats its
+matched controls (block p < 0.05); weekly -10% primary, -7% reported.
+Caveats: the rule is drawn from five 2026 examples that all follow the same market low (late July 2026), and 2022-26
+contains them; 2020-22 is the cleaner check. Liquidity floor 3bn/day excludes small cases such as 지씨지놈 in 2026-09.

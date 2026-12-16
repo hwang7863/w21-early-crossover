@@ -83,8 +83,9 @@ def tstat(v):
     if len(v)<2:return 0
     sd=pstdev(v);return mean(v)/(sd/len(v)**.5) if sd else 0
 
-def discover(train):
+def discover(train,features=None,min_n=None):
     import numpy as np
+    FEATURES=features or globals()["FEATURES"];MIN_N=min_n or globals()["MIN_N"]
     cuts={f:quintile_cuts([r[f] for r in train]) for f in FEATURES}
     Q=np.array([[q_of(r[f],cuts[f]) for f in FEATURES] for r in train],dtype=np.int64)
     ex=np.array([r["excess"] for r in train],dtype=float)

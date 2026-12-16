@@ -421,3 +421,15 @@ Owner agreed to log the new rules but worried his concept could be diluted by tr
                         live; instead every new pending entry records named_theme = owner-supplied themes that listed
                         the stock within the previous 30 days, from research/theme_log.json)
 Comparison later: owner_pick vs these rules vs random stocks, once each has 30+ closed entries.
+
+### 2026-12-16 — "한국피아이엠형" discovery (pre-registered, written before any run)
+Owner: "이런 종목을 발굴하라" after 한국피아이엠 rose from his 11/24 breakout buy (49,350) to ~110,000 on 12/16.
+All confirmed breakouts of the owner's rule (exploratory_breakout.triggers) lose on average (exposed 2021-26 run), so the
+question is what separates the ones that work. research/exploratory_kpi_like.py: sample = every confirmed breakout in
+common shares, decided at the trigger-day close, entry next open, +20% / weekly -10% / 30 sessions, cost 0.5%. Random
+baseline = mean net of up to 200 random common shares (20-session turnover >= 1bn) entering the same day; excess = net
+minus it. 12 features known at the trigger close: surge, log turnover, day return, close vs box high, box range,
+drawdown, log base turnover, 60-session volatility, prior 60-session return, upper wick, market turnover rank,
+close vs 60-session average. Discovery on 2020-04..2022-07 (quintiles, single ranges and pairs, n >= 150, top 3 by t),
+frozen, then 2022-08..2026-11 once. Pass: mean net > 0, mean excess > 0, week-block bootstrap p < 0.05/3.
+Caveat: 2022-26 breakouts were seen in earlier owner-rule studies (not these features). The forward log stays the judge.

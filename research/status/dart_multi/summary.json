@@ -1,8 +1,8 @@
 {
- "checked_at_utc": "2026-12-17T23:07:45.056187+00:00",
+ "checked_at_utc": "2026-12-17T23:34:56.211003+00:00",
  "calls": 108,
  "errors": 0,
- "batches_remaining": 108,
+ "batches_remaining": 0,
  "daily_limit_hit": false,
  "records": 134729,
  "companies": 2627,

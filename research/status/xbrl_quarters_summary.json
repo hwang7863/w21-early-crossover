@@ -1,21 +1,21 @@
 {
- "receipts": 9792,
- "records": 21896,
- "companies": 1894,
+ "receipts": 10837,
+ "records": 26739,
+ "companies": 1899,
  "by_derivation": {
-  "three_month_context": 20212,
-  "cumulative_earlier_receipt": 1684
+  "three_month_context": 22983,
+  "cumulative_earlier_receipt": 3756
  },
  "cfs_records_by_quarter": {
   "2015Q4": 3,
   "2017Q1": 1347,
   "2017Q2": 1362,
-  "2017Q3": 753,
-  "2017Q4": 1,
+  "2017Q3": 1396,
+  "2017Q4": 161,
   "2018Q1": 1368,
   "2018Q2": 1371,
-  "2018Q3": 758,
-  "2018Q4": 722,
+  "2018Q3": 1408,
+  "2018Q4": 1488,
   "2020Q1": 1002,
   "2020Q2": 1,
   "2021Q1": 1011

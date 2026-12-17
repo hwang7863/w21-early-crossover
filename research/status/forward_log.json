@@ -205,7 +205,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "open",
+   "status": "closed",
    "market_m3": false,
    "market_m5": true,
    "rs_pct": 99.1,
@@ -220,13 +220,25 @@
    "entry": 2605.0,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     }
    },
    "pop": 0.8614864864864864,
@@ -252,7 +264,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "open",
+   "status": "closed",
    "market_m3": false,
    "market_m5": true,
    "rs_pct": 99.1,
@@ -267,13 +279,25 @@
    "entry": 2605.0,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     }
    },
    "pop": 0.8614864864864864,
@@ -3122,7 +3146,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "open",
+   "status": "closed",
    "market_m3": false,
    "market_m5": true,
    "rs_pct": 34.7,
@@ -3137,13 +3161,25 @@
    "entry": 3205.0,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     }
    },
    "pop": 0.9605263157894737,
@@ -3169,7 +3205,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "open",
+   "status": "closed",
    "market_m3": false,
    "market_m5": true,
    "rs_pct": 34.7,
@@ -3184,13 +3220,25 @@
    "entry": 3205.0,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     }
    },
    "pop": 0.9605263157894737,
@@ -5006,7 +5054,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "open",
+   "status": "closed",
    "market_m3": false,
    "market_m5": true,
    "rs_pct": 79.3,
@@ -5021,13 +5069,25 @@
    "entry": 83600.0,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     }
    },
    "pop": 1.0244648318042815,
@@ -5053,7 +5113,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "open",
+   "status": "closed",
    "market_m3": false,
    "market_m5": true,
    "rs_pct": 79.3,
@@ -5068,13 +5128,25 @@
    "entry": 83600.0,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 2,
+     "net": 0.20000000000000018,
+     "reason": "target",
+     "ambiguous": false
     }
    },
    "pop": 1.0244648318042815,
@@ -6700,7 +6772,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-12T00:36:14.594774+00:00",
    "data_through": "2026-12-11",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -6720,7 +6792,20 @@
    "volatility60": 0.044082478997546026,
    "slope_20w": -0.08093058733791003,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 13277.000000000002,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:348340|2026-12-11": {
    "rule": "breakout_conf",
@@ -8085,7 +8170,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -8105,7 +8190,20 @@
    "volatility60": 0.04086394954994167,
    "slope_20w": 0.026141527807833853,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 6600.000000000001,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:199550|2026-12-14": {
    "rule": "breakout_conf",
@@ -8122,7 +8220,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -8142,7 +8240,20 @@
    "volatility60": 0.03737473321623172,
    "slope_20w": 0.008575031525851262,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 3850.0000000000005,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:042500|2026-12-14": {
    "rule": "breakout_conf",
@@ -8283,7 +8394,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -8303,7 +8414,20 @@
    "volatility60": 0.03692711856865824,
    "slope_20w": -0.0077437082370573895,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 5137.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:074430|2026-12-14": {
    "rule": "breakout_conf",
@@ -8403,7 +8527,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "open",
+   "status": "closed",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -8428,13 +8552,25 @@
    "entry": 5070.0,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 1,
+     "net": 0.2933037475345168,
+     "reason": "target_gap",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 1,
+     "net": 0.2933037475345168,
+     "reason": "target_gap",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 1,
+     "net": 0.2933037475345168,
+     "reason": "target_gap",
+     "ambiguous": false
     }
    }
   },
@@ -8754,7 +8890,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "open",
+   "status": "closed",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -8779,13 +8915,25 @@
    "entry": 28765.000000000004,
    "outcomes": {
     "t20_nostop": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 1,
+     "net": 0.2919607161480966,
+     "reason": "target_gap",
+     "ambiguous": false
     },
     "t20_w7": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 1,
+     "net": 0.2919607161480966,
+     "reason": "target_gap",
+     "ambiguous": false
     },
     "t20_w10": {
-     "status": "incomplete_horizon"
+     "status": "measured",
+     "sessions": 1,
+     "net": 0.2919607161480966,
+     "reason": "target_gap",
+     "ambiguous": false
     }
    }
   },
@@ -9127,7 +9275,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9147,7 +9295,20 @@
    "volatility60": 0.03591021312458624,
    "slope_20w": -0.033484782473392705,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 42450.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSPI:091810|2026-12-14": {
    "rule": "breakout_conf",
@@ -9216,7 +9377,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9236,7 +9397,20 @@
    "volatility60": 0.04331460158027483,
    "slope_20w": -0.024627766599597534,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 3118.5000000000005,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSPI:025540|2026-12-14": {
    "rule": "breakout_conf",
@@ -9303,7 +9477,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-15T01:34:19.125391+00:00",
    "data_through": "2026-12-14",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": null,
    "bottom_shape": null,
    "market_m3": false,
@@ -9311,7 +9485,20 @@
    "rs_pct": null,
    "liquidity20": 516702881.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 2959.0000000000005,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:046440|2026-12-15": {
    "rule": "breakout_conf",
@@ -9365,7 +9552,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": true,
    "bottom_shape": false,
    "market_m3": false,
@@ -9385,7 +9572,20 @@
    "calm_trend": false,
    "liquidity20": 142437230.2,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 1417.9,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:094480|2026-12-15": {
    "rule": "breakout_conf",
@@ -9402,7 +9602,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9422,7 +9622,20 @@
    "calm_trend": false,
    "liquidity20": 4327800821.7,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 6094.000000000001,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:123840|2026-12-15": {
    "rule": "breakout_conf",
@@ -9513,7 +9726,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9533,7 +9746,20 @@
    "calm_trend": false,
    "liquidity20": 2835848187.55,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 3080.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:038290|2026-12-15": {
    "rule": "breakout_conf",
@@ -9550,7 +9776,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9570,7 +9796,20 @@
    "calm_trend": true,
    "liquidity20": 936795606.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 13508.000000000002,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:188260|2026-12-15": {
    "rule": "breakout_conf",
@@ -9698,7 +9937,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9718,7 +9957,20 @@
    "calm_trend": false,
    "liquidity20": 1308898944.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 9300.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:112040|2026-12-15": {
    "rule": "breakout_conf",
@@ -9735,7 +9987,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": true,
    "bottom_shape": true,
    "market_m3": false,
@@ -9755,7 +10007,20 @@
    "calm_trend": false,
    "liquidity20": 2789039765.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 18380.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:101730|2026-12-15": {
    "rule": "breakout_conf",
@@ -9772,7 +10037,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9792,7 +10057,20 @@
    "calm_trend": false,
    "liquidity20": 2636625905.8,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 5110.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:045510|2026-12-15": {
    "rule": "breakout_conf",
@@ -9846,7 +10124,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -9866,7 +10144,20 @@
    "calm_trend": false,
    "liquidity20": 7838431389.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 26100.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSPI:004830|2026-12-15": {
    "rule": "breakout_conf",
@@ -9920,7 +10211,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": null,
    "bottom_shape": null,
    "market_m3": false,
@@ -9940,7 +10231,20 @@
    "calm_trend": false,
    "liquidity20": 378499509.85,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 1381.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSPI:26490K|2026-12-15": {
    "rule": "breakout_conf",
@@ -9957,7 +10261,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": null,
    "bottom_shape": null,
    "market_m3": false,
@@ -9977,7 +10281,20 @@
    "calm_trend": true,
    "liquidity20": 28049786.5,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 8074.000000000001,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSPI:005745|2026-12-15": {
    "rule": "breakout_conf",
@@ -9994,7 +10311,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -10014,7 +10331,20 @@
    "calm_trend": false,
    "liquidity20": 29986564.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 6200.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:493330|2026-12-15": {
    "rule": "breakout_conf",
@@ -10031,7 +10361,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": false,
    "bottom_shape": false,
    "market_m3": false,
@@ -10051,7 +10381,20 @@
    "calm_trend": false,
    "liquidity20": 419537647.5,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 12200.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "breakout_conf|KOSDAQ:0011A0|2026-12-15": {
    "rule": "breakout_conf",
@@ -10105,7 +10448,7 @@
    "index_above_ma100": false,
    "logged_at_utc": "2026-12-16T03:22:29.250624+00:00",
    "data_through": "2026-12-15",
-   "status": "pending",
+   "status": "open",
    "weekly_shape": null,
    "bottom_shape": null,
    "market_m3": false,
@@ -10113,7 +10456,20 @@
    "rs_pct": null,
    "liquidity20": 610669696.45,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "entry_date": "2026-12-16",
+   "entry": 7200.0,
+   "outcomes": {
+    "t20_nostop": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w7": {
+     "status": "incomplete_horizon"
+    },
+    "t20_w10": {
+     "status": "incomplete_horizon"
+    }
+   }
   },
   "owner_pick|KOSDAQ:131970|2026-12-16": {
    "rule": "owner_pick",
@@ -10143,21 +10499,1343 @@
    "volatility60": 0.0748025160824096,
    "slope_20w": -0.06259620318111847,
    "calm_trend": false
+  },
+  "breakout_conf|KOSDAQ:332570|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:332570",
+   "name": "PS일렉트로닉스",
+   "signal_date": "2026-12-16",
+   "box_high": 8120.0,
+   "surge": 7.9313074280034925,
+   "limit": 8932.0,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 80.9,
+   "extension": 0.33333333333333326,
+   "rest_depth": 0.34615384615384615,
+   "tight3": 0.14198473282442747,
+   "dryup": 0.3397041645396251,
+   "rebreak_volume": 0.9623985260788063,
+   "pop": 1.473913043478261,
+   "pullback": 0.5070298769771528,
+   "above_settle": 0.33333333333333326,
+   "from_base": 0.6260869565217391,
+   "volatility60": 0.05485740596427173,
+   "slope_20w": 0.021604320864172744,
+   "calm_trend": false,
+   "liquidity20": 9900856947.0,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:396270|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:396270",
+   "name": "넥스트칩",
+   "signal_date": "2026-12-16",
+   "box_high": 1640.0,
+   "surge": 64.5498953932244,
+   "limit": 1804.0000000000002,
+   "kind": "leader",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 17.8,
+   "extension": 0.1995133819951338,
+   "rest_depth": 0.4696774193548387,
+   "tight3": 0.07853025936599423,
+   "dryup": 0.40749692780644237,
+   "rebreak_volume": 0.47460230142462617,
+   "pop": 0.33008921330089214,
+   "pullback": 0.1426829268292683,
+   "above_settle": 0.05192034139402568,
+   "from_base": 0.1995133819951338,
+   "volatility60": 0.053557738421693854,
+   "slope_20w": -0.08059708785302444,
+   "calm_trend": false,
+   "liquidity20": 806592733.3,
+   "earnings_accel": true,
+   "named_theme": [
+    "자율주행"
+   ]
+  },
+  "breakout_conf|KOSDAQ:281740|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:281740",
+   "name": "레이크머티리얼즈",
+   "signal_date": "2026-12-16",
+   "box_high": 13710.0,
+   "surge": 4.613944787460259,
+   "limit": 15081.000000000002,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 50.8,
+   "extension": 0.3638368246968027,
+   "rest_depth": 0.334556126192223,
+   "tight3": 0.09469026548672566,
+   "dryup": 1.448102667225508,
+   "rebreak_volume": 2.1288468285922066,
+   "pop": 0.4818081587651599,
+   "pullback": 0.15997023809523814,
+   "above_settle": 0.09565987599645709,
+   "from_base": 0.3638368246968027,
+   "volatility60": 0.06267482565360054,
+   "slope_20w": -0.019591105040761447,
+   "calm_trend": false,
+   "liquidity20": 11776725064.5,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:118990|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:118990",
+   "name": "모트렉스",
+   "signal_date": "2026-12-16",
+   "box_high": 5980.0,
+   "surge": 71.15789272175583,
+   "limit": 6578.000000000001,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 51.4,
+   "extension": 0.18930041152263377,
+   "rest_depth": 0.22115384615384615,
+   "tight3": 0.07635009310986973,
+   "dryup": 0.40160789486515336,
+   "rebreak_volume": 1.5474194435010689,
+   "pop": 0.625,
+   "pullback": 0.2946298984034833,
+   "above_settle": 0.18930041152263377,
+   "from_base": 0.3632075471698113,
+   "volatility60": 0.03083646619556659,
+   "slope_20w": 0.0013861815031406266,
+   "calm_trend": false,
+   "liquidity20": 991484721.6,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_small_calm|KOSDAQ:118990|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:118990",
+   "name": "모트렉스",
+   "signal_date": "2026-12-16",
+   "box_high": 5980.0,
+   "surge": 71.15789272175583,
+   "day_return": 0.11744386873920543,
+   "close_vs_box": 0.08193979933110374,
+   "base_turnover": 218828295.35,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 51.4,
+   "liquidity20": 991484721.6,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:046310|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:046310",
+   "name": "백금T&A",
+   "signal_date": "2026-12-16",
+   "box_high": 2975.0,
+   "surge": 5.302451186259054,
+   "limit": 3272.5000000000005,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": true,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 81.1,
+   "extension": 0.29054054054054057,
+   "rest_depth": 0.2127659574468085,
+   "tight3": 0.1506024096385543,
+   "dryup": 0.5145780577002823,
+   "rebreak_volume": 1.1937146414182616,
+   "pop": 0.5842696629213484,
+   "pullback": 0.1684397163120568,
+   "above_settle": 0.2217484008528785,
+   "from_base": 0.6095505617977528,
+   "volatility60": 0.027380496078932143,
+   "slope_20w": 0.03483870967741942,
+   "calm_trend": true,
+   "liquidity20": 86052518.2,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_small_calm|KOSDAQ:046310|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:046310",
+   "name": "백금T&A",
+   "signal_date": "2026-12-16",
+   "box_high": 2975.0,
+   "surge": 5.302451186259054,
+   "day_return": 0.06529209621993126,
+   "close_vs_box": 0.04201680672268915,
+   "base_turnover": 69382589.5,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 81.1,
+   "liquidity20": 86052518.2,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_small_near|KOSDAQ:046310|2026-12-16": {
+   "rule": "breakout_small_near",
+   "code": "KOSDAQ:046310",
+   "name": "백금T&A",
+   "signal_date": "2026-12-16",
+   "box_high": 2975.0,
+   "surge": 5.302451186259054,
+   "day_return": 0.06529209621993126,
+   "close_vs_box": 0.04201680672268915,
+   "base_turnover": 69382589.5,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 81.1,
+   "liquidity20": 86052518.2,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:424960|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:424960",
+   "name": "스마트레이더시스템",
+   "signal_date": "2026-12-16",
+   "box_high": 3295.0,
+   "surge": 5.552183462981792,
+   "limit": 3624.5000000000005,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 19.9,
+   "extension": 0.43503727369542067,
+   "rest_depth": 0.5245569620253164,
+   "tight3": 0.16492693110647183,
+   "dryup": 2.711515573969478,
+   "rebreak_volume": 1.3846830953240878,
+   "pop": 0.7545260915867944,
+   "pullback": 0.2883156297420334,
+   "above_settle": 0.14925373134328357,
+   "from_base": 0.43503727369542067,
+   "volatility60": 0.060411148180548206,
+   "slope_20w": -0.067434554973822,
+   "calm_trend": false,
+   "liquidity20": 265101896.15,
+   "earnings_accel": false,
+   "named_theme": [
+    "자율주행"
+   ]
+  },
+  "breakout_conf|KOSDAQ:125210|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:125210",
+   "name": "아모그린텍",
+   "signal_date": "2026-12-16",
+   "box_high": 6470.0,
+   "surge": 7.047919462578712,
+   "limit": 7117.000000000001,
+   "kind": "leader",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 51.2,
+   "extension": 0.31390134529147984,
+   "rest_depth": 0.44458281444582815,
+   "tight3": 0.0822669104204754,
+   "dryup": 0.5166523688758877,
+   "rebreak_volume": 0.31043937089509327,
+   "pop": 0.8459770114942529,
+   "pullback": 0.44458281444582815,
+   "above_settle": 0.31390134529147984,
+   "from_base": 0.34712643678160915,
+   "volatility60": 0.0463421801536484,
+   "slope_20w": -0.020758277577629047,
+   "calm_trend": false,
+   "liquidity20": 614364829.2,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:092600|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:092600",
+   "name": "앤씨앤",
+   "signal_date": "2026-12-16",
+   "box_high": 1749.0,
+   "surge": 5.629449027294122,
+   "limit": 1923.9,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 87.4,
+   "extension": 0.2043576258452291,
+   "rest_depth": 0.4676,
+   "tight3": 0.043984476067270295,
+   "dryup": 0.13958569477604307,
+   "rebreak_volume": 0.21054892715749238,
+   "pop": 0.31404958677685957,
+   "pullback": 0.11606632361349345,
+   "above_settle": 0.03686934023285904,
+   "from_base": 0.2043576258452291,
+   "volatility60": 0.06635491803557889,
+   "slope_20w": -0.0752831445702864,
+   "calm_trend": false,
+   "liquidity20": 45255530.85,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_small_near|KOSDAQ:092600|2026-12-16": {
+   "rule": "breakout_small_near",
+   "code": "KOSDAQ:092600",
+   "name": "앤씨앤",
+   "signal_date": "2026-12-16",
+   "box_high": 1749.0,
+   "surge": 5.629449027294122,
+   "day_return": 0.1401115933044017,
+   "close_vs_box": 0.05145797598627788,
+   "base_turnover": 36788294.2,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 87.4,
+   "liquidity20": 45255530.85,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:071670|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:071670",
+   "name": "에이테크솔루션",
+   "signal_date": "2026-12-16",
+   "box_high": 4500.0,
+   "surge": 13.99316348151146,
+   "limit": 4950.0,
+   "kind": null,
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 36.8,
+   "extension": 0.11725955204216065,
+   "rest_depth": 0.2972222222222222,
+   "tight3": 0.04950495049504955,
+   "dryup": 0.238108157496672,
+   "rebreak_volume": 0.935878940092471,
+   "pop": 0.13438735177865602,
+   "pullback": 0.08013937282229966,
+   "above_settle": 0.07070707070707072,
+   "from_base": 0.11725955204216065,
+   "volatility60": 0.030313517710445437,
+   "slope_20w": -0.04462352052379748,
+   "calm_trend": false,
+   "liquidity20": 61886703.35,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_small_calm|KOSDAQ:071670|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:071670",
+   "name": "에이테크솔루션",
+   "signal_date": "2026-12-16",
+   "box_high": 4500.0,
+   "surge": 13.99316348151146,
+   "day_return": 0.12259615384615374,
+   "close_vs_box": 0.03777777777777769,
+   "base_turnover": 36938406.65,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 36.8,
+   "liquidity20": 61886703.35,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_small_near|KOSDAQ:071670|2026-12-16": {
+   "rule": "breakout_small_near",
+   "code": "KOSDAQ:071670",
+   "name": "에이테크솔루션",
+   "signal_date": "2026-12-16",
+   "box_high": 4500.0,
+   "surge": 13.99316348151146,
+   "day_return": 0.12259615384615374,
+   "close_vs_box": 0.03777777777777769,
+   "base_turnover": 36938406.65,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 36.8,
+   "liquidity20": 61886703.35,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:101970|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:101970",
+   "name": "우양에이치씨",
+   "signal_date": "2026-12-16",
+   "box_high": 8440.0,
+   "surge": 5.273726609514464,
+   "limit": 9284.0,
+   "kind": null,
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 51.8,
+   "extension": 0.02812939521800284,
+   "rest_depth": 0.28036437246963564,
+   "tight3": 0.11217510259917929,
+   "dryup": 0.1424526490110598,
+   "rebreak_volume": 0.745196547764656,
+   "pop": 0.18706047819971872,
+   "pullback": 0.06990521327014221,
+   "above_settle": -0.06878980891719744,
+   "from_base": 0.02812939521800284,
+   "volatility60": 0.03622276760548701,
+   "slope_20w": -0.05562118021673257,
+   "calm_trend": false,
+   "liquidity20": 39810351.5,
+   "earnings_accel": null,
+   "named_theme": [
+    "알래스카 LNG"
+   ]
+  },
+  "breakout_small_calm|KOSDAQ:101970|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:101970",
+   "name": "우양에이치씨",
+   "signal_date": "2026-12-16",
+   "box_high": 8440.0,
+   "surge": 5.273726609514464,
+   "day_return": 0.08980582524271852,
+   "close_vs_box": 0.06398104265402837,
+   "base_turnover": 32504375.5,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 51.8,
+   "liquidity20": 39810351.5,
+   "earnings_accel": null,
+   "named_theme": [
+    "알래스카 LNG"
+   ]
+  },
+  "breakout_small_near|KOSDAQ:101970|2026-12-16": {
+   "rule": "breakout_small_near",
+   "code": "KOSDAQ:101970",
+   "name": "우양에이치씨",
+   "signal_date": "2026-12-16",
+   "box_high": 8440.0,
+   "surge": 5.273726609514464,
+   "day_return": 0.08980582524271852,
+   "close_vs_box": 0.06398104265402837,
+   "base_turnover": 32504375.5,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 51.8,
+   "liquidity20": 39810351.5,
+   "earnings_accel": null,
+   "named_theme": [
+    "알래스카 LNG"
+   ]
+  },
+  "breakout_conf|KOSDAQ:032620|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:032620",
+   "name": "GC메디아이",
+   "signal_date": "2026-12-16",
+   "box_high": 3145.0,
+   "surge": 105.20709530132731,
+   "limit": 3459.5000000000005,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 74.2,
+   "extension": 0.14448669201520903,
+   "rest_depth": 0.18195956454121306,
+   "tight3": 0.04878048780487809,
+   "dryup": 0.7266942776559738,
+   "rebreak_volume": 1.0732805914525543,
+   "pop": 0.1558935361216729,
+   "pullback": 0.08223684210526316,
+   "above_settle": 0.07885304659498216,
+   "from_base": 0.14448669201520903,
+   "volatility60": 0.02795514552609497,
+   "slope_20w": -0.0030710491367862414,
+   "calm_trend": true,
+   "liquidity20": 953982042.35,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:448710|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:448710",
+   "name": "코츠테크놀로지",
+   "signal_date": "2026-12-16",
+   "box_high": 9490.0,
+   "surge": 45.61953198222794,
+   "limit": 10439.0,
+   "kind": null,
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 42.8,
+   "extension": 0.14866581956797975,
+   "rest_depth": 0.3302127659574468,
+   "tight3": 0.07017543859649122,
+   "dryup": 0.4871025846067684,
+   "rebreak_volume": 0.3616177980845558,
+   "pop": 0.2058449809402796,
+   "pullback": 0.11485774499473134,
+   "above_settle": 0.07619047619047614,
+   "from_base": 0.14866581956797975,
+   "volatility60": 0.047144574129489115,
+   "slope_20w": -0.04012188928390048,
+   "calm_trend": false,
+   "liquidity20": 378266920.25,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:191420|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:191420",
+   "name": "테고사이언스",
+   "signal_date": "2026-12-16",
+   "box_high": 7100.0,
+   "surge": 7.63350653242086,
+   "limit": 7810.000000000001,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 34.0,
+   "extension": 0.1390284757118927,
+   "rest_depth": 0.20822281167108753,
+   "tight3": 0.03951367781155013,
+   "dryup": 0.8397487193889216,
+   "rebreak_volume": 0.4847946775047375,
+   "pop": 0.7399617590822181,
+   "pullback": 0.34395604395604396,
+   "above_settle": 0.1390284757118927,
+   "from_base": 0.30019120458891013,
+   "volatility60": 0.027908618427150905,
+   "slope_20w": -0.0015659477542885325,
+   "calm_trend": true,
+   "liquidity20": 32065515.5,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_small_calm|KOSDAQ:191420|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:191420",
+   "name": "테고사이언스",
+   "signal_date": "2026-12-16",
+   "box_high": 7100.0,
+   "surge": 7.63350653242086,
+   "day_return": 0.05933429811866864,
+   "close_vs_box": 0.030985915492957705,
+   "base_turnover": 24676227.0,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 34.0,
+   "liquidity20": 32065515.5,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_small_near|KOSDAQ:191420|2026-12-16": {
+   "rule": "breakout_small_near",
+   "code": "KOSDAQ:191420",
+   "name": "테고사이언스",
+   "signal_date": "2026-12-16",
+   "box_high": 7100.0,
+   "surge": 7.63350653242086,
+   "day_return": 0.05933429811866864,
+   "close_vs_box": 0.030985915492957705,
+   "base_turnover": 24676227.0,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 34.0,
+   "liquidity20": 32065515.5,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:054450|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:054450",
+   "name": "텔레칩스",
+   "signal_date": "2026-12-16",
+   "box_high": 8930.0,
+   "surge": 71.32954248591857,
+   "limit": 9823.0,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 26.2,
+   "extension": 0.13049853372434028,
+   "rest_depth": 0.33463414634146343,
+   "tight3": 0.03629032258064524,
+   "dryup": 1.26159150772596,
+   "rebreak_volume": 0.46504203609539885,
+   "pop": 0.30938416422287385,
+   "pullback": 0.1657334826427772,
+   "above_settle": 0.03489932885906044,
+   "from_base": 0.13049853372434028,
+   "volatility60": 0.04317390683804529,
+   "slope_20w": -0.05645204524741332,
+   "calm_trend": false,
+   "liquidity20": 1977978059.5,
+   "earnings_accel": false,
+   "named_theme": [
+    "자율주행"
+   ]
+  },
+  "breakout_conf|KOSDAQ:119500|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:119500",
+   "name": "포메탈",
+   "signal_date": "2026-12-16",
+   "box_high": 3590.0,
+   "surge": 3.2120306165644434,
+   "limit": 3949.0000000000005,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 80.3,
+   "extension": 0.4547619047619047,
+   "rest_depth": 0.44954128440366975,
+   "tight3": 0.11478260869565227,
+   "dryup": 3.8722866674638543,
+   "rebreak_volume": 0.28468476644550866,
+   "pop": 0.8166666666666667,
+   "pullback": 0.2503276539973788,
+   "above_settle": 0.06818181818181812,
+   "from_base": 0.4547619047619047,
+   "volatility60": 0.06081609699719976,
+   "slope_20w": 0.042045341056626384,
+   "calm_trend": false,
+   "liquidity20": 770061806.9,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:318020|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:318020",
+   "name": "포인트모바일",
+   "signal_date": "2026-12-16",
+   "box_high": 3250.0,
+   "surge": 8.873375005988159,
+   "limit": 3575.0000000000005,
+   "kind": "leader",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 80.8,
+   "extension": 0.5375000000000001,
+   "rest_depth": 0.375,
+   "tight3": 0.3666666666666667,
+   "dryup": 2.80929593418817,
+   "rebreak_volume": 1.585924078183342,
+   "pop": 0.7777777777777777,
+   "pullback": 0.375,
+   "above_settle": 0.5375000000000001,
+   "from_base": 0.7083333333333333,
+   "volatility60": 0.03602386060180028,
+   "slope_20w": 0.0535985487681403,
+   "calm_trend": false,
+   "liquidity20": 213519759.95,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_small_calm|KOSDAQ:318020|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:318020",
+   "name": "포인트모바일",
+   "signal_date": "2026-12-16",
+   "box_high": 3250.0,
+   "surge": 8.873375005988159,
+   "day_return": 0.12519809825673534,
+   "close_vs_box": 0.0923076923076922,
+   "base_turnover": 148495154.9,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 80.8,
+   "liquidity20": 213519759.95,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:370090|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:370090",
+   "name": "퓨런티어",
+   "signal_date": "2026-12-16",
+   "box_high": 5350.0,
+   "surge": 36.7265043243053,
+   "limit": 5885.000000000001,
+   "kind": null,
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 13.0,
+   "extension": 0.25416666666666665,
+   "rest_depth": 0.42857142857142855,
+   "tight3": 0.07628128724672223,
+   "dryup": 2.4173329675058723,
+   "rebreak_volume": 0.5335415637739048,
+   "pop": 0.48611111111111116,
+   "pullback": 0.20841121495327097,
+   "above_settle": 0.06611570247933884,
+   "from_base": 0.25416666666666665,
+   "volatility60": 0.05838838546101898,
+   "slope_20w": -0.08041766662456318,
+   "calm_trend": false,
+   "liquidity20": 640145099.95,
+   "earnings_accel": true,
+   "named_theme": [
+    "자율주행"
+   ]
+  },
+  "breakout_conf|KOSDAQ:300080|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:300080",
+   "name": "플리토",
+   "signal_date": "2026-12-16",
+   "box_high": 8380.0,
+   "surge": 12.543862885565172,
+   "limit": 9218.0,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 52.6,
+   "extension": 0.26578073089700993,
+   "rest_depth": 0.5049342105263158,
+   "tight3": 0.043835616438356206,
+   "dryup": 0.5092115977739556,
+   "rebreak_volume": 1.5734827680608365,
+   "pop": 1.206896551724138,
+   "pullback": 0.5049342105263157,
+   "above_settle": 0.26578073089700993,
+   "from_base": 0.38294010889292207,
+   "volatility60": 0.05735609086581608,
+   "slope_20w": -0.0022744957203567617,
+   "calm_trend": false,
+   "liquidity20": 1869917223.5,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:039610|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:039610",
+   "name": "화성밸브",
+   "signal_date": "2026-12-16",
+   "box_high": 6500.0,
+   "surge": 68.11344337997598,
+   "limit": 7150.000000000001,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 66.9,
+   "extension": 0.17290192113245695,
+   "rest_depth": 0.44124293785310736,
+   "tight3": 0.08411214953271018,
+   "dryup": 0.31190082545246284,
+   "rebreak_volume": 0.09841409162920538,
+   "pop": 1.0774647887323945,
+   "pullback": 0.4412429378531073,
+   "above_settle": 0.17290192113245695,
+   "from_base": 0.3615023474178405,
+   "volatility60": 0.05892155119992591,
+   "slope_20w": 0.0007761966364812078,
+   "calm_trend": false,
+   "liquidity20": 3214404569.0,
+   "earnings_accel": true,
+   "named_theme": [
+    "알래스카 LNG"
+   ]
+  },
+  "breakout_conf|KOSDAQ:037440|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:037440",
+   "name": "희림",
+   "signal_date": "2026-12-16",
+   "box_high": 4095.0,
+   "surge": 3.0777567572477778,
+   "limit": 4504.5,
+   "kind": null,
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 47.0,
+   "extension": 0.18952234206471497,
+   "rest_depth": 0.2812846068660022,
+   "tight3": 0.06336088154269981,
+   "dryup": 0.10862378132018283,
+   "rebreak_volume": 0.3580772800750941,
+   "pop": 0.5977382875605817,
+   "pullback": 0.3437815975733064,
+   "above_settle": 0.18952234206471497,
+   "from_base": 0.24717285945072698,
+   "volatility60": 0.02424133572850555,
+   "slope_20w": -0.007191975269699058,
+   "calm_trend": true,
+   "liquidity20": 271025640.75,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_small_calm|KOSDAQ:037440|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:037440",
+   "name": "희림",
+   "signal_date": "2026-12-16",
+   "box_high": 4095.0,
+   "surge": 3.0777567572477778,
+   "day_return": 0.0475000000000001,
+   "close_vs_box": 0.023199023199023117,
+   "base_turnover": 248558195.25,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 47.0,
+   "liquidity20": 271025640.75,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_small_near|KOSDAQ:037440|2026-12-16": {
+   "rule": "breakout_small_near",
+   "code": "KOSDAQ:037440",
+   "name": "희림",
+   "signal_date": "2026-12-16",
+   "box_high": 4095.0,
+   "surge": 3.0777567572477778,
+   "day_return": 0.0475000000000001,
+   "close_vs_box": 0.023199023199023117,
+   "base_turnover": 248558195.25,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 47.0,
+   "liquidity20": 271025640.75,
+   "earnings_accel": true,
+   "named_theme": []
+  },
+  "breakout_conf|KOSPI:008970|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSPI:008970",
+   "name": "KBI동양철관",
+   "signal_date": "2026-12-16",
+   "box_high": 1140.0,
+   "surge": 71.70814697548543,
+   "limit": 1254.0,
+   "kind": "leader",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 63.0,
+   "extension": 0.1865342163355408,
+   "rest_depth": 0.5218997361477573,
+   "tight3": 0.06120434353405724,
+   "dryup": 0.2982275789492089,
+   "rebreak_volume": 0.09217784426770415,
+   "pop": 1.1292134831460676,
+   "pullback": 0.5218997361477573,
+   "above_settle": 0.1865342163355408,
+   "from_base": 0.2078651685393258,
+   "volatility60": 0.07706591482748835,
+   "slope_20w": -0.0191243943227134,
+   "calm_trend": false,
+   "liquidity20": 4513138416.3,
+   "earnings_accel": false,
+   "named_theme": [
+    "알래스카 LNG"
+   ]
+  },
+  "breakout_conf|KOSPI:011170|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSPI:011170",
+   "name": "롯데케미칼",
+   "signal_date": "2026-12-16",
+   "box_high": 53000.0,
+   "surge": 3.490842985538179,
+   "limit": 58300.00000000001,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 20.5,
+   "extension": 0.15047393364928907,
+   "rest_depth": 0.30016583747927034,
+   "tight3": 0.10215664018161186,
+   "dryup": 0.47636147541409435,
+   "rebreak_volume": 1.07684135654408,
+   "pop": 0.11137440758293837,
+   "pullback": 0.06503198294243073,
+   "above_settle": 0.10718358038768527,
+   "from_base": 0.15047393364928907,
+   "volatility60": 0.03622659570787968,
+   "slope_20w": -0.05609798622613549,
+   "calm_trend": false,
+   "liquidity20": 4932624133.75,
+   "earnings_accel": false,
+   "named_theme": [
+    "일부 석유화학"
+   ]
+  },
+  "breakout_conf|KOSDAQ:490470|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:490470",
+   "name": "세미파이브",
+   "signal_date": "2026-12-16",
+   "box_high": 16250.0,
+   "surge": 6.912674107029789,
+   "limit": 17875.0,
+   "kind": "leader",
+   "attention": true,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "extension": 0.4443254817987152,
+   "rest_depth": 0.5773755656108597,
+   "tight3": 0.1490630323679727,
+   "dryup": 1.609119383117323,
+   "rebreak_volume": 0.22992152029827417,
+   "pop": 0.7398286937901499,
+   "pullback": 0.2590769230769231,
+   "above_settle": 0.12043189368770757,
+   "from_base": 0.4443254817987152,
+   "volatility60": 0.07129782306208865,
+   "slope_20w": -0.08373556546709848,
+   "calm_trend": false,
+   "liquidity20": 14936073454.25,
+   "earnings_accel": null,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:149980|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:149980",
+   "name": "하이로닉",
+   "signal_date": "2026-12-16",
+   "box_high": 3715.0,
+   "surge": 80.73359866807787,
+   "limit": 4086.5000000000005,
+   "kind": "middle",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": false,
+   "bottom_shape": false,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "extension": -0.015988372093023284,
+   "rest_depth": 0.26495726495726496,
+   "tight3": 0.06499261447562787,
+   "dryup": 0.31362168637919324,
+   "rebreak_volume": 0.6089705508277895,
+   "volatility60": 0.027119248291993654,
+   "slope_20w": -0.03715732687438067,
+   "calm_trend": false,
+   "liquidity20": 149084139.3,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_small_calm|KOSDAQ:149980|2026-12-16": {
+   "rule": "breakout_small_calm",
+   "code": "KOSDAQ:149980",
+   "name": "하이로닉",
+   "signal_date": "2026-12-16",
+   "box_high": 3715.0,
+   "surge": 80.73359866807787,
+   "day_return": 0.06676136363636354,
+   "close_vs_box": 0.010767160161507361,
+   "base_turnover": 29884690.3,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "liquidity20": 149084139.3,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_small_near|KOSDAQ:149980|2026-12-16": {
+   "rule": "breakout_small_near",
+   "code": "KOSDAQ:149980",
+   "name": "하이로닉",
+   "signal_date": "2026-12-16",
+   "box_high": 3715.0,
+   "surge": 80.73359866807787,
+   "day_return": 0.06676136363636354,
+   "close_vs_box": 0.010767160161507361,
+   "base_turnover": 29884690.3,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "liquidity20": 149084139.3,
+   "earnings_accel": false,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:0017J0|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:0017J0",
+   "name": "세미티에스",
+   "signal_date": "2026-12-16",
+   "box_high": 2170.0,
+   "surge": 9.396460713806697,
+   "limit": 2387.0,
+   "kind": "laggard",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": null,
+   "bottom_shape": null,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "extension": 0.16060606060606064,
+   "rest_depth": 0.5697522816166884,
+   "tight3": 0.007894736842105177,
+   "dryup": 0.15109505547704422,
+   "rebreak_volume": 0.12730057882068718,
+   "pop": 0.3151515151515152,
+   "pullback": 0.15437788018433185,
+   "above_settle": 0.043596730245231585,
+   "from_base": 0.16060606060606064,
+   "volatility60": 0.06498759069826503,
+   "slope_20w": -0.11282565823616941,
+   "calm_trend": false,
+   "liquidity20": 488328973.25,
+   "earnings_accel": null,
+   "named_theme": []
+  },
+  "breakout_conf|KOSDAQ:0015M0|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:0015M0",
+   "name": "디티에스",
+   "signal_date": "2026-12-16",
+   "box_high": 10410.0,
+   "surge": 15.495043237236501,
+   "limit": 11451.000000000002,
+   "kind": "laggard",
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": null,
+   "bottom_shape": null,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "liquidity20": 2476664973.0,
+   "earnings_accel": null,
+   "named_theme": [
+    "알래스카 LNG"
+   ]
+  },
+  "breakout_conf|KOSDAQ:0162D0|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:0162D0",
+   "name": "동원파츠",
+   "signal_date": "2026-12-16",
+   "box_high": 20800.0,
+   "surge": 4.121591651634723,
+   "limit": 22880.000000000004,
+   "kind": null,
+   "attention": false,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": null,
+   "bottom_shape": null,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "liquidity20": 9465110516.5,
+   "earnings_accel": null,
+   "named_theme": [
+    "반도체"
+   ]
+  },
+  "breakout_conf|KOSDAQ:345290|2026-12-16": {
+   "rule": "breakout_conf",
+   "code": "KOSDAQ:345290",
+   "name": "영광와이케이엠씨",
+   "signal_date": "2026-12-16",
+   "box_high": 8300.0,
+   "surge": 10.968824030377704,
+   "limit": 9130.0,
+   "kind": null,
+   "attention": true,
+   "volume_rebound": false,
+   "index_above_ma20": true,
+   "index_above_ma100": false,
+   "logged_at_utc": "2026-12-17T04:36:13.797925+00:00",
+   "data_through": "2026-12-16",
+   "status": "pending",
+   "weekly_shape": null,
+   "bottom_shape": null,
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": null,
+   "liquidity20": 13678250173.5,
+   "earnings_accel": null,
+   "named_theme": [
+    "반도체"
+   ]
   }
  },
- "checked_at_utc": "2026-12-16T21:12:31.489130+00:00",
- "data_through": "2026-12-15",
- "entry_count": 226,
+ "checked_at_utc": "2026-12-17T04:36:13.797925+00:00",
+ "data_through": "2026-12-16",
+ "entry_count": 269,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",
  "market_now": {
   "KOSDAQ": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "M3": false,
    "M5": true,
    "caution": true
   },
   "KOSPI": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "M3": false,
    "M5": true,
    "caution": true

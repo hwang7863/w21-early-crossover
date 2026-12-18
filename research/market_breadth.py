@@ -15,7 +15,7 @@ def main():
     pos={d:i for i,d in enumerate(calendar)}
     by=defaultdict(dict)
     for x in rows:
-        if x.get("quality")=="ok_raw" and x["code"].split(":")[1].endswith("0"):by[x["code"]][x["date"]]=x
+        if x["close"]>0 and x["code"].split(":")[1].endswith("0"):by[x["code"]][x["date"]]=x
     daily=defaultdict(lambda:defaultdict(lambda:[0.0,0.0,0.0,0.0,0.0,0]))   # market -> day -> [cap*r, cap, cap*r ex2, cap ex2, sum r, n]
     lastcap={}
     for code,s in by.items():

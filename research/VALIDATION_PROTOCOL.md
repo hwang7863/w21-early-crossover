@@ -503,3 +503,10 @@ BOTH windows n >= 30, mean net > 0, mean excess > 0, week-block p < 0.05. Report
 (5w above 10w and 20w, still under 60w, within 3 weeks) with and without ①②③. Sanity check before the run (raw
 case_check weeks): 한국피아이엠 11/27 week fires A (the owner's model case); the definitions were set from his answers
 and this one example, not from outcomes. Latest-week signals are a watch list only.
+
+### 2026-12-18 — owner hypothesis v3 result: FAILS
+A (①②③④, entry next open): 2022-26 n 2,216, -1.27% net, excess -0.57%p, hit 37.9%, reached +20% 34.1% (all samples
+28.2%), p 0.88; 2020-22 n 1,961, +0.20%, excess -0.48%p, p 0.85. By year (2022-26): 2022 -6.3%, 2023 +0.4%, 2024 -3.1%,
+2025 -0.1%, 2026 -0.6%. Reported only: B (cross week) -1.89% / -0.84%p and +1.79% / +0.95%p (p 0.19); breakout+volume
+alone -0.78% / -0.55%p and +0.35% / -0.13%p. The setup reaches +20% more often but hits the -10% stop more often too.
+Volume threshold (3x the prior 4 weeks) was fixed before the run; any size-dependent threshold would be a new test.

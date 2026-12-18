@@ -462,3 +462,11 @@ entry next session's open, same exits.
 2020-22: n ~1,180, mean -1.00%, matched -0.09%p (p 0.57), trend_only +0.06%p. w7 the same. No year stands out.
 한국피아이엠 fired on the week of 2026-10-30 (-19.3%, weekly stop); the 11/27 breakout that worked was blocked by the
 8-week cooldown. 클로봇 2026-08-07 -15.3%, 미래에셋벤처투자 2026-08-14 +0.1%. Recorded, not re-tuned.
+
+### 2026-12-18 — PRE-REGISTERED: owner's rise-and-settle + calm trend + market green together (owner: "합친 시험 돌려봐")
+research/exploratory_combined.py. Sample = exploratory_discovery.sample (liquid common shares, every week, entry next
+open, +20% / weekly -10% / 30 sessions, excess vs the mean of all samples entering the same day).
+owner2 = rise >= 40% and gave back >= 35% of it (same numbers as rise_settle_reignite); calm = frozen 2026-12-15 cuts;
+green = M3 and M5 both true at the session before entry. Judged: owner2 & calm & green; passes if in BOTH windows
+n >= 30, mean net > 0, mean excess > 0, week-block p < 0.05. Seven other cohorts reported, not judged.
+calm's cuts come from 2020-22 (in-sample there); the market rules were studied on these windows before.

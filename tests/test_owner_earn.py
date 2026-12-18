@@ -31,3 +31,10 @@ class Cross(unittest.TestCase):
         t=[5]*(len(c)-2)+[20,6];b=bars(c,t);i=len(b)-1
         self.assertTrue(e.technical(b,i,mode="cross"))
         self.assertFalse(e.technical(b,i-1,mode="cross"))
+
+class Lookup(unittest.TestCase):
+    def test_bare_code_and_date(self):
+        seen=[]
+        def look(code,asof):seen.append((code,asof));return dict(operating_growth_yoy=.2)
+        self.assertTrue(e.earn_of(look,"KOSPI:009150","2026-12-11"))
+        self.assertEqual(seen,[("009150","20261211")])

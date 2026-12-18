@@ -44,6 +44,10 @@ def technical(b,i,large_weeks=frozenset(),mode=None):
         if m4>0 and t[k]>=x*m4:return True
     return False
 
+def earn_of(look,code,week):
+    """dart_multi records use the bare 6-digit code; week 'YYYY-MM-DD' -> asof 'YYYYMMDD'."""
+    return improving(look(code.split(":")[-1],week.replace("-","")))
+
 def improving(f):
     if f is None:return False
     g=f.get("operating_growth_yoy")
@@ -62,7 +66,7 @@ def window(rows,calendar,names,first,last,look):
         groups["all"].append(r)
         if r["week"] not in tech.get(r["code"],()):continue
         groups["technical"].append(r)
-        ok=improving(look(r["code"],r["week"].replace("-","")))
+        ok=earn_of(look,r["code"],r["week"])
         groups["judged" if ok else "technical_not_improving"].append(r)
     out={k:v3.stats(groups[k]) for k in ("all","technical","judged","technical_not_improving")}
     out["judged"]["examples"]=[dict(name=r["name"],week=r["week"],net=round(r["net"],3)) for r in sorted(groups["judged"],key=lambda r:r["week"])[-15:]]
@@ -79,7 +83,7 @@ def latest_scan(rows,calendar,names,look):
     for c,b in bars.items():
         for i in range(max(0,len(b)-3),len(b)):
             w=str(b[i]["week"])
-            if w>=cut and technical(b,i,bigw[c]):hits.append(dict(code=c,name=names.get(c),week=w,earnings_improving=improving(look(c,w.replace("-","")))))
+            if w>=cut and technical(b,i,bigw[c]):hits.append(dict(code=c,name=names.get(c),week=w,earnings_improving=earn_of(look,c,w)))
     return dict(latest_week=lw,recent_signals=sorted(hits,key=lambda h:(h["week"],not h["earnings_improving"])))
 
 def main():

@@ -540,3 +540,10 @@ Owner: "그러니까 내 말은 골든 크로스를 얘기하는 거야." resear
 higher of them the week before, still under the 60-week line. Bottom, volume, earnings, entry, exits and pass rule
 unchanged. This is now the judged version of his idea; the "about to cross" run already started is my reading and is
 reported for comparison. Sanity check (raw case weeks): 한국피아이엠 fires the 12/11 week.
+
+### 2026-12-18 — earnings + bottom/cross runs: BUG, judged groups empty; re-run with the same definitions
+Both runs (exploratory_owner_earn 11:06 UTC, exploratory_owner_gc 11:09 UTC) passed the market-prefixed code
+("KOSPI:009150") to the dart_multi lookup, which keys on the bare code, so every stock read as "not improving" and the
+judged groups had n = 0. Fixed (earn_of strips the prefix, with a test); definitions unchanged; both re-run once.
+Technical part alone from those runs (unaffected by the bug): about-to-cross 2022-26 n 4,367, -1.79% / -1.02%p, 2020-22
+n 2,737, -0.83% / -1.21%p; golden cross 2022-26 n 1,229, -0.97% / -0.69%p, 2020-22 n 529, +0.55% / -0.70%p.

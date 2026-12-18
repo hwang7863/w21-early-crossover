@@ -533,3 +533,10 @@ any run); a volume week in i-3..i (3x the 4 prior weeks, 1.5x for top-200 stocks
 improving by week i's Friday (dart_multi, unverified; unknown = not improving). Judged all four; BOTH windows n >= 30,
 mean net > 0, mean excess > 0, week-block p < 0.05. Reported only: technical part alone and with earnings not improving.
 This is the fourth owner-hypothesis test today (v3, large stocks, look-alike all failed).
+
+### 2026-12-18 — PRE-REGISTERED: owner's idea with the golden cross (his clarification, before any result)
+Owner: "그러니까 내 말은 골든 크로스를 얘기하는 거야." research/exploratory_owner_gc.py = exploratory_owner_earn with the
+"about to cross" condition replaced by the cross week: 5-week line above both the 10- and 20-week lines, not above the
+higher of them the week before, still under the 60-week line. Bottom, volume, earnings, entry, exits and pass rule
+unchanged. This is now the judged version of his idea; the "about to cross" run already started is my reading and is
+reported for comparison. Sanity check (raw case weeks): 한국피아이엠 fires the 12/11 week.

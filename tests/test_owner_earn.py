@@ -24,3 +24,10 @@ class T(unittest.TestCase):
         self.assertFalse(e.improving(dict(operating_growth_yoy=-.1,turnaround_yoy=False,turnaround_qoq=False)))
         self.assertFalse(e.improving(None))
 if __name__=="__main__":unittest.main()
+
+class Cross(unittest.TestCase):
+    def test_cross_week(self):
+        c=[100]*40+[100-5*k for k in range(1,11)]+[50]*14+[49,48,49,50,56]
+        t=[5]*(len(c)-2)+[20,6];b=bars(c,t);i=len(b)-1
+        self.assertTrue(e.technical(b,i,mode="cross"))
+        self.assertFalse(e.technical(b,i-1,mode="cross"))

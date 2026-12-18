@@ -20,17 +20,24 @@ from . import exploratory_discovery as dsc
 from . import exploratory_owner_v3 as v3
 from .exploratory_owner_large import large_set
 
-NEAR=.10;VOL_SMALL=3.0;VOL_LARGE=1.5
+NEAR=.10;VOL_SMALL=3.0;VOL_LARGE=1.5;OUT="research/status/exploratory_owner_earn_adjusted.json"
 
 def _ma(c,k,n):return sum(c[k-n+1:k+1])/n if k>=n-1 else None
 
-def technical(b,i,large_weeks=frozenset()):
-    """bottom & ready & volume at week i (large_weeks: weeks, as str, in which this stock was large)."""
-    if i<30 or any((b[k]["week"]-b[k-1]["week"]).days!=7 for k in range(i-29,i+1)):return False
+MODE="ready"   # "cross": golden cross week instead of "about to cross" (exploratory_owner_gc)
+
+def technical(b,i,large_weeks=frozenset(),mode=None):
+    """bottom & ready (or cross) & volume at week i (large_weeks: weeks, as str, in which this stock was large)."""
+    mode=mode or MODE
+    n=60 if mode=="cross" else 30
+    if i<n or any((b[k]["week"]-b[k-1]["week"]).days!=7 for k in range(i-n+1,i+1)):return False
     lo=min(range(i-25,i+1),key=lambda k:b[k]["low"])
     if lo<i-8:return False
     c=[x["close"] for x in b];m5,p5=_ma(c,i,5),_ma(c,i-1,5);top=max(_ma(c,i,10),_ma(c,i,20))
-    if not(m5>p5 and top*(1-NEAR)<=m5<top):return False
+    if mode=="cross":
+        ptop=max(_ma(c,i-1,10),_ma(c,i-1,20));m60=_ma(c,i,60)
+        if not(m5>top and p5<=ptop and m60 is not None and m5<m60):return False
+    elif not(m5>p5 and top*(1-NEAR)<=m5<top):return False
     t=[x["turnover"] for x in b]
     for k in range(i-3,i+1):
         m4=mean(t[k-4:k]);x=VOL_LARGE if str(b[k]["week"]) in large_weeks else VOL_SMALL
@@ -88,8 +95,8 @@ def main():
     a=window_loader()();res["2020-04..2022-07"]=window(a[0],a[1],a[2],"2020-04-01",SIGNAL_END,look);del a
     ok=lambda s:bool(s.get("n",0)>=30 and s["mean_net"]>0 and s["mean_excess"]>0 and s["p_block"]<.05)
     passes=all(ok(w["judged"]) for w in res.values())
-    Path("research/status/exploratory_owner_earn_adjusted.json").write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
-        status="pre_registered",judged="bottom & ready & volume & earnings",passes=passes,windows=res,latest=latest,
+    Path(OUT).write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
+        status="pre_registered",judged=f"bottom & {MODE} & volume & earnings",passes=passes,windows=res,latest=latest,
         warning="Earnings from dart_multi (unverified). Latest signals use raw prices and are unproven. Not a recommendation."),
         ensure_ascii=False,default=str,indent=1)+"\n")
     print(passes,json.dumps({w:{k:{x:v[k].get(x) for x in ("n","mean_net","mean_excess","p_block")} for k in ("all","technical","judged","technical_not_improving")} for w,v in res.items()},default=str))

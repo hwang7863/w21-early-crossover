@@ -477,3 +477,11 @@ p 0.40 (fail; 2024 -0.9%, 2026 -1.3%). Reported, not judged: calm alone +0.88% /
 owner2 & calm +0.64% / +0.46%p and +0.81% / +0.93%p (both p 0.0005, below calm alone in 2022-26); owner2 alone
 -0.92% / -0.40%p and +0.85% / -0.06%p; green alone raises the net in 2022-26 (+0.85% vs -0.48%) but not in 2020-22
 (+0.23% vs +0.66%) and its excess is negative in both, i.e. it lifts all stocks alike rather than picking better ones.
+
+### 2026-12-18 — PRE-REGISTERED: 한국피아이엠 look-alike shapes (owner: "한국피아이엠처럼 12월 4주 정도 되는 모양을 찾으면")
+research/exploratory_lookalike.py. Template research/templates/kpi_20261204.json = 한국피아이엠 weekly closes and
+turnover 2025-09-05..2026-12-04 (66 weeks: bottom, first rise, settle, quiet, 11/24 breakout and the week after).
+Similarity per stock-week = mean of the correlations of log close and log(1+turnover) paths over the same 66 weeks.
+Outcomes from exploratory_discovery.sample (liquid common shares, next open, +20% / weekly -10% / 30 sessions, excess
+vs same-day mean); 한국피아이엠 excluded. Judged: similarity >= 0.80; pass if in BOTH windows n >= 30, mean net > 0,
+mean excess > 0, week-block p < 0.05. Deciles reported. One template from one winner; the 2022-26 window contains it.

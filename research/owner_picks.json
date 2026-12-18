@@ -7,6 +7,20 @@
    "strength": "forming",
    "note": "Owner, 2026-12-16 12:23 KST weekly chart: '곧 좋은 신호를 보이는 중' (good signal forming soon). Intraday price on his screen 67,600. Entry by rule: next session's open (2026-12-17).",
    "received_utc": "2026-12-16T03:23:00Z"
+  },
+  {
+   "name": "클로봇",
+   "picked_on": "2026-12-18",
+   "strength": "interest",
+   "note": "Owner, 2026-12-18: '내 눈에 좀 들어옴' (catching my eye a little). No chart or price given. Entry by rule: next session's open.",
+   "received_utc": "2026-12-18T09:22:52Z"
+  },
+  {
+   "name": "현대힘스",
+   "picked_on": "2026-12-18",
+   "strength": "interest",
+   "note": "Owner, 2026-12-18: '내 눈에 좀 들어옴' (catching my eye a little). No chart or price given. Entry by rule: next session's open.",
+   "received_utc": "2026-12-18T09:22:52Z"
   }
  ]
 }

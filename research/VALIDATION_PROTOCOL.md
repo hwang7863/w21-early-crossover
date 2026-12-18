@@ -492,3 +492,14 @@ resemblance did not help: 2022-26 deciles all between -1.0% and -0.1% net, most 
 2020-22 the most similar decile was the worst (-1.4% net) and the least similar the best (+3.5%). Latest week
 (2026-12-11, raw prices) closest similarity only 0.70 (아이티센글로벌, 레인보우로보틱스, 그래피 ...): watch list only.
 Owner picks 2026-12-18 (클로봇, 현대힘스) recorded in research/owner_picks.json before any outcome.
+
+### 2026-12-18 — PRE-REGISTERED: owner hypothesis v3 (owner's own answers, before any run)
+research/exploratory_owner_v3.py. Owner: settle "30%" = at least 30% off the first rise's peak, deeper allowed ("가");
+buy = the first big breakout week ("57,300에 가깝지", 한국피아이엠 11/23 week), the 5/10/20 cross follows. Weekly week i:
+①② a peak in weeks i-26..i-2 at least 40% above the lowest low of the 12 weeks up to it, then a low at least 30% under
+that peak before i; ③ mean turnover of the 4 weeks before i <= mean of the 26 weeks before i; ④ close above the
+highest high of the 4 weeks before and turnover >= 3x their mean. Judged A = ①②③④, entry next open; passes if in
+BOTH windows n >= 30, mean net > 0, mean excess > 0, week-block p < 0.05. Reported only: ④ alone; B = cross week
+(5w above 10w and 20w, still under 60w, within 3 weeks) with and without ①②③. Sanity check before the run (raw
+case_check weeks): 한국피아이엠 11/27 week fires A (the owner's model case); the definitions were set from his answers
+and this one example, not from outcomes. Latest-week signals are a watch list only.

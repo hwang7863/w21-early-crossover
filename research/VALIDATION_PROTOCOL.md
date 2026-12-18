@@ -470,3 +470,10 @@ owner2 = rise >= 40% and gave back >= 35% of it (same numbers as rise_settle_rei
 green = M3 and M5 both true at the session before entry. Judged: owner2 & calm & green; passes if in BOTH windows
 n >= 30, mean net > 0, mean excess > 0, week-block p < 0.05. Seven other cohorts reported, not judged.
 calm's cuts come from 2020-22 (in-sample there); the market rules were studied on these windows before.
+
+### 2026-12-18 — combined test result: judged cohort FAILS
+owner2 & calm & green: 2020-22 n 3,961, +1.45%, excess +1.12%p, p 0.002 (pass); 2022-26 n 2,879, +1.00%, excess +0.07%p,
+p 0.40 (fail; 2024 -0.9%, 2026 -1.3%). Reported, not judged: calm alone +0.88% / +0.84%p (2022-26) and +0.49% / +0.80%p;
+owner2 & calm +0.64% / +0.46%p and +0.81% / +0.93%p (both p 0.0005, below calm alone in 2022-26); owner2 alone
+-0.92% / -0.40%p and +0.85% / -0.06%p; green alone raises the net in 2022-26 (+0.85% vs -0.48%) but not in 2020-22
+(+0.23% vs +0.66%) and its excess is negative in both, i.e. it lifts all stocks alike rather than picking better ones.

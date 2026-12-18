@@ -547,3 +547,9 @@ Both runs (exploratory_owner_earn 11:06 UTC, exploratory_owner_gc 11:09 UTC) pas
 judged groups had n = 0. Fixed (earn_of strips the prefix, with a test); definitions unchanged; both re-run once.
 Technical part alone from those runs (unaffected by the bug): about-to-cross 2022-26 n 4,367, -1.79% / -1.02%p, 2020-22
 n 2,737, -0.83% / -1.21%p; golden cross 2022-26 n 1,229, -0.97% / -0.69%p, 2020-22 n 529, +0.55% / -0.70%p.
+
+### 2026-12-18 — owner's earnings + bottom + golden cross (re-run after the bug fix): FAILS
+Judged (bottom & golden cross & volume & earnings improving): 2022-26 n 389, -0.97% net, excess -0.42%p, hit 39.6%, p 0.71
+(2022 -2.4%, 2023 -0.7%, 2024 -3.6%, 2025 +1.0%, 2026 +0.7%); 2020-22 n 180, +0.33%, excess -1.02%p, p 0.78.
+Same technical part with earnings not improving: -0.97% / -0.82%p and +0.67% / -0.54%p, i.e. earnings made no difference.
+Reported only, "about to cross" (my first reading): with earnings -1.99% / -1.02%p and -0.68% / -0.96%p.

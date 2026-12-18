@@ -23,10 +23,10 @@ RISE=.40;DROP=.30;VOL_X=3.0
 
 def _ma(c,k,n):return sum(c[k-n+1:k+1])/n if k>=n-1 else None
 
-def breakout(b,i):
+def breakout(b,i,vol_x=None):
     if i<4:return False
     t=[x["turnover"] for x in b];m4=mean(t[i-4:i])
-    return b[i]["close"]>max(x["high"] for x in b[i-4:i]) and m4>0 and t[i]>=VOL_X*m4
+    return b[i]["close"]>max(x["high"] for x in b[i-4:i]) and m4>0 and t[i]>=(vol_x or VOL_X)*m4
 
 def setup(b,i):
     """①②③ before week i; returns the first qualifying peak or None."""
@@ -47,12 +47,12 @@ def cross_week(b,i):
             m60=_ma(c,j,60);return j if m60 is not None and _ma(c,j,5)<m60 else None
     return None
 
-def tags(b):
+def tags(b,vol_x=None):
     """{week: set of tags} for one stock's contiguous weekly bars."""
     out=defaultdict(set)
     for i in range(54,len(b)):
         if any((b[k]["week"]-b[k-1]["week"]).days!=7 for k in range(i-53,i+1)):continue
-        if not breakout(b,i):continue
+        if not breakout(b,i,vol_x):continue
         s=setup(b,i);out[str(b[i]["week"])].add("A_plain")
         if s:out[str(b[i]["week"])].add("A")
         j=cross_week(b,i)

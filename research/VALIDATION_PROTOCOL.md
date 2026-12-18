@@ -510,3 +510,10 @@ A (①②③④, entry next open): 2022-26 n 2,216, -1.27% net, excess -0.57%p, 
 2025 -0.1%, 2026 -0.6%. Reported only: B (cross week) -1.89% / -0.84%p and +1.79% / +0.95%p (p 0.19); breakout+volume
 alone -0.78% / -0.55%p and +0.35% / -0.13%p. The setup reaches +20% more often but hits the -10% stop more often too.
 Volume threshold (3x the prior 4 weeks) was fixed before the run; any size-dependent threshold would be a new test.
+
+### 2026-12-18 — PRE-REGISTERED: owner hypothesis, large stocks only (second try after v3 failed)
+research/exploratory_owner_large.py. Owner asked how to set the volume surge for big stocks and asked for a separate
+test. Large = top 200 common shares by mean weekly turnover of the 26 prior weeks, in the signal week. Same ①②③④
+and entry as v3 A, with the surge set to 1.5x the 4 prior weeks (삼성전기 12/04 week = 1.51x; one number, set before
+any run). Judged A_large; stricter because it follows a failure: BOTH windows n >= 30, mean net > 0, mean excess > 0,
+week-block p < 0.01. Reported only: large stocks with breakout + 1.5x alone, and large stocks under the 3x rule.

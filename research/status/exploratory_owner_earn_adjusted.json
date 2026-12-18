@@ -1,0 +1,1334 @@
+{
+ "checked_at_utc": "2026-12-18T11:06:06.687312+00:00",
+ "status": "pre_registered",
+ "judged": "bottom & ready & volume & earnings",
+ "passes": false,
+ "windows": {
+  "2022-08..2026-11": {
+   "all": {
+    "n": 120994,
+    "weeks": 222,
+    "mean_net": -0.004766497487171562,
+    "mean_excess": 5.446042837309238e-19,
+    "hit_rate": 0.4182934690976412,
+    "target_rate": 0.2823197844521216,
+    "p_block": 0.0879560219890055,
+    "by_year": {
+     "2022": {
+      "n": 9097,
+      "mean_net": -0.022347173772641896
+     },
+     "2023": {
+      "n": 30520,
+      "mean_net": -0.0036028596508950856
+     },
+     "2024": {
+      "n": 28179,
+      "mean_net": -0.015496517020226483
+     },
+     "2025": {
+      "n": 27352,
+      "mean_net": 0.02185779125847617
+     },
+     "2026": {
+      "n": 25846,
+      "mean_net": -0.016429777683071762
+     }
+    }
+   },
+   "technical": {
+    "n": 4367,
+    "weeks": 222,
+    "mean_net": -0.01787839990386018,
+    "mean_excess": -0.01018080166107701,
+    "hit_rate": 0.361575452255553,
+    "target_rate": 0.24914128692466225,
+    "p_block": 1.0,
+    "by_year": {
+     "2022": {
+      "n": 564,
+      "mean_net": -0.04223470245231318
+     },
+     "2023": {
+      "n": 1214,
+      "mean_net": -0.01038921296592968
+     },
+     "2024": {
+      "n": 1109,
+      "mean_net": -0.03197731990730088
+     },
+     "2025": {
+      "n": 778,
+      "mean_net": 0.008972200507286188
+     },
+     "2026": {
+      "n": 702,
+      "mean_net": -0.01874589725624804
+     }
+    }
+   },
+   "judged": {
+    "n": 0,
+    "examples": []
+   },
+   "technical_not_improving": {
+    "n": 4367,
+    "weeks": 222,
+    "mean_net": -0.01787839990386018,
+    "mean_excess": -0.01018080166107701,
+    "hit_rate": 0.361575452255553,
+    "target_rate": 0.24914128692466225,
+    "p_block": 1.0,
+    "by_year": {
+     "2022": {
+      "n": 564,
+      "mean_net": -0.04223470245231318
+     },
+     "2023": {
+      "n": 1214,
+      "mean_net": -0.01038921296592968
+     },
+     "2024": {
+      "n": 1109,
+      "mean_net": -0.03197731990730088
+     },
+     "2025": {
+      "n": 778,
+      "mean_net": 0.008972200507286188
+     },
+     "2026": {
+      "n": 702,
+      "mean_net": -0.01874589725624804
+     }
+    }
+   }
+  },
+  "2020-04..2022-07": {
+   "all": {
+    "n": 91665,
+    "weeks": 122,
+    "mean_net": 0.006574102665416843,
+    "mean_excess": -5.197688752366989e-19,
+    "hit_rate": 0.4468008509245623,
+    "target_rate": 0.28310696558119236,
+    "p_block": 0.8740629685157422,
+    "by_year": {
+     "2020": {
+      "n": 29846,
+      "mean_net": 0.042486229471577555
+     },
+     "2021": {
+      "n": 43190,
+      "mean_net": -0.003458401383438213
+     },
+     "2022": {
+      "n": 18629,
+      "mean_net": -0.027701998402092032
+     }
+    }
+   },
+   "technical": {
+    "n": 2737,
+    "weeks": 108,
+    "mean_net": -0.008310306102872218,
+    "mean_excess": -0.0121374677141238,
+    "hit_rate": 0.391669711362806,
+    "target_rate": 0.2637924735111436,
+    "p_block": 1.0,
+    "by_year": {
+     "2020": {
+      "n": 633,
+      "mean_net": 0.06276899220269606
+     },
+     "2021": {
+      "n": 1192,
+      "mean_net": -0.02627747708882364
+     },
+     "2022": {
+      "n": 912,
+      "mean_net": -0.03416154295832247
+     }
+    }
+   },
+   "judged": {
+    "n": 0,
+    "examples": []
+   },
+   "technical_not_improving": {
+    "n": 2737,
+    "weeks": 108,
+    "mean_net": -0.008310306102872218,
+    "mean_excess": -0.0121374677141238,
+    "hit_rate": 0.391669711362806,
+    "target_rate": 0.2637924735111436,
+    "p_block": 1.0,
+    "by_year": {
+     "2020": {
+      "n": 633,
+      "mean_net": 0.06276899220269606
+     },
+     "2021": {
+      "n": 1192,
+      "mean_net": -0.02627747708882364
+     },
+     "2022": {
+      "n": 912,
+      "mean_net": -0.03416154295832247
+     }
+    }
+   }
+  }
+ },
+ "latest": {
+  "latest_week": "2026-12-11",
+  "recent_signals": [
+   {
+    "code": "KOSDAQ:007330",
+    "name": "푸른저축은행",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:008830",
+    "name": "대동기어",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:027050",
+    "name": "코리아나",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:031310",
+    "name": "아이즈비전",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:035200",
+    "name": "프럼파스트",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:038950",
+    "name": "파인디지털",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:039420",
+    "name": "케이엘넷",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:067730",
+    "name": "로지시스",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:068050",
+    "name": "팬엔터테인먼트",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:086900",
+    "name": "메디톡스",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:094850",
+    "name": "참좋은여행",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:104460",
+    "name": "디와이피엔에프",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:129890",
+    "name": "앱코",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:160550",
+    "name": "NEW",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:173940",
+    "name": "에프엔씨엔터",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:192440",
+    "name": "슈피겐코리아",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:200130",
+    "name": "콜마비앤에이치",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:212560",
+    "name": "네오오토",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:218410",
+    "name": "RFHIC",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:220180",
+    "name": "폴라리스AI핸디",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:241840",
+    "name": "에이스토리",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:277810",
+    "name": "레인보우로보틱스",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:372320",
+    "name": "큐로셀",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:381620",
+    "name": "제닉스로보틱스",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:389260",
+    "name": "대명에너지",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:432980",
+    "name": "엠에프씨",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:451250",
+    "name": "삐아",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:004990",
+    "name": "롯데지주",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:006220",
+    "name": "제주은행",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:009420",
+    "name": "한올바이오파마",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:0126Z0",
+    "name": "삼성에피스홀딩스",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:016590",
+    "name": "신대양제지",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:018500",
+    "name": "동원모빌리티",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:029530",
+    "name": "신도리코",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:035720",
+    "name": "카카오",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:037270",
+    "name": "YG PLUS",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:039130",
+    "name": "하나투어",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:123690",
+    "name": "한국화장품",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:259960",
+    "name": "크래프톤",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:352820",
+    "name": "하이브",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:000250",
+    "name": "삼천당제약",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:007330",
+    "name": "푸른저축은행",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:007680",
+    "name": "대원",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:012860",
+    "name": "모베이스전자",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:027050",
+    "name": "코리아나",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:031310",
+    "name": "아이즈비전",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:035200",
+    "name": "프럼파스트",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:039420",
+    "name": "케이엘넷",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:041460",
+    "name": "한국전자인증",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:047310",
+    "name": "파워로직스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:047560",
+    "name": "이스트소프트",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:050890",
+    "name": "쏠리드",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:059210",
+    "name": "메타바이오메드",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:065370",
+    "name": "위세아이텍",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:067730",
+    "name": "로지시스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:068050",
+    "name": "팬엔터테인먼트",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:078140",
+    "name": "대봉엘에스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:082270",
+    "name": "젬백스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:086900",
+    "name": "메디톡스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:090710",
+    "name": "휴림로봇",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:094850",
+    "name": "참좋은여행",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:096250",
+    "name": "와이즈넛",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:128540",
+    "name": "에코캡",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:129890",
+    "name": "앱코",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:154030",
+    "name": "아시아종묘",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:177830",
+    "name": "파버나인",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:187220",
+    "name": "디티앤씨",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:200130",
+    "name": "콜마비앤에이치",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:206640",
+    "name": "바디텍메드",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:208350",
+    "name": "지란지교시큐리티",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:212560",
+    "name": "네오오토",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:237820",
+    "name": "플레이디",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:241840",
+    "name": "에이스토리",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:250060",
+    "name": "모비스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:277810",
+    "name": "레인보우로보틱스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:290270",
+    "name": "휴네시온",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:310200",
+    "name": "애니플러스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:317120",
+    "name": "라닉스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:323990",
+    "name": "박셀바이오",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:357550",
+    "name": "석경에이티",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:372320",
+    "name": "큐로셀",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:406820",
+    "name": "뷰티스킨",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:448900",
+    "name": "한국피아이엠",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:451250",
+    "name": "삐아",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:462350",
+    "name": "이노스페이스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:475400",
+    "name": "씨메스로보틱스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:000140",
+    "name": "하이트진로홀딩스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:002240",
+    "name": "고려제강",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:004380",
+    "name": "삼익THK",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:004990",
+    "name": "롯데지주",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:006220",
+    "name": "제주은행",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:009320",
+    "name": "아진전자부품",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:011390",
+    "name": "부산산업",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:013870",
+    "name": "지엠비코리아",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:016590",
+    "name": "신대양제지",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:018500",
+    "name": "동원모빌리티",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:029530",
+    "name": "신도리코",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:034730",
+    "name": "SK",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:069960",
+    "name": "현대백화점",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:123690",
+    "name": "한국화장품",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:214420",
+    "name": "토니모리",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:259960",
+    "name": "크래프톤",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:352820",
+    "name": "하이브",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:000250",
+    "name": "삼천당제약",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:007680",
+    "name": "대원",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:010470",
+    "name": "오리콤",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:012860",
+    "name": "모베이스전자",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:025320",
+    "name": "시노펙스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:027050",
+    "name": "코리아나",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:027360",
+    "name": "아주IB투자",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:030520",
+    "name": "한컴",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:032190",
+    "name": "다우데이타",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:032800",
+    "name": "판타지오",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:035600",
+    "name": "KG이니시스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:036000",
+    "name": "예림당",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:039420",
+    "name": "케이엘넷",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:039740",
+    "name": "한국정보공학",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:039830",
+    "name": "오로라",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:041020",
+    "name": "폴라리스오피스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:042000",
+    "name": "카페24",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:044780",
+    "name": "에이치케이",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:047310",
+    "name": "파워로직스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:047560",
+    "name": "이스트소프트",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:049070",
+    "name": "인탑스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:053080",
+    "name": "케이엔솔",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:053450",
+    "name": "세코닉스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:053580",
+    "name": "웹케시",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:060250",
+    "name": "NHN KCP",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:064480",
+    "name": "브리지텍",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:068050",
+    "name": "팬엔터테인먼트",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:069140",
+    "name": "누리플랜",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:078140",
+    "name": "대봉엘에스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:082270",
+    "name": "젬백스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:083450",
+    "name": "GST",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:086890",
+    "name": "이수앱지스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:087600",
+    "name": "픽셀플러스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:089850",
+    "name": "유비벨록스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:094850",
+    "name": "참좋은여행",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:094940",
+    "name": "푸른로보틱스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:098660",
+    "name": "에스티오",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:122450",
+    "name": "KX",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:123410",
+    "name": "코리아에프티",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:129890",
+    "name": "앱코",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:131370",
+    "name": "알서포트",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:177830",
+    "name": "파버나인",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:178320",
+    "name": "서진시스템",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:187220",
+    "name": "디티앤씨",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:200130",
+    "name": "콜마비앤에이치",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:208350",
+    "name": "지란지교시큐리티",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:226950",
+    "name": "올릭스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:237820",
+    "name": "플레이디",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:241520",
+    "name": "DSC인베스트먼트",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:250060",
+    "name": "모비스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:304100",
+    "name": "솔트룩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:317120",
+    "name": "라닉스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:317830",
+    "name": "에스피시스템스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:330730",
+    "name": "스톤브릿지벤처스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:331740",
+    "name": "아우토크립트",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:344860",
+    "name": "이노진",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:357550",
+    "name": "석경에이티",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:391710",
+    "name": "코닉오토메이션",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:402030",
+    "name": "코난테크놀로지",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:406820",
+    "name": "뷰티스킨",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:407400",
+    "name": "꿈비",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:417860",
+    "name": "오브젠",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:452430",
+    "name": "사피엔반도체",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:462350",
+    "name": "이노스페이스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:466100",
+    "name": "클로봇",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:488280",
+    "name": "에스투더블유",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:488900",
+    "name": "비츠로넥스텍",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:950130",
+    "name": "엑세스바이오",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:000140",
+    "name": "하이트진로홀딩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:000320",
+    "name": "노루홀딩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:002240",
+    "name": "고려제강",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:003550",
+    "name": "LG",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:004380",
+    "name": "삼익THK",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:004990",
+    "name": "롯데지주",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:005440",
+    "name": "현대지에프홀딩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:005740",
+    "name": "크라운해태홀딩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:006220",
+    "name": "제주은행",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:011390",
+    "name": "부산산업",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:016710",
+    "name": "대성홀딩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:018880",
+    "name": "한온시스템",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:027410",
+    "name": "BGF",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:032830",
+    "name": "삼성생명",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:034730",
+    "name": "SK",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:047050",
+    "name": "포스코인터내셔널",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:214420",
+    "name": "토니모리",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:286940",
+    "name": "롯데이노베이트",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:307950",
+    "name": "현대오토에버",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:415640",
+    "name": "KB발해인프라",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   }
+  ]
+ },
+ "warning": "Earnings from dart_multi (unverified). Latest signals use raw prices and are unproven. Not a recommendation."
+}

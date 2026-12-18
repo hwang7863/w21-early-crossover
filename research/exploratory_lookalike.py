@@ -44,7 +44,7 @@ def stats(rows):
         hit_rate=sum(r["net"]>0 for r in rows)/len(rows),p_block=p,
         by_year={y:dict(n=len(v),mean_net=mean(r["net"] for r in v)) for y,v in sorted(yrs.items())})
 
-def window(rows,calendar,names,first,last,tpl,latest=False):
+def window(rows,calendar,names,first,last,tpl):
     bars=weekly(rows,calendar,max(calendar))
     sims=similarity_table(bars,tpl)
     sample=[r for r in dsc.sample(rows,calendar,names,first,last) if r["code"]!=tpl["code"]]
@@ -57,7 +57,12 @@ def window(rows,calendar,names,first,last,tpl,latest=False):
     judged=[r for r in sample if r["sim"]>=CUT]
     res=dict(all=stats(sample),judged=stats(judged),decile_cuts=cuts,deciles={str(k):{x:stats(dec[k]).get(x) for x in ("n","mean_net","mean_excess","hit_rate")} for k in sorted(dec)},
         top_examples=[dict(name=r["name"],week=r["week"],sim=round(r["sim"],3),net=r["net"]) for r in sorted(judged,key=lambda r:-r["sim"])[:12]])
-    if latest:
+    return res
+
+def latest_scan(rows,calendar,names,tpl):
+    """Closest shapes in the latest completed week (raw prices: adjustment factors end 2026-11-30)."""
+    bars=weekly(rows,calendar,max(calendar));sims=similarity_table(bars,tpl);res={}
+    if True:
         lw=max(w for _,w in sims);liq={}
         by=defaultdict(list)
         for x in rows:by[x["code"]].append(x)
@@ -72,15 +77,17 @@ def main():
     from .unseen_test import window_loader,SIGNAL_END
     from . import exploratory_events as ev
     tpl=json.loads(TEMPLATE.read_text())
-    ev.START,ev.END,ev.LAST=date(2021,6,1),date.today(),date.today()
-    b=ev.load();res={"2022-08..2026-11":window(b[0],b[1],b[2],"2022-08-01","2026-11-30",tpl,latest=True)};del b
+    ev.START,ev.END,ev.LAST=date(2024,6,1),date.today(),date.today()
+    b=ev.load(adjusted=False);latest=latest_scan(b[0],b[1],b[2],tpl);del b
+    ev.START,ev.END,ev.LAST=date(2021,6,1),date(2026,11,30),date(2026,11,30)
+    b=ev.load();res={"2022-08..2026-11":window(b[0],b[1],b[2],"2022-08-01","2026-11-30",tpl)};del b
     a=window_loader()();res["2020-04..2022-07"]=window(a[0],a[1],a[2],"2020-04-01",SIGNAL_END,tpl);del a
     ok=lambda s:bool(s.get("n",0)>=30 and s["mean_net"]>0 and s["mean_excess"]>0 and s["p_block"]<.05)
     passes=all(ok(w["judged"]) for w in res.values())
     Path("research/status/exploratory_lookalike_adjusted.json").write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
-        status="pre_registered",template=str(TEMPLATE),cut=CUT,passes=passes,windows=res,
+        status="pre_registered",template=str(TEMPLATE),cut=CUT,passes=passes,windows=res,latest=latest,
         warning="One template from one 2026 winner; the 2022-08..2026-11 window contains it (the stock itself is excluded). Not a recommendation."),
         ensure_ascii=False,default=str,indent=1)+"\n")
     print(passes,json.dumps({w:dict(all={k:v["all"].get(k) for k in ("n","mean_net")},judged={k:v["judged"].get(k) for k in ("n","mean_net","mean_excess","p_block")},deciles=v["deciles"]) for w,v in res.items()},default=str)[:3500])
-    print(json.dumps(res["2022-08..2026-11"].get("latest_closest"),ensure_ascii=False))
+    print(json.dumps(latest,ensure_ascii=False))
 if __name__=="__main__":main()

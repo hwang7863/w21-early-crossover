@@ -1,0 +1,362 @@
+{
+ "checked_at_utc": "2026-12-18T11:09:02.775521+00:00",
+ "status": "pre_registered",
+ "judged": "bottom & cross & volume & earnings",
+ "passes": false,
+ "windows": {
+  "2022-08..2026-11": {
+   "all": {
+    "n": 120994,
+    "weeks": 222,
+    "mean_net": -0.004766497487171562,
+    "mean_excess": 5.446042837309238e-19,
+    "hit_rate": 0.4182934690976412,
+    "target_rate": 0.2823197844521216,
+    "p_block": 0.0879560219890055,
+    "by_year": {
+     "2022": {
+      "n": 9097,
+      "mean_net": -0.022347173772641896
+     },
+     "2023": {
+      "n": 30520,
+      "mean_net": -0.0036028596508950856
+     },
+     "2024": {
+      "n": 28179,
+      "mean_net": -0.015496517020226483
+     },
+     "2025": {
+      "n": 27352,
+      "mean_net": 0.02185779125847617
+     },
+     "2026": {
+      "n": 25846,
+      "mean_net": -0.016429777683071762
+     }
+    }
+   },
+   "technical": {
+    "n": 1229,
+    "weeks": 202,
+    "mean_net": -0.009708688684589383,
+    "mean_excess": -0.006925194018423701,
+    "hit_rate": 0.3921887713588283,
+    "target_rate": 0.30105777054515864,
+    "p_block": 0.9185407296351824,
+    "by_year": {
+     "2022": {
+      "n": 134,
+      "mean_net": -0.028844569922741394
+     },
+     "2023": {
+      "n": 347,
+      "mean_net": 0.008380008151250349
+     },
+     "2024": {
+      "n": 288,
+      "mean_net": -0.038998088411489176
+     },
+     "2025": {
+      "n": 278,
+      "mean_net": 0.012987844876586108
+     },
+     "2026": {
+      "n": 182,
+      "mean_net": -0.018427693765818307
+     }
+    }
+   },
+   "judged": {
+    "n": 0,
+    "examples": []
+   },
+   "technical_not_improving": {
+    "n": 1229,
+    "weeks": 202,
+    "mean_net": -0.009708688684589383,
+    "mean_excess": -0.006925194018423701,
+    "hit_rate": 0.3921887713588283,
+    "target_rate": 0.30105777054515864,
+    "p_block": 0.9185407296351824,
+    "by_year": {
+     "2022": {
+      "n": 134,
+      "mean_net": -0.028844569922741394
+     },
+     "2023": {
+      "n": 347,
+      "mean_net": 0.008380008151250349
+     },
+     "2024": {
+      "n": 288,
+      "mean_net": -0.038998088411489176
+     },
+     "2025": {
+      "n": 278,
+      "mean_net": 0.012987844876586108
+     },
+     "2026": {
+      "n": 182,
+      "mean_net": -0.018427693765818307
+     }
+    }
+   }
+  },
+  "2020-04..2022-07": {
+   "all": {
+    "n": 91665,
+    "weeks": 122,
+    "mean_net": 0.006574102665416843,
+    "mean_excess": -5.197688752366989e-19,
+    "hit_rate": 0.4468008509245623,
+    "target_rate": 0.28310696558119236,
+    "p_block": 0.8740629685157422,
+    "by_year": {
+     "2020": {
+      "n": 29846,
+      "mean_net": 0.042486229471577555
+     },
+     "2021": {
+      "n": 43190,
+      "mean_net": -0.003458401383438213
+     },
+     "2022": {
+      "n": 18629,
+      "mean_net": -0.027701998402092032
+     }
+    }
+   },
+   "technical": {
+    "n": 529,
+    "weeks": 93,
+    "mean_net": 0.005534798208675229,
+    "mean_excess": -0.0070371556641042245,
+    "hit_rate": 0.43289224952741023,
+    "target_rate": 0.3270321361058601,
+    "p_block": 0.7786106946526736,
+    "by_year": {
+     "2020": {
+      "n": 195,
+      "mean_net": 0.059659283953491474
+     },
+     "2021": {
+      "n": 131,
+      "mean_net": -0.026338747750000082
+     },
+     "2022": {
+      "n": 203,
+      "mean_net": -0.02588805991769276
+     }
+    }
+   },
+   "judged": {
+    "n": 0,
+    "examples": []
+   },
+   "technical_not_improving": {
+    "n": 529,
+    "weeks": 93,
+    "mean_net": 0.005534798208675229,
+    "mean_excess": -0.0070371556641042245,
+    "hit_rate": 0.43289224952741023,
+    "target_rate": 0.3270321361058601,
+    "p_block": 0.7786106946526736,
+    "by_year": {
+     "2020": {
+      "n": 195,
+      "mean_net": 0.059659283953491474
+     },
+     "2021": {
+      "n": 131,
+      "mean_net": -0.026338747750000082
+     },
+     "2022": {
+      "n": 203,
+      "mean_net": -0.02588805991769276
+     }
+    }
+   }
+  }
+ },
+ "latest": {
+  "latest_week": "2026-12-11",
+  "recent_signals": [
+   {
+    "code": "KOSDAQ:020400",
+    "name": "대동금속",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:002900",
+    "name": "TYM",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:004540",
+    "name": "깨끗한나라",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:058850",
+    "name": "KTcs",
+    "week": "2026-11-27",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:160550",
+    "name": "NEW",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:173940",
+    "name": "에프엔씨엔터",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:218410",
+    "name": "RFHIC",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:381620",
+    "name": "제닉스로보틱스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:037270",
+    "name": "YG PLUS",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:039130",
+    "name": "하나투어",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:041460",
+    "name": "한국전자인증",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:050890",
+    "name": "쏠리드",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:059210",
+    "name": "메타바이오메드",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:065370",
+    "name": "위세아이텍",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:096250",
+    "name": "와이즈넛",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:189690",
+    "name": "포시에스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:206640",
+    "name": "바디텍메드",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:277810",
+    "name": "레인보우로보틱스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:290270",
+    "name": "휴네시온",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:310200",
+    "name": "애니플러스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:358570",
+    "name": "지아이이노베이션",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:372320",
+    "name": "큐로셀",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:448900",
+    "name": "한국피아이엠",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:451250",
+    "name": "삐아",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:475400",
+    "name": "씨메스로보틱스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:007700",
+    "name": "F&F홀딩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:029530",
+    "name": "신도리코",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:123690",
+    "name": "한국화장품",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:352820",
+    "name": "하이브",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   }
+  ]
+ },
+ "warning": "Earnings from dart_multi (unverified). Latest signals use raw prices and are unproven. Not a recommendation."
+}

@@ -523,3 +523,13 @@ A_large: 2022-26 n 929, -1.61% net, excess -1.03%p, hit 38.9%, p 0.94 (2022 -12.
 2026 -5.4%); 2020-22 n 521, -0.57%, excess -2.19%p, p 0.998. All large stocks: +0.09% / +0.49%p and -0.05% / -0.87%p.
 Reported only: breakout + 1.5x alone +0.08% / +0.20%p and -0.14% / -1.19%p; 3x rule -1.49% / -0.67%p and -0.16% / -2.05%p.
 In large stocks the setup did worse than holding any large stock in both windows.
+
+### 2026-12-18 — PRE-REGISTERED: owner's earnings + bottom + volume idea
+research/exploratory_owner_earn.py. Owner: "실적이 좋아지는 거야. 그리고 거래 대금이 뜬 거지. 5일선이 바닥에서 뚫을 준비";
+he chose the weekly 5-week line about to break the 10/20-week lines, and earnings = operating profit up YoY or turned
+positive. Week i: 26-week lowest low within the last 9 weeks; 5-week line rising, under the higher of the 10/20-week
+lines and within 10% of it (10% set so his model case 한국피아이엠 12/04 week counts; checked on raw case weeks, before
+any run); a volume week in i-3..i (3x the 4 prior weeks, 1.5x for top-200 stocks, both frozen earlier today); earnings
+improving by week i's Friday (dart_multi, unverified; unknown = not improving). Judged all four; BOTH windows n >= 30,
+mean net > 0, mean excess > 0, week-block p < 0.05. Reported only: technical part alone and with earnings not improving.
+This is the fourth owner-hypothesis test today (v3, large stocks, look-alike all failed).

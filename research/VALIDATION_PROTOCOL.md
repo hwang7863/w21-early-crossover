@@ -517,3 +517,9 @@ test. Large = top 200 common shares by mean weekly turnover of the 26 prior week
 and entry as v3 A, with the surge set to 1.5x the 4 prior weeks (삼성전기 12/04 week = 1.51x; one number, set before
 any run). Judged A_large; stricter because it follows a failure: BOTH windows n >= 30, mean net > 0, mean excess > 0,
 week-block p < 0.01. Reported only: large stocks with breakout + 1.5x alone, and large stocks under the 3x rule.
+
+### 2026-12-18 — large-stock result: FAILS
+A_large: 2022-26 n 929, -1.61% net, excess -1.03%p, hit 38.9%, p 0.94 (2022 -12.0%, 2023 +1.5%, 2024 -1.9%, 2025 +2.1%,
+2026 -5.4%); 2020-22 n 521, -0.57%, excess -2.19%p, p 0.998. All large stocks: +0.09% / +0.49%p and -0.05% / -0.87%p.
+Reported only: breakout + 1.5x alone +0.08% / +0.20%p and -0.14% / -1.19%p; 3x rule -1.49% / -0.67%p and -0.16% / -2.05%p.
+In large stocks the setup did worse than holding any large stock in both windows.

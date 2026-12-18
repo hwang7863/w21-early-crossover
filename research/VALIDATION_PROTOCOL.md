@@ -485,3 +485,10 @@ Similarity per stock-week = mean of the correlations of log close and log(1+turn
 Outcomes from exploratory_discovery.sample (liquid common shares, next open, +20% / weekly -10% / 30 sessions, excess
 vs same-day mean); 한국피아이엠 excluded. Judged: similarity >= 0.80; pass if in BOTH windows n >= 30, mean net > 0,
 mean excess > 0, week-block p < 0.05. Deciles reported. One template from one winner; the 2022-26 window contains it.
+
+### 2026-12-18 — look-alike result: FAILS (no stock-week ever reached the 0.80 cut)
+Judged cohort n = 0 in both windows (the top decile starts at similarity 0.30 in 2022-26 and 0.36 in 2020-22). Closer
+resemblance did not help: 2022-26 deciles all between -1.0% and -0.1% net, most similar decile -0.7% (excess -0.06%p);
+2020-22 the most similar decile was the worst (-1.4% net) and the least similar the best (+3.5%). Latest week
+(2026-12-11, raw prices) closest similarity only 0.70 (아이티센글로벌, 레인보우로보틱스, 그래피 ...): watch list only.
+Owner picks 2026-12-18 (클로봇, 현대힘스) recorded in research/owner_picks.json before any outcome.

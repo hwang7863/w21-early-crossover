@@ -1,0 +1,389 @@
+{
+ "checked_at_utc": "2026-12-18T14:38:44.856880+00:00",
+ "data_through": "2026-12-17",
+ "week": "2026-12-11",
+ "count": 38,
+ "stocks": [
+  {
+   "name": "셀트리온",
+   "code": "KOSPI:068270",
+   "week_close": 217500.0,
+   "turnover20_eok": 1043.7,
+   "volatility60_pct": 2.15,
+   "slope_20w_pct": 4.17,
+   "pop_pct": 42.9,
+   "pullback_pct": 5.3
+  },
+  {
+   "name": "KT&G",
+   "code": "KOSPI:033780",
+   "week_close": 166200.0,
+   "turnover20_eok": 619.7,
+   "volatility60_pct": 1.54,
+   "slope_20w_pct": -0.48,
+   "pop_pct": 22.6,
+   "pullback_pct": 17.5
+  },
+  {
+   "name": "우리금융지주",
+   "code": "KOSPI:316140",
+   "week_close": 30750.0,
+   "turnover20_eok": 586.6,
+   "volatility60_pct": 2.1,
+   "slope_20w_pct": 0.07,
+   "pop_pct": 34.7,
+   "pullback_pct": 22.8
+  },
+  {
+   "name": "삼양식품",
+   "code": "KOSPI:003230",
+   "week_close": 1222000.0,
+   "turnover20_eok": 537.5,
+   "volatility60_pct": 2.91,
+   "slope_20w_pct": 2.23,
+   "pop_pct": 54.0,
+   "pullback_pct": 30.8
+  },
+  {
+   "name": "DB손해보험",
+   "code": "KOSPI:005830",
+   "week_close": 162500.0,
+   "turnover20_eok": 349.6,
+   "volatility60_pct": 2.53,
+   "slope_20w_pct": 0.53,
+   "pop_pct": 63.9,
+   "pullback_pct": 25.7
+  },
+  {
+   "name": "아모레퍼시픽",
+   "code": "KOSPI:090430",
+   "week_close": 142400.0,
+   "turnover20_eok": 306.4,
+   "volatility60_pct": 2.47,
+   "slope_20w_pct": 2.92,
+   "pop_pct": 62.6,
+   "pullback_pct": 12.3
+  },
+  {
+   "name": "LG",
+   "code": "KOSPI:003550",
+   "week_close": 105800.0,
+   "turnover20_eok": 285.2,
+   "volatility60_pct": 2.77,
+   "slope_20w_pct": -0.75,
+   "pop_pct": 22.1,
+   "pullback_pct": 9.2
+  },
+  {
+   "name": "메리츠금융지주",
+   "code": "KOSPI:138040",
+   "week_close": 123500.0,
+   "turnover20_eok": 274.6,
+   "volatility60_pct": 2.82,
+   "slope_20w_pct": 1.51,
+   "pop_pct": 42.0,
+   "pullback_pct": 20.8
+  },
+  {
+   "name": "HMM",
+   "code": "KOSPI:011200",
+   "week_close": 23800.0,
+   "turnover20_eok": 267.5,
+   "volatility60_pct": 2.5,
+   "slope_20w_pct": 2.6,
+   "pop_pct": 35.4,
+   "pullback_pct": 18.2
+  },
+  {
+   "name": "포스코인터내셔널",
+   "code": "KOSPI:047050",
+   "week_close": 54200.0,
+   "turnover20_eok": 201.8,
+   "volatility60_pct": 2.85,
+   "slope_20w_pct": -0.6,
+   "pop_pct": 20.4,
+   "pullback_pct": 12.5
+  },
+  {
+   "name": "유한양행",
+   "code": "KOSPI:000100",
+   "week_close": 76300.0,
+   "turnover20_eok": 191.0,
+   "volatility60_pct": 2.74,
+   "slope_20w_pct": 2.11,
+   "pop_pct": 38.2,
+   "pullback_pct": 18.5
+  },
+  {
+   "name": "SK바이오팜",
+   "code": "KOSPI:326030",
+   "week_close": 87200.0,
+   "turnover20_eok": 185.9,
+   "volatility60_pct": 2.9,
+   "slope_20w_pct": 2.04,
+   "pop_pct": 48.2,
+   "pullback_pct": 10.6
+  },
+  {
+   "name": "LG유플러스",
+   "code": "KOSPI:032640",
+   "week_close": 15340.0,
+   "turnover20_eok": 167.2,
+   "volatility60_pct": 2.37,
+   "slope_20w_pct": 0.39,
+   "pop_pct": 24.6,
+   "pullback_pct": 17.2
+  },
+  {
+   "name": "코웨이",
+   "code": "KOSPI:021240",
+   "week_close": 106800.0,
+   "turnover20_eok": 159.4,
+   "volatility60_pct": 2.44,
+   "slope_20w_pct": 1.81,
+   "pop_pct": 34.5,
+   "pullback_pct": 16.3
+  },
+  {
+   "name": "현대해상",
+   "code": "KOSPI:001450",
+   "week_close": 36750.0,
+   "turnover20_eok": 156.4,
+   "volatility60_pct": 3.0,
+   "slope_20w_pct": -1.55,
+   "pop_pct": 18.3,
+   "pullback_pct": 6.0
+  },
+  {
+   "name": "카카오뱅크",
+   "code": "KOSPI:323410",
+   "week_close": 21950.0,
+   "turnover20_eok": 150.7,
+   "volatility60_pct": 1.74,
+   "slope_20w_pct": -0.34,
+   "pop_pct": 23.0,
+   "pullback_pct": 5.3
+  },
+  {
+   "name": "LG생활건강",
+   "code": "KOSPI:051900",
+   "week_close": 251500.0,
+   "turnover20_eok": 129.5,
+   "volatility60_pct": 2.53,
+   "slope_20w_pct": 0.26,
+   "pop_pct": 59.8,
+   "pullback_pct": 33.1
+  },
+  {
+   "name": "롯데지주",
+   "code": "KOSPI:004990",
+   "week_close": 27050.0,
+   "turnover20_eok": 110.1,
+   "volatility60_pct": 2.72,
+   "slope_20w_pct": -0.04,
+   "pop_pct": 12.2,
+   "pullback_pct": 10.2
+  },
+  {
+   "name": "와이지엔터테인먼트",
+   "code": "KOSDAQ:122870",
+   "week_close": 47600.0,
+   "turnover20_eok": 104.1,
+   "volatility60_pct": 2.74,
+   "slope_20w_pct": 3.64,
+   "pop_pct": 52.3,
+   "pullback_pct": 9.4
+  },
+  {
+   "name": "에스원",
+   "code": "KOSPI:012750",
+   "week_close": 103600.0,
+   "turnover20_eok": 104.0,
+   "volatility60_pct": 2.2,
+   "slope_20w_pct": 7.56,
+   "pop_pct": 60.6,
+   "pullback_pct": 7.9
+  },
+  {
+   "name": "CJ제일제당",
+   "code": "KOSPI:097950",
+   "week_close": 188400.0,
+   "turnover20_eok": 95.5,
+   "volatility60_pct": 1.63,
+   "slope_20w_pct": -0.47,
+   "pop_pct": 13.9,
+   "pullback_pct": 9.2
+  },
+  {
+   "name": "현대엘리베이터",
+   "code": "KOSPI:017800",
+   "week_close": 73000.0,
+   "turnover20_eok": 92.6,
+   "volatility60_pct": 2.09,
+   "slope_20w_pct": -1.08,
+   "pop_pct": 19.2,
+   "pullback_pct": 9.5
+  },
+  {
+   "name": "제일기획",
+   "code": "KOSPI:030000",
+   "week_close": 18970.0,
+   "turnover20_eok": 88.9,
+   "volatility60_pct": 1.74,
+   "slope_20w_pct": 0.34,
+   "pop_pct": 16.9,
+   "pullback_pct": 9.0
+  },
+  {
+   "name": "롯데렌탈",
+   "code": "KOSPI:089860",
+   "week_close": 58200.0,
+   "turnover20_eok": 86.5,
+   "volatility60_pct": 1.91,
+   "slope_20w_pct": 10.05,
+   "pop_pct": 121.0,
+   "pullback_pct": 2.4
+  },
+  {
+   "name": "맥쿼리인프라",
+   "code": "KOSPI:088980",
+   "week_close": 9600.0,
+   "turnover20_eok": 70.3,
+   "volatility60_pct": 0.62,
+   "slope_20w_pct": -1.04,
+   "pop_pct": 7.5,
+   "pullback_pct": 6.2
+  },
+  {
+   "name": "강원랜드",
+   "code": "KOSPI:035250",
+   "week_close": 13800.0,
+   "turnover20_eok": 69.3,
+   "volatility60_pct": 1.15,
+   "slope_20w_pct": -1.06,
+   "pop_pct": null,
+   "pullback_pct": null
+  },
+  {
+   "name": "농심",
+   "code": "KOSPI:004370",
+   "week_close": 354500.0,
+   "turnover20_eok": 67.9,
+   "volatility60_pct": 1.63,
+   "slope_20w_pct": -0.39,
+   "pop_pct": 44.2,
+   "pullback_pct": 28.9
+  },
+  {
+   "name": "BGF리테일",
+   "code": "KOSPI:282330",
+   "week_close": 137200.0,
+   "turnover20_eok": 61.4,
+   "volatility60_pct": 2.41,
+   "slope_20w_pct": 1.73,
+   "pop_pct": 46.1,
+   "pullback_pct": 21.0
+  },
+  {
+   "name": "롯데웰푸드",
+   "code": "KOSPI:280360",
+   "week_close": 150900.0,
+   "turnover20_eok": 52.1,
+   "volatility60_pct": 2.96,
+   "slope_20w_pct": 6.03,
+   "pop_pct": 72.2,
+   "pullback_pct": 26.5
+  },
+  {
+   "name": "한국가스공사",
+   "code": "KOSPI:036460",
+   "week_close": 36700.0,
+   "turnover20_eok": 49.2,
+   "volatility60_pct": 1.62,
+   "slope_20w_pct": 1.61,
+   "pop_pct": 25.2,
+   "pullback_pct": 11.2
+  },
+  {
+   "name": "HK이노엔",
+   "code": "KOSDAQ:195940",
+   "week_close": 40250.0,
+   "turnover20_eok": 47.7,
+   "volatility60_pct": 2.38,
+   "slope_20w_pct": -0.07,
+   "pop_pct": 31.6,
+   "pullback_pct": 8.9
+  },
+  {
+   "name": "하나투어",
+   "code": "KOSPI:039130",
+   "week_close": 30800.0,
+   "turnover20_eok": 46.9,
+   "volatility60_pct": 3.02,
+   "slope_20w_pct": 0.57,
+   "pop_pct": 46.5,
+   "pullback_pct": 24.6
+  },
+  {
+   "name": "모두투어",
+   "code": "KOSDAQ:080160",
+   "week_close": 9420.0,
+   "turnover20_eok": 37.0,
+   "volatility60_pct": 3.01,
+   "slope_20w_pct": 3.62,
+   "pop_pct": 65.7,
+   "pullback_pct": 17.8
+  },
+  {
+   "name": "CJ대한통운",
+   "code": "KOSPI:000120",
+   "week_close": 72600.0,
+   "turnover20_eok": 34.4,
+   "volatility60_pct": 1.71,
+   "slope_20w_pct": -1.16,
+   "pop_pct": 14.7,
+   "pullback_pct": 6.2
+  },
+  {
+   "name": "IPARK현대산업개발",
+   "code": "KOSPI:294870",
+   "week_close": 25000.0,
+   "turnover20_eok": 33.5,
+   "volatility60_pct": 2.52,
+   "slope_20w_pct": 4.95,
+   "pop_pct": 53.6,
+   "pullback_pct": 13.1
+  },
+  {
+   "name": "SK바이오사이언스",
+   "code": "KOSPI:302440",
+   "week_close": 37250.0,
+   "turnover20_eok": 33.4,
+   "volatility60_pct": 2.68,
+   "slope_20w_pct": 1.36,
+   "pop_pct": 36.3,
+   "pullback_pct": 15.4
+  },
+  {
+   "name": "셀트리온제약",
+   "code": "KOSDAQ:068760",
+   "week_close": 40350.0,
+   "turnover20_eok": 33.3,
+   "volatility60_pct": 2.44,
+   "slope_20w_pct": 0.17,
+   "pop_pct": 23.6,
+   "pullback_pct": 8.1
+  },
+  {
+   "name": "아모레퍼시픽홀딩스",
+   "code": "KOSPI:002790",
+   "week_close": 29100.0,
+   "turnover20_eok": 31.4,
+   "volatility60_pct": 2.21,
+   "slope_20w_pct": 3.32,
+   "pop_pct": 49.4,
+   "pullback_pct": 10.1
+  }
+ ],
+ "warning": "Machine-found condition (small edge, about +0.8%p per trade in its holdout); raw prices; unproven per stock; not a recommendation."
+}

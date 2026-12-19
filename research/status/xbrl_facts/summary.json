@@ -1,11 +1,11 @@
 {
- "checked_at_utc": "2026-12-19T17:23:23.948408+00:00",
+ "checked_at_utc": "2026-12-19T21:41:45.075333+00:00",
  "inventory_checked_at": "2026-12-13T15:06:22.234917+00:00",
  "inventory_complete": true,
  "eligible": 88556,
  "processed": 14132,
  "remaining": 74424,
- "attempted_this_run": 204,
+ "attempted_this_run": 84,
  "status_counts": {
   "facts_extracted": 13354,
   "api_no_archive": 772,

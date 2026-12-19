@@ -28,6 +28,34 @@
    "strength": "interest",
    "note": "Owner, 2026-12-18: '오늘기준 삼성전기도 내눈에들어옴 5일선이 올라가는중이니깐' (catching my eye; the 5 line is turning up). No chart or price given. Entry by rule: next session's open.",
    "received_utc": "2026-12-18T09:52:05Z"
+  },
+  {
+   "name": "미래에셋생명",
+   "picked_on": "2026-12-19",
+   "strength": "good",
+   "note": "Owner, 2026-12-19 (Saturday), chosen from the researcher's theme + hypothesis list (owner_theme_pick, week 2026-12-18): '미래 에셋생명 좋아 보이고 3기도 나쁘지 않고 삼성생명은 뭔가 테마도 없고 올라갈 명분이 없어 보이고 SFA 반도체, 엑시콘 이렇게 나빠지지 않아 보여.' Entry by rule: next session's open.",
+   "received_utc": "2026-12-19T03:48:57Z"
+  },
+  {
+   "name": "삼기",
+   "picked_on": "2026-12-19",
+   "strength": "not_bad",
+   "note": "Owner, 2026-12-19 (Saturday), chosen from the researcher's theme + hypothesis list (owner_theme_pick, week 2026-12-18): '미래 에셋생명 좋아 보이고 3기도 나쁘지 않고 삼성생명은 뭔가 테마도 없고 올라갈 명분이 없어 보이고 SFA 반도체, 엑시콘 이렇게 나빠지지 않아 보여.' Entry by rule: next session's open.",
+   "received_utc": "2026-12-19T03:48:57Z"
+  },
+  {
+   "name": "SFA반도체",
+   "picked_on": "2026-12-19",
+   "strength": "not_bad",
+   "note": "Owner, 2026-12-19 (Saturday), chosen from the researcher's theme + hypothesis list (owner_theme_pick, week 2026-12-18): '미래 에셋생명 좋아 보이고 3기도 나쁘지 않고 삼성생명은 뭔가 테마도 없고 올라갈 명분이 없어 보이고 SFA 반도체, 엑시콘 이렇게 나빠지지 않아 보여.' Entry by rule: next session's open.",
+   "received_utc": "2026-12-19T03:48:57Z"
+  },
+  {
+   "name": "엑시콘",
+   "picked_on": "2026-12-19",
+   "strength": "not_bad",
+   "note": "Owner, 2026-12-19 (Saturday), chosen from the researcher's theme + hypothesis list (owner_theme_pick, week 2026-12-18): '미래 에셋생명 좋아 보이고 3기도 나쁘지 않고 삼성생명은 뭔가 테마도 없고 올라갈 명분이 없어 보이고 SFA 반도체, 엑시콘 이렇게 나빠지지 않아 보여.' Entry by rule: next session's open.",
+   "received_utc": "2026-12-19T03:48:57Z"
   }
  ],
  "rejections_about": "Stocks the researcher showed the owner that he rejected, with his words; recorded as data, not traded or scored.",
@@ -52,6 +80,13 @@
    "shown_as": "calm_trend list, closest to hypothesis point 2 (researcher's pick)",
    "owner_words": "내기준 다 탈락",
    "received_utc": "2026-12-19T01:27:00Z"
+  },
+  {
+   "name": "삼성생명",
+   "rejected_on": "2026-12-19",
+   "shown_as": "owner_theme_pick list (all four researcher-read points, cross about to happen)",
+   "owner_words": "삼성생명은 뭔가 테마도 없고 올라갈 명분이 없어 보이고",
+   "received_utc": "2026-12-19T03:48:57Z"
   }
  ]
 }

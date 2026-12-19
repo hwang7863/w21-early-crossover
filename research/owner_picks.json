@@ -29,5 +29,29 @@
    "note": "Owner, 2026-12-18: '오늘기준 삼성전기도 내눈에들어옴 5일선이 올라가는중이니깐' (catching my eye; the 5 line is turning up). No chart or price given. Entry by rule: next session's open.",
    "received_utc": "2026-12-18T09:52:05Z"
   }
+ ],
+ "rejections_about": "Stocks the researcher showed the owner that he rejected, with his words; recorded as data, not traded or scored.",
+ "rejections": [
+  {
+   "name": "LG생활건강",
+   "rejected_on": "2026-12-19",
+   "shown_as": "calm_trend list, closest to hypothesis point 2 (researcher's pick)",
+   "owner_words": "내기준 다 탈락",
+   "received_utc": "2026-12-19T01:27:00Z"
+  },
+  {
+   "name": "농심",
+   "rejected_on": "2026-12-19",
+   "shown_as": "calm_trend list, closest to hypothesis point 2 (researcher's pick)",
+   "owner_words": "내기준 다 탈락",
+   "received_utc": "2026-12-19T01:27:00Z"
+  },
+  {
+   "name": "삼양식품",
+   "rejected_on": "2026-12-19",
+   "shown_as": "calm_trend list, closest to hypothesis point 2 (researcher's pick)",
+   "owner_words": "내기준 다 탈락",
+   "received_utc": "2026-12-19T01:27:00Z"
+  }
  ]
 }

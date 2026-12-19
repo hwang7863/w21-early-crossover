@@ -1,0 +1,369 @@
+{
+ "checked_at_utc": "2026-12-19T03:11:53.781207+00:00",
+ "data_through": "2026-12-18",
+ "week": "2026-12-18",
+ "themes": [
+  {
+   "theme": "정보보안",
+   "members": [
+    "다우데이타",
+    "드림시큐리티",
+    "샌즈랩",
+    "안랩",
+    "엔키화이트햇",
+    "오픈베이스",
+    "윈스테크넷",
+    "파이오링크",
+    "페스카로",
+    "한국전자인증",
+    "한국정보통신",
+    "휴네시온"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 20.8,
+   "change_4w": 94.8,
+   "change_13w": 82.8,
+   "from_52w_high": 0.0,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "5G/통신장비/양자컴",
+   "members": [
+    "아이크래프트",
+    "우리넷",
+    "자람테크놀로지",
+    "코위버",
+    "한국첨단소재"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 18.3,
+   "change_4w": 73.3,
+   "change_13w": 23.7,
+   "from_52w_high": -19.5,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "로봇",
+   "members": [
+    "LG전자",
+    "나우로보틱스",
+    "삼기",
+    "자화전자",
+    "휴림로봇"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 16.7,
+   "change_4w": 53.0,
+   "change_13w": -0.1,
+   "from_52w_high": -24.4,
+   "above_20w_line": true,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "제약/바이오",
+   "members": [
+    "디앤디파마텍",
+    "리가켐바이오",
+    "보로노이",
+    "삼양바이오팜",
+    "에이비엘바이오",
+    "에이프릴바이오",
+    "이엔셀",
+    "지투지바이오",
+    "큐리언트",
+    "펩트론",
+    "한미사이언스"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 19.8,
+   "change_4w": 46.5,
+   "change_13w": 11.7,
+   "from_52w_high": -46.4,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "의료AI",
+   "members": [
+    "뷰노",
+    "씨어스",
+    "아이엠비디엑스",
+    "지니너스",
+    "코어라인소프트"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 22.2,
+   "change_4w": 42.3,
+   "change_13w": 11.3,
+   "from_52w_high": -59.3,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "자율주행",
+   "members": [
+    "넥스트칩",
+    "스마트레이더시스템",
+    "유니퀘스트",
+    "텔레칩스",
+    "퓨런티어"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 22.9,
+   "change_4w": 38.5,
+   "change_13w": 1.0,
+   "from_52w_high": -41.6,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "원전주",
+   "members": [
+    "두산에너빌리티",
+    "삼미금속",
+    "오르비텍",
+    "지투파워",
+    "현대건설"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 16.6,
+   "change_4w": 38.0,
+   "change_13w": -26.7,
+   "from_52w_high": -50.5,
+   "above_20w_line": false,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "알래스카 LNG",
+   "members": [
+    "KBI동양철관",
+    "디티에스",
+    "우양에이치씨",
+    "하이스틸",
+    "화성밸브"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 27.6,
+   "change_4w": 34.0,
+   "change_13w": -1.2,
+   "from_52w_high": -32.8,
+   "above_20w_line": true,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "반도체(소형)",
+   "members": [
+    "SFA반도체",
+    "동원파츠",
+    "디아이",
+    "미래산업",
+    "세미파이브",
+    "에이디테크놀로지",
+    "엑시콘",
+    "영광와이케이엠씨",
+    "오픈엣지테크놀로지",
+    "제이앤티씨",
+    "테스",
+    "티이엠씨",
+    "펨트론"
+   ],
+   "missing": [
+    "에스티"
+   ],
+   "week": "2026-12-18",
+   "change_1w": 21.8,
+   "change_4w": 30.6,
+   "change_13w": 2.2,
+   "from_52w_high": -20.6,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "로봇 대장",
+   "members": [
+    "두산로보틱스",
+    "레인보우로보틱스"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": -4.2,
+   "change_4w": 23.8,
+   "change_13w": 0.0,
+   "from_52w_high": -44.6,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "퓨리오사AI / 창투사",
+   "members": [
+    "SV인베스트먼트",
+    "미래에셋벤처투자",
+    "스톤브릿지벤처스",
+    "엑스페릭스",
+    "포바이포"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 9.5,
+   "change_4w": 21.7,
+   "change_13w": -4.9,
+   "from_52w_high": -44.9,
+   "above_20w_line": true,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "보험주",
+   "members": [
+    "DB손해보험",
+    "미래에셋생명",
+    "삼성생명",
+    "삼성화재",
+    "한화생명",
+    "한화손해보험",
+    "현대해상",
+    "흥국화재"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 5.6,
+   "change_4w": 16.5,
+   "change_13w": -10.2,
+   "from_52w_high": -15.3,
+   "above_20w_line": false,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "일부 석유화학",
+   "members": [
+    "LG화학",
+    "SK케미칼",
+    "금호석유화학",
+    "대한유화",
+    "롯데케미칼"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 5.1,
+   "change_4w": 15.9,
+   "change_13w": -10.4,
+   "from_52w_high": -39.3,
+   "above_20w_line": false,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "2차전지 대장",
+   "members": [
+    "LG에너지솔루션",
+    "삼성SDI",
+    "에코프로",
+    "에코프로비엠",
+    "엘앤에프",
+    "포스코퓨처엠"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 2.8,
+   "change_4w": 14.4,
+   "change_13w": -11.2,
+   "from_52w_high": -45.1,
+   "above_20w_line": false,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "조선/기자재",
+   "members": [
+    "HD한국조선해양",
+    "HD현대중공업",
+    "삼성중공업",
+    "태웅",
+    "한국카본"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 5.0,
+   "change_4w": 12.4,
+   "change_13w": -34.1,
+   "from_52w_high": -58.8,
+   "above_20w_line": false,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "항공/저가항공사(LCC)",
+   "members": [
+    "대한항공",
+    "에어부산",
+    "제주항공",
+    "진에어",
+    "트리니티항공"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": -0.1,
+   "change_4w": 7.4,
+   "change_13w": 41.5,
+   "from_52w_high": -0.1,
+   "above_20w_line": true,
+   "stage": "뜨는 중"
+  },
+  {
+   "theme": "반도체 대장",
+   "members": [
+    "SK하이닉스",
+    "삼성전자"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": 3.2,
+   "change_4w": 3.6,
+   "change_13w": -32.7,
+   "from_52w_high": -52.5,
+   "above_20w_line": false,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "전후 재건",
+   "members": [
+    "HD건설기계",
+    "SG",
+    "대모",
+    "에스와이"
+   ],
+   "missing": [
+    "에스와이스틸"
+   ],
+   "week": "2026-12-18",
+   "change_1w": 6.9,
+   "change_4w": 0.7,
+   "change_13w": -14.5,
+   "from_52w_high": -47.0,
+   "above_20w_line": false,
+   "stage": "반등 중"
+  },
+  {
+   "theme": "AI·소프트웨어 대장",
+   "members": [
+    "NAVER",
+    "카카오"
+   ],
+   "missing": [],
+   "week": "2026-12-18",
+   "change_1w": -4.4,
+   "change_4w": -6.1,
+   "change_13w": -18.3,
+   "from_52w_high": -48.2,
+   "above_20w_line": false,
+   "stage": "내려가는 중"
+  }
+ ],
+ "warning": "Descriptive board, no test; raw prices; screenshot baskets lean upward; not a recommendation."
+}

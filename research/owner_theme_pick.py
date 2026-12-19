@@ -7,6 +7,10 @@ is checked at its last completed week against OWNER_HYPOTHESIS points, as the re
   tide_ok     : the 60-week line is not lower than 8 weeks ago (point 6: the whole chart is not heading down)
   cross       : 'crossed' = 5w line rose above both 10w and 20w lines within the last 3 weeks; 'about' = 5w rising and
                 within 10% under the higher of them; 'above' = above for longer; 'below' = otherwise
+Added 2026-12-19 (after the owner rejected 우리넷 "너무 이미 많이 올랐는데" and set point 6 (나) 상승도 약하고 (다) 전체적인
+차트가 다 내려가고): gap5_pct = how far the close is above the 5-week line; up_8w_pct = close vs the lowest low of the last 8
+weeks. short_list = strong_rise and tide_ok and cross in (crossed, about), the closest to the 5-week line first. No cut is set
+for "too high"; the numbers are shown for the owner to judge.
 The theme itself being alive is the owner's call (point 6); the list only shows which theme a stock came from."""
 import json
 from datetime import datetime,timedelta,timezone
@@ -38,7 +42,8 @@ def check(b,i):
     elif ma(c,i,5)>ma(c,i-1,5) and ma(c,i,5)>=hi(i)*.90:out["cross"]="about"
     else:out["cross"]="below"
     out.update(close=c[i],line5=round(ma(c,i,5)),line10=round(ma(c,i,10)),line20=round(ma(c,i,20)),line60=round(ma(c,i,60)) if ma(c,i,60) else None,
-        box_top=max(x["high"] for x in b[i-4:i]),turnover_week_eok=round(t[i]/1e8))
+        box_top=max(x["high"] for x in b[i-4:i]),gap5_pct=round((c[i]/ma(c,i,5)-1)*100,1),
+        up_8w_pct=round((c[i]/min(x["low"] for x in b[i-7:i+1])-1)*100,1),turnover_week_eok=round(t[i]/1e8))
     out["owner_points"]=sum(bool(out[k]) for k in ("rise_settle","strong_rise","quiet","tide_ok"))
     return out
 
@@ -58,8 +63,11 @@ def main():
             res.append(dict(name=n,code=c,theme=theme,theme_stage=live[theme],week=str(lw),**check(b,len(b)-1)))
     order={"crossed":0,"about":1,"above":2,"below":3}
     res.sort(key=lambda r:(order[r["cross"]],-r["owner_points"]))
+    seen=set();short=[]
+    for r in sorted(res,key=lambda r:r["gap5_pct"]):
+        if r["strong_rise"] and r["tide_ok"] and r["cross"] in ("crossed","about") and r["code"] not in seen:seen.add(r["code"]);short.append(r)
     Path("research/status/owner_theme_pick.json").write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
-        data_through=str(asof),week=str(lw),live_themes=live,stocks=res,
+        data_through=str(asof),week=str(lw),live_themes=live,short_list=short,stocks=res,
         warning="Researcher's reading of the owner's points; unproven; raw prices; not a recommendation."),ensure_ascii=False,indent=1)+"\n")
     for r in res:print(r)
 if __name__=="__main__":main()

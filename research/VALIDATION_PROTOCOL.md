@@ -553,3 +553,12 @@ Judged (bottom & golden cross & volume & earnings improving): 2022-26 n 389, -0.
 (2022 -2.4%, 2023 -0.7%, 2024 -3.6%, 2025 +1.0%, 2026 +0.7%); 2020-22 n 180, +0.33%, excess -1.02%p, p 0.78.
 Same technical part with earnings not improving: -0.97% / -0.82%p and +0.67% / -0.54%p, i.e. earnings made no difference.
 Reported only, "about to cross" (my first reading): with earnings -1.99% / -1.02%p and -0.68% / -0.96%p.
+
+### 2026-12-19 — PRE-REGISTERED: a theme's second wave (owner's words, before any run)
+Owner: "로봇테마가 이주에서 4주전에 떳어 그리고 두주삼주 떨어지고 다시뜨는거지 그런테마속에서 찾는거는?"
+research/exploratory_theme_wave2.py. Theme = the stock plus its 10 most co-moving liquid stocks (as exploratory_theme_quiet;
+no named-theme history). On the group's equal-weight weekly index: a peak 3 or 4 weeks before week i that is >= 15% above
+the lowest of the 4 weeks before it; index at i-1 at least 5% under that peak; index up >= 5% in week i. Stock: up >= 5%
+in week i on more turnover than week i-1. Judged wave2; theme-only version reported. Entry next open; exploratory_discovery
+sample and exits; pass = BOTH windows n >= 30, mean net > 0, mean excess > 0, week-block p < 0.05. Related but different
+from the 2026-12-16 theme_quiet test (that one bought the quiet week; this buys the theme's second rise).

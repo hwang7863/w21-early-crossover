@@ -562,3 +562,12 @@ the lowest of the 4 weeks before it; index at i-1 at least 5% under that peak; i
 in week i on more turnover than week i-1. Judged wave2; theme-only version reported. Entry next open; exploratory_discovery
 sample and exits; pass = BOTH windows n >= 30, mean net > 0, mean excess > 0, week-block p < 0.05. Related but different
 from the 2026-12-16 theme_quiet test (that one bought the quiet week; this buys the theme's second rise).
+
+## 2026-12-19 사전등록: 골든크로스 + 실적 + 거래대금 + 테마 조합 (exploratory_gc_combo)
+- 주인 말: "골든크로스에 실적+거래대금증가+테마는? 순서는 너가 괜찮은 순서로 실험 후 제일 나은 수익선에서 찾아"
+- 기본 G: 그 주에 5주선이 10·20주선 둘 다 위로 처음 올라선 주. E: 그 주 금요일까지 공시된 영업이익 전년 대비 증가 또는 흑자전환.
+  V: i-3..i 안에 거래대금이 직전 4주 평균의 3배 이상(그 주 상위 200 큰 종목은 1.5배). T: 같이 움직이는 종목 10개의 8주 수익률 중간값 +10% 이상.
+- 조합 8개: G, GE, GV, GT, GEV, GET, GVT, GEVT. 모두 두 구간에서 보고함.
+- 고르기는 2020-04..2022-07에서만 함: 표본 30건 이상 가운데 초과수익 t값이 가장 큰 조합 하나.
+- 그 하나를 2022-08..2026-11에서 한 번만 판정함: 표본 30건 이상, 평균 순수익 > 0, 초과 > 0, 주 묶음 p < 0.05면 통과.
+- 진입은 다음 날 시가. +20% / 주간 −10% / 30거래일, 비용 0.5%.

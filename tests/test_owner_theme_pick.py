@@ -9,5 +9,6 @@ class T(unittest.TestCase):
         t=[5]*50+[30]*5+[8]*3+[2]*10+[3,9]
         r=o.check(bars(c,t),len(c)-1)
         self.assertTrue(r["rise_settle"]);self.assertTrue(r["strong_rise"]);self.assertTrue(r["quiet"])
+        self.assertAlmostEqual(r["gap5_pct"],round((70/((64*3+66+70)/5)-1)*100,1));self.assertGreater(r["up_8w_pct"],0)
         self.assertIn(r["cross"],("crossed","about","above","below"))
 if __name__=="__main__":unittest.main()

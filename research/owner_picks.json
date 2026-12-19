@@ -41,7 +41,14 @@
    "picked_on": "2026-12-19",
    "strength": "not_bad",
    "note": "Owner, 2026-12-19 (Saturday), chosen from the researcher's theme + hypothesis list (owner_theme_pick, week 2026-12-18): '미래 에셋생명 좋아 보이고 3기도 나쁘지 않고 삼성생명은 뭔가 테마도 없고 올라갈 명분이 없어 보이고 SFA 반도체, 엑시콘 이렇게 나빠지지 않아 보여.' Entry by rule: next session's open.",
-   "received_utc": "2026-12-19T03:48:57Z"
+   "received_utc": "2026-12-19T03:48:57Z",
+   "owner_comments": [
+    {
+     "said": "3기도 많이 오르긴 했는데 이거는 시총이 낮으니까 휙휙 움직일 거 아니야. 이건 조금 위험 부담이 크지.",
+     "received_utc": "2026-12-19T03:50:26Z",
+     "before_entry": true
+    }
+   ]
   },
   {
    "name": "SFA반도체",

@@ -231,6 +231,11 @@ def main():
                 if x:e["market_m3"],e["market_m5"]=x["M3"],x["M5"]
     log["market_now"]={m:v for m,v in market_now.items() if m!="_series"}
     add_signal_fields(log,by,calendar,wb,records)
+    # Owner price rule (2026-12-21, OWNER_HYPOTHESIS 6-라): market cap at the signal day, an attribute only.
+    for e in log["entries"].values():
+        if e.get("status")=="pending" and "market_cap_eok" not in e:
+            xs=[x for x in by.get(e["code"],[]) if str(x["date"])<=e["signal_date"] and x.get("listed_shares")]
+            if xs:e["market_cap_eok"]=round(float(xs[-1]["close"])*float(xs[-1]["listed_shares"])/1e8)
     for e in log["entries"].values():
         if e.get("status")=="pending" and "named_theme" not in e:e["named_theme"]=named_theme(e.get("name"),e["signal_date"])
     for e in log["entries"].values():

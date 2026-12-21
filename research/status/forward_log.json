@@ -27020,11 +27020,126 @@
     "5G/통신장비/양자컴"
    ],
    "market_cap_eok": 1498
+  },
+  "researcher_theme_list|KOSPI:032830|2026-12-21": {
+   "rule": "researcher_theme_list",
+   "code": "KOSPI:032830",
+   "name": "삼성생명",
+   "signal_date": "2026-12-21",
+   "theme": "보험주",
+   "cross": "about",
+   "owner_points": 4,
+   "gap5_pct": 4.1,
+   "list_week": "2026-12-18",
+   "logged_at_utc": "2026-12-21T12:53:56.389948+00:00",
+   "data_through": "2026-12-18",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 68.4,
+   "liquidity20": 77514350875.5,
+   "earnings_accel": null,
+   "market_cap_eok": 529000,
+   "named_theme": [
+    "보험주"
+   ]
+  },
+  "researcher_theme_list|KOSPI:085620|2026-12-21": {
+   "rule": "researcher_theme_list",
+   "code": "KOSPI:085620",
+   "name": "미래에셋생명",
+   "signal_date": "2026-12-21",
+   "theme": "보험주",
+   "cross": "crossed",
+   "owner_points": 4,
+   "gap5_pct": 5.3,
+   "list_week": "2026-12-18",
+   "logged_at_utc": "2026-12-21T12:53:56.389948+00:00",
+   "data_through": "2026-12-18",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 88.7,
+   "liquidity20": 10870665887.0,
+   "earnings_accel": null,
+   "market_cap_eok": 28455,
+   "named_theme": [
+    "보험주"
+   ]
+  },
+  "researcher_theme_list|KOSDAQ:036540|2026-12-21": {
+   "rule": "researcher_theme_list",
+   "code": "KOSDAQ:036540",
+   "name": "SFA반도체",
+   "signal_date": "2026-12-21",
+   "theme": "반도체(소형)",
+   "cross": "crossed",
+   "owner_points": 3,
+   "gap5_pct": 12.7,
+   "list_week": "2026-12-18",
+   "logged_at_utc": "2026-12-21T12:53:56.389948+00:00",
+   "data_through": "2026-12-18",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 88.2,
+   "liquidity20": 37469247523.0,
+   "earnings_accel": false,
+   "market_cap_eok": 15739,
+   "named_theme": [
+    "반도체"
+   ]
+  },
+  "researcher_theme_list|KOSDAQ:092870|2026-12-21": {
+   "rule": "researcher_theme_list",
+   "code": "KOSDAQ:092870",
+   "name": "엑시콘",
+   "signal_date": "2026-12-21",
+   "theme": "반도체(소형)",
+   "cross": "crossed",
+   "owner_points": 3,
+   "gap5_pct": 13.5,
+   "list_week": "2026-12-18",
+   "logged_at_utc": "2026-12-21T12:53:56.389948+00:00",
+   "data_through": "2026-12-18",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 96.0,
+   "liquidity20": 30305748681.25,
+   "earnings_accel": true,
+   "market_cap_eok": 8470,
+   "named_theme": [
+    "반도체"
+   ]
+  },
+  "researcher_theme_list|KOSDAQ:115440|2026-12-21": {
+   "rule": "researcher_theme_list",
+   "code": "KOSDAQ:115440",
+   "name": "우리넷",
+   "signal_date": "2026-12-21",
+   "theme": "5G/통신장비/양자컴",
+   "cross": "crossed",
+   "owner_points": 3,
+   "gap5_pct": 35.1,
+   "list_week": "2026-12-18",
+   "logged_at_utc": "2026-12-21T12:53:56.389948+00:00",
+   "data_through": "2026-12-18",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 87.2,
+   "liquidity20": 16508753130.5,
+   "earnings_accel": false,
+   "market_cap_eok": 1498,
+   "named_theme": [
+    "5G/통신장비/양자컴"
+   ]
   }
  },
- "checked_at_utc": "2026-12-21T12:35:45.601769+00:00",
+ "checked_at_utc": "2026-12-21T12:53:56.389948+00:00",
  "data_through": "2026-12-18",
- "entry_count": 657,
+ "entry_count": 662,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",
  "market_now": {
   "KOSDAQ": {

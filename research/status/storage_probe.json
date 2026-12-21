@@ -1,0 +1,249 @@
+{
+ "checked_at_utc": "2026-12-21T21:35:14.034291+00:00",
+ "source": "D1 w21-market-data (read-only)",
+ "tables": [
+  {
+   "t": "raw",
+   "n": 2,
+   "b": 890355
+  },
+  {
+   "t": "packed",
+   "n": 3910,
+   "b": 287482906
+  }
+ ],
+ "packed_by_year": [
+  {
+   "y": "2019",
+   "n": 492,
+   "b": 32780417
+  },
+  {
+   "y": "2020",
+   "n": 496,
+   "b": 34488184
+  },
+  {
+   "y": "2021",
+   "n": 496,
+   "b": 34901967
+  },
+  {
+   "y": "2022",
+   "n": 492,
+   "b": 34951007
+  },
+  {
+   "y": "2023",
+   "n": 490,
+   "b": 36610941
+  },
+  {
+   "y": "2024",
+   "n": 488,
+   "b": 37606957
+  },
+  {
+   "y": "2025",
+   "n": 484,
+   "b": 38338288
+  },
+  {
+   "y": "2026",
+   "n": 472,
+   "b": 37805145
+  }
+ ],
+ "sample_count": 22,
+ "sample_totals": {
+  "stored": 1607828,
+  "json_gzip6": 1625890,
+  "json_gzip9": 1551540,
+  "col_gzip9": 1156577
+ },
+ "ratio_vs_stored": {
+  "stored": 1.0,
+  "json_gzip6": 1.011,
+  "json_gzip9": 0.965,
+  "col_gzip9": 0.719
+ },
+ "sample": [
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20190315",
+   "json_gzip6": 78260,
+   "json_gzip9": 74709,
+   "col_gzip9": 55520,
+   "stored": 80268
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20190315",
+   "json_gzip6": 51444,
+   "json_gzip9": 49130,
+   "col_gzip9": 37135,
+   "stored": 52960
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20200915",
+   "json_gzip6": 84262,
+   "json_gzip9": 80309,
+   "col_gzip9": 59896,
+   "stored": 86111
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20200915",
+   "json_gzip6": 52182,
+   "json_gzip9": 49746,
+   "col_gzip9": 37929,
+   "stored": 53658
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20210315",
+   "json_gzip6": 87185,
+   "json_gzip9": 83030,
+   "col_gzip9": 61819,
+   "stored": 89101
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20210315",
+   "json_gzip6": 52865,
+   "json_gzip9": 50469,
+   "col_gzip9": 38338,
+   "stored": 54357
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20210915",
+   "json_gzip6": 88071,
+   "json_gzip9": 83981,
+   "col_gzip9": 62640,
+   "stored": 86150
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20210915",
+   "json_gzip6": 53234,
+   "json_gzip9": 50683,
+   "col_gzip9": 38583,
+   "stored": 52005
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20220315",
+   "json_gzip6": 90656,
+   "json_gzip9": 86304,
+   "col_gzip9": 64120,
+   "stored": 88615
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20220315",
+   "json_gzip6": 53663,
+   "json_gzip9": 51182,
+   "col_gzip9": 38769,
+   "stored": 52401
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20220915",
+   "json_gzip6": 92171,
+   "json_gzip9": 87895,
+   "col_gzip9": 65176,
+   "stored": 90146
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20220915",
+   "json_gzip6": 53263,
+   "json_gzip9": 50876,
+   "col_gzip9": 38598,
+   "stored": 52060
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20230315",
+   "json_gzip6": 97446,
+   "json_gzip9": 93192,
+   "col_gzip9": 68113,
+   "stored": 95075
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20230315",
+   "json_gzip6": 54719,
+   "json_gzip9": 52406,
+   "col_gzip9": 39418,
+   "stored": 53435
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20230915",
+   "json_gzip6": 99261,
+   "json_gzip9": 94633,
+   "col_gzip9": 69638,
+   "stored": 97003
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20230915",
+   "json_gzip6": 55058,
+   "json_gzip9": 52653,
+   "col_gzip9": 39743,
+   "stored": 53744
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20240315",
+   "json_gzip6": 102003,
+   "json_gzip9": 97385,
+   "col_gzip9": 71529,
+   "stored": 99600
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20240315",
+   "json_gzip6": 55037,
+   "json_gzip9": 52578,
+   "col_gzip9": 39795,
+   "stored": 53737
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20250915",
+   "json_gzip6": 107254,
+   "json_gzip9": 102327,
+   "col_gzip9": 75130,
+   "stored": 104666
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20250915",
+   "json_gzip6": 55745,
+   "json_gzip9": 53340,
+   "col_gzip9": 40240,
+   "stored": 54426
+  },
+  {
+   "market": "KOSDAQ",
+   "trade_date": "20260915",
+   "json_gzip6": 107431,
+   "json_gzip9": 102459,
+   "col_gzip9": 75001,
+   "stored": 104881
+  },
+  {
+   "market": "KOSPI",
+   "trade_date": "20260915",
+   "json_gzip6": 54680,
+   "json_gzip9": 52253,
+   "col_gzip9": 39447,
+   "stored": 53429
+  }
+ ]
+}

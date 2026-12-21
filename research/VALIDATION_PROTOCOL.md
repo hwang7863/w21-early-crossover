@@ -642,3 +642,10 @@ from the 2026-12-16 theme_quiet test (that one bought the quiet week; this buys 
 - 불합격(2022-24 평균 순수익 ≤ 0 때문, 초과는 +0.4~0.85%p): 20주선 방향+조용함, 바닥 대비+조용함, 26주 수익률+조용함, 20주선 위+조용함.
 - 가격 기준 재시험 마지막 owner_gc: 2022-26 −1.50% / −0.44%p, 2020-22 −0.15% / −1.27%p. 불합격.
 - forward log에 quiet_peak_calm 규칙 추가(기준값 고정, 2026-12-25 주 신호부터, 가격 기준 포함).
+
+## 2026-12-22 — 알바트로스 손절 (pre-registered, exploratory)
+Owner: "알바트로스 손절 시험해봐". Rules from a public summary of 성필규 『돈을 이기는 법』(원문 미확인): 5일선 깨지면 매도, -5% 절반, -10% 나머지.
+Same entries for all policies (discovery sample + owner price rule ≥3,000원 & ≥1,000억). +20% target, 30 sessions, 0.5% cost per sold part, stop-first.
+Policies: base (weekly -10%), alb_stops (-5% half / -10% rest, intraday), alb_full (alb_stops + close < 5-day avg → next open), ma5_only.
+Cohorts: all; quiet_peak_calm. Pass: mean net above base in 2020-04..2022-07 AND 2022-08..2026-11, and 2022-26 paired-difference week-block p < 0.05 (all cohort).
+Module: research/exploratory_albatross.py. Result: (pending)

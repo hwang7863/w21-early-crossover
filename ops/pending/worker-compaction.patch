@@ -1,0 +1,170 @@
+From d58bb092cb3cec95b0f085f501485c41f936da24 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 21 Dec 2026 21:37:32 +0000
+Subject: [PATCH] Worker: compact snapshots older than 90 days into column
+ layout (awaiting owner deploy) Co-Authored-By: Claude Opus 5.5
+ <noreply@anthropic.com> Claude-Session:
+ https://claude.ai/code/session_01YA6JkjuSLSsQ95S2QCkFsd
+
+---
+ .github/workflows/collection-checks.yml |  2 +-
+ src/index.js                            | 49 +++++++++++++++++-
+ tests/test_compaction.mjs               | 69 +++++++++++++++++++++++++
+ 3 files changed, 118 insertions(+), 2 deletions(-)
+ create mode 100644 tests/test_compaction.mjs
+
+diff --git a/.github/workflows/collection-checks.yml b/.github/workflows/collection-checks.yml
+index 4182b0e..288be57 100644
+--- a/.github/workflows/collection-checks.yml
++++ b/.github/workflows/collection-checks.yml
+@@ -16,4 +16,4 @@ jobs:
+       - uses: actions/setup-node@v4
+         with:
+           node-version: 24
+-      - run: node --test tests/test_collection_schedule.mjs
++      - run: node --test tests/test_collection_schedule.mjs tests/test_compaction.mjs
+diff --git a/src/index.js b/src/index.js
+index 9dd41d6..23e8164 100644
+--- a/src/index.js
++++ b/src/index.js
+@@ -14,7 +14,48 @@ async function init(db){
+  db.prepare("CREATE TABLE IF NOT EXISTS backfill_status (market TEXT PRIMARY KEY, trade_date TEXT NOT NULL, checked_at TEXT NOT NULL, status TEXT NOT NULL, http INTEGER, row_count INTEGER) WITHOUT ROWID"),
+  db.prepare("CREATE TABLE IF NOT EXISTS review_dates (market TEXT NOT NULL, trade_date TEXT NOT NULL, reason TEXT NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID")]);
+ }
+-async function pack(rows){return await new Response(new Blob([JSON.stringify(rows)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();}
++async function gzip(text){return await new Response(new Blob([text]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();}
++async function gunzip(bytes){return await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();}
++async function pack(rows){return await gzip(JSON.stringify(rows));}
++// Lossless column layout (research/codec.py w21-cols-v1); null when rows differ in key order.
++export function toColumns(rows){
++ if(!Array.isArray(rows)||!rows.length)return null;
++ const keys=Object.keys(rows[0]);const sig=JSON.stringify(keys);
++ if(!rows.every(r=>r&&typeof r==="object"&&!Array.isArray(r)&&JSON.stringify(Object.keys(r))===sig))return null;
++ return {format:"w21-cols-v1",keys,cols:keys.map(k=>rows.map(r=>r[k]))};
++}
++export function fromColumns(o){return o.cols[0].map((_,i)=>Object.fromEntries(o.keys.map((k,j)=>[k,o.cols[j][i]])));}
++const COMPACT_AGE_DAYS=90;
++// Re-encode one old snapshot per call; verified byte-for-byte on the JSON text before replacing.
++export async function compactOne(db,now){
++ await db.prepare("CREATE TABLE IF NOT EXISTS compaction_log (market TEXT NOT NULL, trade_date TEXT NOT NULL, status TEXT NOT NULL, before_bytes INTEGER, after_bytes INTEGER, checked_at TEXT NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID").run();
++ const cutoff=new Date(now-COMPACT_AGE_DAYS*86400000).toISOString().slice(0,10).replace(/-/g,"");
++ const raw=await db.prepare("SELECT market,trade_date,payload,row_count FROM raw_daily WHERE trade_date<? AND NOT EXISTS (SELECT 1 FROM packed_daily p WHERE p.market=raw_daily.market AND p.trade_date=raw_daily.trade_date) ORDER BY trade_date LIMIT 1").bind(cutoff).first();
++ const x=raw||await db.prepare("SELECT market,trade_date,payload,row_count,byte_count FROM packed_daily p WHERE trade_date<? AND NOT EXISTS (SELECT 1 FROM compaction_log c WHERE c.market=p.market AND c.trade_date=p.trade_date) ORDER BY trade_date LIMIT 1").bind(cutoff).first();
++ if(!x)return {status:"compaction_idle"};
++ const done=(status,before,after)=>db.prepare("INSERT INTO compaction_log VALUES(?,?,?,?,?,?) ON CONFLICT(market,trade_date) DO UPDATE SET status=excluded.status,before_bytes=excluded.before_bytes,after_bytes=excluded.after_bytes,checked_at=excluded.checked_at").bind(x.market,x.trade_date,status,before,after,new Date(now).toISOString());
++ const text=raw?String(x.payload):await gunzip(new Uint8Array(x.payload));
++ const before=raw?new TextEncoder().encode(text).byteLength:x.byte_count;
++ const parsed=JSON.parse(text);
++ if(!Array.isArray(parsed)){await done("already_compact",before,before).run();return {market:x.market,date:x.trade_date,status:"already_compact"};}
++ if(parsed.length!==x.row_count)return {market:x.market,date:x.trade_date,status:"compaction_row_mismatch"};
++ const canonical=JSON.stringify(parsed);
++ const cols=toColumns(parsed);
++ let payload=cols?await gzip(JSON.stringify(cols)):null;
++ if(payload&&JSON.stringify(fromColumns(JSON.parse(await gunzip(payload))))!==canonical)payload=null;
++ if(!payload||payload.byteLength>=before){
++  if(!raw){await done(payload?"kept_smaller":"kept_unsupported",before,before).run();return {market:x.market,date:x.trade_date,status:"compaction_kept"};}
++  payload=await pack(parsed);
++ }
++ const write=raw
++  ?db.prepare("INSERT OR IGNORE INTO packed_daily VALUES(?,?,?,?,?)").bind(x.market,x.trade_date,payload,x.row_count,payload.byteLength)
++  :db.prepare("UPDATE packed_daily SET payload=?,byte_count=? WHERE market=? AND trade_date=? AND row_count=? AND byte_count=?").bind(payload,payload.byteLength,x.market,x.trade_date,x.row_count,x.byte_count);
++ const stmts=[write,done("compacted",before,payload.byteLength)];
++ if(raw)stmts.push(db.prepare("DELETE FROM raw_daily WHERE market=? AND trade_date=? AND EXISTS (SELECT 1 FROM packed_daily p WHERE p.market=? AND p.trade_date=?)").bind(x.market,x.trade_date,x.market,x.trade_date));
++ const res=await db.batch(stmts);
++ if(!raw&&!(res?.[0]?.meta?.changes>0))return {market:x.market,date:x.trade_date,status:"compaction_conflict"};
++ return {market:x.market,date:x.trade_date,status:"compacted",before,after:payload.byteLength};
++}
+ export async function collect(env, latestDate=null){
+  if(!env.DB||!env.KRX_API_KEY){log({status:"missing_binding_or_secret"});return;}
+  const db=env.DB;
+@@ -113,6 +154,12 @@ export async function selectCollectionDate(event, db) {
+ export default{
+  async fetch(){return new Response("W21 private deployment is not enabled.",{status:403,headers:{"Cache-Control":"no-store","Content-Type":"text/plain; charset=utf-8"}});},
+  async scheduled(event,env,ctx){
++  const minute=new Date(event.scheduledTime).getUTCMinutes();
++  // Collection uses minutes 00/20/40 (KST and UTC minutes match); other five-minute slots compact old data.
++  if(event.cron==="*/5 * * * *"&&minute%20!==0&&env.DB){
++   ctx.waitUntil(compactOne(env.DB,event.scheduledTime).then(x=>{if(x.status!=="compaction_idle")log(x);}).catch(e=>log({status:"compaction_error",errorType:e?.name||"Error"})));
++   return;
++  }
+   ctx.waitUntil(selectCollectionDate(event,env.DB)
+     .then(latest=>collect(env,latest))
+     .catch(e=>log({status:"db_error",errorType:e?.name||"Error"})));
+diff --git a/tests/test_compaction.mjs b/tests/test_compaction.mjs
+new file mode 100644
+index 0000000..a02934c
+--- /dev/null
++++ b/tests/test_compaction.mjs
+@@ -0,0 +1,69 @@
++import { DatabaseSync } from "node:sqlite";
++import assert from "node:assert/strict";
++import test from "node:test";
++import { gzipSync, gunzipSync } from "node:zlib";
++import { compactOne, toColumns, fromColumns } from "../src/index.js";
++
++// Minimal D1-like adapter over node:sqlite (BLOBs come back as Uint8Array).
++function d1(db) {
++  const wrap = (sql, params = []) => ({
++    bind: (...p) => wrap(sql, p),
++    first: async () => db.prepare(sql).get(...params.map(conv)) ?? null,
++    run: async () => ({ meta: { changes: Number(db.prepare(sql).run(...params.map(conv)).changes) } }),
++  });
++  const conv = v => (v instanceof ArrayBuffer ? new Uint8Array(v) : v);
++  return {
++    prepare: sql => wrap(sql),
++    async batch(list) { const out = []; db.exec("BEGIN"); try { for (const s of list) out.push(await s.run()); db.exec("COMMIT"); } catch (e) { db.exec("ROLLBACK"); throw e; } return out; },
++  };
++}
++const rows = n => Array.from({ length: n }, (_, i) => ({ BAS_DD: "20250102", ISU_CD: "A" + i, ISU_NM: "종목" + (i % 7), TDD_CLSPRC: String(1000 + i), LIST_SHRS: "1,000,000" }));
++const NOW = Date.parse("2026-12-21T00:00:00Z");
++function setup() {
++  const db = new DatabaseSync(":memory:");
++  db.exec(`CREATE TABLE raw_daily (market TEXT, trade_date TEXT, payload TEXT, row_count INTEGER, PRIMARY KEY(market,trade_date));
++    CREATE TABLE packed_daily (market TEXT, trade_date TEXT, payload BLOB, row_count INTEGER, byte_count INTEGER, PRIMARY KEY(market,trade_date));`);
++  return db;
++}
++
++test("column layout roundtrips and rejects mixed key order", () => {
++  const r = rows(30);
++  assert.deepEqual(fromColumns(toColumns(r)), r);
++  assert.equal(toColumns([{ a: 1, b: 2 }, { b: 2, a: 1 }]), null);
++});
++
++test("old packed snapshot is replaced losslessly and smaller; recent one untouched", async () => {
++  const db = setup();
++  const old = rows(400), recent = rows(50);
++  const p1 = gzipSync(JSON.stringify(old)), p2 = gzipSync(JSON.stringify(recent));
++  db.prepare("INSERT INTO packed_daily VALUES(?,?,?,?,?)").run("KOSPI", "20250102", p1, old.length, p1.length);
++  db.prepare("INSERT INTO packed_daily VALUES(?,?,?,?,?)").run("KOSPI", "20261218", p2, recent.length, p2.length);
++  const r = await compactOne(d1(db), NOW);
++  assert.equal(r.status, "compacted");
++  const got = db.prepare("SELECT payload,byte_count FROM packed_daily WHERE trade_date='20250102'").get();
++  assert.ok(got.byte_count < p1.length);
++  const obj = JSON.parse(gunzipSync(got.payload));
++  assert.equal(obj.format, "w21-cols-v1");
++  assert.equal(JSON.stringify(fromColumns(obj)), JSON.stringify(old));
++  assert.equal((await compactOne(d1(db), NOW)).status, "compaction_idle");
++  assert.equal(db.prepare("SELECT byte_count FROM packed_daily WHERE trade_date='20261218'").get().byte_count, p2.length);
++});
++
++test("old raw snapshot moves to packed and raw row is removed", async () => {
++  const db = setup();
++  const old = rows(100);
++  db.prepare("INSERT INTO raw_daily VALUES(?,?,?,?)").run("KOSDAQ", "20240105", JSON.stringify(old), old.length);
++  assert.equal((await compactOne(d1(db), NOW)).status, "compacted");
++  assert.equal(db.prepare("SELECT COUNT(*) n FROM raw_daily").get().n, 0);
++  const got = db.prepare("SELECT payload,row_count FROM packed_daily").get();
++  assert.equal(JSON.stringify(fromColumns(JSON.parse(gunzipSync(got.payload)))), JSON.stringify(old));
++});
++
++test("mixed-key snapshot is kept as is", async () => {
++  const db = setup();
++  const odd = [{ BAS_DD: "1", ISU_CD: "A" }, { ISU_CD: "B", BAS_DD: "1" }];
++  const p = gzipSync(JSON.stringify(odd));
++  db.prepare("INSERT INTO packed_daily VALUES(?,?,?,?,?)").run("KOSPI", "20230102", p, 2, p.length);
++  assert.equal((await compactOne(d1(db), NOW)).status, "compaction_kept");
++  assert.deepEqual(Buffer.from(db.prepare("SELECT payload FROM packed_daily").get().payload), p);
++});
+-- 
+2.43.0
+

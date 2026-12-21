@@ -132,5 +132,18 @@
    "context": "after 지씨지놈 (uptrend_rebreak, signal 2026-12-11, entry 2026-12-14 open 10,840) rose about 22% on 2026-12-21 per the owner; not yet in our data",
    "received_utc": "2026-12-21T02:45:32Z"
   }
+ ],
+ "hindsight_about": "Owner comments made AFTER seeing a stock's result. Kept as words only; NOT counted as picks or rejections (look-ahead).",
+ "hindsight": [
+  {
+   "on": "2026-12-21",
+   "names": [
+    "이브이첨단소재",
+    "피엔티엠에스"
+   ],
+   "words": "이브이는 피엔티 내기준  안삿을듯",
+   "seen_before": "forward_mark 2026-12-21 (data through 12-18): 이브이첨단소재 -16.0%, 피엔티엠에스 -8.5%",
+   "received_utc": "2026-12-21T12:22:08Z"
+  }
  ]
 }

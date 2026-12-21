@@ -20,6 +20,8 @@ from .live_scan import load_recent
 from .weekly import weekly,week_end
 from .theme_regime import baskets
 
+MIN_PRICE=3000  # owner 2026-12-21: "3000원정도 기준부터" (OWNER_HYPOTHESIS 6-라)
+
 def ma(c,k,n):return sum(c[k-n+1:k+1])/n if k>=n-1 else None
 
 def check(b,i):
@@ -65,7 +67,7 @@ def main():
     res.sort(key=lambda r:(order[r["cross"]],-r["owner_points"]))
     seen=set();short=[]
     for r in sorted(res,key=lambda r:r["gap5_pct"]):
-        if r["strong_rise"] and r["tide_ok"] and r["cross"] in ("crossed","about") and r["code"] not in seen:seen.add(r["code"]);short.append(r)
+        if r["close"]>=MIN_PRICE and r["strong_rise"] and r["tide_ok"] and r["cross"] in ("crossed","about") and r["code"] not in seen:seen.add(r["code"]);short.append(r)
     Path("research/status/owner_theme_pick.json").write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
         data_through=str(asof),week=str(lw),live_themes=live,short_list=short,stocks=res,
         warning="Researcher's reading of the owner's points; unproven; raw prices; not a recommendation."),ensure_ascii=False,indent=1)+"\n")

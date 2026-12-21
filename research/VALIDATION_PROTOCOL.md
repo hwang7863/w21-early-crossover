@@ -652,3 +652,10 @@ Module: research/exploratory_albatross.py. Result (2026-12-22, run 50906858913):
 - all, 2020-22 / 2022-26 mean net: base +0.41% / -0.36%; alb_stops +0.04% / -0.39%; alb_full -0.53% / -0.43%; ma5_only -0.53% / -0.42%.
 - quiet_peak_calm 2022-26: base +1.16% (win 48%); alb_stops +0.57% (win 40%); alb_full -0.41%; ma5_only -0.42%.
 - Albatross stops shrink average loss (-12.2% -> -7.3%) and worst case, but cut winners (target rate 28% -> 24%); the 5-day-line exit sells after ~2 sessions and almost never reaches +20%.
+
+## 2026-12-22 — 단타 (pre-registered, exploratory)
+Owner: "내기준으로 단타를한다면?" / "응 단타 시험해봐". Daily bars only: morning/afternoon trading is not testable.
+Same entries as the albatross test (discovery sample + owner price rule). Policies: base (+20% / weekly -10% / 30), day_open_close,
+close_bet_sig (signal-day close -> next open; slight look-ahead), close_bet_next, hold1/3/5, t5_h5 (+5%/-5%, 5 sessions), t10_h10 (+10%/-5%, 10).
+Pass: mean net per trade above base in both 2020-04..2022-07 and 2022-08..2026-11, and 2022-26 paired p < 0.05 (all cohort).
+Net per holding session reported for information only. Module: research/exploratory_daytrade.py. Result: (pending)

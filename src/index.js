@@ -14,48 +14,7 @@ async function init(db){
  db.prepare("CREATE TABLE IF NOT EXISTS backfill_status (market TEXT PRIMARY KEY, trade_date TEXT NOT NULL, checked_at TEXT NOT NULL, status TEXT NOT NULL, http INTEGER, row_count INTEGER) WITHOUT ROWID"),
  db.prepare("CREATE TABLE IF NOT EXISTS review_dates (market TEXT NOT NULL, trade_date TEXT NOT NULL, reason TEXT NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID")]);
 }
-async function gzip(text){return await new Response(new Blob([text]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();}
-async function gunzip(bytes){return await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();}
-async function pack(rows){return await gzip(JSON.stringify(rows));}
-// Lossless column layout (research/codec.py w21-cols-v1); null when rows differ in key order.
-export function toColumns(rows){
- if(!Array.isArray(rows)||!rows.length)return null;
- const keys=Object.keys(rows[0]);const sig=JSON.stringify(keys);
- if(!rows.every(r=>r&&typeof r==="object"&&!Array.isArray(r)&&JSON.stringify(Object.keys(r))===sig))return null;
- return {format:"w21-cols-v1",keys,cols:keys.map(k=>rows.map(r=>r[k]))};
-}
-export function fromColumns(o){return o.cols[0].map((_,i)=>Object.fromEntries(o.keys.map((k,j)=>[k,o.cols[j][i]])));}
-const COMPACT_AGE_DAYS=90;
-// Re-encode one old snapshot per call; verified byte-for-byte on the JSON text before replacing.
-export async function compactOne(db,now){
- await db.prepare("CREATE TABLE IF NOT EXISTS compaction_log (market TEXT NOT NULL, trade_date TEXT NOT NULL, status TEXT NOT NULL, before_bytes INTEGER, after_bytes INTEGER, checked_at TEXT NOT NULL, PRIMARY KEY(market,trade_date)) WITHOUT ROWID").run();
- const cutoff=new Date(now-COMPACT_AGE_DAYS*86400000).toISOString().slice(0,10).replace(/-/g,"");
- const raw=await db.prepare("SELECT market,trade_date,payload,row_count FROM raw_daily WHERE trade_date<? AND NOT EXISTS (SELECT 1 FROM packed_daily p WHERE p.market=raw_daily.market AND p.trade_date=raw_daily.trade_date) ORDER BY trade_date LIMIT 1").bind(cutoff).first();
- const x=raw||await db.prepare("SELECT market,trade_date,payload,row_count,byte_count FROM packed_daily p WHERE trade_date<? AND NOT EXISTS (SELECT 1 FROM compaction_log c WHERE c.market=p.market AND c.trade_date=p.trade_date) ORDER BY trade_date LIMIT 1").bind(cutoff).first();
- if(!x)return {status:"compaction_idle"};
- const done=(status,before,after)=>db.prepare("INSERT INTO compaction_log VALUES(?,?,?,?,?,?) ON CONFLICT(market,trade_date) DO UPDATE SET status=excluded.status,before_bytes=excluded.before_bytes,after_bytes=excluded.after_bytes,checked_at=excluded.checked_at").bind(x.market,x.trade_date,status,before,after,new Date(now).toISOString());
- const text=raw?String(x.payload):await gunzip(new Uint8Array(x.payload));
- const before=raw?new TextEncoder().encode(text).byteLength:x.byte_count;
- const parsed=JSON.parse(text);
- if(!Array.isArray(parsed)){await done("already_compact",before,before).run();return {market:x.market,date:x.trade_date,status:"already_compact"};}
- if(parsed.length!==x.row_count)return {market:x.market,date:x.trade_date,status:"compaction_row_mismatch"};
- const canonical=JSON.stringify(parsed);
- const cols=toColumns(parsed);
- let payload=cols?await gzip(JSON.stringify(cols)):null;
- if(payload&&JSON.stringify(fromColumns(JSON.parse(await gunzip(payload))))!==canonical)payload=null;
- if(!payload||payload.byteLength>=before){
-  if(!raw){await done(payload?"kept_smaller":"kept_unsupported",before,before).run();return {market:x.market,date:x.trade_date,status:"compaction_kept"};}
-  payload=await pack(parsed);
- }
- const write=raw
-  ?db.prepare("INSERT OR IGNORE INTO packed_daily VALUES(?,?,?,?,?)").bind(x.market,x.trade_date,payload,x.row_count,payload.byteLength)
-  :db.prepare("UPDATE packed_daily SET payload=?,byte_count=? WHERE market=? AND trade_date=? AND row_count=? AND byte_count=?").bind(payload,payload.byteLength,x.market,x.trade_date,x.row_count,x.byte_count);
- const stmts=[write,done("compacted",before,payload.byteLength)];
- if(raw)stmts.push(db.prepare("DELETE FROM raw_daily WHERE market=? AND trade_date=? AND EXISTS (SELECT 1 FROM packed_daily p WHERE p.market=? AND p.trade_date=?)").bind(x.market,x.trade_date,x.market,x.trade_date));
- const res=await db.batch(stmts);
- if(!raw&&!(res?.[0]?.meta?.changes>0))return {market:x.market,date:x.trade_date,status:"compaction_conflict"};
- return {market:x.market,date:x.trade_date,status:"compacted",before,after:payload.byteLength};
-}
+async function pack(rows){return await new Response(new Blob([JSON.stringify(rows)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();}
 export async function collect(env, latestDate=null){
  if(!env.DB||!env.KRX_API_KEY){log({status:"missing_binding_or_secret"});return;}
  const db=env.DB;
@@ -154,12 +113,6 @@ export async function selectCollectionDate(event, db) {
 export default{
  async fetch(){return new Response("W21 private deployment is not enabled.",{status:403,headers:{"Cache-Control":"no-store","Content-Type":"text/plain; charset=utf-8"}});},
  async scheduled(event,env,ctx){
-  const minute=new Date(event.scheduledTime).getUTCMinutes();
-  // Collection uses minutes 00/20/40 (KST and UTC minutes match); other five-minute slots compact old data.
-  if(event.cron==="*/5 * * * *"&&minute%20!==0&&env.DB){
-   ctx.waitUntil(compactOne(env.DB,event.scheduledTime).then(x=>{if(x.status!=="compaction_idle")log(x);}).catch(e=>log({status:"compaction_error",errorType:e?.name||"Error"})));
-   return;
-  }
   ctx.waitUntil(selectCollectionDate(event,env.DB)
     .then(latest=>collect(env,latest))
     .catch(e=>log({status:"db_error",errorType:e?.name||"Error"})));

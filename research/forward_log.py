@@ -79,6 +79,7 @@ def owner_pick_signals(names):
     return out
 
 THEME_PICK=Path("research/status/owner_theme_pick.json")
+QUIET_PEAK_START="2026-12-21";QP_VOL=0.022981147348793876;QP_WEEKS=3  # exploratory_reasons frozen cuts
 
 def owner_reject_signals(names):
     """Stocks the owner turned down (owner_picks.json rejections), logged like picks: entry next session's open after the
@@ -153,6 +154,20 @@ def new_signals(rows,calendar,names,membership,start=START,look=None):
             for rname,fn in (("rise_settle_reignite",reignite_check),("quiet_after_rise",quiet_check)):
                 x=fn(b,i)
                 if x:out.append(dict(rule=rname,code=code,name=names.get(code),signal_date=str(w),**x,**ctx(w)))
+    # Added 2026-12-21 (exploratory_reasons: the one frozen rule that passed both checks): calm stock whose 26-week peak
+    # is 3+ weeks old, with the owner's price rule. Cuts frozen from the 2020-22 selection. Signals from the week of 2026-12-25.
+    from .exploratory_discovery import week_features
+    from .exploratory_fair import common_share,features as daily_features,LIQ
+    for code,b in bars.items():
+        if str(last_week)<QUIET_PEAK_START or not b or b[-1]["week"]!=last_week or not common_share(code,names.get(code)):continue
+        s=sorted((x for x in by[code] if x["date"]<=last_week),key=lambda x:x["date"])
+        fl=daily_features(s,len(s));i=len(b)-1
+        if not fl or fl["turn"]<LIQ or fl["vol"]>QP_VOL or i<64:continue
+        if any((b[k]["week"]-b[k-1]["week"]).days!=7 for k in range(i-63,i+1)):continue
+        f=week_features(b,i);last=s[-1];sh=last.get("listed_shares")
+        if not f or f["weeks_since_peak"]<QP_WEEKS or float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
+        out.append(dict(rule="quiet_peak_calm",code=code,name=names.get(code),signal_date=str(last_week),volatility60=fl["vol"],
+            weeks_since_peak=f["weeks_since_peak"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week)))
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
         for trig in triggers(series,first=start):

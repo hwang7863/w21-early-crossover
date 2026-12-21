@@ -1,5 +1,7 @@
 name: W21 owner theme pick list
 on:
+  schedule:
+    - cron: '37 1 * * 6'
   workflow_dispatch:
 permissions:
   contents: read

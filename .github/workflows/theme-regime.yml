@@ -1,5 +1,7 @@
 name: W21 theme flow board
 on:
+  schedule:
+    - cron: '7 1 * * 6'
   workflow_dispatch:
 permissions:
   contents: read

@@ -78,6 +78,30 @@ def owner_pick_signals(names):
         if code:out.append(dict(rule="owner_pick",code=code,name=p["name"],signal_date=p["picked_on"],strength=p.get("strength"),note=p.get("note")))
     return out
 
+THEME_PICK=Path("research/status/owner_theme_pick.json")
+
+def owner_reject_signals(names):
+    """Stocks the owner turned down (owner_picks.json rejections), logged like picks: entry next session's open after the
+    day he said it. Added 2026-12-21 at the owner's request, to compare his filter with his picks."""
+    if not OWNER_PICKS.exists():return []
+    byname={v:k for k,v in names.items()};out=[]
+    for p in json.loads(OWNER_PICKS.read_text()).get("rejections",[]):
+        code=byname.get(p["name"])
+        if code:out.append(dict(rule="owner_reject",code=code,name=p["name"],signal_date=p["rejected_on"],note=p.get("owner_words")))
+    return out
+
+def theme_list_signals(names):
+    """The researcher's weekly theme + hypothesis short list (owner_theme_pick.json short_list), added 2026-12-21 at the
+    owner's request. signal_date = the later of the list's week and the KST date the list was made, so the entry (next
+    session's open) is never before the list existed."""
+    if not THEME_PICK.exists():return []
+    d=json.loads(THEME_PICK.read_text())
+    made=(datetime.fromisoformat(d["checked_at_utc"])+timedelta(hours=9)).date()
+    sd=str(max(date.fromisoformat(d["week"]),made))
+    return [dict(rule="researcher_theme_list",code=r["code"],name=r["name"],signal_date=sd,theme=r.get("theme"),
+                 cross=r.get("cross"),owner_points=r.get("owner_points"),gap5_pct=r.get("gap5_pct"),list_week=d["week"])
+            for r in d.get("short_list",[]) if r.get("code")]
+
 def named_theme(name,day,days=30):
     """Named themes (owner screenshots) that listed this stock within `days` before day."""
     if not THEME_LOG.exists():return []
@@ -175,7 +199,7 @@ def main():
     from .exploratory_earnings import earnings_lookup
     records=dart_multi.build(dart_multi.load())[0]
     look=earnings_lookup(records)
-    for e in new_signals(rows,calendar,names,membership,look=look)+owner_pick_signals(names):
+    for e in new_signals(rows,calendar,names,membership,look=look)+owner_pick_signals(names)+owner_reject_signals(names)+theme_list_signals(names):
         k=key(e)
         if k not in log["entries"]:
             e.update(logged_at_utc=now,data_through=str(asof),status="pending");log["entries"][k]=e;added+=1

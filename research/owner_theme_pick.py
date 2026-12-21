@@ -21,6 +21,7 @@ from .weekly import weekly,week_end
 from .theme_regime import baskets
 
 MIN_PRICE=3000  # owner 2026-12-21: "3000원정도 기준부터" (OWNER_HYPOTHESIS 6-라)
+MIN_CAP=1e11    # owner 2026-12-21: "그래1000억" (market cap = last close x KRX listed shares)
 
 def ma(c,k,n):return sum(c[k-n+1:k+1])/n if k>=n-1 else None
 
@@ -56,18 +57,21 @@ def main():
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
     lw=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    cap={}
+    for x in sorted(rows,key=lambda x:x["date"]):
+        if x.get("listed_shares"):cap[x["code"]]=x["close"]*float(x["listed_shares"])
     bars=weekly(rows,calendar,lw);code_of={v:k for k,v in names.items()};res=[]
     for theme,members in baskets().items():
         if theme not in live:continue
         for n in members:
             c=code_of.get(n);b=bars.get(c)
             if not b or b[-1]["week"]!=lw or len(b)<70:continue
-            res.append(dict(name=n,code=c,theme=theme,theme_stage=live[theme],week=str(lw),**check(b,len(b)-1)))
+            res.append(dict(name=n,code=c,theme=theme,theme_stage=live[theme],week=str(lw),market_cap_eok=round(cap[c]/1e8) if c in cap else None,**check(b,len(b)-1)))
     order={"crossed":0,"about":1,"above":2,"below":3}
     res.sort(key=lambda r:(order[r["cross"]],-r["owner_points"]))
     seen=set();short=[]
     for r in sorted(res,key=lambda r:r["gap5_pct"]):
-        if r["close"]>=MIN_PRICE and r["strong_rise"] and r["tide_ok"] and r["cross"] in ("crossed","about") and r["code"] not in seen:seen.add(r["code"]);short.append(r)
+        if r["close"]>=MIN_PRICE and (r["market_cap_eok"] or 0)*1e8>=MIN_CAP and r["strong_rise"] and r["tide_ok"] and r["cross"] in ("crossed","about") and r["code"] not in seen:seen.add(r["code"]);short.append(r)
     Path("research/status/owner_theme_pick.json").write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
         data_through=str(asof),week=str(lw),live_themes=live,short_list=short,stocks=res,
         warning="Researcher's reading of the owner's points; unproven; raw prices; not a recommendation."),ensure_ascii=False,indent=1)+"\n")

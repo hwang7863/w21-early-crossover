@@ -648,4 +648,7 @@ Owner: "알바트로스 손절 시험해봐". Rules from a public summary of 성
 Same entries for all policies (discovery sample + owner price rule ≥3,000원 & ≥1,000억). +20% target, 30 sessions, 0.5% cost per sold part, stop-first.
 Policies: base (weekly -10%), alb_stops (-5% half / -10% rest, intraday), alb_full (alb_stops + close < 5-day avg → next open), ma5_only.
 Cohorts: all; quiet_peak_calm. Pass: mean net above base in 2020-04..2022-07 AND 2022-08..2026-11, and 2022-26 paired-difference week-block p < 0.05 (all cohort).
-Module: research/exploratory_albatross.py. Result: (pending)
+Module: research/exploratory_albatross.py. Result (2026-12-22, run 50906858913): ALL FAIL vs base.
+- all, 2020-22 / 2022-26 mean net: base +0.41% / -0.36%; alb_stops +0.04% / -0.39%; alb_full -0.53% / -0.43%; ma5_only -0.53% / -0.42%.
+- quiet_peak_calm 2022-26: base +1.16% (win 48%); alb_stops +0.57% (win 40%); alb_full -0.41%; ma5_only -0.42%.
+- Albatross stops shrink average loss (-12.2% -> -7.3%) and worst case, but cut winners (target rate 28% -> 24%); the 5-day-line exit sells after ~2 sessions and almost never reaches +20%.

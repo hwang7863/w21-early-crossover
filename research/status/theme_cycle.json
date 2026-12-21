@@ -1,0 +1,602 @@
+{
+ "checked_at_utc": "2026-12-21T12:51:36.280074+00:00",
+ "data_through": "2026-12-18",
+ "first_day": "2024-12-16",
+ "definitions": {
+  "hot_day": "5-session basket return >= 8%",
+  "merge_gap": 2,
+  "revisit_within": 20
+ },
+ "themes": {
+  "정보보안": {
+   "members": 12,
+   "waves": 9,
+   "median_wave_sessions": 4,
+   "median_gap_sessions": 24.0,
+   "revisit_20": 25,
+   "median_gain_pct": 14.0,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-09-14",
+     "end": "2026-09-17",
+     "sessions": 4
+    },
+    {
+     "start": "2026-10-06",
+     "end": "2026-10-06",
+     "sessions": 1
+    },
+    {
+     "start": "2026-10-28",
+     "end": "2026-10-28",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-27",
+     "end": "2026-12-18",
+     "sessions": 16
+    }
+   ]
+  },
+  "제약/바이오": {
+   "members": 11,
+   "waves": 25,
+   "median_wave_sessions": 3,
+   "median_gap_sessions": 15.5,
+   "revisit_20": 67,
+   "median_gain_pct": 12.8,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-10-21",
+     "end": "2026-10-22",
+     "sessions": 2
+    },
+    {
+     "start": "2026-11-11",
+     "end": "2026-11-11",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-27",
+     "end": "2026-12-03",
+     "sessions": 5
+    },
+    {
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "sessions": 1
+    }
+   ]
+  },
+  "퓨리오사AI / 창투사": {
+   "members": 5,
+   "waves": 18,
+   "median_wave_sessions": 3.5,
+   "median_gap_sessions": 9,
+   "revisit_20": 76,
+   "median_gain_pct": 16.0,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-09-10",
+     "end": "2026-09-10",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-13",
+     "end": "2026-11-16",
+     "sessions": 2
+    },
+    {
+     "start": "2026-11-27",
+     "end": "2026-12-03",
+     "sessions": 5
+    },
+    {
+     "start": "2026-12-14",
+     "end": "2026-12-18",
+     "sessions": 5
+    }
+   ]
+  },
+  "반도체(소형)": {
+   "members": 13,
+   "waves": 24,
+   "median_wave_sessions": 4.0,
+   "median_gap_sessions": 14,
+   "revisit_20": 78,
+   "median_gain_pct": 16.4,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-09-21",
+     "end": "2026-10-08",
+     "sessions": 11
+    },
+    {
+     "start": "2026-11-12",
+     "end": "2026-11-16",
+     "sessions": 3
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-12-04",
+     "sessions": 5
+    },
+    {
+     "start": "2026-12-16",
+     "end": "2026-12-18",
+     "sessions": 3
+    }
+   ]
+  },
+  "항공/저가항공사(LCC)": {
+   "members": 5,
+   "waves": 10,
+   "median_wave_sessions": 3.0,
+   "median_gap_sessions": 33,
+   "revisit_20": 44,
+   "median_gain_pct": 11.7,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-08-26",
+     "end": "2026-08-28",
+     "sessions": 3
+    },
+    {
+     "start": "2026-11-05",
+     "end": "2026-11-16",
+     "sessions": 8
+    },
+    {
+     "start": "2026-12-07",
+     "end": "2026-12-07",
+     "sessions": 1
+    },
+    {
+     "start": "2026-12-14",
+     "end": "2026-12-16",
+     "sessions": 3
+    }
+   ]
+  },
+  "전후 재건": {
+   "members": 4,
+   "waves": 19,
+   "median_wave_sessions": 2,
+   "median_gap_sessions": 16.0,
+   "revisit_20": 61,
+   "median_gain_pct": 10.7,
+   "now": "마지막 파도 끝난 지 11거래일",
+   "recent_waves": [
+    {
+     "start": "2026-09-08",
+     "end": "2026-09-09",
+     "sessions": 2
+    },
+    {
+     "start": "2026-10-22",
+     "end": "2026-10-22",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-05",
+     "end": "2026-11-11",
+     "sessions": 5
+    },
+    {
+     "start": "2026-12-03",
+     "end": "2026-12-03",
+     "sessions": 1
+    }
+   ]
+  },
+  "자율주행": {
+   "members": 5,
+   "waves": 18,
+   "median_wave_sessions": 4.0,
+   "median_gap_sessions": 20,
+   "revisit_20": 65,
+   "median_gain_pct": 15.5,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-09-18",
+     "end": "2026-09-23",
+     "sessions": 4
+    },
+    {
+     "start": "2026-11-13",
+     "end": "2026-11-16",
+     "sessions": 2
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-12-03",
+     "sessions": 4
+    },
+    {
+     "start": "2026-12-16",
+     "end": "2026-12-18",
+     "sessions": 3
+    }
+   ]
+  },
+  "알래스카 LNG": {
+   "members": 5,
+   "waves": 17,
+   "median_wave_sessions": 3,
+   "median_gap_sessions": 23.0,
+   "revisit_20": 44,
+   "median_gain_pct": 16.2,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-09-30",
+     "end": "2026-10-07",
+     "sessions": 5
+    },
+    {
+     "start": "2026-10-19",
+     "end": "2026-10-20",
+     "sessions": 2
+    },
+    {
+     "start": "2026-12-02",
+     "end": "2026-12-03",
+     "sessions": 2
+    },
+    {
+     "start": "2026-12-16",
+     "end": "2026-12-18",
+     "sessions": 3
+    }
+   ]
+  },
+  "일부 석유화학": {
+   "members": 5,
+   "waves": 19,
+   "median_wave_sessions": 3,
+   "median_gap_sessions": 19.5,
+   "revisit_20": 50,
+   "median_gain_pct": 12.3,
+   "now": "마지막 파도 끝난 지 4거래일",
+   "recent_waves": [
+    {
+     "start": "2026-08-28",
+     "end": "2026-09-01",
+     "sessions": 3
+    },
+    {
+     "start": "2026-09-09",
+     "end": "2026-09-09",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-11-30",
+     "sessions": 1
+    },
+    {
+     "start": "2026-12-09",
+     "end": "2026-12-14",
+     "sessions": 4
+    }
+   ]
+  },
+  "보험주": {
+   "members": 8,
+   "waves": 11,
+   "median_wave_sessions": 4,
+   "median_gap_sessions": 26.5,
+   "revisit_20": 50,
+   "median_gain_pct": 20.5,
+   "now": "마지막 파도 끝난 지 10거래일",
+   "recent_waves": [
+    {
+     "start": "2026-06-09",
+     "end": "2026-06-18",
+     "sessions": 8
+    },
+    {
+     "start": "2026-08-05",
+     "end": "2026-08-05",
+     "sessions": 1
+    },
+    {
+     "start": "2026-08-11",
+     "end": "2026-08-26",
+     "sessions": 11
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-12-04",
+     "sessions": 5
+    }
+   ]
+  },
+  "로봇": {
+   "members": 5,
+   "waves": 17,
+   "median_wave_sessions": 3,
+   "median_gap_sessions": 18.5,
+   "revisit_20": 50,
+   "median_gain_pct": 16.3,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-06-30",
+     "end": "2026-06-30",
+     "sessions": 1
+    },
+    {
+     "start": "2026-08-04",
+     "end": "2026-08-14",
+     "sessions": 9
+    },
+    {
+     "start": "2026-11-24",
+     "end": "2026-12-03",
+     "sessions": 8
+    },
+    {
+     "start": "2026-12-17",
+     "end": "2026-12-18",
+     "sessions": 2
+    }
+   ]
+  },
+  "5G/통신장비/양자컴": {
+   "members": 5,
+   "waves": 19,
+   "median_wave_sessions": 3,
+   "median_gap_sessions": 15.5,
+   "revisit_20": 67,
+   "median_gain_pct": 17.2,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-07-31",
+     "end": "2026-08-11",
+     "sessions": 8
+    },
+    {
+     "start": "2026-09-11",
+     "end": "2026-09-18",
+     "sessions": 6
+    },
+    {
+     "start": "2026-11-27",
+     "end": "2026-12-09",
+     "sessions": 9
+    },
+    {
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "sessions": 1
+    }
+   ]
+  },
+  "의료AI": {
+   "members": 5,
+   "waves": 22,
+   "median_wave_sessions": 4.0,
+   "median_gap_sessions": 19,
+   "revisit_20": 57,
+   "median_gain_pct": 13.4,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-08-04",
+     "end": "2026-08-10",
+     "sessions": 5
+    },
+    {
+     "start": "2026-09-23",
+     "end": "2026-10-02",
+     "sessions": 6
+    },
+    {
+     "start": "2026-11-27",
+     "end": "2026-12-03",
+     "sessions": 5
+    },
+    {
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "sessions": 1
+    }
+   ]
+  },
+  "원전주": {
+   "members": 5,
+   "waves": 19,
+   "median_wave_sessions": 5,
+   "median_gap_sessions": 9.5,
+   "revisit_20": 67,
+   "median_gain_pct": 22.6,
+   "now": "파도 중",
+   "recent_waves": [
+    {
+     "start": "2026-08-26",
+     "end": "2026-08-31",
+     "sessions": 4
+    },
+    {
+     "start": "2026-09-08",
+     "end": "2026-09-11",
+     "sessions": 4
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-12-08",
+     "sessions": 7
+    },
+    {
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "sessions": 1
+    }
+   ]
+  },
+  "조선/기자재": {
+   "members": 5,
+   "waves": 22,
+   "median_wave_sessions": 3.0,
+   "median_gap_sessions": 17,
+   "revisit_20": 62,
+   "median_gain_pct": 14.0,
+   "now": "마지막 파도 끝난 지 11거래일",
+   "recent_waves": [
+    {
+     "start": "2026-04-16",
+     "end": "2026-04-28",
+     "sessions": 9
+    },
+    {
+     "start": "2026-06-15",
+     "end": "2026-06-18",
+     "sessions": 4
+    },
+    {
+     "start": "2026-08-04",
+     "end": "2026-08-10",
+     "sessions": 5
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-12-03",
+     "sessions": 4
+    }
+   ]
+  },
+  "반도체 대장": {
+   "members": 2,
+   "waves": 25,
+   "median_wave_sessions": 5,
+   "median_gap_sessions": 8.5,
+   "revisit_20": 75,
+   "median_gain_pct": 18.2,
+   "now": "마지막 파도 끝난 지 10거래일",
+   "recent_waves": [
+    {
+     "start": "2026-09-21",
+     "end": "2026-09-23",
+     "sessions": 3
+    },
+    {
+     "start": "2026-10-28",
+     "end": "2026-11-02",
+     "sessions": 4
+    },
+    {
+     "start": "2026-11-13",
+     "end": "2026-11-13",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-12-04",
+     "sessions": 5
+    }
+   ]
+  },
+  "2차전지 대장": {
+   "members": 6,
+   "waves": 27,
+   "median_wave_sessions": 2,
+   "median_gap_sessions": 12.5,
+   "revisit_20": 69,
+   "median_gain_pct": 12.6,
+   "now": "마지막 파도 끝난 지 4거래일",
+   "recent_waves": [
+    {
+     "start": "2026-10-06",
+     "end": "2026-10-08",
+     "sessions": 3
+    },
+    {
+     "start": "2026-11-16",
+     "end": "2026-11-16",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-27",
+     "end": "2026-12-03",
+     "sessions": 5
+    },
+    {
+     "start": "2026-12-14",
+     "end": "2026-12-14",
+     "sessions": 1
+    }
+   ]
+  },
+  "로봇 대장": {
+   "members": 2,
+   "waves": 21,
+   "median_wave_sessions": 4,
+   "median_gap_sessions": 15.5,
+   "revisit_20": 55,
+   "median_gain_pct": 20.6,
+   "now": "마지막 파도 끝난 지 11거래일",
+   "recent_waves": [
+    {
+     "start": "2026-08-04",
+     "end": "2026-08-10",
+     "sessions": 5
+    },
+    {
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "sessions": 1
+    },
+    {
+     "start": "2026-10-06",
+     "end": "2026-10-06",
+     "sessions": 1
+    },
+    {
+     "start": "2026-11-13",
+     "end": "2026-12-03",
+     "sessions": 15
+    }
+   ]
+  },
+  "AI·소프트웨어 대장": {
+   "members": 2,
+   "waves": 12,
+   "median_wave_sessions": 2.5,
+   "median_gap_sessions": 33,
+   "revisit_20": 36,
+   "median_gain_pct": 11.0,
+   "now": "마지막 파도 끝난 지 14거래일",
+   "recent_waves": [
+    {
+     "start": "2026-07-23",
+     "end": "2026-07-27",
+     "sessions": 3
+    },
+    {
+     "start": "2026-08-05",
+     "end": "2026-08-06",
+     "sessions": 2
+    },
+    {
+     "start": "2026-11-06",
+     "end": "2026-11-11",
+     "sessions": 4
+    },
+    {
+     "start": "2026-11-30",
+     "end": "2026-11-30",
+     "sessions": 1
+    }
+   ]
+  }
+ },
+ "warning": "Descriptive; today's members applied backwards (overstates past waves); raw prices. Not a rule."
+}

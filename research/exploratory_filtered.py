@@ -19,7 +19,8 @@ TESTS={"exploratory_owner_v3":"research/status/exploratory_owner_v3_adjusted.jso
        "exploratory_owner_gc":"research/status/exploratory_owner_gc_adjusted.json",
        "exploratory_gc_combo":"research/status/exploratory_gc_combo_adjusted.json",
        "exploratory_theme_wave2":"research/status/exploratory_theme_wave2_adjusted.json",
-       "exploratory_lookalike":"research/status/exploratory_lookalike_adjusted.json"}
+       "exploratory_lookalike":"research/status/exploratory_lookalike_adjusted.json",
+       "exploratory_reasons":"research/status/exploratory_reasons_adjusted.json"}
 GATE=set();SEEN={"rows":0,"kept":0}
 
 def ok(row):

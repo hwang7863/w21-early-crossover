@@ -2,6 +2,7 @@
 Raw KRX OHLC is not presumed adjusted. No network or credentials.
 """
 import sqlite3,json,gzip
+from .codec import expand
 from pathlib import Path
 from datetime import datetime
 from decimal import Decimal,InvalidOperation
@@ -21,6 +22,7 @@ def decode_snapshot(market, trade_date, payload, row_count, packed=False):
     day=datetime.strptime(trade_date,"%Y%m%d").date()
     if packed: payload=gzip.decompress(payload)
     rows=json.loads(payload)
+    if isinstance(rows,dict): rows=expand(rows)
     if not isinstance(rows,list) or len(rows)!=row_count: raise ValueError("row count mismatch")
     seen=set()
     for x in rows:

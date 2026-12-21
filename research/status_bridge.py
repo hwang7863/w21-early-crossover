@@ -47,6 +47,8 @@ def main():
         report["diagnostic_status"]="available" if tables else "awaiting_worker_schema"
         backfill=extra("SELECT name FROM sqlite_master WHERE type=\'table\' AND name=\'backfill_status\'")
         report["backfill_last_attempt"]=extra("SELECT market,trade_date,checked_at,status,http,row_count FROM backfill_status ORDER BY market") if backfill else []
+        compaction=extra("SELECT name FROM sqlite_master WHERE type=\'table\' AND name=\'compaction_log\'")
+        report["compaction"]=extra("SELECT status,COUNT(*) snapshots,SUM(before_bytes) before_bytes,SUM(after_bytes) after_bytes,MAX(checked_at) last_checked FROM compaction_log GROUP BY status") if compaction else "not_started"
     except Exception:
         report["diagnostic_status"]="query_failed"
     p=Path("research/status/latest.json");p.parent.mkdir(parents=True,exist_ok=True)

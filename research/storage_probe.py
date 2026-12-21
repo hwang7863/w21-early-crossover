@@ -5,16 +5,13 @@ from pathlib import Path
 from datetime import datetime,timezone
 from .live_scan import query
 
-def to_columns(rows):
-    """Lossless: same keys in same order for every row -> {"k":keys,"c":columns}; else None."""
-    if not rows: return None
-    keys=list(rows[0].keys())
-    if any(list(r.keys())!=keys for r in rows): return None
-    return {"v":1,"k":keys,"c":[[r[k] for r in rows] for k in keys]}
+from .codec import compact_columns,expand
 
-def from_columns(obj):
-    keys,cols=obj["k"],obj["c"]
-    return [dict(zip(keys,vals)) for vals in zip(*cols)]
+def to_columns(rows):
+    try: return compact_columns(rows)
+    except ValueError: return None
+
+def from_columns(obj): return expand(obj)
 
 def sizes(rows):
     raw=json.dumps(rows,ensure_ascii=False,separators=(",",":")).encode()

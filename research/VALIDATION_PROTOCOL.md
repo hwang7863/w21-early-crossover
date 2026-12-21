@@ -663,3 +663,9 @@ Result (2026-12-22, run 50915932839): ALL 8 FAIL. Every short policy has negativ
 - all 2022-26: base -0.39%; day_open_close -0.61%; close_bet_sig -0.44%; close_bet_next -0.27% (p .38); hold1 -0.73%; hold3 -0.57%; hold5 -0.62%; t5_h5 -0.61%; t10_h10 -0.52%.
 - quiet_peak_calm 2022-26: base +1.16% (win 48%) vs every short policy -0.30%..-0.58% (win 25-43%).
 - One-day moves average about +-1-3%, so the 0.5% round-trip cost takes most of the edge.
+
+## 2026-12-22 — 손절 기준 표 (pre-registered, exploratory)
+Owner: "그럼 -몇프로 손절을 기준으로해야 20%이상먹을확률이 몇이야". Same entries (discovery sample + owner price rule), +20% target, 30 sessions.
+Stops: intraday -3/-5/-7/-10/-15/-20%, weekly close -3..-20% (house rule weekly -10%), none. Reported: P(+20%), P(stopped), win/loss, mean net.
+Selection: best 2020-22 mean net (all cohort) frozen, reported on 2022-26; beats house rule only if 2022-26 mean net higher with paired p < 0.05.
+Module: research/exploratory_stop_grid.py. Result: (pending)

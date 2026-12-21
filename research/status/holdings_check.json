@@ -1,87 +1,39 @@
 {
- "checked_at_utc": "2026-12-18T17:47:23.665268+00:00",
- "data_through": "2026-12-17",
+ "checked_at_utc": "2026-12-21T03:01:53.644142+00:00",
+ "data_through": "2026-12-18",
  "holdings": [],
  "candidates_this_week": [
   {
-   "name": "지씨지놈",
-   "code": "KOSDAQ:340450",
-   "signal_week": "2026-12-11",
+   "name": "SFA반도체",
+   "code": "KOSDAQ:036540",
+   "signal_week": "2026-12-18",
    "kind": "middle",
-   "attention": false,
-   "earnings": "improving",
-   "leader_attention": false,
-   "liquidity20": 7152240439.5,
-   "calm_trend": false,
-   "priority": 1
-  },
-  {
-   "name": "매커스",
-   "code": "KOSDAQ:093520",
-   "signal_week": "2026-12-11",
-   "kind": "leader",
-   "attention": false,
-   "earnings": "improving",
-   "leader_attention": false,
-   "liquidity20": 936972758.75,
-   "calm_trend": false,
-   "priority": 2
-  },
-  {
-   "name": "이엘씨",
-   "code": "KOSDAQ:041520",
-   "signal_week": "2026-12-11",
-   "kind": "middle",
-   "attention": false,
-   "earnings": "improving",
-   "leader_attention": false,
-   "liquidity20": 456369261.75,
-   "calm_trend": false,
-   "priority": 2
-  },
-  {
-   "name": "나래나노텍",
-   "code": "KOSDAQ:137080",
-   "signal_week": "2026-12-11",
-   "kind": "middle",
-   "attention": false,
-   "earnings": "improving",
-   "leader_attention": false,
-   "liquidity20": 67647335.75,
-   "calm_trend": true,
-   "priority": 2
-  },
-  {
-   "name": "동아지질",
-   "code": "KOSPI:028100",
-   "signal_week": "2026-12-11",
-   "kind": null,
-   "attention": false,
+   "attention": true,
    "earnings": "not_improving",
    "leader_attention": false,
-   "liquidity20": 226517295.75,
-   "calm_trend": true,
-   "priority": 2
+   "liquidity20": 37469247523.0,
+   "calm_trend": false,
+   "priority": 1
   }
  ],
  "market_now": {
   "KOSDAQ": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "M3": false,
    "M5": true,
    "caution": true
   },
   "KOSPI": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "M3": false,
    "M5": true,
    "caution": true
   }
  },
  "freshness": {
-  "data_through": "2026-12-17",
-  "missing_weekdays": 1,
-  "ok": false
+  "data_through": "2026-12-18",
+  "missing_weekdays": 0,
+  "ok": true
  },
  "scorecard": {
   "rule": "uptrend_rebreak",

@@ -63,6 +63,13 @@
    "strength": "not_bad",
    "note": "Owner, 2026-12-19 (Saturday), chosen from the researcher's theme + hypothesis list (owner_theme_pick, week 2026-12-18): '미래 에셋생명 좋아 보이고 3기도 나쁘지 않고 삼성생명은 뭔가 테마도 없고 올라갈 명분이 없어 보이고 SFA 반도체, 엑시콘 이렇게 나빠지지 않아 보여.' Entry by rule: next session's open.",
    "received_utc": "2026-12-19T03:48:57Z"
+  },
+  {
+   "name": "현대차",
+   "picked_on": "2026-12-21",
+   "strength": "good",
+   "note": "Owner, 2026-12-21 (Monday): '현대차 굿'. Entry by rule: next session's open (2026-12-22).",
+   "received_utc": "2026-12-21T02:32:33Z"
   }
  ],
  "rejections_about": "Stocks the researcher showed the owner that he rejected, with his words; recorded as data, not traded or scored.",

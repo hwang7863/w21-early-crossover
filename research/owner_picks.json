@@ -109,5 +109,21 @@
    "owner_words": "우리 넷은 너무 이미 많이 올랐는데 픽은 나쁘지 않았어.",
    "received_utc": "2026-12-19T03:49:25Z"
   }
+ ],
+ "rule_views_about": "Owner's opinions of machine-found rules, recorded as said. Not part of OWNER_HYPOTHESIS.md (rule 5) and not evidence; rules stay frozen.",
+ "rule_views": [
+  {
+   "on": "2026-12-21",
+   "rule": "(machine rules in the forward log, in general)",
+   "words": "너가 찾아낸 지금조건 나쁘지않다고봄",
+   "received_utc": "2026-12-21T02:45:32Z"
+  },
+  {
+   "on": "2026-12-21",
+   "rule": "uptrend_rebreak",
+   "words": "지씨지놈도 나쁘지않는 규칙임,",
+   "context": "after 지씨지놈 (uptrend_rebreak, signal 2026-12-11, entry 2026-12-14 open 10,840) rose about 22% on 2026-12-21 per the owner; not yet in our data",
+   "received_utc": "2026-12-21T02:45:32Z"
+  }
  ]
 }

@@ -668,4 +668,8 @@ Result (2026-12-22, run 50915932839): ALL 8 FAIL. Every short policy has negativ
 Owner: "그럼 -몇프로 손절을 기준으로해야 20%이상먹을확률이 몇이야". Same entries (discovery sample + owner price rule), +20% target, 30 sessions.
 Stops: intraday -3/-5/-7/-10/-15/-20%, weekly close -3..-20% (house rule weekly -10%), none. Reported: P(+20%), P(stopped), win/loss, mean net.
 Selection: best 2020-22 mean net (all cohort) frozen, reported on 2022-26; beats house rule only if 2022-26 mean net higher with paired p < 0.05.
-Module: research/exploratory_stop_grid.py. Result: (pending)
+Module: research/exploratory_stop_grid.py.
+Result (2026-12-22, run 50919671952): chosen on 2020-22 = none (no stop, +0.72%); 2022-26 none -0.29% vs house weekly_10 -0.22% -> does NOT beat the house rule.
+- P(+20%) 2022-26 all: daily -3% 11.8%, -5% 16.9%, -7% 20.7%, -10% 24.6%, -15% 27.9%, -20% 29.5%; weekly -10% 28.3%, -20% 30.4%; none 30.6%.
+- quiet_peak_calm P(+20%) is 9-15% for every stop; 2022-26 mean net rises with wider stops (weekly_10 +1.18%, weekly_20 +1.42%, none +1.45%) but 2020-22 is about 0 for all; not part of the pre-registered judgment.
+- Wider stops raise P(+20%) only a little and enlarge losses: worst trade 2022-26 none -91.7%, weekly_10 -83.3%, daily_10 -79.5%.

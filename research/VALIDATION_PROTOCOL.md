@@ -658,4 +658,8 @@ Owner: "내기준으로 단타를한다면?" / "응 단타 시험해봐". Daily 
 Same entries as the albatross test (discovery sample + owner price rule). Policies: base (+20% / weekly -10% / 30), day_open_close,
 close_bet_sig (signal-day close -> next open; slight look-ahead), close_bet_next, hold1/3/5, t5_h5 (+5%/-5%, 5 sessions), t10_h10 (+10%/-5%, 10).
 Pass: mean net per trade above base in both 2020-04..2022-07 and 2022-08..2026-11, and 2022-26 paired p < 0.05 (all cohort).
-Net per holding session reported for information only. Module: research/exploratory_daytrade.py. Result: (pending)
+Net per holding session reported for information only. Module: research/exploratory_daytrade.py.
+Result (2026-12-22, run 50915932839): ALL 8 FAIL. Every short policy has negative mean net in both periods and both cohorts.
+- all 2022-26: base -0.39%; day_open_close -0.61%; close_bet_sig -0.44%; close_bet_next -0.27% (p .38); hold1 -0.73%; hold3 -0.57%; hold5 -0.62%; t5_h5 -0.61%; t10_h10 -0.52%.
+- quiet_peak_calm 2022-26: base +1.16% (win 48%) vs every short policy -0.30%..-0.58% (win 25-43%).
+- One-day moves average about +-1-3%, so the 0.5% round-trip cost takes most of the edge.

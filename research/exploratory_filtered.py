@@ -53,7 +53,9 @@ def sample(rows,calendar,names,first,last):
 def main(name):
     path=Path(TESTS[name]);orig=path.read_text() if path.exists() else None
     pa.apply_factors=apply_factors;ev.load=load;dsc.sample=sample
-    try:importlib.import_module("research."+name).main()
+    try:
+        m=importlib.import_module("research."+name)
+        (getattr(m,"main",None) or importlib.import_module("research.exploratory_owner_earn").main)()
     finally:
         new=path.read_text() if path.exists() else "{}"
         if orig is not None:path.write_text(orig)

@@ -1,6 +1,10 @@
 name: W21 owner tests with price rule (pre-registered)
 on:
   workflow_dispatch:
+    inputs:
+      tests:
+        description: JSON list of test modules
+        default: '["exploratory_owner_v3","exploratory_owner_large","exploratory_owner_earn","exploratory_owner_gc","exploratory_gc_combo","exploratory_theme_wave2","exploratory_lookalike"]'
 permissions:
   contents: read
 jobs:
@@ -13,7 +17,7 @@ jobs:
       fail-fast: false
       max-parallel: 7
       matrix:
-        test: [exploratory_owner_v3, exploratory_owner_large, exploratory_owner_earn, exploratory_owner_gc, exploratory_gc_combo, exploratory_theme_wave2, exploratory_lookalike]
+        test: ${{ fromJSON(inputs.tests) }}
     env:
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}

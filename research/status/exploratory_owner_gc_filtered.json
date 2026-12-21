@@ -1,0 +1,659 @@
+{
+ "checked_at_utc": "2026-12-21T13:18:31.795763+00:00",
+ "status": "pre_registered",
+ "judged": "bottom & cross & volume & earnings",
+ "passes": false,
+ "windows": {
+  "2022-08..2026-11": {
+   "all": {
+    "n": 102827,
+    "weeks": 222,
+    "mean_net": -0.0037209961054431623,
+    "mean_excess": 0.0022521770286955916,
+    "hit_rate": 0.42694039503243314,
+    "target_rate": 0.28016960525931905,
+    "p_block": 0.0004997501249375312,
+    "by_year": {
+     "2022": {
+      "n": 7393,
+      "mean_net": -0.021000071121505808
+     },
+     "2023": {
+      "n": 25512,
+      "mean_net": -0.0033162572740063
+     },
+     "2024": {
+      "n": 23752,
+      "mean_net": -0.01583870414030676
+     },
+     "2025": {
+      "n": 23066,
+      "mean_net": 0.02609157723101216
+     },
+     "2026": {
+      "n": 23104,
+      "mean_net": -0.01594478899015855
+     }
+    }
+   },
+   "technical": {
+    "n": 769,
+    "weeks": 187,
+    "mean_net": -0.00972579670597153,
+    "mean_excess": -0.002769569257291968,
+    "hit_rate": 0.40182054616384916,
+    "target_rate": 0.2886866059817945,
+    "p_block": 0.664167916041979,
+    "by_year": {
+     "2022": {
+      "n": 84,
+      "mean_net": -0.026352354284906426
+     },
+     "2023": {
+      "n": 231,
+      "mean_net": 0.00774503029355919
+     },
+     "2024": {
+      "n": 166,
+      "mean_net": -0.043422646401215466
+     },
+     "2025": {
+      "n": 179,
+      "mean_net": 0.005820384151410909
+     },
+     "2026": {
+      "n": 109,
+      "mean_net": -0.008149829039201141
+     }
+    }
+   },
+   "judged": {
+    "n": 268,
+    "weeks": 125,
+    "mean_net": -0.014955773759048836,
+    "mean_excess": -0.004362408577485325,
+    "hit_rate": 0.39925373134328357,
+    "target_rate": 0.25,
+    "p_block": 0.6691654172913544,
+    "by_year": {
+     "2022": {
+      "n": 39,
+      "mean_net": -0.03615884499918919
+     },
+     "2023": {
+      "n": 82,
+      "mean_net": -0.007826984857284783
+     },
+     "2024": {
+      "n": 51,
+      "mean_net": -0.029782326183121433
+     },
+     "2025": {
+      "n": 58,
+      "mean_net": 0.006725648892643757
+     },
+     "2026": {
+      "n": 38,
+      "mean_net": -0.02177180669982901
+     }
+    },
+    "examples": [
+     {
+      "name": "아모레퍼시픽",
+      "week": "2026-08-07",
+      "net": 0.01
+     },
+     {
+      "name": "실리콘투",
+      "week": "2026-08-21",
+      "net": -0.127
+     },
+     {
+      "name": "빙그레",
+      "week": "2026-08-21",
+      "net": 0.041
+     },
+     {
+      "name": "풍산",
+      "week": "2026-08-28",
+      "net": -0.101
+     },
+     {
+      "name": "바이오니아",
+      "week": "2026-09-04",
+      "net": -0.131
+     },
+     {
+      "name": "녹십자웰빙",
+      "week": "2026-09-11",
+      "net": 0.2
+     },
+     {
+      "name": "더즌",
+      "week": "2026-09-11",
+      "net": 0.2
+     },
+     {
+      "name": "고려아연",
+      "week": "2026-09-11",
+      "net": -0.127
+     },
+     {
+      "name": "비에이치아이",
+      "week": "2026-09-18",
+      "net": -0.196
+     },
+     {
+      "name": "아톤",
+      "week": "2026-09-25",
+      "net": 0.2
+     },
+     {
+      "name": "네오셈",
+      "week": "2026-09-25",
+      "net": 0.2
+     },
+     {
+      "name": "온코닉테라퓨틱스",
+      "week": "2026-09-25",
+      "net": -0.179
+     },
+     {
+      "name": "포스코퓨처엠",
+      "week": "2026-09-25",
+      "net": -0.125
+     },
+     {
+      "name": "신세계 I&C",
+      "week": "2026-09-25",
+      "net": -0.131
+     },
+     {
+      "name": "한전산업",
+      "week": "2026-09-25",
+      "net": -0.167
+     }
+    ]
+   },
+   "technical_not_improving": {
+    "n": 501,
+    "weeks": 172,
+    "mean_net": -0.006928124350233568,
+    "mean_excess": -0.0019175114971885358,
+    "hit_rate": 0.4031936127744511,
+    "target_rate": 0.3093812375249501,
+    "p_block": 0.5977011494252874,
+    "by_year": {
+     "2022": {
+      "n": 45,
+      "mean_net": -0.01785339566586136
+     },
+     "2023": {
+      "n": 149,
+      "mean_net": 0.016314864134963254
+     },
+     "2024": {
+      "n": 115,
+      "mean_net": -0.04947183188923977
+     },
+     "2025": {
+      "n": 121,
+      "mean_net": 0.0053864555977621055
+     },
+     "2026": {
+      "n": 71,
+      "mean_net": -0.0008591931081608729
+     }
+    }
+   }
+  },
+  "2020-04..2022-07": {
+   "all": {
+    "n": 73710,
+    "weeks": 122,
+    "mean_net": 0.004030569154834651,
+    "mean_excess": -0.0015276027289896305,
+    "hit_rate": 0.44109347442680774,
+    "target_rate": 0.2645366978700312,
+    "p_block": 0.9930034982508745,
+    "by_year": {
+     "2020": {
+      "n": 23273,
+      "mean_net": 0.042826611210279454
+     },
+     "2021": {
+      "n": 35106,
+      "mean_net": -0.006645812637342226
+     },
+     "2022": {
+      "n": 15331,
+      "mean_net": -0.03041566576527529
+     }
+    }
+   },
+   "technical": {
+    "n": 354,
+    "weeks": 83,
+    "mean_net": 0.003313704373755449,
+    "mean_excess": -0.009734821936851283,
+    "hit_rate": 0.4350282485875706,
+    "target_rate": 0.307909604519774,
+    "p_block": 0.8320839580209896,
+    "by_year": {
+     "2020": {
+      "n": 120,
+      "mean_net": 0.05756629151850289
+     },
+     "2021": {
+      "n": 93,
+      "mean_net": -0.017624903738522806
+     },
+     "2022": {
+      "n": 141,
+      "mean_net": -0.029048138909420543
+     }
+    }
+   },
+   "judged": {
+    "n": 125,
+    "weeks": 48,
+    "mean_net": -0.0015202820575655274,
+    "mean_excess": -0.012721480890119709,
+    "hit_rate": 0.424,
+    "target_rate": 0.288,
+    "p_block": 0.8325837081459271,
+    "by_year": {
+     "2020": {
+      "n": 38,
+      "mean_net": 0.05591544770870662
+     },
+     "2021": {
+      "n": 33,
+      "mean_net": -0.008724803768993176
+     },
+     "2022": {
+      "n": 54,
+      "mean_net": -0.037535254550921625
+     }
+    },
+    "examples": [
+     {
+      "name": "우원개발",
+      "week": "2022-03-25",
+      "net": -0.154
+     },
+     {
+      "name": "현대건설",
+      "week": "2022-03-25",
+      "net": -0.117
+     },
+     {
+      "name": "유니온머티리얼",
+      "week": "2022-03-25",
+      "net": -0.122
+     },
+     {
+      "name": "테크윙",
+      "week": "2022-04-15",
+      "net": -0.083
+     },
+     {
+      "name": "아모그린텍",
+      "week": "2022-04-15",
+      "net": 0.2
+     },
+     {
+      "name": "아가방컴퍼니",
+      "week": "2022-04-22",
+      "net": -0.115
+     },
+     {
+      "name": "SCI평가정보",
+      "week": "2022-04-22",
+      "net": -0.105
+     },
+     {
+      "name": "두산테스나",
+      "week": "2022-05-13",
+      "net": -0.107
+     },
+     {
+      "name": "에이테크솔루션",
+      "week": "2022-06-24",
+      "net": 0.054
+     },
+     {
+      "name": "신화인터텍",
+      "week": "2022-07-01",
+      "net": 0.2
+     },
+     {
+      "name": "현대약품",
+      "week": "2022-07-15",
+      "net": -0.082
+     },
+     {
+      "name": "승일",
+      "week": "2022-07-22",
+      "net": 0.2
+     },
+     {
+      "name": "수젠텍",
+      "week": "2022-07-22",
+      "net": -0.112
+     },
+     {
+      "name": "엑세스바이오",
+      "week": "2022-07-22",
+      "net": -0.138
+     },
+     {
+      "name": "에스와이",
+      "week": "2022-07-29",
+      "net": -0.11
+     }
+    ]
+   },
+   "technical_not_improving": {
+    "n": 229,
+    "weeks": 75,
+    "mean_net": 0.005952343255480873,
+    "mean_excess": -0.008104549582447121,
+    "hit_rate": 0.4410480349344978,
+    "target_rate": 0.31877729257641924,
+    "p_block": 0.729135432283858,
+    "by_year": {
+     "2020": {
+      "n": 82,
+      "mean_net": 0.05833131669865238
+     },
+     "2021": {
+      "n": 60,
+      "mean_net": -0.022519958721764103
+     },
+     "2022": {
+      "n": 87,
+      "mean_net": -0.02378027402848884
+     }
+    }
+   }
+  }
+ },
+ "latest": {
+  "latest_week": "2026-12-18",
+  "recent_signals": [
+   {
+    "code": "KOSDAQ:218410",
+    "name": "RFHIC",
+    "week": "2026-12-04",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:160550",
+    "name": "NEW",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:173940",
+    "name": "에프엔씨엔터",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:381620",
+    "name": "제닉스로보틱스",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:037270",
+    "name": "YG PLUS",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:039130",
+    "name": "하나투어",
+    "week": "2026-12-04",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:041460",
+    "name": "한국전자인증",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:050890",
+    "name": "쏠리드",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:065370",
+    "name": "위세아이텍",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:096250",
+    "name": "와이즈넛",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:189690",
+    "name": "포시에스",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:206640",
+    "name": "바디텍메드",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:290270",
+    "name": "휴네시온",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:448900",
+    "name": "한국피아이엠",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:451250",
+    "name": "삐아",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSPI:029530",
+    "name": "신도리코",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSPI:123690",
+    "name": "한국화장품",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSPI:352820",
+    "name": "하이브",
+    "week": "2026-12-11",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:059210",
+    "name": "메타바이오메드",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:277810",
+    "name": "레인보우로보틱스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:310200",
+    "name": "애니플러스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:358570",
+    "name": "지아이이노베이션",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:372320",
+    "name": "큐로셀",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:475400",
+    "name": "씨메스로보틱스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:007700",
+    "name": "F&F홀딩스",
+    "week": "2026-12-11",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:032620",
+    "name": "GC메디아이",
+    "week": "2026-12-18",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:039420",
+    "name": "케이엘넷",
+    "week": "2026-12-18",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:039740",
+    "name": "한국정보공학",
+    "week": "2026-12-18",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:208350",
+    "name": "지란지교시큐리티",
+    "week": "2026-12-18",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:237820",
+    "name": "플레이디",
+    "week": "2026-12-18",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:417860",
+    "name": "오브젠",
+    "week": "2026-12-18",
+    "earnings_improving": true
+   },
+   {
+    "code": "KOSDAQ:007680",
+    "name": "대원",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:042000",
+    "name": "카페24",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:047560",
+    "name": "이스트소프트",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:129890",
+    "name": "앱코",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:317830",
+    "name": "에스피시스템스",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:331740",
+    "name": "아우토크립트",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:402030",
+    "name": "코난테크놀로지",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:488280",
+    "name": "에스투더블유",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSDAQ:950130",
+    "name": "엑세스바이오",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:004990",
+    "name": "롯데지주",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:016710",
+    "name": "대성홀딩스",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:027410",
+    "name": "BGF",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   },
+   {
+    "code": "KOSPI:307950",
+    "name": "현대오토에버",
+    "week": "2026-12-18",
+    "earnings_improving": false
+   }
+  ]
+ },
+ "warning": "Earnings from dart_multi (unverified). Latest signals use raw prices and are unproven. Not a recommendation.",
+ "filter": {
+  "min_price": 3000,
+  "min_cap_won": 100000000000.0,
+  "sample_rows": 212323,
+  "kept": 176537,
+  "note": "owner price rule applied to the sample; everything else as the original test"
+ }
+}

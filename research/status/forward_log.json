@@ -8237,7 +8237,8 @@
    "calm_trend": false,
    "named_theme": [
     "전후 재건"
-   ]
+   ],
+   "market_cap_eok": 1537
   },
   "breakout_conf|KOSDAQ:053260|2026-12-14": {
    "rule": "breakout_conf",
@@ -8424,7 +8425,8 @@
    "volatility60": 0.05674329216296994,
    "slope_20w": -0.013296288946219481,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1970
   },
   "breakout_conf|KOSDAQ:413640|2026-12-14": {
    "rule": "breakout_conf",
@@ -8461,7 +8463,8 @@
    "volatility60": 0.01920579284584159,
    "slope_20w": -0.01881331403762665,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 455
   },
   "breakout_conf|KOSDAQ:298830|2026-12-14": {
    "rule": "breakout_conf",
@@ -8548,7 +8551,8 @@
    "volatility60": 0.021674427034053804,
    "slope_20w": -0.019228938600666434,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 906
   },
   "breakout_conf|KOSDAQ:460470|2026-12-14": {
    "rule": "breakout_conf",
@@ -8743,7 +8747,8 @@
    "volatility60": 0.012794150440172292,
    "slope_20w": -0.03505316119232971,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 338
   },
   "breakout_conf|KOSDAQ:039830|2026-12-14": {
    "rule": "breakout_conf",
@@ -8868,7 +8873,8 @@
    "volatility60": 0.017671192149213987,
    "slope_20w": -0.009857929834734658,
    "calm_trend": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 387
   },
   "breakout_conf|KOSDAQ:110020|2026-12-14": {
    "rule": "breakout_conf",
@@ -8905,7 +8911,8 @@
    "volatility60": 0.0383101920013364,
    "slope_20w": 0.007240426961260038,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 201
   },
   "breakout_conf|KOSDAQ:204270|2026-12-14": {
    "rule": "breakout_conf",
@@ -9106,7 +9113,8 @@
    "volatility60": 0.030253675955514505,
    "slope_20w": 0.015898308767609448,
    "calm_trend": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2330
   },
   "breakout_conf|KOSPI:214330|2026-12-14": {
    "rule": "breakout_conf",
@@ -9193,7 +9201,8 @@
    "volatility60": 0.0230387714773693,
    "slope_20w": -0.010837645084603498,
    "calm_trend": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 16310
   },
   "breakout_conf|KOSPI:003960|2026-12-14": {
    "rule": "breakout_conf",
@@ -9230,7 +9239,8 @@
    "volatility60": 0.021452205019668946,
    "slope_20w": -0.05328014184397167,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2268
   },
   "breakout_conf|KOSPI:009320|2026-12-14": {
    "rule": "breakout_conf",
@@ -9267,7 +9277,8 @@
    "volatility60": 0.023634969351843737,
    "slope_20w": 0.00036196287295098273,
    "calm_trend": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 505
   },
   "breakout_conf|KOSPI:484870|2026-12-14": {
    "rule": "breakout_conf",
@@ -9304,7 +9315,8 @@
    "volatility60": 0.05925241095033286,
    "slope_20w": -0.15021049677238285,
    "calm_trend": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3817
   },
   "breakout_conf|KOSPI:006490|2026-12-14": {
    "rule": "breakout_conf",
@@ -9619,7 +9631,8 @@
    "calm_trend": true,
    "liquidity20": 440731586.8,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1519
   },
   "breakout_conf|KOSDAQ:160550|2026-12-15": {
    "rule": "breakout_conf",
@@ -9818,7 +9831,8 @@
    "calm_trend": false,
    "liquidity20": 5065111884.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3359
   },
   "breakout_conf|KOSDAQ:462860|2026-12-15": {
    "rule": "breakout_conf",
@@ -9955,7 +9969,8 @@
    "calm_trend": false,
    "liquidity20": 51027623.05,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 342
   },
   "breakout_conf|KOSDAQ:143160|2026-12-15": {
    "rule": "breakout_conf",
@@ -9992,7 +10007,8 @@
    "calm_trend": false,
    "liquidity20": 646091336.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1617
   },
   "breakout_conf|KOSDAQ:440320|2026-12-15": {
    "rule": "breakout_conf",
@@ -10029,7 +10045,8 @@
    "calm_trend": false,
    "liquidity20": 23397642.75,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 200
   },
   "breakout_conf|KOSDAQ:053580|2026-12-15": {
    "rule": "breakout_conf",
@@ -10316,7 +10333,8 @@
    "calm_trend": false,
    "liquidity20": 1973139390.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 710
   },
   "breakout_conf|KOSPI:002630|2026-12-15": {
    "rule": "breakout_conf",
@@ -10695,7 +10713,8 @@
    "calm_trend": false,
    "liquidity20": 9900856947.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3781
   },
   "breakout_conf|KOSDAQ:396270|2026-12-16": {
    "rule": "breakout_conf",
@@ -10784,7 +10803,8 @@
    "calm_trend": false,
    "liquidity20": 11776725064.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 9169
   },
   "breakout_conf|KOSDAQ:118990|2026-12-16": {
    "rule": "breakout_conf",
@@ -10821,7 +10841,8 @@
    "calm_trend": false,
    "liquidity20": 991484721.6,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1588
   },
   "breakout_small_calm|KOSDAQ:118990|2026-12-16": {
    "rule": "breakout_small_calm",
@@ -10903,7 +10924,8 @@
    "calm_trend": true,
    "liquidity20": 86052518.2,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 509
   },
   "breakout_small_calm|KOSDAQ:046310|2026-12-16": {
    "rule": "breakout_small_calm",
@@ -11082,7 +11104,8 @@
    "calm_trend": false,
    "liquidity20": 614364829.2,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1132
   },
   "breakout_conf|KOSDAQ:092600|2026-12-16": {
    "rule": "breakout_conf",
@@ -11214,7 +11237,8 @@
    "calm_trend": false,
    "liquidity20": 61886703.35,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 467
   },
   "breakout_small_calm|KOSDAQ:071670|2026-12-16": {
    "rule": "breakout_small_calm",
@@ -11741,7 +11765,8 @@
    "earnings_accel": false,
    "named_theme": [
     "자율주행"
-   ]
+   ],
+   "market_cap_eok": 1368
   },
   "breakout_conf|KOSDAQ:119500|2026-12-16": {
    "rule": "breakout_conf",
@@ -12077,7 +12102,8 @@
    "calm_trend": true,
    "liquidity20": 271025640.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 583
   },
   "breakout_small_calm|KOSDAQ:037440|2026-12-16": {
    "rule": "breakout_small_calm",
@@ -12258,7 +12284,8 @@
    "earnings_accel": false,
    "named_theme": [
     "일부 석유화학"
-   ]
+   ],
+   "market_cap_eok": 23783
   },
   "breakout_conf|KOSDAQ:490470|2026-12-16": {
    "rule": "breakout_conf",
@@ -12341,7 +12368,8 @@
    "calm_trend": false,
    "liquidity20": 149084139.3,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 646
   },
   "breakout_small_calm|KOSDAQ:149980|2026-12-16": {
    "rule": "breakout_small_calm",
@@ -12638,7 +12666,8 @@
    "calm_trend": false,
    "liquidity20": 36756731.6,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 278
   },
   "breakout_small_calm|KOSDAQ:290120|2026-12-17": {
    "rule": "breakout_small_calm",
@@ -12765,7 +12794,8 @@
    "calm_trend": false,
    "liquidity20": 37778002.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 150
   },
   "breakout_small_near|KOSDAQ:101000|2026-12-17": {
    "rule": "breakout_small_near",
@@ -12887,7 +12917,8 @@
    "calm_trend": false,
    "liquidity20": 747169879.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1483
   },
   "breakout_conf|KOSDAQ:443250|2026-12-17": {
    "rule": "breakout_conf",
@@ -13019,7 +13050,8 @@
    "calm_trend": true,
    "liquidity20": 35114466.45,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 224
   },
   "breakout_small_calm|KOSDAQ:067730|2026-12-17": {
    "rule": "breakout_small_calm",
@@ -13390,7 +13422,8 @@
    "calm_trend": true,
    "liquidity20": 124528552.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1029
   },
   "breakout_small_calm|KOSDAQ:100700|2026-12-17": {
    "rule": "breakout_small_calm",
@@ -13520,7 +13553,8 @@
    "named_theme": [
     "반도체 관련주",
     "반도체"
-   ]
+   ],
+   "market_cap_eok": 2329
   },
   "breakout_conf|KOSDAQ:196700|2026-12-17": {
    "rule": "breakout_conf",
@@ -13799,7 +13833,8 @@
    "calm_trend": true,
    "liquidity20": 78870424.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1384
   },
   "breakout_small_calm|KOSDAQ:115310|2026-12-17": {
    "rule": "breakout_small_calm",
@@ -14206,7 +14241,8 @@
    "calm_trend": false,
    "liquidity20": 84087276.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 295
   },
   "breakout_small_calm|KOSDAQ:271830|2026-12-17": {
    "rule": "breakout_small_calm",
@@ -14325,7 +14361,8 @@
    "calm_trend": false,
    "liquidity20": 2531405457.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 7335
   },
   "breakout_conf|KOSDAQ:257370|2026-12-17": {
    "rule": "breakout_conf",
@@ -14362,7 +14399,8 @@
    "calm_trend": false,
    "liquidity20": 136458857.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 211
   },
   "breakout_small_near|KOSDAQ:257370|2026-12-17": {
    "rule": "breakout_small_near",
@@ -14599,7 +14637,8 @@
    "named_theme": [
     "보험주",
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 8487
   },
   "breakout_conf|KOSPI:001450|2026-12-17": {
    "rule": "breakout_conf",
@@ -14685,7 +14724,8 @@
    "calm_trend": false,
    "liquidity20": 499621941.5,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 877
   },
   "breakout_conf|KOSDAQ:483350|2026-12-17": {
    "rule": "breakout_conf",
@@ -14710,7 +14750,8 @@
    "rs_pct": null,
    "liquidity20": 265195167.55,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 536
   },
   "breakout_small_calm|KOSDAQ:483350|2026-12-17": {
    "rule": "breakout_small_calm",
@@ -14805,7 +14846,8 @@
    "from_base": 0.613324624428478,
    "volatility60": 0.06055221528626505,
    "slope_20w": -0.0017315267737327833,
-   "calm_trend": false
+   "calm_trend": false,
+   "market_cap_eok": 7701
   },
   "owner_pick|KOSDAQ:460930|2026-12-18": {
    "rule": "owner_pick",
@@ -14834,7 +14876,8 @@
    "from_base": 0.2987804878048781,
    "volatility60": 0.035090186028398626,
    "slope_20w": -0.05826536380521685,
-   "calm_trend": false
+   "calm_trend": false,
+   "market_cap_eok": 3782
   },
   "owner_pick|KOSPI:009150|2026-12-18": {
    "rule": "owner_pick",
@@ -14863,7 +14906,8 @@
    "from_base": 0.31493943472409147,
    "volatility60": 0.05952001795458874,
    "slope_20w": -0.0649436455499417,
-   "calm_trend": false
+   "calm_trend": false,
+   "market_cap_eok": 729757
   },
   "w21_cross21|KOSDAQ:000250|2026-12-18": {
    "rule": "w21_cross21",
@@ -14898,7 +14942,8 @@
    "calm_trend": false,
    "liquidity20": 23642686605.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 46915
   },
   "quiet_after_rise|KOSDAQ:0008Z0|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -14933,7 +14978,8 @@
    "calm_trend": false,
    "liquidity20": 676056629.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2015
   },
   "rise_settle_reignite|KOSDAQ:0011A0|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -14969,7 +15015,8 @@
    "calm_trend": false,
    "liquidity20": 3501252601.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 933
   },
   "w21_cross20|KOSDAQ:0015S0|2026-12-18": {
    "rule": "w21_cross20",
@@ -15006,7 +15053,8 @@
    "earnings_accel": null,
    "named_theme": [
     "정보보안"
-   ]
+   ],
+   "market_cap_eok": 1041
   },
   "w21_cross21|KOSDAQ:0015S0|2026-12-18": {
    "rule": "w21_cross21",
@@ -15043,7 +15091,8 @@
    "earnings_accel": null,
    "named_theme": [
     "정보보안"
-   ]
+   ],
+   "market_cap_eok": 1041
   },
   "rise_settle_reignite|KOSDAQ:0015S0|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -15081,7 +15130,8 @@
    "earnings_accel": null,
    "named_theme": [
     "정보보안"
-   ]
+   ],
+   "market_cap_eok": 1041
   },
   "rise_settle_reignite|KOSDAQ:0017J0|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -15117,7 +15167,8 @@
    "calm_trend": false,
    "liquidity20": 550729265.8,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 715
   },
   "stack_x10_shape|KOSDAQ:003380|2026-12-18": {
    "rule": "stack_x10_shape",
@@ -15155,7 +15206,8 @@
    "calm_trend": false,
    "liquidity20": 10711043064.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 13273
   },
   "quiet_after_rise|KOSDAQ:006910|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15190,7 +15242,8 @@
    "calm_trend": false,
    "liquidity20": 2984363072.2,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2363
   },
   "w21_cross20|KOSDAQ:007680|2026-12-18": {
    "rule": "w21_cross20",
@@ -15225,7 +15278,8 @@
    "calm_trend": false,
    "liquidity20": 208496573.9,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 521
   },
   "w21_cross21|KOSDAQ:007680|2026-12-18": {
    "rule": "w21_cross21",
@@ -15260,7 +15314,8 @@
    "calm_trend": false,
    "liquidity20": 208496573.9,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 521
   },
   "quiet_after_rise|KOSDAQ:007680|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15295,7 +15350,8 @@
    "calm_trend": false,
    "liquidity20": 208496573.9,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 521
   },
   "rise_settle_reignite|KOSDAQ:0082N0|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -15331,7 +15387,8 @@
    "calm_trend": false,
    "liquidity20": 1215806082.25,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1796
   },
   "rise_settle_reignite|KOSDAQ:012210|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -15369,7 +15426,8 @@
    "earnings_accel": false,
    "named_theme": [
     "원전주"
-   ]
+   ],
+   "market_cap_eok": 1962
   },
   "w21_cross20|KOSDAQ:012860|2026-12-18": {
    "rule": "w21_cross20",
@@ -15404,7 +15462,8 @@
    "calm_trend": false,
    "liquidity20": 12338827406.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1856
   },
   "w21_cross21|KOSDAQ:012860|2026-12-18": {
    "rule": "w21_cross21",
@@ -15439,7 +15498,8 @@
    "calm_trend": false,
    "liquidity20": 12338827406.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1856
   },
   "quiet_after_rise|KOSDAQ:017510|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15474,7 +15534,8 @@
    "calm_trend": false,
    "liquidity20": 2377404319.85,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 933
   },
   "w21_cross20|KOSDAQ:018290|2026-12-18": {
    "rule": "w21_cross20",
@@ -15509,7 +15570,8 @@
    "calm_trend": false,
    "liquidity20": 1589536072.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4040
   },
   "w21_cross21|KOSDAQ:018290|2026-12-18": {
    "rule": "w21_cross21",
@@ -15544,7 +15606,8 @@
    "calm_trend": false,
    "liquidity20": 1589536072.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4040
   },
   "quiet_after_rise|KOSDAQ:018290|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15579,7 +15642,8 @@
    "calm_trend": false,
    "liquidity20": 1589536072.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4040
   },
   "quiet_after_rise|KOSDAQ:018700|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15614,7 +15678,8 @@
    "calm_trend": false,
    "liquidity20": 40533052.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 204
   },
   "quiet_after_rise|KOSDAQ:024840|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15649,7 +15714,8 @@
    "calm_trend": false,
    "liquidity20": 14213323079.8,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1961
   },
   "w21_cross20|KOSDAQ:027050|2026-12-18": {
    "rule": "w21_cross20",
@@ -15684,7 +15750,8 @@
    "calm_trend": false,
    "liquidity20": 760624850.8,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 565
   },
   "w21_cross21|KOSDAQ:027050|2026-12-18": {
    "rule": "w21_cross21",
@@ -15719,7 +15786,8 @@
    "calm_trend": false,
    "liquidity20": 760624850.8,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 565
   },
   "quiet_after_rise|KOSDAQ:027050|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15754,7 +15822,8 @@
    "calm_trend": false,
    "liquidity20": 760624850.8,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 565
   },
   "rise_settle_reignite|KOSDAQ:027360|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -15790,7 +15859,8 @@
    "calm_trend": false,
    "liquidity20": 26020384705.5,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4731
   },
   "quiet_after_rise|KOSDAQ:031310|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15825,7 +15895,8 @@
    "calm_trend": true,
    "liquidity20": 62449568.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 299
   },
   "quiet_after_rise|KOSDAQ:033100|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15860,7 +15931,8 @@
    "calm_trend": false,
    "liquidity20": 3969115603.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 6232
   },
   "quiet_after_rise|KOSDAQ:035900|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15895,7 +15967,8 @@
    "calm_trend": false,
    "liquidity20": 18065334012.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 16256
   },
   "quiet_after_rise|KOSDAQ:036000|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -15930,7 +16003,8 @@
    "calm_trend": true,
    "liquidity20": 69163870.65,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 605
   },
   "uptrend_rebreak|KOSDAQ:036540|2026-12-18": {
    "rule": "uptrend_rebreak",
@@ -15968,7 +16042,8 @@
    "earnings_accel": false,
    "named_theme": [
     "반도체"
-   ]
+   ],
+   "market_cap_eok": 15739
   },
   "w21_cross20|KOSDAQ:038680|2026-12-18": {
    "rule": "w21_cross20",
@@ -16003,7 +16078,8 @@
    "calm_trend": false,
    "liquidity20": 8188495851.55,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 921
   },
   "w21_cross21|KOSDAQ:038680|2026-12-18": {
    "rule": "w21_cross21",
@@ -16038,7 +16114,8 @@
    "calm_trend": false,
    "liquidity20": 8188495851.55,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 921
   },
   "w21_cross20|KOSDAQ:039560|2026-12-18": {
    "rule": "w21_cross20",
@@ -16073,7 +16150,8 @@
    "calm_trend": false,
    "liquidity20": 648060149.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1216
   },
   "w21_cross21|KOSDAQ:039560|2026-12-18": {
    "rule": "w21_cross21",
@@ -16108,7 +16186,8 @@
    "calm_trend": false,
    "liquidity20": 648060149.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1216
   },
   "rise_settle_reignite|KOSDAQ:039610|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -16146,7 +16225,8 @@
    "earnings_accel": true,
    "named_theme": [
     "알래스카 LNG"
-   ]
+   ],
+   "market_cap_eok": 702
   },
   "w21_cross20|KOSDAQ:039740|2026-12-18": {
    "rule": "w21_cross20",
@@ -16181,7 +16261,8 @@
    "calm_trend": true,
    "liquidity20": 482069695.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 263
   },
   "w21_cross21|KOSDAQ:039740|2026-12-18": {
    "rule": "w21_cross21",
@@ -16216,7 +16297,8 @@
    "calm_trend": true,
    "liquidity20": 482069695.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 263
   },
   "w21_cross20|KOSDAQ:042000|2026-12-18": {
    "rule": "w21_cross20",
@@ -16251,7 +16333,8 @@
    "calm_trend": false,
    "liquidity20": 18120353382.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5416
   },
   "w21_cross21|KOSDAQ:042000|2026-12-18": {
    "rule": "w21_cross21",
@@ -16286,7 +16369,8 @@
    "calm_trend": false,
    "liquidity20": 18120353382.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5416
   },
   "quiet_after_rise|KOSDAQ:042600|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16321,7 +16405,8 @@
    "calm_trend": false,
    "liquidity20": 93944238.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1085
   },
   "quiet_after_rise|KOSDAQ:045390|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16356,7 +16441,8 @@
    "calm_trend": false,
    "liquidity20": 1696767368.1,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1825
   },
   "rise_settle_reignite|KOSDAQ:045510|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -16392,7 +16478,8 @@
    "calm_trend": false,
    "liquidity20": 53958882.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 406
   },
   "quiet_after_rise|KOSDAQ:046310|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16427,7 +16514,8 @@
    "calm_trend": true,
    "liquidity20": 96602050.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 493
   },
   "quiet_after_rise|KOSDAQ:046890|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16462,7 +16550,8 @@
    "calm_trend": false,
    "liquidity20": 3065639520.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4921
   },
   "quiet_after_rise|KOSDAQ:047310|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16497,7 +16586,8 @@
    "calm_trend": false,
    "liquidity20": 4495366526.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1126
   },
   "w21_cross20|KOSDAQ:047560|2026-12-18": {
    "rule": "w21_cross20",
@@ -16532,7 +16622,8 @@
    "calm_trend": false,
    "liquidity20": 3597266370.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1054
   },
   "w21_cross21|KOSDAQ:047560|2026-12-18": {
    "rule": "w21_cross21",
@@ -16567,7 +16658,8 @@
    "calm_trend": false,
    "liquidity20": 3597266370.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1054
   },
   "w21_cross20|KOSDAQ:048410|2026-12-18": {
    "rule": "w21_cross20",
@@ -16602,7 +16694,8 @@
    "calm_trend": false,
    "liquidity20": 7466964908.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 6340
   },
   "w21_cross21|KOSDAQ:048410|2026-12-18": {
    "rule": "w21_cross21",
@@ -16637,7 +16730,8 @@
    "calm_trend": false,
    "liquidity20": 7466964908.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 6340
   },
   "quiet_after_rise|KOSDAQ:048830|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16672,7 +16766,8 @@
    "calm_trend": false,
    "liquidity20": 269565159.2,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 148
   },
   "quiet_after_rise|KOSDAQ:049630|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16707,7 +16802,8 @@
    "calm_trend": false,
    "liquidity20": 788533545.65,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1348
   },
   "rise_settle_reignite|KOSDAQ:051780|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -16743,7 +16839,8 @@
    "calm_trend": false,
    "liquidity20": 57877381.65,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 290
   },
   "quiet_after_rise|KOSDAQ:052790|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16778,7 +16875,8 @@
    "calm_trend": false,
    "liquidity20": 228188058.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 587
   },
   "quiet_after_rise|KOSDAQ:052900|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16813,7 +16911,8 @@
    "calm_trend": false,
    "liquidity20": 531205426.55,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 744
   },
   "quiet_after_rise|KOSDAQ:053290|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16848,7 +16947,8 @@
    "calm_trend": false,
    "liquidity20": 15649603.5,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 242
   },
   "quiet_after_rise|KOSDAQ:054090|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -16883,7 +16983,8 @@
    "calm_trend": false,
    "liquidity20": 108368350.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 167
   },
   "rise_settle_reignite|KOSDAQ:054450|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -16921,7 +17022,8 @@
    "earnings_accel": false,
    "named_theme": [
     "자율주행"
-   ]
+   ],
+   "market_cap_eok": 1311
   },
   "w21_cross20|KOSDAQ:058610|2026-12-18": {
    "rule": "w21_cross20",
@@ -16956,7 +17058,8 @@
    "calm_trend": false,
    "liquidity20": 61753027687.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 23597
   },
   "w21_cross21|KOSDAQ:058610|2026-12-18": {
    "rule": "w21_cross21",
@@ -16991,7 +17094,8 @@
    "calm_trend": false,
    "liquidity20": 61753027687.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 23597
   },
   "rise_settle_reignite|KOSDAQ:059090|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -17029,7 +17133,8 @@
    "earnings_accel": true,
    "named_theme": [
     "개별 이슈"
-   ]
+   ],
+   "market_cap_eok": 8454
   },
   "quiet_after_rise|KOSDAQ:060260|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17064,7 +17169,8 @@
    "calm_trend": false,
    "liquidity20": 106021855.3,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 89
   },
   "rise_settle_reignite|KOSDAQ:060480|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -17100,7 +17206,8 @@
    "calm_trend": false,
    "liquidity20": 43975356.7,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 103
   },
   "quiet_after_rise|KOSDAQ:064240|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17135,7 +17242,8 @@
    "calm_trend": true,
    "liquidity20": 119870705.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 626
   },
   "quiet_after_rise|KOSDAQ:064550|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17170,7 +17278,8 @@
    "calm_trend": false,
    "liquidity20": 1812301722.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1809
   },
   "quiet_after_rise|KOSDAQ:064850|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17205,7 +17314,8 @@
    "calm_trend": false,
    "liquidity20": 342541417.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1556
   },
   "quiet_after_rise|KOSDAQ:067010|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17240,7 +17350,8 @@
    "calm_trend": true,
    "liquidity20": 96447945.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 290
   },
   "quiet_after_rise|KOSDAQ:072950|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17275,7 +17386,8 @@
    "calm_trend": false,
    "liquidity20": 6806500424.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 950
   },
   "quiet_after_rise|KOSDAQ:077360|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17310,7 +17422,8 @@
    "calm_trend": false,
    "liquidity20": 4176383857.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3580
   },
   "w21_cross20|KOSDAQ:078160|2026-12-18": {
    "rule": "w21_cross20",
@@ -17345,7 +17458,8 @@
    "calm_trend": false,
    "liquidity20": 680074587.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4309
   },
   "w21_cross21|KOSDAQ:078160|2026-12-18": {
    "rule": "w21_cross21",
@@ -17380,7 +17494,8 @@
    "calm_trend": false,
    "liquidity20": 680074587.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4309
   },
   "w21_cross20|KOSDAQ:080530|2026-12-18": {
    "rule": "w21_cross20",
@@ -17415,7 +17530,8 @@
    "calm_trend": true,
    "liquidity20": 18644123.65,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 265
   },
   "w21_cross21|KOSDAQ:080530|2026-12-18": {
    "rule": "w21_cross21",
@@ -17450,7 +17566,8 @@
    "calm_trend": true,
    "liquidity20": 18644123.65,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 265
   },
   "quiet_after_rise|KOSDAQ:080530|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17485,7 +17602,8 @@
    "calm_trend": true,
    "liquidity20": 18644123.65,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 265
   },
   "w21_cross21|KOSDAQ:082210|2026-12-18": {
    "rule": "w21_cross21",
@@ -17520,7 +17638,8 @@
    "calm_trend": false,
    "liquidity20": 59552425.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 639
   },
   "quiet_after_rise|KOSDAQ:083310|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17555,7 +17674,8 @@
    "calm_trend": false,
    "liquidity20": 603214268.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1558
   },
   "quiet_after_rise|KOSDAQ:084850|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17590,7 +17710,8 @@
    "calm_trend": false,
    "liquidity20": 887800707.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1397
   },
   "w21_cross20|KOSDAQ:086960|2026-12-18": {
    "rule": "w21_cross20",
@@ -17625,7 +17746,8 @@
    "calm_trend": false,
    "liquidity20": 709629389.4,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 929
   },
   "quiet_after_rise|KOSDAQ:087600|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17660,7 +17782,8 @@
    "calm_trend": false,
    "liquidity20": 24414893.8,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 295
   },
   "rise_settle_reignite|KOSDAQ:088340|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -17698,7 +17821,8 @@
    "earnings_accel": true,
    "named_theme": [
     "개별 이슈"
-   ]
+   ],
+   "market_cap_eok": 276
   },
   "quiet_after_rise|KOSDAQ:088800|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17733,7 +17857,8 @@
    "calm_trend": false,
    "liquidity20": 168053924.7,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1503
   },
   "quiet_after_rise|KOSDAQ:089790|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17768,7 +17893,8 @@
    "calm_trend": false,
    "liquidity20": 206191736.3,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 422
   },
   "quiet_after_rise|KOSDAQ:092300|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17803,7 +17929,8 @@
    "calm_trend": false,
    "liquidity20": 278437622.3,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 620
   },
   "rise_settle_reignite|KOSDAQ:094480|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -17839,7 +17966,8 @@
    "calm_trend": false,
    "liquidity20": 6046060114.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2158
   },
   "quiet_after_rise|KOSDAQ:094940|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17874,7 +18002,8 @@
    "calm_trend": false,
    "liquidity20": 982289673.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 482
   },
   "quiet_after_rise|KOSDAQ:094970|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17909,7 +18038,8 @@
    "calm_trend": false,
    "liquidity20": 262647172.45,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 409
   },
   "quiet_after_rise|KOSDAQ:096690|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17944,7 +18074,8 @@
    "calm_trend": false,
    "liquidity20": 29744347.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 268
   },
   "quiet_after_rise|KOSDAQ:096870|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -17979,7 +18110,8 @@
    "calm_trend": false,
    "liquidity20": 72453639.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 130
   },
   "quiet_after_rise|KOSDAQ:099410|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18014,7 +18146,8 @@
    "calm_trend": false,
    "liquidity20": 194767682.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 379
   },
   "quiet_after_rise|KOSDAQ:100590|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18049,7 +18182,8 @@
    "calm_trend": false,
    "liquidity20": 1252931775.6,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 820
   },
   "rise_settle_reignite|KOSDAQ:101730|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -18087,7 +18221,8 @@
    "earnings_accel": false,
    "named_theme": [
     "개별 이슈"
-   ]
+   ],
+   "market_cap_eok": 3904
   },
   "quiet_after_rise|KOSDAQ:101930|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18122,7 +18257,8 @@
    "calm_trend": false,
    "liquidity20": 155406951.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3290
   },
   "rise_settle_reignite|KOSDAQ:101970|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -18160,7 +18296,8 @@
    "earnings_accel": null,
    "named_theme": [
     "알래스카 LNG"
-   ]
+   ],
+   "market_cap_eok": 1412
   },
   "quiet_after_rise|KOSDAQ:103230|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18195,7 +18332,8 @@
    "calm_trend": false,
    "liquidity20": 70090730.05,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 130
   },
   "w21_cross21|KOSDAQ:104460|2026-12-18": {
    "rule": "w21_cross21",
@@ -18230,7 +18368,8 @@
    "calm_trend": false,
    "liquidity20": 135859934.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 706
   },
   "quiet_after_rise|KOSDAQ:104460|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18265,7 +18404,8 @@
    "calm_trend": false,
    "liquidity20": 135859934.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 706
   },
   "rise_settle_reignite|KOSDAQ:106240|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -18301,7 +18441,8 @@
    "calm_trend": false,
    "liquidity20": 54716386.3,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 365
   },
   "w21_cross20|KOSDAQ:112040|2026-12-18": {
    "rule": "w21_cross20",
@@ -18336,7 +18477,8 @@
    "calm_trend": false,
    "liquidity20": 2961560727.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5466
   },
   "w21_cross21|KOSDAQ:112040|2026-12-18": {
    "rule": "w21_cross21",
@@ -18371,7 +18513,8 @@
    "calm_trend": false,
    "liquidity20": 2961560727.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5466
   },
   "quiet_after_rise|KOSDAQ:115480|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18406,7 +18549,8 @@
    "calm_trend": true,
    "liquidity20": 48607236.9,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 237
   },
   "w21_cross20|KOSDAQ:117730|2026-12-18": {
    "rule": "w21_cross20",
@@ -18441,7 +18585,8 @@
    "calm_trend": false,
    "liquidity20": 3691140171.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3248
   },
   "w21_cross21|KOSDAQ:117730|2026-12-18": {
    "rule": "w21_cross21",
@@ -18476,7 +18621,8 @@
    "calm_trend": false,
    "liquidity20": 3691140171.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3248
   },
   "w21_cross20|KOSDAQ:122350|2026-12-18": {
    "rule": "w21_cross20",
@@ -18513,7 +18659,8 @@
    "earnings_accel": true,
    "named_theme": [
     "로봇"
-   ]
+   ],
+   "market_cap_eok": 836
   },
   "w21_cross21|KOSDAQ:122350|2026-12-18": {
    "rule": "w21_cross21",
@@ -18550,7 +18697,8 @@
    "earnings_accel": true,
    "named_theme": [
     "로봇"
-   ]
+   ],
+   "market_cap_eok": 836
   },
   "rise_settle_reignite|KOSDAQ:122350|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -18588,7 +18736,8 @@
    "earnings_accel": true,
    "named_theme": [
     "로봇"
-   ]
+   ],
+   "market_cap_eok": 836
   },
   "quiet_after_rise|KOSDAQ:122870|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18623,7 +18772,8 @@
    "calm_trend": true,
    "liquidity20": 7099699086.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 8598
   },
   "rise_settle_reignite|KOSDAQ:123840|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -18659,7 +18809,8 @@
    "calm_trend": false,
    "liquidity20": 311908733.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 243
   },
   "quiet_after_rise|KOSDAQ:126700|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18694,7 +18845,8 @@
    "calm_trend": false,
    "liquidity20": 853914143.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1254
   },
   "quiet_after_rise|KOSDAQ:126730|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18729,7 +18881,8 @@
    "calm_trend": false,
    "liquidity20": 639219730.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1487
   },
   "w21_cross20|KOSDAQ:129890|2026-12-18": {
    "rule": "w21_cross20",
@@ -18764,7 +18917,8 @@
    "calm_trend": true,
    "liquidity20": 198619054.85,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 446
   },
   "w21_cross21|KOSDAQ:129890|2026-12-18": {
    "rule": "w21_cross21",
@@ -18799,7 +18953,8 @@
    "calm_trend": true,
    "liquidity20": 198619054.85,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 446
   },
   "quiet_after_rise|KOSDAQ:138070|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18834,7 +18989,8 @@
    "calm_trend": false,
    "liquidity20": 16266949.65,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 229
   },
   "quiet_after_rise|KOSDAQ:145020|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18869,7 +19025,8 @@
    "calm_trend": false,
    "liquidity20": 7549619227.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 24614
   },
   "quiet_after_rise|KOSDAQ:147760|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18904,7 +19061,8 @@
    "calm_trend": false,
    "liquidity20": 166159394.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 471
   },
   "quiet_after_rise|KOSDAQ:147830|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -18939,7 +19097,8 @@
    "calm_trend": true,
    "liquidity20": 1816486254.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1240
   },
   "w21_cross20|KOSDAQ:160190|2026-12-18": {
    "rule": "w21_cross20",
@@ -18974,7 +19133,8 @@
    "calm_trend": false,
    "liquidity20": 12931482596.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 9436
   },
   "w21_cross21|KOSDAQ:160190|2026-12-18": {
    "rule": "w21_cross21",
@@ -19009,7 +19169,8 @@
    "calm_trend": false,
    "liquidity20": 12931482596.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 9436
   },
   "quiet_after_rise|KOSDAQ:169330|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19044,7 +19205,8 @@
    "calm_trend": true,
    "liquidity20": 42454187.8,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 337
   },
   "w21_cross21|KOSDAQ:174900|2026-12-18": {
    "rule": "w21_cross21",
@@ -19079,7 +19241,8 @@
    "calm_trend": false,
    "liquidity20": 7958200568.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5216
   },
   "quiet_after_rise|KOSDAQ:189860|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19114,7 +19277,8 @@
    "calm_trend": false,
    "liquidity20": 266757015.6,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 384
   },
   "rise_settle_reignite|KOSDAQ:191420|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -19150,7 +19314,8 @@
    "calm_trend": true,
    "liquidity20": 40263152.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 650
   },
   "rise_settle_reignite|KOSDAQ:199550|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -19186,7 +19351,8 @@
    "calm_trend": false,
    "liquidity20": 250285208.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 566
   },
   "quiet_after_rise|KOSDAQ:199820|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19221,7 +19387,8 @@
    "calm_trend": false,
    "liquidity20": 2441289502.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1393
   },
   "rise_settle_reignite|KOSDAQ:200710|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -19259,7 +19426,8 @@
    "earnings_accel": false,
    "named_theme": [
     "반도체 관련주"
-   ]
+   ],
+   "market_cap_eok": 2412
   },
   "rise_settle_reignite|KOSDAQ:204270|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -19297,7 +19465,8 @@
    "earnings_accel": false,
    "named_theme": [
     "반도체 관련주"
-   ]
+   ],
+   "market_cap_eok": 12640
   },
   "quiet_after_rise|KOSDAQ:204610|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19332,7 +19501,8 @@
    "calm_trend": true,
    "liquidity20": 703328396.1,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1685
   },
   "quiet_after_rise|KOSDAQ:211270|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19367,7 +19537,8 @@
    "calm_trend": false,
    "liquidity20": 9861744536.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1531
   },
   "quiet_after_rise|KOSDAQ:212710|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19402,7 +19573,8 @@
    "calm_trend": false,
    "liquidity20": 182350919.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 359
   },
   "quiet_after_rise|KOSDAQ:215090|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19437,7 +19609,8 @@
    "calm_trend": false,
    "liquidity20": 68620198.65,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 300
   },
   "quiet_after_rise|KOSDAQ:217330|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19472,7 +19645,8 @@
    "calm_trend": false,
    "liquidity20": 320659082.05,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 608
   },
   "quiet_after_rise|KOSDAQ:217730|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19507,7 +19681,8 @@
    "calm_trend": false,
    "liquidity20": 370791648.8,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1874
   },
   "quiet_after_rise|KOSDAQ:222040|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19542,7 +19717,8 @@
    "calm_trend": false,
    "liquidity20": 265263367.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 915
   },
   "quiet_after_rise|KOSDAQ:222420|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19577,7 +19753,8 @@
    "calm_trend": false,
    "liquidity20": 102962365.3,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 459
   },
   "quiet_after_rise|KOSDAQ:222980|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19612,7 +19789,8 @@
    "calm_trend": true,
    "liquidity20": 32643648.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 258
   },
   "quiet_after_rise|KOSDAQ:223250|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19647,7 +19825,8 @@
    "calm_trend": false,
    "liquidity20": 386350446.65,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 877
   },
   "quiet_after_rise|KOSDAQ:225590|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19682,7 +19861,8 @@
    "calm_trend": false,
    "liquidity20": 167550685.05,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 160
   },
   "w21_cross21|KOSDAQ:226950|2026-12-18": {
    "rule": "w21_cross21",
@@ -19717,7 +19897,8 @@
    "calm_trend": false,
    "liquidity20": 34079002082.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 26149
   },
   "quiet_after_rise|KOSDAQ:227950|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19752,7 +19933,8 @@
    "calm_trend": false,
    "liquidity20": 105157909.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 450
   },
   "quiet_after_rise|KOSDAQ:228340|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19787,7 +19969,8 @@
    "calm_trend": false,
    "liquidity20": 227212247.85,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 550
   },
   "quiet_after_rise|KOSDAQ:228670|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19822,7 +20005,8 @@
    "calm_trend": false,
    "liquidity20": 123937508.8,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 635
   },
   "quiet_after_rise|KOSDAQ:232680|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19857,7 +20041,8 @@
    "calm_trend": false,
    "liquidity20": 14503539105.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1971
   },
   "quiet_after_rise|KOSDAQ:237750|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19892,7 +20077,8 @@
    "calm_trend": false,
    "liquidity20": 32676993.95,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 207
   },
   "w21_cross20|KOSDAQ:237820|2026-12-18": {
    "rule": "w21_cross20",
@@ -19927,7 +20113,8 @@
    "calm_trend": false,
    "liquidity20": 134899301.45,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 343
   },
   "w21_cross21|KOSDAQ:237820|2026-12-18": {
    "rule": "w21_cross21",
@@ -19962,7 +20149,8 @@
    "calm_trend": false,
    "liquidity20": 134899301.45,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 343
   },
   "quiet_after_rise|KOSDAQ:238090|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -19997,7 +20185,8 @@
    "calm_trend": false,
    "liquidity20": 38336632.8,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 333
   },
   "quiet_after_rise|KOSDAQ:238120|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20032,7 +20221,8 @@
    "calm_trend": true,
    "liquidity20": 25797511.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 429
   },
   "quiet_after_rise|KOSDAQ:239610|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20067,7 +20257,8 @@
    "calm_trend": true,
    "liquidity20": 8346143.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 354
   },
   "w21_cross21|KOSDAQ:241710|2026-12-18": {
    "rule": "w21_cross21",
@@ -20102,7 +20293,8 @@
    "calm_trend": false,
    "liquidity20": 11868900917.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 12421
   },
   "quiet_after_rise|KOSDAQ:241710|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20137,7 +20329,8 @@
    "calm_trend": false,
    "liquidity20": 11868900917.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 12421
   },
   "quiet_after_rise|KOSDAQ:251970|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20172,7 +20365,8 @@
    "calm_trend": false,
    "liquidity20": 4398673400.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 9362
   },
   "quiet_after_rise|KOSDAQ:253450|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20207,7 +20401,8 @@
    "calm_trend": false,
    "liquidity20": 11232751455.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 8507
   },
   "quiet_after_rise|KOSDAQ:254490|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20242,7 +20437,8 @@
    "calm_trend": false,
    "liquidity20": 524092738.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1837
   },
   "quiet_after_rise|KOSDAQ:259630|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20277,7 +20473,8 @@
    "calm_trend": false,
    "liquidity20": 2746294645.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1065
   },
   "quiet_after_rise|KOSDAQ:264660|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20312,7 +20509,8 @@
    "calm_trend": false,
    "liquidity20": 345769989.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1283
   },
   "w21_cross20|KOSDAQ:264850|2026-12-18": {
    "rule": "w21_cross20",
@@ -20347,7 +20545,8 @@
    "calm_trend": false,
    "liquidity20": 14553343773.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1945
   },
   "w21_cross21|KOSDAQ:264850|2026-12-18": {
    "rule": "w21_cross21",
@@ -20382,7 +20581,8 @@
    "calm_trend": false,
    "liquidity20": 14553343773.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1945
   },
   "quiet_after_rise|KOSDAQ:274090|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20417,7 +20617,8 @@
    "calm_trend": false,
    "liquidity20": 1738474249.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1259
   },
   "w21_cross20|KOSDAQ:281740|2026-12-18": {
    "rule": "w21_cross20",
@@ -20452,7 +20653,8 @@
    "calm_trend": false,
    "liquidity20": 12935698626.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 9104
   },
   "w21_cross21|KOSDAQ:281740|2026-12-18": {
    "rule": "w21_cross21",
@@ -20487,7 +20689,8 @@
    "calm_trend": false,
    "liquidity20": 12935698626.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 9104
   },
   "rise_settle_reignite|KOSDAQ:289080|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -20525,7 +20728,8 @@
    "earnings_accel": null,
    "named_theme": [
     "퓨리오사AI / 창투사"
-   ]
+   ],
+   "market_cap_eok": 1702
   },
   "rise_settle_reignite|KOSDAQ:294570|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -20561,7 +20765,8 @@
    "calm_trend": false,
    "liquidity20": 11741642646.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3562
   },
   "w21_cross20|KOSDAQ:298830|2026-12-18": {
    "rule": "w21_cross20",
@@ -20596,7 +20801,8 @@
    "calm_trend": false,
    "liquidity20": 2706978278.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2595
   },
   "w21_cross21|KOSDAQ:298830|2026-12-18": {
    "rule": "w21_cross21",
@@ -20631,7 +20837,8 @@
    "calm_trend": false,
    "liquidity20": 2706978278.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2595
   },
   "rise_settle_reignite|KOSDAQ:300080|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -20667,7 +20874,8 @@
    "calm_trend": false,
    "liquidity20": 2142688194.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1514
   },
   "quiet_after_rise|KOSDAQ:303030|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20702,7 +20910,8 @@
    "calm_trend": false,
    "liquidity20": 45199697.65,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 110
   },
   "w21_cross20|KOSDAQ:304360|2026-12-18": {
    "rule": "w21_cross20",
@@ -20737,7 +20946,8 @@
    "calm_trend": false,
    "liquidity20": 335394099.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2590
   },
   "quiet_after_rise|KOSDAQ:307930|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20772,7 +20982,8 @@
    "calm_trend": false,
    "liquidity20": 366331834.35,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 841
   },
   "w21_cross21|KOSDAQ:317120|2026-12-18": {
    "rule": "w21_cross21",
@@ -20807,7 +21018,8 @@
    "calm_trend": false,
    "liquidity20": 1812079598.4,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 250
   },
   "rise_settle_reignite|KOSDAQ:317770|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -20845,7 +21057,8 @@
    "earnings_accel": false,
    "named_theme": [
     "퓨리오사AI / 창투사"
-   ]
+   ],
+   "market_cap_eok": 743
   },
   "w21_cross20|KOSDAQ:317830|2026-12-18": {
    "rule": "w21_cross20",
@@ -20880,7 +21093,8 @@
    "calm_trend": false,
    "liquidity20": 964972246.2,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 498
   },
   "w21_cross21|KOSDAQ:317830|2026-12-18": {
    "rule": "w21_cross21",
@@ -20915,7 +21129,8 @@
    "calm_trend": false,
    "liquidity20": 964972246.2,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 498
   },
   "quiet_after_rise|KOSDAQ:318160|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20950,7 +21165,8 @@
    "calm_trend": false,
    "liquidity20": 68687568.35,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 547
   },
   "quiet_after_rise|KOSDAQ:321370|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -20985,7 +21201,8 @@
    "calm_trend": false,
    "liquidity20": 2438564322.35,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 909
   },
   "w21_cross20|KOSDAQ:322180|2026-12-18": {
    "rule": "w21_cross20",
@@ -21020,7 +21237,8 @@
    "calm_trend": false,
    "liquidity20": 250078316.3,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 919
   },
   "w21_cross21|KOSDAQ:322180|2026-12-18": {
    "rule": "w21_cross21",
@@ -21055,7 +21273,8 @@
    "calm_trend": false,
    "liquidity20": 250078316.3,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 919
   },
   "w21_cross20|KOSDAQ:331740|2026-12-18": {
    "rule": "w21_cross20",
@@ -21090,7 +21309,8 @@
    "calm_trend": false,
    "liquidity20": 2336651043.6,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 996
   },
   "w21_cross21|KOSDAQ:331740|2026-12-18": {
    "rule": "w21_cross21",
@@ -21125,7 +21345,8 @@
    "calm_trend": false,
    "liquidity20": 2336651043.6,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 996
   },
   "w21_cross20|KOSDAQ:338220|2026-12-18": {
    "rule": "w21_cross20",
@@ -21162,7 +21383,8 @@
    "earnings_accel": true,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 1112
   },
   "w21_cross21|KOSDAQ:338220|2026-12-18": {
    "rule": "w21_cross21",
@@ -21199,7 +21421,8 @@
    "earnings_accel": true,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 1112
   },
   "w21_cross20|KOSDAQ:340570|2026-12-18": {
    "rule": "w21_cross20",
@@ -21234,7 +21457,8 @@
    "calm_trend": false,
    "liquidity20": 1922298880.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5014
   },
   "w21_cross20|KOSDAQ:342870|2026-12-18": {
    "rule": "w21_cross20",
@@ -21269,7 +21493,8 @@
    "calm_trend": false,
    "liquidity20": 18067398.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 205
   },
   "w21_cross21|KOSDAQ:342870|2026-12-18": {
    "rule": "w21_cross21",
@@ -21304,7 +21529,8 @@
    "calm_trend": false,
    "liquidity20": 18067398.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 205
   },
   "w21_cross20|KOSDAQ:347700|2026-12-18": {
    "rule": "w21_cross20",
@@ -21339,7 +21565,8 @@
    "calm_trend": false,
    "liquidity20": 41624199041.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 13919
   },
   "w21_cross21|KOSDAQ:347700|2026-12-18": {
    "rule": "w21_cross21",
@@ -21374,7 +21601,8 @@
    "calm_trend": false,
    "liquidity20": 41624199041.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 13919
   },
   "quiet_after_rise|KOSDAQ:351870|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21409,7 +21637,8 @@
    "calm_trend": false,
    "liquidity20": 39904041.2,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 213
   },
   "quiet_after_rise|KOSDAQ:362320|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21444,7 +21673,8 @@
    "calm_trend": false,
    "liquidity20": 715230008.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1115
   },
   "quiet_after_rise|KOSDAQ:362990|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21479,7 +21709,8 @@
    "calm_trend": false,
    "liquidity20": 145211690.65,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 234
   },
   "quiet_after_rise|KOSDAQ:364950|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21514,7 +21745,8 @@
    "calm_trend": false,
    "liquidity20": 89793462.4,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 323
   },
   "rise_settle_reignite|KOSDAQ:370090|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -21552,7 +21784,8 @@
    "earnings_accel": true,
    "named_theme": [
     "자율주행"
-   ]
+   ],
+   "market_cap_eok": 450
   },
   "quiet_after_rise|KOSDAQ:372320|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21587,7 +21820,8 @@
    "calm_trend": false,
    "liquidity20": 2223926277.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3815
   },
   "quiet_after_rise|KOSDAQ:376270|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21622,7 +21856,8 @@
    "calm_trend": false,
    "liquidity20": 183350261.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1879
   },
   "quiet_after_rise|KOSDAQ:376300|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21657,7 +21892,8 @@
    "calm_trend": false,
    "liquidity20": 2144652916.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4771
   },
   "quiet_after_rise|KOSDAQ:377330|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21692,7 +21928,8 @@
    "calm_trend": false,
    "liquidity20": 26865110.35,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 195
   },
   "rise_settle_reignite|KOSDAQ:384470|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -21730,7 +21967,8 @@
    "earnings_accel": true,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 413
   },
   "quiet_after_rise|KOSDAQ:388610|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21765,7 +22003,8 @@
    "calm_trend": false,
    "liquidity20": 58976603.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 266
   },
   "rise_settle_reignite|KOSDAQ:389020|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -21803,7 +22042,8 @@
    "earnings_accel": true,
    "named_theme": [
     "5G/통신장비/양자컴"
-   ]
+   ],
+   "market_cap_eok": 875
   },
   "quiet_after_rise|KOSDAQ:389470|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21838,7 +22078,8 @@
    "calm_trend": false,
    "liquidity20": 963756312.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3087
   },
   "rise_settle_reignite|KOSDAQ:396270|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -21876,7 +22117,8 @@
    "earnings_accel": true,
    "named_theme": [
     "자율주행"
-   ]
+   ],
+   "market_cap_eok": 573
   },
   "w21_cross20|KOSDAQ:402030|2026-12-18": {
    "rule": "w21_cross20",
@@ -21911,7 +22153,8 @@
    "calm_trend": false,
    "liquidity20": 2514243357.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2005
   },
   "w21_cross21|KOSDAQ:406820|2026-12-18": {
    "rule": "w21_cross21",
@@ -21946,7 +22189,8 @@
    "calm_trend": false,
    "liquidity20": 3469167585.1,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 269
   },
   "quiet_after_rise|KOSDAQ:417010|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -21981,7 +22225,8 @@
    "calm_trend": false,
    "liquidity20": 2932061023.6,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1233
   },
   "w21_cross20|KOSDAQ:417860|2026-12-18": {
    "rule": "w21_cross20",
@@ -22016,7 +22261,8 @@
    "calm_trend": true,
    "liquidity20": 684512334.5,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 356
   },
   "rise_settle_reignite|KOSDAQ:419050|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22052,7 +22298,8 @@
    "calm_trend": false,
    "liquidity20": 4383948720.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1097
   },
   "rise_settle_reignite|KOSDAQ:424760|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22088,7 +22335,8 @@
    "calm_trend": false,
    "liquidity20": 471219457.85,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 230
   },
   "rise_settle_reignite|KOSDAQ:424960|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22126,7 +22374,8 @@
    "earnings_accel": false,
    "named_theme": [
     "자율주행"
-   ]
+   ],
+   "market_cap_eok": 642
   },
   "quiet_after_rise|KOSDAQ:429270|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22161,7 +22410,8 @@
    "calm_trend": false,
    "liquidity20": 433632526.05,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 188
   },
   "rise_settle_reignite|KOSDAQ:438700|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22199,7 +22449,8 @@
    "earnings_accel": true,
    "named_theme": [
     "개별 이슈"
-   ]
+   ],
+   "market_cap_eok": 215
   },
   "quiet_after_rise|KOSDAQ:439090|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22234,7 +22485,8 @@
    "calm_trend": false,
    "liquidity20": 14995444953.75,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2757
   },
   "quiet_after_rise|KOSDAQ:451250|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22269,7 +22521,8 @@
    "calm_trend": false,
    "liquidity20": 7002540862.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 736
   },
   "w21_cross20|KOSDAQ:452190|2026-12-18": {
    "rule": "w21_cross20",
@@ -22304,7 +22557,8 @@
    "calm_trend": false,
    "liquidity20": 9854735837.6,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1206
   },
   "rise_settle_reignite|KOSDAQ:456070|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22342,7 +22596,8 @@
    "earnings_accel": false,
    "named_theme": [
     "제약/바이오"
-   ]
+   ],
+   "market_cap_eok": 797
   },
   "quiet_after_rise|KOSDAQ:457370|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22377,7 +22632,8 @@
    "calm_trend": false,
    "liquidity20": 732946952.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 514
   },
   "rise_settle_reignite|KOSDAQ:461030|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22415,7 +22671,8 @@
    "earnings_accel": false,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 393
   },
   "quiet_after_rise|KOSDAQ:462310|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22450,7 +22707,8 @@
    "calm_trend": false,
    "liquidity20": 43087909.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 260
   },
   "rise_settle_reignite|KOSDAQ:462860|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22486,7 +22744,8 @@
    "calm_trend": false,
    "liquidity20": 6738447165.2,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2075
   },
   "rise_settle_reignite|KOSDAQ:464280|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22522,7 +22781,8 @@
    "calm_trend": false,
    "liquidity20": 63398076.8,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 285
   },
   "w21_cross21|KOSDAQ:474610|2026-12-18": {
    "rule": "w21_cross21",
@@ -22557,7 +22817,8 @@
    "calm_trend": false,
    "liquidity20": 331798524.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1134
   },
   "rise_settle_reignite|KOSDAQ:476040|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22593,7 +22854,8 @@
    "calm_trend": false,
    "liquidity20": 282392114.55,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 484
   },
   "w21_cross20|KOSDAQ:476830|2026-12-18": {
    "rule": "w21_cross20",
@@ -22628,7 +22890,8 @@
    "calm_trend": false,
    "liquidity20": 18278901341.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 10104
   },
   "w21_cross21|KOSDAQ:476830|2026-12-18": {
    "rule": "w21_cross21",
@@ -22663,7 +22926,8 @@
    "calm_trend": false,
    "liquidity20": 18278901341.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 10104
   },
   "quiet_after_rise|KOSDAQ:478340|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22698,7 +22962,8 @@
    "calm_trend": false,
    "liquidity20": 1799160449.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1064
   },
   "quiet_after_rise|KOSDAQ:484120|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22733,7 +22998,8 @@
    "calm_trend": false,
    "liquidity20": 479931005.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1864
   },
   "w21_cross20|KOSDAQ:488280|2026-12-18": {
    "rule": "w21_cross20",
@@ -22768,7 +23034,8 @@
    "calm_trend": false,
    "liquidity20": 19486415979.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1874
   },
   "w21_cross21|KOSDAQ:488280|2026-12-18": {
    "rule": "w21_cross21",
@@ -22803,7 +23070,8 @@
    "calm_trend": false,
    "liquidity20": 19486415979.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1874
   },
   "quiet_after_rise|KOSDAQ:488900|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22838,7 +23106,8 @@
    "calm_trend": false,
    "liquidity20": 1750609758.25,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2727
   },
   "rise_settle_reignite|KOSDAQ:490470|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -22876,7 +23145,8 @@
    "earnings_accel": null,
    "named_theme": [
     "반도체"
-   ]
+   ],
+   "market_cap_eok": 6325
   },
   "quiet_after_rise|KOSDAQ:900290|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -22911,7 +23181,8 @@
    "calm_trend": false,
    "liquidity20": 684756610.15,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2690
   },
   "w21_cross20|KOSDAQ:950130|2026-12-18": {
    "rule": "w21_cross20",
@@ -22946,7 +23217,8 @@
    "calm_trend": false,
    "liquidity20": 399202607.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 973
   },
   "w21_cross21|KOSDAQ:950130|2026-12-18": {
    "rule": "w21_cross21",
@@ -22981,7 +23253,8 @@
    "calm_trend": false,
    "liquidity20": 399202607.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 973
   },
   "rise_settle_reignite|KOSPI:000157|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -23017,7 +23290,8 @@
    "calm_trend": false,
    "liquidity20": 225408865.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1830
   },
   "rise_settle_reignite|KOSPI:000370|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -23056,7 +23330,8 @@
    "named_theme": [
     "보험주",
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 8534
   },
   "w21_cross21|KOSPI:000500|2026-12-18": {
    "rule": "w21_cross21",
@@ -23091,7 +23366,8 @@
    "calm_trend": false,
    "liquidity20": 35586991900.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 70573
   },
   "quiet_after_rise|KOSPI:000500|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23126,7 +23402,8 @@
    "calm_trend": false,
    "liquidity20": 35586991900.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 70573
   },
   "quiet_after_rise|KOSPI:000910|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23161,7 +23438,8 @@
    "calm_trend": false,
    "liquidity20": 150549533.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 377
   },
   "w21_cross20|KOSPI:00104K|2026-12-18": {
    "rule": "w21_cross20",
@@ -23196,7 +23474,8 @@
    "calm_trend": true,
    "liquidity20": 1314609200.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5097
   },
   "w21_cross21|KOSPI:00104K|2026-12-18": {
    "rule": "w21_cross21",
@@ -23231,7 +23510,8 @@
    "calm_trend": true,
    "liquidity20": 1314609200.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 5097
   },
   "quiet_after_rise|KOSPI:001440|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23266,7 +23546,8 @@
    "calm_trend": false,
    "liquidity20": 55947882109.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 40374
   },
   "quiet_after_rise|KOSPI:002240|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23301,7 +23582,8 @@
    "calm_trend": false,
    "liquidity20": 2618909856.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 4282
   },
   "quiet_after_rise|KOSPI:002320|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23336,7 +23618,8 @@
    "calm_trend": false,
    "liquidity20": 3325007825.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3179
   },
   "quiet_after_rise|KOSPI:002900|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23371,7 +23654,8 @@
    "calm_trend": false,
    "liquidity20": 1733515600.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2811
   },
   "quiet_after_rise|KOSPI:003010|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23406,7 +23690,8 @@
    "calm_trend": false,
    "liquidity20": 4935424975.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 858
   },
   "w21_cross20|KOSPI:004380|2026-12-18": {
    "rule": "w21_cross20",
@@ -23441,7 +23726,8 @@
    "calm_trend": true,
    "liquidity20": 310821551.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1606
   },
   "w21_cross21|KOSPI:004380|2026-12-18": {
    "rule": "w21_cross21",
@@ -23476,7 +23762,8 @@
    "calm_trend": true,
    "liquidity20": 310821551.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1606
   },
   "w21_cross20|KOSPI:005745|2026-12-18": {
    "rule": "w21_cross20",
@@ -23511,7 +23798,8 @@
    "calm_trend": false,
    "liquidity20": 125605669.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 46
   },
   "w21_cross21|KOSPI:005745|2026-12-18": {
    "rule": "w21_cross21",
@@ -23546,7 +23834,8 @@
    "calm_trend": false,
    "liquidity20": 125605669.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 46
   },
   "quiet_after_rise|KOSPI:005870|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23581,7 +23870,8 @@
    "calm_trend": false,
    "liquidity20": 328427172.75,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 563
   },
   "quiet_after_rise|KOSPI:006060|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23616,7 +23906,8 @@
    "calm_trend": false,
    "liquidity20": 248388139.1,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1142
   },
   "quiet_after_rise|KOSPI:006345|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23651,7 +23942,8 @@
    "calm_trend": false,
    "liquidity20": 3127442445.75,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 250
   },
   "quiet_after_rise|KOSPI:006360|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23686,7 +23978,8 @@
    "calm_trend": false,
    "liquidity20": 31969547620.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 25418
   },
   "quiet_after_rise|KOSPI:006805|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23721,7 +24014,8 @@
    "calm_trend": false,
    "liquidity20": 276196913.5,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1196
   },
   "rise_settle_reignite|KOSPI:008970|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -23759,7 +24053,8 @@
    "earnings_accel": false,
    "named_theme": [
     "알래스카 LNG"
-   ]
+   ],
+   "market_cap_eok": 1519
   },
   "w21_cross20|KOSPI:009580|2026-12-18": {
    "rule": "w21_cross20",
@@ -23794,7 +24089,8 @@
    "calm_trend": true,
    "liquidity20": 291537951.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1111
   },
   "w21_cross21|KOSPI:009580|2026-12-18": {
    "rule": "w21_cross21",
@@ -23829,7 +24125,8 @@
    "calm_trend": true,
    "liquidity20": 291537951.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1111
   },
   "quiet_after_rise|KOSPI:009580|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23864,7 +24161,8 @@
    "calm_trend": true,
    "liquidity20": 291537951.9,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1111
   },
   "quiet_after_rise|KOSPI:009830|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23899,7 +24197,8 @@
    "calm_trend": false,
    "liquidity20": 47173504798.25,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 50488
   },
   "quiet_after_rise|KOSPI:010400|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23934,7 +24233,8 @@
    "calm_trend": false,
    "liquidity20": 63832475.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 279
   },
   "quiet_after_rise|KOSPI:012200|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -23969,7 +24269,8 @@
    "calm_trend": false,
    "liquidity20": 5447565503.35,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1068
   },
   "quiet_after_rise|KOSPI:012205|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24004,7 +24305,8 @@
    "calm_trend": false,
    "liquidity20": 133795382.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 60
   },
   "quiet_after_rise|KOSPI:014710|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24039,7 +24341,8 @@
    "calm_trend": true,
    "liquidity20": 55455332.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1687
   },
   "quiet_after_rise|KOSPI:015860|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24074,7 +24377,8 @@
    "calm_trend": false,
    "liquidity20": 935843640.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3573
   },
   "quiet_after_rise|KOSPI:016590|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24109,7 +24413,8 @@
    "calm_trend": true,
    "liquidity20": 46768162.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3909
   },
   "quiet_after_rise|KOSPI:018880|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24144,7 +24449,8 @@
    "calm_trend": false,
    "liquidity20": 15528918878.45,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 37356
   },
   "w21_cross20|KOSPI:024720|2026-12-18": {
    "rule": "w21_cross20",
@@ -24179,7 +24485,8 @@
    "calm_trend": true,
    "liquidity20": 623287194.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3543
   },
   "w21_cross21|KOSPI:024720|2026-12-18": {
    "rule": "w21_cross21",
@@ -24214,7 +24521,8 @@
    "calm_trend": true,
    "liquidity20": 623287194.25,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 3543
   },
   "rise_settle_reignite|KOSPI:033240|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -24252,7 +24560,8 @@
    "earnings_accel": false,
    "named_theme": [
     "로봇"
-   ]
+   ],
+   "market_cap_eok": 5056
   },
   "quiet_after_rise|KOSPI:034120|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24287,7 +24596,8 @@
    "calm_trend": true,
    "liquidity20": 377927640.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2495
   },
   "quiet_after_rise|KOSPI:055490|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24322,7 +24632,8 @@
    "calm_trend": false,
    "liquidity20": 363453245.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 864
   },
   "quiet_after_rise|KOSPI:066970|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24357,7 +24668,8 @@
    "calm_trend": false,
    "liquidity20": 29700196630.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 29621
   },
   "rise_settle_reignite|KOSPI:071090|2026-12-18": {
    "rule": "rise_settle_reignite",
@@ -24395,7 +24707,8 @@
    "earnings_accel": true,
    "named_theme": [
     "알래스카 LNG"
-   ]
+   ],
+   "market_cap_eok": 629
   },
   "w21_cross20|KOSPI:085620|2026-12-18": {
    "rule": "w21_cross20",
@@ -24432,7 +24745,8 @@
    "earnings_accel": null,
    "named_theme": [
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 28455
   },
   "w21_cross21|KOSPI:085620|2026-12-18": {
    "rule": "w21_cross21",
@@ -24469,7 +24783,8 @@
    "earnings_accel": null,
    "named_theme": [
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 28455
   },
   "quiet_after_rise|KOSPI:128940|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24504,7 +24819,8 @@
    "calm_trend": false,
    "liquidity20": 39061011362.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 58665
   },
   "w21_cross21|KOSPI:161890|2026-12-18": {
    "rule": "w21_cross21",
@@ -24539,7 +24855,8 @@
    "calm_trend": false,
    "liquidity20": 23068324167.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 32103
   },
   "quiet_after_rise|KOSPI:229640|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24574,7 +24891,8 @@
    "calm_trend": false,
    "liquidity20": 5599246043.75,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 12464
   },
   "quiet_after_rise|KOSPI:278470|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24609,7 +24927,8 @@
    "calm_trend": false,
    "liquidity20": 105528281412.5,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 106324
   },
   "w21_cross20|KOSPI:307950|2026-12-18": {
    "rule": "w21_cross20",
@@ -24644,7 +24963,8 @@
    "calm_trend": false,
    "liquidity20": 51082055100.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 114221
   },
   "w21_cross21|KOSPI:307950|2026-12-18": {
    "rule": "w21_cross21",
@@ -24679,7 +24999,8 @@
    "calm_trend": false,
    "liquidity20": 51082055100.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 114221
   },
   "quiet_after_rise|KOSPI:317400|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24714,7 +25035,8 @@
    "calm_trend": false,
    "liquidity20": 5033761416.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 2649
   },
   "quiet_after_rise|KOSPI:326030|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24749,7 +25071,8 @@
    "calm_trend": true,
    "liquidity20": 16710677543.8,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 67114
   },
   "quiet_after_rise|KOSPI:33626K|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24784,7 +25107,8 @@
    "calm_trend": false,
    "liquidity20": 51941653.9,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 605
   },
   "quiet_after_rise|KOSPI:36328K|2026-12-18": {
    "rule": "quiet_after_rise",
@@ -24819,7 +25143,8 @@
    "calm_trend": false,
    "liquidity20": 118746263.0,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 35
   },
   "breakout_conf|KOSDAQ:058820|2026-12-18": {
    "rule": "breakout_conf",
@@ -24856,7 +25181,8 @@
    "calm_trend": false,
    "liquidity20": 148102346.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 595
   },
   "breakout_small_calm|KOSDAQ:058820|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -24888,7 +25214,8 @@
    "calm_trend": false,
    "liquidity20": 148102346.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 595
   },
   "breakout_small_near|KOSDAQ:058820|2026-12-18": {
    "rule": "breakout_small_near",
@@ -24920,7 +25247,8 @@
    "calm_trend": false,
    "liquidity20": 148102346.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 595
   },
   "breakout_conf|KOSDAQ:039240|2026-12-18": {
    "rule": "breakout_conf",
@@ -24957,7 +25285,8 @@
    "calm_trend": false,
    "liquidity20": 79522707.55,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 533
   },
   "breakout_small_calm|KOSDAQ:039240|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -24989,7 +25318,8 @@
    "calm_trend": true,
    "liquidity20": 79522707.55,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 533
   },
   "breakout_small_near|KOSDAQ:039240|2026-12-18": {
    "rule": "breakout_small_near",
@@ -25021,7 +25351,8 @@
    "calm_trend": true,
    "liquidity20": 79522707.55,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 533
   },
   "breakout_conf|KOSDAQ:032190|2026-12-18": {
    "rule": "breakout_conf",
@@ -25060,7 +25391,8 @@
    "earnings_accel": false,
    "named_theme": [
     "정보보안"
-   ]
+   ],
+   "market_cap_eok": 9479
   },
   "breakout_conf|KOSDAQ:006920|2026-12-18": {
    "rule": "breakout_conf",
@@ -25097,7 +25429,8 @@
    "calm_trend": false,
    "liquidity20": 69063256.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 312
   },
   "breakout_small_calm|KOSDAQ:006920|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -25129,7 +25462,8 @@
    "calm_trend": false,
    "liquidity20": 69063256.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 312
   },
   "breakout_small_near|KOSDAQ:006920|2026-12-18": {
    "rule": "breakout_small_near",
@@ -25161,7 +25495,8 @@
    "calm_trend": false,
    "liquidity20": 69063256.85,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 312
   },
   "breakout_conf|KOSDAQ:338220|2026-12-18": {
    "rule": "breakout_conf",
@@ -25200,7 +25535,8 @@
    "earnings_accel": true,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 1112
   },
   "breakout_conf|KOSDAQ:461030|2026-12-18": {
    "rule": "breakout_conf",
@@ -25239,7 +25575,8 @@
    "earnings_accel": false,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 393
   },
   "breakout_conf|KOSDAQ:019990|2026-12-18": {
    "rule": "breakout_conf",
@@ -25276,7 +25613,8 @@
    "calm_trend": false,
    "liquidity20": 124983779.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 475
   },
   "breakout_small_calm|KOSDAQ:019990|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -25308,7 +25646,8 @@
    "calm_trend": false,
    "liquidity20": 124983779.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 475
   },
   "breakout_small_near|KOSDAQ:019990|2026-12-18": {
    "rule": "breakout_small_near",
@@ -25340,7 +25679,8 @@
    "calm_trend": false,
    "liquidity20": 124983779.95,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 475
   },
   "breakout_conf|KOSDAQ:397030|2026-12-18": {
    "rule": "breakout_conf",
@@ -25379,7 +25719,8 @@
    "earnings_accel": false,
    "named_theme": [
     "제약/바이오"
-   ]
+   ],
+   "market_cap_eok": 5188
   },
   "breakout_conf|KOSDAQ:236810|2026-12-18": {
    "rule": "breakout_conf",
@@ -25416,7 +25757,8 @@
    "calm_trend": true,
    "liquidity20": 102922050.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 355
   },
   "breakout_small_calm|KOSDAQ:236810|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -25448,7 +25790,8 @@
    "calm_trend": true,
    "liquidity20": 102922050.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 355
   },
   "breakout_small_near|KOSDAQ:236810|2026-12-18": {
    "rule": "breakout_small_near",
@@ -25480,7 +25823,8 @@
    "calm_trend": true,
    "liquidity20": 102922050.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 355
   },
   "breakout_conf|KOSDAQ:046120|2026-12-18": {
    "rule": "breakout_conf",
@@ -25519,7 +25863,8 @@
    "earnings_accel": false,
    "named_theme": [
     "원전주"
-   ]
+   ],
+   "market_cap_eok": 1605
   },
   "breakout_conf|KOSDAQ:382150|2026-12-18": {
    "rule": "breakout_conf",
@@ -25556,7 +25901,8 @@
    "calm_trend": false,
    "liquidity20": 157768513.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 481
   },
   "breakout_small_calm|KOSDAQ:382150|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -25588,7 +25934,8 @@
    "calm_trend": false,
    "liquidity20": 157768513.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 481
   },
   "breakout_small_near|KOSDAQ:382150|2026-12-18": {
    "rule": "breakout_small_near",
@@ -25620,7 +25967,8 @@
    "calm_trend": false,
    "liquidity20": 157768513.15,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 481
   },
   "breakout_conf|KOSDAQ:389020|2026-12-18": {
    "rule": "breakout_conf",
@@ -25659,7 +26007,8 @@
    "earnings_accel": true,
    "named_theme": [
     "5G/통신장비/양자컴"
-   ]
+   ],
+   "market_cap_eok": 875
   },
   "breakout_conf|KOSDAQ:389030|2026-12-18": {
    "rule": "breakout_conf",
@@ -25698,7 +26047,8 @@
    "earnings_accel": false,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 851
   },
   "breakout_conf|KOSDAQ:384470|2026-12-18": {
    "rule": "breakout_conf",
@@ -25737,7 +26087,8 @@
    "earnings_accel": true,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 413
   },
   "breakout_small_calm|KOSDAQ:384470|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -25771,7 +26122,8 @@
    "earnings_accel": true,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 413
   },
   "breakout_small_near|KOSDAQ:384470|2026-12-18": {
    "rule": "breakout_small_near",
@@ -25805,7 +26157,8 @@
    "earnings_accel": true,
    "named_theme": [
     "의료AI"
-   ]
+   ],
+   "market_cap_eok": 413
   },
   "breakout_conf|KOSDAQ:371950|2026-12-18": {
    "rule": "breakout_conf",
@@ -25842,7 +26195,8 @@
    "calm_trend": false,
    "liquidity20": 589264633.4,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 1079
   },
   "breakout_conf|KOSDAQ:090850|2026-12-18": {
    "rule": "breakout_conf",
@@ -25879,7 +26233,8 @@
    "calm_trend": false,
    "liquidity20": 174948165.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 960
   },
   "breakout_small_calm|KOSDAQ:090850|2026-12-18": {
    "rule": "breakout_small_calm",
@@ -25911,7 +26266,8 @@
    "calm_trend": false,
    "liquidity20": 174948165.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 960
   },
   "breakout_small_near|KOSDAQ:090850|2026-12-18": {
    "rule": "breakout_small_near",
@@ -25943,7 +26299,8 @@
    "calm_trend": false,
    "liquidity20": 174948165.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 960
   },
   "breakout_conf|KOSPI:009240|2026-12-18": {
    "rule": "breakout_conf",
@@ -25976,7 +26333,8 @@
    "calm_trend": false,
    "liquidity20": 1517031130.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 8190
   },
   "breakout_conf|KOSDAQ:0015S0|2026-12-18": {
    "rule": "breakout_conf",
@@ -26015,7 +26373,8 @@
    "earnings_accel": null,
    "named_theme": [
     "정보보안"
-   ]
+   ],
+   "market_cap_eok": 1041
   },
   "breakout_conf|KOSDAQ:487400|2026-12-18": {
    "rule": "breakout_conf",
@@ -26040,7 +26399,8 @@
    "rs_pct": null,
    "liquidity20": 460974415.4,
    "earnings_accel": null,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 536
   },
   "owner_pick|KOSPI:085620|2026-12-19": {
    "rule": "owner_pick",
@@ -26071,7 +26431,8 @@
    "earnings_accel": null,
    "named_theme": [
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 28455
   },
   "owner_pick|KOSDAQ:122350|2026-12-19": {
    "rule": "owner_pick",
@@ -26102,7 +26463,8 @@
    "earnings_accel": true,
    "named_theme": [
     "로봇"
-   ]
+   ],
+   "market_cap_eok": 836
   },
   "owner_pick|KOSDAQ:036540|2026-12-19": {
    "rule": "owner_pick",
@@ -26133,7 +26495,8 @@
    "earnings_accel": false,
    "named_theme": [
     "반도체"
-   ]
+   ],
+   "market_cap_eok": 15739
   },
   "owner_pick|KOSDAQ:092870|2026-12-19": {
    "rule": "owner_pick",
@@ -26164,7 +26527,8 @@
    "earnings_accel": true,
    "named_theme": [
     "반도체"
-   ]
+   ],
+   "market_cap_eok": 8470
   },
   "owner_pick|KOSPI:005380|2026-12-21": {
    "rule": "owner_pick",
@@ -26193,7 +26557,8 @@
    "calm_trend": false,
    "liquidity20": 132214385900.0,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 554446
   },
   "owner_pick|KOSPI:032830|2026-12-21": {
    "rule": "owner_pick",
@@ -26224,7 +26589,8 @@
    "earnings_accel": null,
    "named_theme": [
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 529000
   },
   "owner_reject|KOSPI:051900|2026-12-19": {
    "rule": "owner_reject",
@@ -26252,7 +26618,8 @@
    "calm_trend": true,
    "liquidity20": 11215673225.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 35717
   },
   "owner_reject|KOSPI:004370|2026-12-19": {
    "rule": "owner_reject",
@@ -26280,7 +26647,8 @@
    "calm_trend": true,
    "liquidity20": 5990654325.0,
    "earnings_accel": false,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 20499
   },
   "owner_reject|KOSPI:003230|2026-12-19": {
    "rule": "owner_reject",
@@ -26308,7 +26676,8 @@
    "calm_trend": true,
    "liquidity20": 53118224482.5,
    "earnings_accel": true,
-   "named_theme": []
+   "named_theme": [],
+   "market_cap_eok": 85726
   },
   "owner_reject|KOSPI:032830|2026-12-19": {
    "rule": "owner_reject",
@@ -26338,7 +26707,8 @@
    "earnings_accel": null,
    "named_theme": [
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 529000
   },
   "owner_reject|KOSDAQ:115440|2026-12-19": {
    "rule": "owner_reject",
@@ -26368,7 +26738,8 @@
    "earnings_accel": false,
    "named_theme": [
     "5G/통신장비/양자컴"
-   ]
+   ],
+   "market_cap_eok": 1498
   },
   "researcher_theme_list|KOSPI:032830|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26402,7 +26773,8 @@
    "earnings_accel": null,
    "named_theme": [
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 529000
   },
   "researcher_theme_list|KOSPI:085620|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26436,7 +26808,8 @@
    "earnings_accel": null,
    "named_theme": [
     "보험주"
-   ]
+   ],
+   "market_cap_eok": 28455
   },
   "researcher_theme_list|KOSPI:091810|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26470,7 +26843,8 @@
    "earnings_accel": true,
    "named_theme": [
     "항공/저가항공사(LCC)"
-   ]
+   ],
+   "market_cap_eok": 2915
   },
   "researcher_theme_list|KOSDAQ:036540|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26504,7 +26878,8 @@
    "earnings_accel": false,
    "named_theme": [
     "반도체"
-   ]
+   ],
+   "market_cap_eok": 15739
   },
   "researcher_theme_list|KOSDAQ:092870|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26538,7 +26913,8 @@
    "earnings_accel": true,
    "named_theme": [
     "반도체"
-   ]
+   ],
+   "market_cap_eok": 8470
   },
   "researcher_theme_list|KOSDAQ:289080|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26572,7 +26948,8 @@
    "earnings_accel": null,
    "named_theme": [
     "퓨리오사AI / 창투사"
-   ]
+   ],
+   "market_cap_eok": 1702
   },
   "researcher_theme_list|KOSDAQ:122350|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26606,7 +26983,8 @@
    "earnings_accel": true,
    "named_theme": [
     "로봇"
-   ]
+   ],
+   "market_cap_eok": 836
   },
   "researcher_theme_list|KOSDAQ:115440|2026-12-19": {
    "rule": "researcher_theme_list",
@@ -26640,10 +27018,11 @@
    "earnings_accel": false,
    "named_theme": [
     "5G/통신장비/양자컴"
-   ]
+   ],
+   "market_cap_eok": 1498
   }
  },
- "checked_at_utc": "2026-12-21T12:17:30.081794+00:00",
+ "checked_at_utc": "2026-12-21T12:35:45.601769+00:00",
  "data_through": "2026-12-18",
  "entry_count": 657,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",

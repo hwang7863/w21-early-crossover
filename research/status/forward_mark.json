@@ -1,95 +1,131 @@
 {
- "checked_at_utc": "2026-12-22T00:17:32.019495+00:00",
+ "checked_at_utc": "2026-12-22T03:57:52.122325+00:00",
  "data_through": "2026-12-21",
  "groups": {
   "breakout_conf": {
-   "n": 81,
-   "mean_pct": -1.12,
-   "median_pct": -4.35,
-   "win_rate": 38.3,
-   "hit20": 14,
+   "n": 96,
+   "mean_pct": -0.35,
+   "median_pct": -2.8,
+   "win_rate": 38.5,
+   "hit20": 18,
    "worst": "손오공",
    "worst_pct": -24.3
   },
   "breakout_small_calm": {
-   "n": 19,
-   "mean_pct": 0.53,
-   "median_pct": -0.5,
-   "win_rate": 47.4,
-   "hit20": 2,
-   "worst": "이브이첨단소재",
-   "worst_pct": -17.4
-  },
-  "breakout_small_near": {
-   "n": 19,
-   "mean_pct": -1.21,
-   "median_pct": -1.32,
-   "win_rate": 36.8,
-   "hit20": 1,
-   "worst": "이브이첨단소재",
-   "worst_pct": -17.4
-  },
-  "owner_pick": {
-   "n": 1,
-   "mean_pct": -4.64,
-   "median_pct": -4.64,
-   "win_rate": 0.0,
-   "hit20": 0,
-   "worst": "두산테스나",
-   "worst_pct": -4.6
-  },
-  "shown": {
    "n": 27,
-   "mean_pct": 1.15,
+   "mean_pct": 0.88,
    "median_pct": -0.5,
    "win_rate": 48.1,
    "hit20": 3,
    "worst": "이브이첨단소재",
    "worst_pct": -17.4
   },
+  "breakout_small_near": {
+   "n": 27,
+   "mean_pct": -0.34,
+   "median_pct": -1.32,
+   "win_rate": 40.7,
+   "hit20": 2,
+   "worst": "이브이첨단소재",
+   "worst_pct": -17.4
+  },
+  "owner_pick": {
+   "n": 8,
+   "mean_pct": -1.29,
+   "median_pct": -1.2,
+   "win_rate": 25.0,
+   "hit20": 0,
+   "worst": "두산테스나",
+   "worst_pct": -4.6
+  },
+  "owner_reject": {
+   "n": 5,
+   "mean_pct": 3.41,
+   "median_pct": -1.24,
+   "win_rate": 40.0,
+   "hit20": 1,
+   "worst": "삼양식품",
+   "worst_pct": -2.8
+  },
+  "quiet_after_rise": {
+   "n": 138,
+   "mean_pct": 0.3,
+   "median_pct": -0.5,
+   "win_rate": 42.0,
+   "hit20": 4,
+   "worst": "앤디포스",
+   "worst_pct": -6.5
+  },
+  "researcher_theme_list": {
+   "n": 8,
+   "mean_pct": 1.87,
+   "median_pct": -0.5,
+   "win_rate": 50.0,
+   "hit20": 1,
+   "worst": "엑시콘",
+   "worst_pct": -4.2
+  },
+  "rise_settle_reignite": {
+   "n": 46,
+   "mean_pct": 1.63,
+   "median_pct": 0.28,
+   "win_rate": 56.5,
+   "hit20": 5,
+   "worst": "쿠콘",
+   "worst_pct": -8.7
+  },
+  "shown": {
+   "n": 43,
+   "mean_pct": 1.39,
+   "median_pct": -0.5,
+   "win_rate": 48.8,
+   "hit20": 5,
+   "worst": "이브이첨단소재",
+   "worst_pct": -17.4
+  },
   "stack_x10_shape": {
-   "n": 2,
+   "n": 3,
    "mean_pct": -1.42,
    "median_pct": -1.42,
-   "win_rate": 50.0,
+   "win_rate": 33.3,
    "hit20": 0,
    "worst": "애니플러스",
    "worst_pct": -14.0
   },
   "uptrend_rebreak": {
-   "n": 5,
-   "mean_pct": 7.0,
-   "median_pct": 5.47,
-   "win_rate": 80.0,
+   "n": 6,
+   "mean_pct": 5.54,
+   "median_pct": 2.79,
+   "win_rate": 66.7,
    "hit20": 1,
-   "worst": "나래나노텍",
-   "worst_pct": -1.1
+   "worst": "SFA반도체",
+   "worst_pct": -1.7
   },
   "w21_cross20": {
-   "n": 70,
-   "mean_pct": 2.45,
-   "median_pct": 0.8,
-   "win_rate": 55.7,
-   "hit20": 12,
-   "worst": "씨메스로보틱스",
-   "worst_pct": -15.2
+   "n": 115,
+   "mean_pct": 1.21,
+   "median_pct": -0.3,
+   "win_rate": 47.8,
+   "hit20": 14,
+   "worst": "아우토크립트",
+   "worst_pct": -20.2
   },
   "w21_cross21": {
-   "n": 68,
-   "mean_pct": 2.85,
-   "median_pct": 1.34,
-   "win_rate": 57.4,
-   "hit20": 12,
-   "worst": "씨메스로보틱스",
-   "worst_pct": -15.2
+   "n": 118,
+   "mean_pct": 1.24,
+   "median_pct": -0.23,
+   "win_rate": 47.5,
+   "hit20": 13,
+   "worst": "아우토크립트",
+   "worst_pct": -20.2
   }
  },
  "all_stocks": {
-  "n": 176,
-  "mean_pct": 0.36,
-  "median_pct": -1.02,
-  "win_rate": 45.5,
-  "hit20": 26,
+  "n": 389,
+  "mean_pct": 0.2,
+  "median_pct": -0.72,
+  "win_rate": 41.6,
+  "hit20": 35,
   "worst": "손오공",
   "worst_pct": -24.3
  },
@@ -131,6 +167,32 @@
    "hit20_date": "2026-12-18",
    "last_close": 2560.0,
    "target_price": 2760,
+   "result_pct": 19.5
+  },
+  {
+   "name": "온코크로스",
+   "code": "KOSDAQ:382150",
+   "entry_date": "2026-12-21",
+   "entry": 3780.0,
+   "result": 0.195,
+   "hit20": true,
+   "max_up_pct": 26.9,
+   "hit20_date": "2026-12-21",
+   "last_close": 4795.0,
+   "target_price": 4536,
+   "result_pct": 19.5
+  },
+  {
+   "name": "우리넷",
+   "code": "KOSDAQ:115440",
+   "entry_date": "2026-12-21",
+   "entry": 14770.0,
+   "result": 0.195,
+   "hit20": true,
+   "max_up_pct": 20.3,
+   "hit20_date": "2026-12-21",
+   "last_close": 15320.0,
+   "target_price": 17724,
    "result_pct": 19.5
   },
   {
@@ -199,6 +261,19 @@
    "result_pct": 3.8
   },
   {
+   "name": "삼성생명",
+   "code": "KOSPI:032830",
+   "entry_date": "2026-12-21",
+   "entry": 273000.0,
+   "result": 0.035293040293040374,
+   "hit20": false,
+   "max_up_pct": 5.1,
+   "hit20_date": null,
+   "last_close": 284000.0,
+   "target_price": 327600,
+   "result_pct": 3.5
+  },
+  {
    "name": "레뷰코퍼레이션",
    "code": "KOSDAQ:443250",
    "entry_date": "2026-12-18",
@@ -210,6 +285,19 @@
    "last_close": 6070.0,
    "target_price": 7032,
    "result_pct": 3.1
+  },
+  {
+   "name": "CMG제약",
+   "code": "KOSDAQ:058820",
+   "entry_date": "2026-12-21",
+   "entry": 4060.0,
+   "result": 0.029482758620689723,
+   "hit20": false,
+   "max_up_pct": 5.9,
+   "hit20_date": null,
+   "last_close": 4200.0,
+   "target_price": 4872,
+   "result_pct": 2.9
   },
   {
    "name": "희림",
@@ -225,6 +313,32 @@
    "result_pct": 1.3
   },
   {
+   "name": "현대이지웰",
+   "code": "KOSDAQ:090850",
+   "entry_date": "2026-12-21",
+   "entry": 4260.0,
+   "result": 0.011431924882629011,
+   "hit20": false,
+   "max_up_pct": 1.6,
+   "hit20_date": null,
+   "last_close": 4330.0,
+   "target_price": 5112,
+   "result_pct": 1.1
+  },
+  {
+   "name": "삼기",
+   "code": "KOSDAQ:122350",
+   "entry_date": "2026-12-21",
+   "entry": 2230.0,
+   "result": 0.006210762331838486,
+   "hit20": false,
+   "max_up_pct": 6.3,
+   "hit20_date": null,
+   "last_close": 2255.0,
+   "target_price": 2676,
+   "result_pct": 0.6
+  },
+  {
    "name": "인포바인",
    "code": "KOSDAQ:115310",
    "entry_date": "2026-12-18",
@@ -238,6 +352,19 @@
    "result_pct": 0.5
   },
   {
+   "name": "코어라인소프트",
+   "code": "KOSDAQ:384470",
+   "entry_date": "2026-12-21",
+   "entry": 2350.0,
+   "result": 0.0035106382978723526,
+   "hit20": false,
+   "max_up_pct": 6.4,
+   "hit20_date": null,
+   "last_close": 2370.0,
+   "target_price": 2820,
+   "result_pct": 0.4
+  },
+  {
    "name": "하이로닉",
    "code": "KOSDAQ:149980",
    "entry_date": "2026-12-17",
@@ -249,6 +376,19 @@
    "last_close": 3785.0,
    "target_price": 4506,
    "result_pct": 0.3
+  },
+  {
+   "name": "SV인베스트먼트",
+   "code": "KOSDAQ:289080",
+   "entry_date": "2026-12-21",
+   "entry": 2810.0,
+   "result": 0.002117437722419906,
+   "hit20": false,
+   "max_up_pct": 4.4,
+   "hit20_date": null,
+   "last_close": 2830.0,
+   "target_price": 3372,
+   "result_pct": 0.2
   },
   {
    "name": "동아지질",
@@ -303,6 +443,19 @@
    "result_pct": -1.1
   },
   {
+   "name": "트리니티항공",
+   "code": "KOSPI:091810",
+   "entry_date": "2026-12-21",
+   "entry": 2830.0,
+   "result": -0.01206713780918733,
+   "hit20": false,
+   "max_up_pct": 1.9,
+   "hit20_date": null,
+   "last_close": 2810.0,
+   "target_price": 3396,
+   "result_pct": -1.2
+  },
+  {
    "name": "딜리셔스",
    "code": "KOSDAQ:483350",
    "entry_date": "2026-12-18",
@@ -314,6 +467,71 @@
    "last_close": 2415.0,
    "target_price": 2922,
    "result_pct": -1.3
+  },
+  {
+   "name": "경남스틸",
+   "code": "KOSDAQ:039240",
+   "entry_date": "2026-12-21",
+   "entry": 1984.0,
+   "result": -0.014576612903225757,
+   "hit20": false,
+   "max_up_pct": 2.1,
+   "hit20_date": null,
+   "last_close": 1965.0,
+   "target_price": 2381,
+   "result_pct": -1.5
+  },
+  {
+   "name": "미래에셋생명",
+   "code": "KOSPI:085620",
+   "entry_date": "2026-12-21",
+   "entry": 21000.0,
+   "result": -0.016904761904761863,
+   "hit20": false,
+   "max_up_pct": 2.6,
+   "hit20_date": null,
+   "last_close": 20750.0,
+   "target_price": 25200,
+   "result_pct": -1.7
+  },
+  {
+   "name": "SFA반도체",
+   "code": "KOSDAQ:036540",
+   "entry_date": "2026-12-21",
+   "entry": 9710.0,
+   "result": -0.017358393408856806,
+   "hit20": false,
+   "max_up_pct": 1.5,
+   "hit20_date": null,
+   "last_close": 9590.0,
+   "target_price": 11652,
+   "result_pct": -1.7
+  },
+  {
+   "name": "에너토크",
+   "code": "KOSDAQ:019990",
+   "entry_date": "2026-12-21",
+   "entry": 4870.0,
+   "result": -0.018347022587268943,
+   "hit20": false,
+   "max_up_pct": 4.5,
+   "hit20_date": null,
+   "last_close": 4805.0,
+   "target_price": 5844,
+   "result_pct": -1.8
+  },
+  {
+   "name": "모헨즈",
+   "code": "KOSDAQ:006920",
+   "entry_date": "2026-12-21",
+   "entry": 2855.0,
+   "result": -0.020761821366024554,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 2810.0,
+   "target_price": 3426,
+   "result_pct": -2.1
   },
   {
    "name": "앤씨앤",
@@ -368,6 +586,19 @@
    "result_pct": -3.6
   },
   {
+   "name": "엑시콘",
+   "code": "KOSDAQ:092870",
+   "entry_date": "2026-12-21",
+   "entry": 64300.0,
+   "result": -0.04232503888024885,
+   "hit20": false,
+   "max_up_pct": 0.9,
+   "hit20_date": null,
+   "last_close": 61900.0,
+   "target_price": 77160,
+   "result_pct": -4.2
+  },
+  {
    "name": "테고사이언스",
    "code": "KOSDAQ:191420",
    "entry_date": "2026-12-17",
@@ -379,6 +610,19 @@
    "last_close": 7850.0,
    "target_price": 9828,
    "result_pct": -4.7
+  },
+  {
+   "name": "엔비티",
+   "code": "KOSDAQ:236810",
+   "entry_date": "2026-12-21",
+   "entry": 2090.0,
+   "result": -0.0480622009569378,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 2000.0,
+   "target_price": 2508,
+   "result_pct": -4.8
   },
   {
    "name": "에이테크솔루션",
@@ -449,6 +693,97 @@
  "owner_detail": {
   "owner_pick": [
    {
+    "name": "클로봇",
+    "code": "KOSDAQ:466100",
+    "entry_date": "2026-12-21",
+    "entry": 24900.0,
+    "result": 0.027128514056224854,
+    "hit20": false,
+    "max_up_pct": 4.2,
+    "hit20_date": null,
+    "last_close": 25700.0,
+    "target_price": 29880,
+    "result_pct": 2.7
+   },
+   {
+    "name": "삼기",
+    "code": "KOSDAQ:122350",
+    "entry_date": "2026-12-21",
+    "entry": 2230.0,
+    "result": 0.006210762331838486,
+    "hit20": false,
+    "max_up_pct": 6.3,
+    "hit20_date": null,
+    "last_close": 2255.0,
+    "target_price": 2676,
+    "result_pct": 0.6
+   },
+   {
+    "name": "현대힘스",
+    "code": "KOSDAQ:460930",
+    "entry_date": "2026-12-21",
+    "entry": 10410.0,
+    "result": -0.006921229586935636,
+    "hit20": false,
+    "max_up_pct": 1.2,
+    "hit20_date": null,
+    "last_close": 10390.0,
+    "target_price": 12492,
+    "result_pct": -0.7
+   },
+   {
+    "name": "삼성전기",
+    "code": "KOSPI:009150",
+    "entry_date": "2026-12-21",
+    "entry": 1002000.0,
+    "result": -0.006996007984031989,
+    "hit20": false,
+    "max_up_pct": 0.2,
+    "hit20_date": null,
+    "last_close": 1000000.0,
+    "target_price": 1202400,
+    "result_pct": -0.7
+   },
+   {
+    "name": "미래에셋생명",
+    "code": "KOSPI:085620",
+    "entry_date": "2026-12-21",
+    "entry": 21000.0,
+    "result": -0.016904761904761863,
+    "hit20": false,
+    "max_up_pct": 2.6,
+    "hit20_date": null,
+    "last_close": 20750.0,
+    "target_price": 25200,
+    "result_pct": -1.7
+   },
+   {
+    "name": "SFA반도체",
+    "code": "KOSDAQ:036540",
+    "entry_date": "2026-12-21",
+    "entry": 9710.0,
+    "result": -0.017358393408856806,
+    "hit20": false,
+    "max_up_pct": 1.5,
+    "hit20_date": null,
+    "last_close": 9590.0,
+    "target_price": 11652,
+    "result_pct": -1.7
+   },
+   {
+    "name": "엑시콘",
+    "code": "KOSDAQ:092870",
+    "entry_date": "2026-12-21",
+    "entry": 64300.0,
+    "result": -0.04232503888024885,
+    "hit20": false,
+    "max_up_pct": 0.9,
+    "hit20_date": null,
+    "last_close": 61900.0,
+    "target_price": 77160,
+    "result_pct": -4.2
+   },
+   {
     "name": "두산테스나",
     "code": "KOSDAQ:131970",
     "entry_date": "2026-12-17",
@@ -462,9 +797,3337 @@
     "result_pct": -4.6
    }
   ],
-  "owner_reject": []
+  "owner_reject": [
+   {
+    "name": "우리넷",
+    "code": "KOSDAQ:115440",
+    "entry_date": "2026-12-21",
+    "entry": 14770.0,
+    "result": 0.195,
+    "hit20": true,
+    "max_up_pct": 20.3,
+    "hit20_date": "2026-12-21",
+    "last_close": 15320.0,
+    "target_price": 17724,
+    "result_pct": 19.5
+   },
+   {
+    "name": "삼성생명",
+    "code": "KOSPI:032830",
+    "entry_date": "2026-12-21",
+    "entry": 273000.0,
+    "result": 0.035293040293040374,
+    "hit20": false,
+    "max_up_pct": 5.1,
+    "hit20_date": null,
+    "last_close": 284000.0,
+    "target_price": 327600,
+    "result_pct": 3.5
+   },
+   {
+    "name": "농심",
+    "code": "KOSPI:004370",
+    "entry_date": "2026-12-21",
+    "entry": 338500.0,
+    "result": -0.01238552437223039,
+    "hit20": false,
+    "max_up_pct": 0.0,
+    "hit20_date": null,
+    "last_close": 336000.0,
+    "target_price": 406200,
+    "result_pct": -1.2
+   },
+   {
+    "name": "LG생활건강",
+    "code": "KOSPI:051900",
+    "entry_date": "2026-12-21",
+    "entry": 238500.0,
+    "result": -0.019675052410901502,
+    "hit20": false,
+    "max_up_pct": 0.0,
+    "hit20_date": null,
+    "last_close": 235000.0,
+    "target_price": 286200,
+    "result_pct": -2.0
+   },
+   {
+    "name": "삼양식품",
+    "code": "KOSPI:003230",
+    "entry_date": "2026-12-21",
+    "entry": 1140000.0,
+    "result": -0.02780701754385961,
+    "hit20": false,
+    "max_up_pct": 0.0,
+    "hit20_date": null,
+    "last_close": 1114000.0,
+    "target_price": 1368000,
+    "result_pct": -2.8
+   }
+  ]
  },
  "stock_detail": [
+  {
+   "name": "페스카로",
+   "code": "KOSDAQ:0015S0",
+   "entry_date": "2026-12-21",
+   "entry": 10880.0,
+   "hit20": true,
+   "max_up_pct": 21.2,
+   "hit20_date": "2026-12-21",
+   "last_close": 11650.0,
+   "target_price": 13056,
+   "rules": [
+    "breakout_conf",
+    "rise_settle_reignite",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "삼미금속",
+   "code": "KOSDAQ:012210",
+   "entry_date": "2026-12-21",
+   "entry": 8340.0,
+   "hit20": true,
+   "max_up_pct": 29.1,
+   "hit20_date": "2026-12-21",
+   "last_close": 10150.0,
+   "target_price": 10008,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "피엠티",
+   "code": "KOSDAQ:147760",
+   "entry_date": "2026-12-21",
+   "entry": 2385.0,
+   "hit20": true,
+   "max_up_pct": 26.8,
+   "hit20_date": "2026-12-21",
+   "last_close": 3025.0,
+   "target_price": 2862,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "드림씨아이에스",
+   "code": "KOSDAQ:223250",
+   "entry_date": "2026-12-21",
+   "entry": 3570.0,
+   "hit20": true,
+   "max_up_pct": 24.9,
+   "hit20_date": "2026-12-21",
+   "last_close": 4400.0,
+   "target_price": 4284,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "얼라인드",
+   "code": "KOSDAQ:238120",
+   "entry_date": "2026-12-21",
+   "entry": 3020.0,
+   "hit20": true,
+   "max_up_pct": 29.5,
+   "hit20_date": "2026-12-21",
+   "last_close": 3690.0,
+   "target_price": 3624,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "HEM파마",
+   "code": "KOSDAQ:376270",
+   "entry_date": "2026-12-21",
+   "entry": 25550.0,
+   "hit20": true,
+   "max_up_pct": 31.5,
+   "hit20_date": "2026-12-21",
+   "last_close": 31100.0,
+   "target_price": 30660,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "자람테크놀로지",
+   "code": "KOSDAQ:389020",
+   "entry_date": "2026-12-21",
+   "entry": 13000.0,
+   "hit20": true,
+   "max_up_pct": 20.0,
+   "hit20_date": "2026-12-21",
+   "last_close": 15300.0,
+   "target_price": 15600,
+   "rules": [
+    "breakout_conf",
+    "rise_settle_reignite"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "아이엠비디엑스",
+   "code": "KOSDAQ:461030",
+   "entry_date": "2026-12-21",
+   "entry": 2890.0,
+   "hit20": true,
+   "max_up_pct": 23.2,
+   "hit20_date": "2026-12-21",
+   "last_close": 3560.0,
+   "target_price": 3468,
+   "rules": [
+    "breakout_conf",
+    "rise_settle_reignite"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "온코크로스",
+   "code": "KOSDAQ:382150",
+   "entry_date": "2026-12-21",
+   "entry": 3905.0000000000005,
+   "hit20": true,
+   "max_up_pct": 22.8,
+   "hit20_date": "2026-12-21",
+   "last_close": 4795.0,
+   "target_price": 4686,
+   "rules": [
+    "breakout_conf",
+    "breakout_small_calm",
+    "breakout_small_near"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "지니너스",
+   "code": "KOSDAQ:389030",
+   "entry_date": "2026-12-21",
+   "entry": 2325.0,
+   "hit20": true,
+   "max_up_pct": 20.6,
+   "hit20_date": "2026-12-21",
+   "last_close": 2805.0,
+   "target_price": 2790,
+   "rules": [
+    "breakout_conf"
+   ],
+   "result_pct": 19.5
+  },
+  {
+   "name": "현대오토에버",
+   "code": "KOSPI:307950",
+   "entry_date": "2026-12-21",
+   "entry": 431000.0,
+   "hit20": false,
+   "max_up_pct": 14.8,
+   "hit20_date": null,
+   "last_close": 473500.0,
+   "target_price": 517200,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 9.4
+  },
+  {
+   "name": "휴니드",
+   "code": "KOSPI:005870",
+   "entry_date": "2026-12-21",
+   "entry": 4020.0,
+   "hit20": false,
+   "max_up_pct": 10.7,
+   "hit20_date": null,
+   "last_close": 4390.0,
+   "target_price": 4824,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 8.7
+  },
+  {
+   "name": "뷰노",
+   "code": "KOSDAQ:338220",
+   "entry_date": "2026-12-21",
+   "entry": 7940.0,
+   "hit20": false,
+   "max_up_pct": 19.0,
+   "hit20_date": null,
+   "last_close": 8560.0,
+   "target_price": 9528,
+   "rules": [
+    "breakout_conf",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 7.3
+  },
+  {
+   "name": "에이스테크",
+   "code": "KOSDAQ:088800",
+   "entry_date": "2026-12-21",
+   "entry": 2005.0,
+   "hit20": false,
+   "max_up_pct": 8.0,
+   "hit20_date": null,
+   "last_close": 2160.0,
+   "target_price": 2406,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 7.2
+  },
+  {
+   "name": "자이에스앤디",
+   "code": "KOSPI:317400",
+   "entry_date": "2026-12-21",
+   "entry": 6890.0,
+   "hit20": false,
+   "max_up_pct": 8.6,
+   "hit20_date": null,
+   "last_close": 7410.0,
+   "target_price": 8268,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 7.0
+  },
+  {
+   "name": "바이오니아",
+   "code": "KOSDAQ:064550",
+   "entry_date": "2026-12-21",
+   "entry": 7260.0,
+   "hit20": false,
+   "max_up_pct": 12.4,
+   "hit20_date": null,
+   "last_close": 7770.0,
+   "target_price": 8712,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 6.5
+  },
+  {
+   "name": "현우산업",
+   "code": "KOSDAQ:092300",
+   "entry_date": "2026-12-21",
+   "entry": 3100.0,
+   "hit20": false,
+   "max_up_pct": 8.1,
+   "hit20_date": null,
+   "last_close": 3260.0,
+   "target_price": 3720,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 4.7
+  },
+  {
+   "name": "엔투텍",
+   "code": "KOSDAQ:227950",
+   "entry_date": "2026-12-21",
+   "entry": 1305.0,
+   "hit20": false,
+   "max_up_pct": 6.4,
+   "hit20_date": null,
+   "last_close": 1373.0,
+   "target_price": 1566,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 4.7
+  },
+  {
+   "name": "졸스",
+   "code": "KOSDAQ:018700",
+   "entry_date": "2026-12-21",
+   "entry": 1200.0,
+   "hit20": false,
+   "max_up_pct": 6.2,
+   "hit20_date": null,
+   "last_close": 1256.0,
+   "target_price": 1440,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 4.2
+  },
+  {
+   "name": "파워로직스",
+   "code": "KOSDAQ:047310",
+   "entry_date": "2026-12-21",
+   "entry": 3110.0,
+   "hit20": false,
+   "max_up_pct": 5.0,
+   "hit20_date": null,
+   "last_close": 3240.0,
+   "target_price": 3732,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 3.7
+  },
+  {
+   "name": "앱클론",
+   "code": "KOSDAQ:174900",
+   "entry_date": "2026-12-21",
+   "entry": 26450.0,
+   "hit20": false,
+   "max_up_pct": 6.0,
+   "hit20_date": null,
+   "last_close": 27550.0,
+   "target_price": 31740,
+   "rules": [
+    "w21_cross21"
+   ],
+   "result_pct": 3.7
+  },
+  {
+   "name": "우진아이엔에스",
+   "code": "KOSPI:010400",
+   "entry_date": "2026-12-21",
+   "entry": 3640.0,
+   "hit20": false,
+   "max_up_pct": 5.9,
+   "hit20_date": null,
+   "last_close": 3785.0,
+   "target_price": 4368,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 3.5
+  },
+  {
+   "name": "삼성생명",
+   "code": "KOSPI:032830",
+   "entry_date": "2026-12-21",
+   "entry": 273000.0,
+   "hit20": false,
+   "max_up_pct": 5.1,
+   "hit20_date": null,
+   "last_close": 284000.0,
+   "target_price": 327600,
+   "rules": [
+    "owner_reject",
+    "researcher_theme_list"
+   ],
+   "result_pct": 3.5
+  },
+  {
+   "name": "삼익THK",
+   "code": "KOSPI:004380",
+   "entry_date": "2026-12-21",
+   "entry": 7760.0,
+   "hit20": false,
+   "max_up_pct": 4.1,
+   "hit20_date": null,
+   "last_close": 8050.0,
+   "target_price": 9312,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 3.2
+  },
+  {
+   "name": "엑스페릭스",
+   "code": "KOSDAQ:317770",
+   "entry_date": "2026-12-21",
+   "entry": 1980.0,
+   "hit20": false,
+   "max_up_pct": 4.8,
+   "hit20_date": null,
+   "last_close": 2050.0,
+   "target_price": 2376,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": 3.0
+  },
+  {
+   "name": "CMG제약",
+   "code": "KOSDAQ:058820",
+   "entry_date": "2026-12-21",
+   "entry": 4060.0,
+   "hit20": false,
+   "max_up_pct": 5.9,
+   "hit20_date": null,
+   "last_close": 4200.0,
+   "target_price": 4872,
+   "rules": [
+    "breakout_small_calm",
+    "breakout_small_near"
+   ],
+   "result_pct": 2.9
+  },
+  {
+   "name": "GS건설",
+   "code": "KOSPI:006360",
+   "entry_date": "2026-12-21",
+   "entry": 30100.0,
+   "hit20": false,
+   "max_up_pct": 3.8,
+   "hit20_date": null,
+   "last_close": 31100.0,
+   "target_price": 36120,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.8
+  },
+  {
+   "name": "클로봇",
+   "code": "KOSDAQ:466100",
+   "entry_date": "2026-12-21",
+   "entry": 24900.0,
+   "hit20": false,
+   "max_up_pct": 4.2,
+   "hit20_date": null,
+   "last_close": 25700.0,
+   "target_price": 29880,
+   "rules": [
+    "owner_pick"
+   ],
+   "result_pct": 2.7
+  },
+  {
+   "name": "NE능률",
+   "code": "KOSDAQ:053290",
+   "entry_date": "2026-12-21",
+   "entry": 1488.0,
+   "hit20": false,
+   "max_up_pct": 3.2,
+   "hit20_date": null,
+   "last_close": 1535.0,
+   "target_price": 1786,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.7
+  },
+  {
+   "name": "스튜디오드래곤",
+   "code": "KOSDAQ:253450",
+   "entry_date": "2026-12-21",
+   "entry": 28550.0,
+   "hit20": false,
+   "max_up_pct": 4.4,
+   "hit20_date": null,
+   "last_close": 29450.0,
+   "target_price": 34260,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.7
+  },
+  {
+   "name": "TYM",
+   "code": "KOSPI:002900",
+   "entry_date": "2026-12-21",
+   "entry": 6890.0,
+   "hit20": false,
+   "max_up_pct": 6.1,
+   "hit20_date": null,
+   "last_close": 7110.0,
+   "target_price": 8268,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.7
+  },
+  {
+   "name": "혜인",
+   "code": "KOSPI:003010",
+   "entry_date": "2026-12-21",
+   "entry": 6820.0,
+   "hit20": false,
+   "max_up_pct": 5.1,
+   "hit20_date": null,
+   "last_close": 7040.0,
+   "target_price": 8184,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.7
+  },
+  {
+   "name": "고려제강",
+   "code": "KOSPI:002240",
+   "entry_date": "2026-12-21",
+   "entry": 15910.0,
+   "hit20": false,
+   "max_up_pct": 3.5,
+   "hit20_date": null,
+   "last_close": 16400.0,
+   "target_price": 19092,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.6
+  },
+  {
+   "name": "아이에스티이",
+   "code": "KOSDAQ:212710",
+   "entry_date": "2026-12-21",
+   "entry": 3700.0,
+   "hit20": false,
+   "max_up_pct": 4.2,
+   "hit20_date": null,
+   "last_close": 3810.0,
+   "target_price": 4440,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.5
+  },
+  {
+   "name": "드림인사이트",
+   "code": "KOSDAQ:362990",
+   "entry_date": "2026-12-21",
+   "entry": 1378.0,
+   "hit20": false,
+   "max_up_pct": 4.2,
+   "hit20_date": null,
+   "last_close": 1418.0,
+   "target_price": 1654,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.4
+  },
+  {
+   "name": "싸이토젠",
+   "code": "KOSDAQ:217330",
+   "entry_date": "2026-12-21",
+   "entry": 2625.0,
+   "hit20": false,
+   "max_up_pct": 4.8,
+   "hit20_date": null,
+   "last_close": 2690.0,
+   "target_price": 3150,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.0
+  },
+  {
+   "name": "나라스페이스테크놀로지",
+   "code": "KOSDAQ:478340",
+   "entry_date": "2026-12-21",
+   "entry": 9050.0,
+   "hit20": false,
+   "max_up_pct": 2.8,
+   "hit20_date": null,
+   "last_close": 9280.0,
+   "target_price": 10860,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 2.0
+  },
+  {
+   "name": "AP위성",
+   "code": "KOSDAQ:211270",
+   "entry_date": "2026-12-21",
+   "entry": 10170.0,
+   "hit20": false,
+   "max_up_pct": 3.8,
+   "hit20_date": null,
+   "last_close": 10410.0,
+   "target_price": 12204,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.9
+  },
+  {
+   "name": "오브젠",
+   "code": "KOSDAQ:417860",
+   "entry_date": "2026-12-21",
+   "entry": 7670.0,
+   "hit20": false,
+   "max_up_pct": 4.0,
+   "hit20_date": null,
+   "last_close": 7850.0,
+   "target_price": 9204,
+   "rules": [
+    "w21_cross20"
+   ],
+   "result_pct": 1.8
+  },
+  {
+   "name": "한온시스템",
+   "code": "KOSPI:018880",
+   "entry_date": "2026-12-21",
+   "entry": 3670.0,
+   "hit20": false,
+   "max_up_pct": 4.4,
+   "hit20_date": null,
+   "last_close": 3755.0,
+   "target_price": 4404,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.8
+  },
+  {
+   "name": "모베이스전자",
+   "code": "KOSDAQ:012860",
+   "entry_date": "2026-12-21",
+   "entry": 2570.0,
+   "hit20": false,
+   "max_up_pct": 5.4,
+   "hit20_date": null,
+   "last_close": 2625.0,
+   "target_price": 3084,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 1.6
+  },
+  {
+   "name": "솔디펜스",
+   "code": "KOSDAQ:215090",
+   "entry_date": "2026-12-21",
+   "entry": 1317.0,
+   "hit20": false,
+   "max_up_pct": 4.0,
+   "hit20_date": null,
+   "last_close": 1345.0,
+   "target_price": 1580,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.6
+  },
+  {
+   "name": "계양전기",
+   "code": "KOSPI:012200",
+   "entry_date": "2026-12-21",
+   "entry": 3030.0,
+   "hit20": false,
+   "max_up_pct": 4.5,
+   "hit20_date": null,
+   "last_close": 3095.0,
+   "target_price": 3636,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.6
+  },
+  {
+   "name": "엘오티베큠",
+   "code": "KOSDAQ:083310",
+   "entry_date": "2026-12-21",
+   "entry": 8940.0,
+   "hit20": false,
+   "max_up_pct": 2.0,
+   "hit20_date": null,
+   "last_close": 9100.0,
+   "target_price": 10728,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.3
+  },
+  {
+   "name": "엘디티",
+   "code": "KOSDAQ:096870",
+   "entry_date": "2026-12-21",
+   "entry": 1670.0,
+   "hit20": false,
+   "max_up_pct": 6.6,
+   "hit20_date": null,
+   "last_close": 1700.0,
+   "target_price": 2004,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.3
+  },
+  {
+   "name": "에이아이코리아",
+   "code": "KOSDAQ:364950",
+   "entry_date": "2026-12-21",
+   "entry": 3820.0,
+   "hit20": false,
+   "max_up_pct": 3.1,
+   "hit20_date": null,
+   "last_close": 3890.0,
+   "target_price": 4584,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.3
+  },
+  {
+   "name": "현대이지웰",
+   "code": "KOSDAQ:090850",
+   "entry_date": "2026-12-21",
+   "entry": 4260.0,
+   "hit20": false,
+   "max_up_pct": 1.6,
+   "hit20_date": null,
+   "last_close": 4330.0,
+   "target_price": 5112,
+   "rules": [
+    "breakout_small_calm",
+    "breakout_small_near"
+   ],
+   "result_pct": 1.1
+  },
+  {
+   "name": "국일신동",
+   "code": "KOSDAQ:060480",
+   "entry_date": "2026-12-21",
+   "entry": 939.0,
+   "hit20": false,
+   "max_up_pct": 3.8,
+   "hit20_date": null,
+   "last_close": 953.0,
+   "target_price": 1127,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": 1.0
+  },
+  {
+   "name": "강스템바이오텍",
+   "code": "KOSDAQ:217730",
+   "entry_date": "2026-12-21",
+   "entry": 2060.0,
+   "hit20": false,
+   "max_up_pct": 6.3,
+   "hit20_date": null,
+   "last_close": 2090.0,
+   "target_price": 2472,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 1.0
+  },
+  {
+   "name": "텔레칩스",
+   "code": "KOSDAQ:054450",
+   "entry_date": "2026-12-21",
+   "entry": 8850.0,
+   "hit20": false,
+   "max_up_pct": 3.3,
+   "hit20_date": null,
+   "last_close": 8970.0,
+   "target_price": 10620,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": 0.9
+  },
+  {
+   "name": "하이비젼시스템",
+   "code": "KOSDAQ:126700",
+   "entry_date": "2026-12-21",
+   "entry": 8470.0,
+   "hit20": false,
+   "max_up_pct": 2.1,
+   "hit20_date": null,
+   "last_close": 8590.0,
+   "target_price": 10164,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.9
+  },
+  {
+   "name": "비츠로넥스텍",
+   "code": "KOSDAQ:488900",
+   "entry_date": "2026-12-21",
+   "entry": 9590.0,
+   "hit20": false,
+   "max_up_pct": 1.5,
+   "hit20_date": null,
+   "last_close": 9720.0,
+   "target_price": 11508,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.9
+  },
+  {
+   "name": "유니온",
+   "code": "KOSPI:000910",
+   "entry_date": "2026-12-21",
+   "entry": 2450.0,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 2480.0,
+   "target_price": 2940,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.7
+  },
+  {
+   "name": "대한전선",
+   "code": "KOSPI:001440",
+   "entry_date": "2026-12-21",
+   "entry": 20900.0,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 21150.0,
+   "target_price": 25080,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.7
+  },
+  {
+   "name": "카나프테라퓨틱스",
+   "code": "KOSDAQ:0082N0",
+   "entry_date": "2026-12-21",
+   "entry": 14250.0,
+   "hit20": false,
+   "max_up_pct": 6.3,
+   "hit20_date": null,
+   "last_close": 14400.0,
+   "target_price": 17100,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": 0.6
+  },
+  {
+   "name": "에스앤더블류",
+   "code": "KOSDAQ:103230",
+   "entry_date": "2026-12-21",
+   "entry": 1820.0,
+   "hit20": false,
+   "max_up_pct": 2.3,
+   "hit20_date": null,
+   "last_close": 1840.0,
+   "target_price": 2184,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.6
+  },
+  {
+   "name": "CJ4우(전환)",
+   "code": "KOSPI:00104K",
+   "entry_date": "2026-12-21",
+   "entry": 119700.0,
+   "hit20": false,
+   "max_up_pct": 1.8,
+   "hit20_date": null,
+   "last_close": 121000.0,
+   "target_price": 143640,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 0.6
+  },
+  {
+   "name": "아이즈비전",
+   "code": "KOSDAQ:031310",
+   "entry_date": "2026-12-21",
+   "entry": 994.0,
+   "hit20": false,
+   "max_up_pct": 2.1,
+   "hit20_date": null,
+   "last_close": 1004.0,
+   "target_price": 1193,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.5
+  },
+  {
+   "name": "픽셀플러스",
+   "code": "KOSDAQ:087600",
+   "entry_date": "2026-12-21",
+   "entry": 3610.0,
+   "hit20": false,
+   "max_up_pct": 2.4,
+   "hit20_date": null,
+   "last_close": 3645.0,
+   "target_price": 4332,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.5
+  },
+  {
+   "name": "켄코아에어로스페이스",
+   "code": "KOSDAQ:274090",
+   "entry_date": "2026-12-21",
+   "entry": 9180.0,
+   "hit20": false,
+   "max_up_pct": 2.2,
+   "hit20_date": null,
+   "last_close": 9270.0,
+   "target_price": 11016,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.5
+  },
+  {
+   "name": "RF시스템즈",
+   "code": "KOSDAQ:474610",
+   "entry_date": "2026-12-21",
+   "entry": 7870.0,
+   "hit20": false,
+   "max_up_pct": 4.2,
+   "hit20_date": null,
+   "last_close": 7950.0,
+   "target_price": 9444,
+   "rules": [
+    "w21_cross21"
+   ],
+   "result_pct": 0.5
+  },
+  {
+   "name": "무림P&P",
+   "code": "KOSPI:009580",
+   "entry_date": "2026-12-21",
+   "entry": 1818.0,
+   "hit20": false,
+   "max_up_pct": 1.7,
+   "hit20_date": null,
+   "last_close": 1836.0,
+   "target_price": 2182,
+   "rules": [
+    "quiet_after_rise",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 0.5
+  },
+  {
+   "name": "다산네트웍스",
+   "code": "KOSDAQ:039560",
+   "entry_date": "2026-12-21",
+   "entry": 2930.0,
+   "hit20": false,
+   "max_up_pct": 2.9,
+   "hit20_date": null,
+   "last_close": 2955.0,
+   "target_price": 3516,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 0.4
+  },
+  {
+   "name": "덕산하이메탈",
+   "code": "KOSDAQ:077360",
+   "entry_date": "2026-12-21",
+   "entry": 7970.0,
+   "hit20": false,
+   "max_up_pct": 1.1,
+   "hit20_date": null,
+   "last_close": 8040.0,
+   "target_price": 9564,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.4
+  },
+  {
+   "name": "에이치엘사이언스",
+   "code": "KOSDAQ:239610",
+   "entry_date": "2026-12-21",
+   "entry": 6490.0,
+   "hit20": false,
+   "max_up_pct": 0.9,
+   "hit20_date": null,
+   "last_close": 6550.0,
+   "target_price": 7788,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.4
+  },
+  {
+   "name": "코어라인소프트",
+   "code": "KOSDAQ:384470",
+   "entry_date": "2026-12-21",
+   "entry": 2350.0,
+   "hit20": false,
+   "max_up_pct": 6.4,
+   "hit20_date": null,
+   "last_close": 2370.0,
+   "target_price": 2820,
+   "rules": [
+    "breakout_conf",
+    "breakout_small_calm",
+    "breakout_small_near",
+    "rise_settle_reignite"
+   ],
+   "result_pct": 0.4
+  },
+  {
+   "name": "예림당",
+   "code": "KOSDAQ:036000",
+   "entry_date": "2026-12-21",
+   "entry": 2645.0,
+   "hit20": false,
+   "max_up_pct": 4.0,
+   "hit20_date": null,
+   "last_close": 2665.0,
+   "target_price": 3174,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.3
+  },
+  {
+   "name": "제이티",
+   "code": "KOSDAQ:089790",
+   "entry_date": "2026-12-21",
+   "entry": 4145.0,
+   "hit20": false,
+   "max_up_pct": 1.1,
+   "hit20_date": null,
+   "last_close": 4180.0,
+   "target_price": 4974,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.3
+  },
+  {
+   "name": "서전기전",
+   "code": "KOSDAQ:189860",
+   "entry_date": "2026-12-21",
+   "entry": 3955.0,
+   "hit20": false,
+   "max_up_pct": 5.9,
+   "hit20_date": null,
+   "last_close": 3985.0,
+   "target_price": 4746,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.3
+  },
+  {
+   "name": "제일일렉트릭",
+   "code": "KOSDAQ:199820",
+   "entry_date": "2026-12-21",
+   "entry": 6320.0,
+   "hit20": false,
+   "max_up_pct": 0.9,
+   "hit20_date": null,
+   "last_close": 6370.0,
+   "target_price": 7584,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.3
+  },
+  {
+   "name": "셀바이오휴먼텍",
+   "code": "KOSDAQ:318160",
+   "entry_date": "2026-12-21",
+   "entry": 6000.0,
+   "hit20": false,
+   "max_up_pct": 1.3,
+   "hit20_date": null,
+   "last_close": 6050.0,
+   "target_price": 7200,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.3
+  },
+  {
+   "name": "미래에셋증권우",
+   "code": "KOSPI:006805",
+   "entry_date": "2026-12-21",
+   "entry": 9190.0,
+   "hit20": false,
+   "max_up_pct": 0.8,
+   "hit20_date": null,
+   "last_close": 9260.0,
+   "target_price": 11028,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.3
+  },
+  {
+   "name": "콜마홀딩스",
+   "code": "KOSPI:024720",
+   "entry_date": "2026-12-21",
+   "entry": 10200.0,
+   "hit20": false,
+   "max_up_pct": 2.1,
+   "hit20_date": null,
+   "last_close": 10280.0,
+   "target_price": 12240,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 0.3
+  },
+  {
+   "name": "푸른로보틱스",
+   "code": "KOSDAQ:094940",
+   "entry_date": "2026-12-21",
+   "entry": 5780.0,
+   "hit20": false,
+   "max_up_pct": 2.1,
+   "hit20_date": null,
+   "last_close": 5820.0,
+   "target_price": 6936,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.2
+  },
+  {
+   "name": "SV인베스트먼트",
+   "code": "KOSDAQ:289080",
+   "entry_date": "2026-12-21",
+   "entry": 2810.0,
+   "hit20": false,
+   "max_up_pct": 4.4,
+   "hit20_date": null,
+   "last_close": 2830.0,
+   "target_price": 3372,
+   "rules": [
+    "researcher_theme_list",
+    "rise_settle_reignite"
+   ],
+   "result_pct": 0.2
+  },
+  {
+   "name": "디어유",
+   "code": "KOSDAQ:376300",
+   "entry_date": "2026-12-21",
+   "entry": 20200.0,
+   "hit20": false,
+   "max_up_pct": 4.5,
+   "hit20_date": null,
+   "last_close": 20350.0,
+   "target_price": 24240,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.2
+  },
+  {
+   "name": "마녀공장",
+   "code": "KOSDAQ:439090",
+   "entry_date": "2026-12-21",
+   "entry": 16700.0,
+   "hit20": false,
+   "max_up_pct": 2.2,
+   "hit20_date": null,
+   "last_close": 16820.0,
+   "target_price": 20040,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.2
+  },
+  {
+   "name": "티디에스팜",
+   "code": "KOSDAQ:464280",
+   "entry_date": "2026-12-21",
+   "entry": 4945.0,
+   "hit20": false,
+   "max_up_pct": 9.6,
+   "hit20_date": null,
+   "last_close": 4980.0,
+   "target_price": 5934,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": 0.2
+  },
+  {
+   "name": "엑세스바이오",
+   "code": "KOSDAQ:950130",
+   "entry_date": "2026-12-21",
+   "entry": 2810.0,
+   "hit20": false,
+   "max_up_pct": 1.6,
+   "hit20_date": null,
+   "last_close": 2830.0,
+   "target_price": 3372,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": 0.2
+  },
+  {
+   "name": "KBI메탈",
+   "code": "KOSDAQ:024840",
+   "entry_date": "2026-12-21",
+   "entry": 4485.0,
+   "hit20": false,
+   "max_up_pct": 1.0,
+   "hit20_date": null,
+   "last_close": 4510.0,
+   "target_price": 5382,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.1
+  },
+  {
+   "name": "KX하이텍",
+   "code": "KOSDAQ:052900",
+   "entry_date": "2026-12-21",
+   "entry": 969.0,
+   "hit20": false,
+   "max_up_pct": 1.7,
+   "hit20_date": null,
+   "last_close": 975.0,
+   "target_price": 1163,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.1
+  },
+  {
+   "name": "제이엠티",
+   "code": "KOSDAQ:094970",
+   "entry_date": "2026-12-21",
+   "entry": 2440.0,
+   "hit20": false,
+   "max_up_pct": 2.9,
+   "hit20_date": null,
+   "last_close": 2455.0,
+   "target_price": 2928,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.1
+  },
+  {
+   "name": "미래반도체",
+   "code": "KOSDAQ:254490",
+   "entry_date": "2026-12-21",
+   "entry": 12840.0,
+   "hit20": false,
+   "max_up_pct": 1.8,
+   "hit20_date": null,
+   "last_close": 12910.0,
+   "target_price": 15408,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": 0.0
+  },
+  {
+   "name": "LS티라유텍",
+   "code": "KOSDAQ:322180",
+   "entry_date": "2026-12-21",
+   "entry": 4300.0,
+   "hit20": false,
+   "max_up_pct": 3.5,
+   "hit20_date": null,
+   "last_close": 4320.0,
+   "target_price": 5160,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -0.0
+  },
+  {
+   "name": "한켐",
+   "code": "KOSDAQ:457370",
+   "entry_date": "2026-12-21",
+   "entry": 6420.0,
+   "hit20": false,
+   "max_up_pct": 1.2,
+   "hit20_date": null,
+   "last_close": 6450.0,
+   "target_price": 7704,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.0
+  },
+  {
+   "name": "두산2우B",
+   "code": "KOSPI:000157",
+   "entry_date": "2026-12-21",
+   "entry": 217000.0,
+   "hit20": false,
+   "max_up_pct": 8.3,
+   "hit20_date": null,
+   "last_close": 218000.0,
+   "target_price": 260400,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -0.0
+  },
+  {
+   "name": "올릭스",
+   "code": "KOSDAQ:226950",
+   "entry_date": "2026-12-21",
+   "entry": 115500.0,
+   "hit20": false,
+   "max_up_pct": 1.9,
+   "hit20_date": null,
+   "last_close": 116000.0,
+   "target_price": 138600,
+   "rules": [
+    "w21_cross21"
+   ],
+   "result_pct": -0.1
+  },
+  {
+   "name": "엔피케이",
+   "code": "KOSDAQ:048830",
+   "entry_date": "2026-12-21",
+   "entry": 790.0,
+   "hit20": false,
+   "max_up_pct": 1.3,
+   "hit20_date": null,
+   "last_close": 792.0,
+   "target_price": 948,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.2
+  },
+  {
+   "name": "티로보틱스",
+   "code": "KOSDAQ:117730",
+   "entry_date": "2026-12-21",
+   "entry": 14600.0,
+   "hit20": false,
+   "max_up_pct": 2.0,
+   "hit20_date": null,
+   "last_close": 14650.0,
+   "target_price": 17520,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -0.2
+  },
+  {
+   "name": "액토즈소프트",
+   "code": "KOSDAQ:052790",
+   "entry_date": "2026-12-21",
+   "entry": 5370.0,
+   "hit20": false,
+   "max_up_pct": 1.5,
+   "hit20_date": null,
+   "last_close": 5380.0,
+   "target_price": 6444,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.3
+  },
+  {
+   "name": "앱코",
+   "code": "KOSDAQ:129890",
+   "entry_date": "2026-12-21",
+   "entry": 980.0,
+   "hit20": false,
+   "max_up_pct": 1.3,
+   "hit20_date": null,
+   "last_close": 982.0,
+   "target_price": 1176,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -0.3
+  },
+  {
+   "name": "신대양제지",
+   "code": "KOSPI:016590",
+   "entry_date": "2026-12-21",
+   "entry": 9640.0,
+   "hit20": false,
+   "max_up_pct": 0.6,
+   "hit20_date": null,
+   "last_close": 9660.0,
+   "target_price": 11568,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.3
+  },
+  {
+   "name": "JYP Ent.",
+   "code": "KOSDAQ:035900",
+   "entry_date": "2026-12-21",
+   "entry": 46100.0,
+   "hit20": false,
+   "max_up_pct": 2.4,
+   "hit20_date": null,
+   "last_close": 46150.0,
+   "target_price": 55320,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.4
+  },
+  {
+   "name": "에스피시스템스",
+   "code": "KOSDAQ:317830",
+   "entry_date": "2026-12-21",
+   "entry": 4625.0,
+   "hit20": false,
+   "max_up_pct": 2.5,
+   "hit20_date": null,
+   "last_close": 4630.0,
+   "target_price": 5550,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -0.4
+  },
+  {
+   "name": "삼천당제약",
+   "code": "KOSDAQ:000250",
+   "entry_date": "2026-12-21",
+   "entry": 202500.0,
+   "hit20": false,
+   "max_up_pct": 8.1,
+   "hit20_date": null,
+   "last_close": 202500.0,
+   "target_price": 243000,
+   "rules": [
+    "w21_cross21"
+   ],
+   "result_pct": -0.5
+  },
+  {
+   "name": "서울반도체",
+   "code": "KOSDAQ:046890",
+   "entry_date": "2026-12-21",
+   "entry": 8460.0,
+   "hit20": false,
+   "max_up_pct": 0.7,
+   "hit20_date": null,
+   "last_close": 8460.0,
+   "target_price": 10152,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.5
+  },
+  {
+   "name": "레이",
+   "code": "KOSDAQ:228670",
+   "entry_date": "2026-12-21",
+   "entry": 4060.0,
+   "hit20": false,
+   "max_up_pct": 1.7,
+   "hit20_date": null,
+   "last_close": 4060.0,
+   "target_price": 4872,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.5
+  },
+  {
+   "name": "라온로보틱스",
+   "code": "KOSDAQ:232680",
+   "entry_date": "2026-12-21",
+   "entry": 14990.0,
+   "hit20": false,
+   "max_up_pct": 2.1,
+   "hit20_date": null,
+   "last_close": 14990.0,
+   "target_price": 17988,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.5
+  },
+  {
+   "name": "컴퍼니케이",
+   "code": "KOSDAQ:307930",
+   "entry_date": "2026-12-21",
+   "entry": 5400.0,
+   "hit20": false,
+   "max_up_pct": 0.7,
+   "hit20_date": null,
+   "last_close": 5400.0,
+   "target_price": 6480,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.5
+  },
+  {
+   "name": "한화솔루션",
+   "code": "KOSPI:009830",
+   "entry_date": "2026-12-21",
+   "entry": 22800.0,
+   "hit20": false,
+   "max_up_pct": 0.7,
+   "hit20_date": null,
+   "last_close": 22800.0,
+   "target_price": 27360,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.5
+  },
+  {
+   "name": "에이피알",
+   "code": "KOSPI:278470",
+   "entry_date": "2026-12-21",
+   "entry": 284500.0,
+   "hit20": false,
+   "max_up_pct": 2.5,
+   "hit20_date": null,
+   "last_close": 284500.0,
+   "target_price": 341400,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.5
+  },
+  {
+   "name": "씨앤지하이테크",
+   "code": "KOSDAQ:264660",
+   "entry_date": "2026-12-21",
+   "entry": 13290.0,
+   "hit20": false,
+   "max_up_pct": 2.3,
+   "hit20_date": null,
+   "last_close": 13280.0,
+   "target_price": 15948,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.6
+  },
+  {
+   "name": "현대힘스",
+   "code": "KOSDAQ:460930",
+   "entry_date": "2026-12-21",
+   "entry": 10410.0,
+   "hit20": false,
+   "max_up_pct": 1.2,
+   "hit20_date": null,
+   "last_close": 10390.0,
+   "target_price": 12492,
+   "rules": [
+    "owner_pick"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "삼성전기",
+   "code": "KOSPI:009150",
+   "entry_date": "2026-12-21",
+   "entry": 1002000.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 1000000.0,
+   "target_price": 1202400,
+   "rules": [
+    "owner_pick"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "아이티엠반도체",
+   "code": "KOSDAQ:084850",
+   "entry_date": "2026-12-21",
+   "entry": 6190.0,
+   "hit20": false,
+   "max_up_pct": 0.6,
+   "hit20_date": null,
+   "last_close": 6180.0,
+   "target_price": 7428,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "제룡산업",
+   "code": "KOSDAQ:147830",
+   "entry_date": "2026-12-21",
+   "entry": 6230.0,
+   "hit20": false,
+   "max_up_pct": 1.0,
+   "hit20_date": null,
+   "last_close": 6220.0,
+   "target_price": 7476,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "에이디테크놀로지",
+   "code": "KOSDAQ:200710",
+   "entry_date": "2026-12-21",
+   "entry": 17910.0,
+   "hit20": false,
+   "max_up_pct": 0.6,
+   "hit20_date": null,
+   "last_close": 17870.0,
+   "target_price": 21492,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "패션플랫폼",
+   "code": "KOSDAQ:225590",
+   "entry_date": "2026-12-21",
+   "entry": 3200.0,
+   "hit20": false,
+   "max_up_pct": 1.6,
+   "hit20_date": null,
+   "last_close": 3195.0,
+   "target_price": 3840,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "플레이디",
+   "code": "KOSDAQ:237820",
+   "entry_date": "2026-12-21",
+   "entry": 2690.0,
+   "hit20": false,
+   "max_up_pct": 2.2,
+   "hit20_date": null,
+   "last_close": 2685.0,
+   "target_price": 3228,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "시지트로닉스",
+   "code": "KOSDAQ:429270",
+   "entry_date": "2026-12-21",
+   "entry": 2365.0,
+   "hit20": false,
+   "max_up_pct": 3.0,
+   "hit20_date": null,
+   "last_close": 2360.0,
+   "target_price": 2838,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "화승인더",
+   "code": "KOSPI:006060",
+   "entry_date": "2026-12-21",
+   "entry": 2065.0,
+   "hit20": false,
+   "max_up_pct": 1.2,
+   "hit20_date": null,
+   "last_close": 2060.0,
+   "target_price": 2478,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "테이팩스",
+   "code": "KOSPI:055490",
+   "entry_date": "2026-12-21",
+   "entry": 17990.0,
+   "hit20": false,
+   "max_up_pct": 1.1,
+   "hit20_date": null,
+   "last_close": 17950.0,
+   "target_price": 21588,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.7
+  },
+  {
+   "name": "세명전기",
+   "code": "KOSDAQ:017510",
+   "entry_date": "2026-12-21",
+   "entry": 6180.0,
+   "hit20": false,
+   "max_up_pct": 1.0,
+   "hit20_date": null,
+   "last_close": 6160.0,
+   "target_price": 7416,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.8
+  },
+  {
+   "name": "제룡전기",
+   "code": "KOSDAQ:033100",
+   "entry_date": "2026-12-21",
+   "entry": 39000.0,
+   "hit20": false,
+   "max_up_pct": 1.0,
+   "hit20_date": null,
+   "last_close": 38900.0,
+   "target_price": 46800,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.8
+  },
+  {
+   "name": "사조씨푸드",
+   "code": "KOSPI:014710",
+   "entry_date": "2026-12-21",
+   "entry": 9800.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 9770.0,
+   "target_price": 11760,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.8
+  },
+  {
+   "name": "동방선기",
+   "code": "KOSDAQ:099410",
+   "entry_date": "2026-12-21",
+   "entry": 2685.0,
+   "hit20": false,
+   "max_up_pct": 2.0,
+   "hit20_date": null,
+   "last_close": 2675.0,
+   "target_price": 3222,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.9
+  },
+  {
+   "name": "씨유메디칼",
+   "code": "KOSDAQ:115480",
+   "entry_date": "2026-12-21",
+   "entry": 1952.0,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 1945.0,
+   "target_price": 2342,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.9
+  },
+  {
+   "name": "신진에스엠",
+   "code": "KOSDAQ:138070",
+   "entry_date": "2026-12-21",
+   "entry": 1307.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 1302.0,
+   "target_price": 1568,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.9
+  },
+  {
+   "name": "엠플러스",
+   "code": "KOSDAQ:259630",
+   "entry_date": "2026-12-21",
+   "entry": 9050.0,
+   "hit20": false,
+   "max_up_pct": 2.0,
+   "hit20_date": null,
+   "last_close": 9010.0,
+   "target_price": 10860,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -0.9
+  },
+  {
+   "name": "재영솔루텍",
+   "code": "KOSDAQ:049630",
+   "entry_date": "2026-12-21",
+   "entry": 5770.0,
+   "hit20": false,
+   "max_up_pct": 1.7,
+   "hit20_date": null,
+   "last_close": 5740.0,
+   "target_price": 6924,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.0
+  },
+  {
+   "name": "코칩",
+   "code": "KOSDAQ:126730",
+   "entry_date": "2026-12-21",
+   "entry": 17290.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 17200.0,
+   "target_price": 20748,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.0
+  },
+  {
+   "name": "피앤씨테크",
+   "code": "KOSDAQ:237750",
+   "entry_date": "2026-12-21",
+   "entry": 3180.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 3165.0,
+   "target_price": 3816,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.0
+  },
+  {
+   "name": "이랜시스",
+   "code": "KOSDAQ:264850",
+   "entry_date": "2026-12-21",
+   "entry": 6470.0,
+   "hit20": false,
+   "max_up_pct": 1.9,
+   "hit20_date": null,
+   "last_close": 6440.0,
+   "target_price": 7764,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.0
+  },
+  {
+   "name": "SBS",
+   "code": "KOSPI:034120",
+   "entry_date": "2026-12-21",
+   "entry": 13510.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 13440.0,
+   "target_price": 16212,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.0
+  },
+  {
+   "name": "두산퓨얼셀1우",
+   "code": "KOSPI:33626K",
+   "entry_date": "2026-12-21",
+   "entry": 4550.0,
+   "hit20": false,
+   "max_up_pct": 0.4,
+   "hit20_date": null,
+   "last_close": 4525.0,
+   "target_price": 5460,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.0
+  },
+  {
+   "name": "대원",
+   "code": "KOSDAQ:007680",
+   "entry_date": "2026-12-21",
+   "entry": 3995.0,
+   "hit20": false,
+   "max_up_pct": 2.5,
+   "hit20_date": null,
+   "last_close": 3970.0,
+   "target_price": 4794,
+   "rules": [
+    "quiet_after_rise",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.1
+  },
+  {
+   "name": "인벤티지랩",
+   "code": "KOSDAQ:389470",
+   "entry_date": "2026-12-21",
+   "entry": 24200.0,
+   "hit20": false,
+   "max_up_pct": 3.3,
+   "hit20_date": null,
+   "last_close": 24050.0,
+   "target_price": 29040,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.1
+  },
+  {
+   "name": "한샘",
+   "code": "KOSPI:009240",
+   "entry_date": "2026-12-21",
+   "entry": 34200.0,
+   "hit20": false,
+   "max_up_pct": 1.9,
+   "hit20_date": null,
+   "last_close": 34000.0,
+   "target_price": 41040,
+   "rules": [
+    "breakout_conf"
+   ],
+   "result_pct": -1.1
+  },
+  {
+   "name": "에프앤가이드",
+   "code": "KOSDAQ:064850",
+   "entry_date": "2026-12-21",
+   "entry": 14300.0,
+   "hit20": false,
+   "max_up_pct": 0.4,
+   "hit20_date": null,
+   "last_close": 14200.0,
+   "target_price": 17160,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.2
+  },
+  {
+   "name": "청담글로벌",
+   "code": "KOSDAQ:362320",
+   "entry_date": "2026-12-21",
+   "entry": 5360.0,
+   "hit20": false,
+   "max_up_pct": 1.3,
+   "hit20_date": null,
+   "last_close": 5320.0,
+   "target_price": 6432,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.2
+  },
+  {
+   "name": "농심",
+   "code": "KOSPI:004370",
+   "entry_date": "2026-12-21",
+   "entry": 338500.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 336000.0,
+   "target_price": 406200,
+   "rules": [
+    "owner_reject"
+   ],
+   "result_pct": -1.2
+  },
+  {
+   "name": "코리아나",
+   "code": "KOSDAQ:027050",
+   "entry_date": "2026-12-21",
+   "entry": 1430.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 1418.0,
+   "target_price": 1716,
+   "rules": [
+    "quiet_after_rise",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.3
+  },
+  {
+   "name": "한국정보공학",
+   "code": "KOSDAQ:039740",
+   "entry_date": "2026-12-21",
+   "entry": 3235.0,
+   "hit20": false,
+   "max_up_pct": 4.8,
+   "hit20_date": null,
+   "last_close": 3210.0,
+   "target_price": 3882,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.3
+  },
+  {
+   "name": "가온전선",
+   "code": "KOSPI:000500",
+   "entry_date": "2026-12-21",
+   "entry": 239500.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 237500.0,
+   "target_price": 287400,
+   "rules": [
+    "quiet_after_rise",
+    "w21_cross21"
+   ],
+   "result_pct": -1.3
+  },
+  {
+   "name": "하림지주",
+   "code": "KOSDAQ:003380",
+   "entry_date": "2026-12-21",
+   "entry": 11920.0,
+   "hit20": false,
+   "max_up_pct": 1.9,
+   "hit20_date": null,
+   "last_close": 11810.0,
+   "target_price": 14304,
+   "rules": [
+    "stack_x10_shape"
+   ],
+   "result_pct": -1.4
+  },
+  {
+   "name": "코스맥스엔비티",
+   "code": "KOSDAQ:222040",
+   "entry_date": "2026-12-21",
+   "entry": 4450.0,
+   "hit20": false,
+   "max_up_pct": 0.1,
+   "hit20_date": null,
+   "last_close": 4410.0,
+   "target_price": 5340,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.4
+  },
+  {
+   "name": "뷰티스킨",
+   "code": "KOSDAQ:406820",
+   "entry_date": "2026-12-21",
+   "entry": 1900.0,
+   "hit20": false,
+   "max_up_pct": 3.2,
+   "hit20_date": null,
+   "last_close": 1883.0,
+   "target_price": 2280,
+   "rules": [
+    "w21_cross21"
+   ],
+   "result_pct": -1.4
+  },
+  {
+   "name": "SK바이오팜",
+   "code": "KOSPI:326030",
+   "entry_date": "2026-12-21",
+   "entry": 86400.0,
+   "hit20": false,
+   "max_up_pct": 1.5,
+   "hit20_date": null,
+   "last_close": 85600.0,
+   "target_price": 103680,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.4
+  },
+  {
+   "name": "에스피지",
+   "code": "KOSDAQ:058610",
+   "entry_date": "2026-12-21",
+   "entry": 106900.0,
+   "hit20": false,
+   "max_up_pct": 3.7,
+   "hit20_date": null,
+   "last_close": 105800.0,
+   "target_price": 128280,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.5
+  },
+  {
+   "name": "이씨에스",
+   "code": "KOSDAQ:067010",
+   "entry_date": "2026-12-21",
+   "entry": 2990.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 2960.0,
+   "target_price": 3588,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.5
+  },
+  {
+   "name": "코디",
+   "code": "KOSDAQ:080530",
+   "entry_date": "2026-12-21",
+   "entry": 2430.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 2405.0,
+   "target_price": 2916,
+   "rules": [
+    "quiet_after_rise",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.5
+  },
+  {
+   "name": "엠브레인",
+   "code": "KOSDAQ:169330",
+   "entry_date": "2026-12-21",
+   "entry": 1848.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 1830.0,
+   "target_price": 2218,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.5
+  },
+  {
+   "name": "도우인시스",
+   "code": "KOSDAQ:484120",
+   "entry_date": "2026-12-21",
+   "entry": 17200.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 17020.0,
+   "target_price": 20640,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.5
+  },
+  {
+   "name": "경남스틸",
+   "code": "KOSDAQ:039240",
+   "entry_date": "2026-12-21",
+   "entry": 1984.0,
+   "hit20": false,
+   "max_up_pct": 2.1,
+   "hit20_date": null,
+   "last_close": 1965.0,
+   "target_price": 2381,
+   "rules": [
+    "breakout_small_calm",
+    "breakout_small_near"
+   ],
+   "result_pct": -1.5
+  },
+  {
+   "name": "빛샘전자",
+   "code": "KOSDAQ:072950",
+   "entry_date": "2026-12-21",
+   "entry": 12020.0,
+   "hit20": false,
+   "max_up_pct": 3.6,
+   "hit20_date": null,
+   "last_close": 11890.0,
+   "target_price": 14424,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.6
+  },
+  {
+   "name": "한국맥널티",
+   "code": "KOSDAQ:222980",
+   "entry_date": "2026-12-21",
+   "entry": 2335.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 2310.0,
+   "target_price": 2802,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.6
+  },
+  {
+   "name": "지니틱스",
+   "code": "KOSDAQ:303030",
+   "entry_date": "2026-12-21",
+   "entry": 1219.0,
+   "hit20": false,
+   "max_up_pct": 1.1,
+   "hit20_date": null,
+   "last_close": 1205.0,
+   "target_price": 1463,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.6
+  },
+  {
+   "name": "스피어",
+   "code": "KOSDAQ:347700",
+   "entry_date": "2026-12-21",
+   "entry": 27100.0,
+   "hit20": false,
+   "max_up_pct": 1.8,
+   "hit20_date": null,
+   "last_close": 26800.0,
+   "target_price": 32520,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.6
+  },
+  {
+   "name": "SFA반도체",
+   "code": "KOSDAQ:036540",
+   "entry_date": "2026-12-21",
+   "entry": 9710.0,
+   "hit20": false,
+   "max_up_pct": 1.5,
+   "hit20_date": null,
+   "last_close": 9590.0,
+   "target_price": 11652,
+   "rules": [
+    "owner_pick",
+    "researcher_theme_list",
+    "uptrend_rebreak"
+   ],
+   "result_pct": -1.7
+  },
+  {
+   "name": "홈캐스트",
+   "code": "KOSDAQ:064240",
+   "entry_date": "2026-12-21",
+   "entry": 1845.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 1822.0,
+   "target_price": 2214,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.7
+  },
+  {
+   "name": "미래에셋생명",
+   "code": "KOSPI:085620",
+   "entry_date": "2026-12-21",
+   "entry": 21000.0,
+   "hit20": false,
+   "max_up_pct": 2.6,
+   "hit20_date": null,
+   "last_close": 20750.0,
+   "target_price": 25200,
+   "rules": [
+    "owner_pick",
+    "researcher_theme_list",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -1.7
+  },
+  {
+   "name": "티쓰리",
+   "code": "KOSDAQ:204610",
+   "entry_date": "2026-12-21",
+   "entry": 3050.0,
+   "hit20": false,
+   "max_up_pct": 3.8,
+   "hit20_date": null,
+   "last_close": 3010.0,
+   "target_price": 3660,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -1.8
+  },
+  {
+   "name": "티앤엘",
+   "code": "KOSDAQ:340570",
+   "entry_date": "2026-12-21",
+   "entry": 31500.0,
+   "hit20": false,
+   "max_up_pct": 0.8,
+   "hit20_date": null,
+   "last_close": 31100.0,
+   "target_price": 37800,
+   "rules": [
+    "w21_cross20"
+   ],
+   "result_pct": -1.8
+  },
+  {
+   "name": "에너토크",
+   "code": "KOSDAQ:019990",
+   "entry_date": "2026-12-21",
+   "entry": 4870.0,
+   "hit20": false,
+   "max_up_pct": 4.5,
+   "hit20_date": null,
+   "last_close": 4805.0,
+   "target_price": 5844,
+   "rules": [
+    "breakout_small_calm",
+    "breakout_small_near"
+   ],
+   "result_pct": -1.8
+  },
+  {
+   "name": "오르비텍",
+   "code": "KOSDAQ:046120",
+   "entry_date": "2026-12-21",
+   "entry": 4670.0,
+   "hit20": false,
+   "max_up_pct": 6.2,
+   "hit20_date": null,
+   "last_close": 4605.0,
+   "target_price": 5604,
+   "rules": [
+    "breakout_conf"
+   ],
+   "result_pct": -1.9
+  },
+  {
+   "name": "와이지엔터테인먼트",
+   "code": "KOSDAQ:122870",
+   "entry_date": "2026-12-21",
+   "entry": 47200.0,
+   "hit20": false,
+   "max_up_pct": 2.8,
+   "hit20_date": null,
+   "last_close": 46500.0,
+   "target_price": 56640,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.0
+  },
+  {
+   "name": "휴젤",
+   "code": "KOSDAQ:145020",
+   "entry_date": "2026-12-21",
+   "entry": 203500.0,
+   "hit20": false,
+   "max_up_pct": 1.7,
+   "hit20_date": null,
+   "last_close": 200500.0,
+   "target_price": 244200,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.0
+  },
+  {
+   "name": "동양파일",
+   "code": "KOSDAQ:228340",
+   "entry_date": "2026-12-21",
+   "entry": 2740.0,
+   "hit20": false,
+   "max_up_pct": 3.3,
+   "hit20_date": null,
+   "last_close": 2700.0,
+   "target_price": 3288,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.0
+  },
+  {
+   "name": "한진",
+   "code": "KOSPI:002320",
+   "entry_date": "2026-12-21",
+   "entry": 20500.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 20200.0,
+   "target_price": 24600,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.0
+  },
+  {
+   "name": "LG생활건강",
+   "code": "KOSPI:051900",
+   "entry_date": "2026-12-21",
+   "entry": 238500.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 235000.0,
+   "target_price": 286200,
+   "rules": [
+    "owner_reject"
+   ],
+   "result_pct": -2.0
+  },
+  {
+   "name": "보성파워텍",
+   "code": "KOSDAQ:006910",
+   "entry_date": "2026-12-21",
+   "entry": 4890.0,
+   "hit20": false,
+   "max_up_pct": 2.9,
+   "hit20_date": null,
+   "last_close": 4810.0,
+   "target_price": 5868,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.1
+  },
+  {
+   "name": "브이티",
+   "code": "KOSDAQ:018290",
+   "entry_date": "2026-12-21",
+   "entry": 12290.0,
+   "hit20": false,
+   "max_up_pct": 1.6,
+   "hit20_date": null,
+   "last_close": 12090.0,
+   "target_price": 14748,
+   "rules": [
+    "quiet_after_rise",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -2.1
+  },
+  {
+   "name": "엘앤에프",
+   "code": "KOSPI:066970",
+   "entry_date": "2026-12-21",
+   "entry": 74300.0,
+   "hit20": false,
+   "max_up_pct": 1.2,
+   "hit20_date": null,
+   "last_close": 73100.0,
+   "target_price": 89160,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.1
+  },
+  {
+   "name": "모헨즈",
+   "code": "KOSDAQ:006920",
+   "entry_date": "2026-12-21",
+   "entry": 2855.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 2810.0,
+   "target_price": 3426,
+   "rules": [
+    "breakout_small_calm",
+    "breakout_small_near"
+   ],
+   "result_pct": -2.1
+  },
+  {
+   "name": "아주IB투자",
+   "code": "KOSDAQ:027360",
+   "entry_date": "2026-12-21",
+   "entry": 3920.0,
+   "hit20": false,
+   "max_up_pct": 2.9,
+   "hit20_date": null,
+   "last_close": 3855.0,
+   "target_price": 4704,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -2.2
+  },
+  {
+   "name": "뉴보텍",
+   "code": "KOSDAQ:060260",
+   "entry_date": "2026-12-21",
+   "entry": 665.0,
+   "hit20": false,
+   "max_up_pct": 4.8,
+   "hit20_date": null,
+   "last_close": 654.0,
+   "target_price": 798,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.2
+  },
+  {
+   "name": "계양전기우",
+   "code": "KOSPI:012205",
+   "entry_date": "2026-12-21",
+   "entry": 5300.0,
+   "hit20": false,
+   "max_up_pct": 0.4,
+   "hit20_date": null,
+   "last_close": 5210.0,
+   "target_price": 6360,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.2
+  },
+  {
+   "name": "카페24",
+   "code": "KOSDAQ:042000",
+   "entry_date": "2026-12-21",
+   "entry": 22400.0,
+   "hit20": false,
+   "max_up_pct": 4.0,
+   "hit20_date": null,
+   "last_close": 22000.0,
+   "target_price": 26880,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -2.3
+  },
+  {
+   "name": "대아티아이",
+   "code": "KOSDAQ:045390",
+   "entry_date": "2026-12-21",
+   "entry": 2545.0,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 2500.0,
+   "target_price": 3054,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.3
+  },
+  {
+   "name": "쎄노텍",
+   "code": "KOSDAQ:222420",
+   "entry_date": "2026-12-21",
+   "entry": 964.0,
+   "hit20": false,
+   "max_up_pct": 2.6,
+   "hit20_date": null,
+   "last_close": 946.0,
+   "target_price": 1157,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.4
+  },
+  {
+   "name": "지에프씨생명과학",
+   "code": "KOSDAQ:388610",
+   "entry_date": "2026-12-21",
+   "entry": 4995.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 4900.0,
+   "target_price": 5994,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.4
+  },
+  {
+   "name": "라닉스",
+   "code": "KOSDAQ:317120",
+   "entry_date": "2026-12-21",
+   "entry": 1640.0,
+   "hit20": false,
+   "max_up_pct": 5.2,
+   "hit20_date": null,
+   "last_close": 1606.0,
+   "target_price": 1968,
+   "rules": [
+    "w21_cross21"
+   ],
+   "result_pct": -2.6
+  },
+  {
+   "name": "이지트로닉스",
+   "code": "KOSDAQ:377330",
+   "entry_date": "2026-12-21",
+   "entry": 2395.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 2345.0,
+   "target_price": 2874,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.6
+  },
+  {
+   "name": "GRT",
+   "code": "KOSDAQ:900290",
+   "entry_date": "2026-12-21",
+   "entry": 2900.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 2840.0,
+   "target_price": 3480,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.6
+  },
+  {
+   "name": "LS에코에너지",
+   "code": "KOSPI:229640",
+   "entry_date": "2026-12-21",
+   "entry": 40850.0,
+   "hit20": false,
+   "max_up_pct": 0.5,
+   "hit20_date": null,
+   "last_close": 40000.0,
+   "target_price": 49020,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.6
+  },
+  {
+   "name": "다우데이타",
+   "code": "KOSDAQ:032190",
+   "entry_date": "2026-12-21",
+   "entry": 25650.0,
+   "hit20": false,
+   "max_up_pct": 4.7,
+   "hit20_date": null,
+   "last_close": 25100.0,
+   "target_price": 30780,
+   "rules": [
+    "breakout_conf"
+   ],
+   "result_pct": -2.6
+  },
+  {
+   "name": "현대바이오",
+   "code": "KOSDAQ:048410",
+   "entry_date": "2026-12-21",
+   "entry": 6680.0,
+   "hit20": false,
+   "max_up_pct": 4.0,
+   "hit20_date": null,
+   "last_close": 6530.0,
+   "target_price": 8016,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -2.7
+  },
+  {
+   "name": "대원전선우",
+   "code": "KOSPI:006345",
+   "entry_date": "2026-12-21",
+   "entry": 9600.0,
+   "hit20": false,
+   "max_up_pct": 1.9,
+   "hit20_date": null,
+   "last_close": 9390.0,
+   "target_price": 11520,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -2.7
+  },
+  {
+   "name": "삼양식품",
+   "code": "KOSPI:003230",
+   "entry_date": "2026-12-21",
+   "entry": 1140000.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 1114000.0,
+   "target_price": 1368000,
+   "rules": [
+    "owner_reject"
+   ],
+   "result_pct": -2.8
+  },
+  {
+   "name": "에스넷",
+   "code": "KOSDAQ:038680",
+   "entry_date": "2026-12-21",
+   "entry": 4730.0,
+   "hit20": false,
+   "max_up_pct": 4.9,
+   "hit20_date": null,
+   "last_close": 4615.0,
+   "target_price": 5676,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -2.9
+  },
+  {
+   "name": "새로닉스",
+   "code": "KOSDAQ:042600",
+   "entry_date": "2026-12-21",
+   "entry": 8730.0,
+   "hit20": false,
+   "max_up_pct": 1.1,
+   "hit20_date": null,
+   "last_close": 8510.0,
+   "target_price": 10476,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -3.0
+  },
+  {
+   "name": "에스엔시스",
+   "code": "KOSDAQ:0008Z0",
+   "entry_date": "2026-12-21",
+   "entry": 21500.0,
+   "hit20": false,
+   "max_up_pct": 0.2,
+   "hit20_date": null,
+   "last_close": 20950.0,
+   "target_price": 25800,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -3.1
+  },
+  {
+   "name": "코스메카코리아",
+   "code": "KOSDAQ:241710",
+   "entry_date": "2026-12-21",
+   "entry": 117000.0,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 113900.0,
+   "target_price": 140400,
+   "rules": [
+    "quiet_after_rise",
+    "w21_cross21"
+   ],
+   "result_pct": -3.1
+  },
+  {
+   "name": "뉴키즈온",
+   "code": "KOSDAQ:462310",
+   "entry_date": "2026-12-21",
+   "entry": 3295.0,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 3205.0,
+   "target_price": 3954,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -3.2
+  },
+  {
+   "name": "한미약품",
+   "code": "KOSPI:128940",
+   "entry_date": "2026-12-21",
+   "entry": 462500.0,
+   "hit20": false,
+   "max_up_pct": 1.2,
+   "hit20_date": null,
+   "last_close": 450000.0,
+   "target_price": 555000,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -3.2
+  },
+  {
+   "name": "삼기에너지솔루션즈",
+   "code": "KOSDAQ:419050",
+   "entry_date": "2026-12-21",
+   "entry": 1734.0,
+   "hit20": false,
+   "max_up_pct": 1.7,
+   "hit20_date": null,
+   "last_close": 1685.0,
+   "target_price": 2081,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -3.3
+  },
+  {
+   "name": "한국콜마",
+   "code": "KOSPI:161890",
+   "entry_date": "2026-12-21",
+   "entry": 136000.0,
+   "hit20": false,
+   "max_up_pct": 0.1,
+   "hit20_date": null,
+   "last_close": 132000.0,
+   "target_price": 163200,
+   "rules": [
+    "w21_cross21"
+   ],
+   "result_pct": -3.4
+  },
+  {
+   "name": "오아",
+   "code": "KOSDAQ:342870",
+   "entry_date": "2026-12-21",
+   "entry": 3875.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 3755.0,
+   "target_price": 4650,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -3.6
+  },
+  {
+   "name": "티와이홀딩스우",
+   "code": "KOSPI:36328K",
+   "entry_date": "2026-12-21",
+   "entry": 3050.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 2955.0,
+   "target_price": 3660,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -3.6
+  },
+  {
+   "name": "한화손해보험",
+   "code": "KOSPI:000370",
+   "entry_date": "2026-12-21",
+   "entry": 7788.000000000001,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 7530.0,
+   "target_price": 9346,
+   "rules": [
+    "breakout_conf",
+    "rise_settle_reignite"
+   ],
+   "result_pct": -3.8
+  },
+  {
+   "name": "유라클",
+   "code": "KOSDAQ:088340",
+   "entry_date": "2026-12-21",
+   "entry": 6390.0,
+   "hit20": false,
+   "max_up_pct": 0.8,
+   "hit20_date": null,
+   "last_close": 6180.0,
+   "target_price": 7668,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -3.8
+  },
+  {
+   "name": "차이커뮤니케이션",
+   "code": "KOSDAQ:351870",
+   "entry_date": "2026-12-21",
+   "entry": 2000.0,
+   "hit20": false,
+   "max_up_pct": 2.0,
+   "hit20_date": null,
+   "last_close": 1932.0,
+   "target_price": 2400,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -3.9
+  },
+  {
+   "name": "코난테크놀로지",
+   "code": "KOSDAQ:402030",
+   "entry_date": "2026-12-21",
+   "entry": 16240.0,
+   "hit20": false,
+   "max_up_pct": 0.9,
+   "hit20_date": null,
+   "last_close": 15690.0,
+   "target_price": 19488,
+   "rules": [
+    "w21_cross20"
+   ],
+   "result_pct": -3.9
+  },
+  {
+   "name": "벨로크",
+   "code": "KOSDAQ:424760",
+   "entry_date": "2026-12-21",
+   "entry": 2400.0,
+   "hit20": false,
+   "max_up_pct": 1.9,
+   "hit20_date": null,
+   "last_close": 2315.0,
+   "target_price": 2880,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -4.0
+  },
+  {
+   "name": "에이루트",
+   "code": "KOSDAQ:096690",
+   "entry_date": "2026-12-21",
+   "entry": 6320.0,
+   "hit20": false,
+   "max_up_pct": 0.5,
+   "hit20_date": null,
+   "last_close": 6090.0,
+   "target_price": 7584,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -4.1
+  },
+  {
+   "name": "엑시콘",
+   "code": "KOSDAQ:092870",
+   "entry_date": "2026-12-21",
+   "entry": 64300.0,
+   "hit20": false,
+   "max_up_pct": 0.9,
+   "hit20_date": null,
+   "last_close": 61900.0,
+   "target_price": 77160,
+   "rules": [
+    "owner_pick",
+    "researcher_theme_list"
+   ],
+   "result_pct": -4.2
+  },
+  {
+   "name": "이스트소프트",
+   "code": "KOSDAQ:047560",
+   "entry_date": "2026-12-21",
+   "entry": 9150.0,
+   "hit20": false,
+   "max_up_pct": 6.8,
+   "hit20_date": null,
+   "last_close": 8800.0,
+   "target_price": 10980,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -4.3
+  },
+  {
+   "name": "펌텍코리아",
+   "code": "KOSDAQ:251970",
+   "entry_date": "2026-12-21",
+   "entry": 76200.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 73200.0,
+   "target_price": 91440,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -4.4
+  },
+  {
+   "name": "아모그린텍",
+   "code": "KOSDAQ:125210",
+   "entry_date": "2026-12-21",
+   "entry": 7117.000000000001,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 6820.0,
+   "target_price": 8540,
+   "rules": [
+    "breakout_conf"
+   ],
+   "result_pct": -4.7
+  },
+  {
+   "name": "엔비티",
+   "code": "KOSDAQ:236810",
+   "entry_date": "2026-12-21",
+   "entry": 2090.0,
+   "hit20": false,
+   "max_up_pct": 1.4,
+   "hit20_date": null,
+   "last_close": 2000.0,
+   "target_price": 2508,
+   "rules": [
+    "breakout_small_calm",
+    "breakout_small_near"
+   ],
+   "result_pct": -4.8
+  },
+  {
+   "name": "삼진엘앤디",
+   "code": "KOSDAQ:054090",
+   "entry_date": "2026-12-21",
+   "entry": 700.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 667.0,
+   "target_price": 840,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -5.2
+  },
+  {
+   "name": "센서뷰",
+   "code": "KOSDAQ:321370",
+   "entry_date": "2026-12-21",
+   "entry": 1340.0,
+   "hit20": false,
+   "max_up_pct": 0.1,
+   "hit20_date": null,
+   "last_close": 1277.0,
+   "target_price": 1608,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -5.2
+  },
+  {
+   "name": "버넥트",
+   "code": "KOSDAQ:438700",
+   "entry_date": "2026-12-21",
+   "entry": 1930.0,
+   "hit20": false,
+   "max_up_pct": 1.2,
+   "hit20_date": null,
+   "last_close": 1823.0,
+   "target_price": 2316,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -6.0
+  },
+  {
+   "name": "메디포스트",
+   "code": "KOSDAQ:078160",
+   "entry_date": "2026-12-21",
+   "entry": 11110.0,
+   "hit20": false,
+   "max_up_pct": 3.3,
+   "hit20_date": null,
+   "last_close": 10470.0,
+   "target_price": 13332,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -6.3
+  },
+  {
+   "name": "앤디포스",
+   "code": "KOSDAQ:238090",
+   "entry_date": "2026-12-21",
+   "entry": 1141.0,
+   "hit20": false,
+   "max_up_pct": 0.0,
+   "hit20_date": null,
+   "last_close": 1072.0,
+   "target_price": 1369,
+   "rules": [
+    "quiet_after_rise"
+   ],
+   "result_pct": -6.5
+  },
+  {
+   "name": "풍원정밀",
+   "code": "KOSDAQ:371950",
+   "entry_date": "2026-12-21",
+   "entry": 4510.0,
+   "hit20": false,
+   "max_up_pct": 6.9,
+   "hit20_date": null,
+   "last_close": 4240.0,
+   "target_price": 5412,
+   "rules": [
+    "breakout_conf"
+   ],
+   "result_pct": -6.5
+  },
+  {
+   "name": "오가노이드사이언스",
+   "code": "KOSDAQ:476040",
+   "entry_date": "2026-12-21",
+   "entry": 9400.0,
+   "hit20": false,
+   "max_up_pct": 1.5,
+   "hit20_date": null,
+   "last_close": 8680.0,
+   "target_price": 11280,
+   "rules": [
+    "rise_settle_reignite"
+   ],
+   "result_pct": -8.2
+  },
+  {
+   "name": "하이젠알앤엠",
+   "code": "KOSDAQ:160190",
+   "entry_date": "2026-12-21",
+   "entry": 30850.0,
+   "hit20": false,
+   "max_up_pct": 0.8,
+   "hit20_date": null,
+   "last_close": 28150.0,
+   "target_price": 37020,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -9.3
+  },
+  {
+   "name": "에스투더블유",
+   "code": "KOSDAQ:488280",
+   "entry_date": "2026-12-21",
+   "entry": 17880.0,
+   "hit20": false,
+   "max_up_pct": 2.5,
+   "hit20_date": null,
+   "last_close": 16210.0,
+   "target_price": 21456,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -9.8
+  },
+  {
+   "name": "알지노믹스",
+   "code": "KOSDAQ:476830",
+   "entry_date": "2026-12-21",
+   "entry": 35600.0,
+   "hit20": false,
+   "max_up_pct": 3.2,
+   "hit20_date": null,
+   "last_close": 32250.0,
+   "target_price": 42720,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -9.9
+  },
+  {
+   "name": "레이크머티리얼즈",
+   "code": "KOSDAQ:281740",
+   "entry_date": "2026-12-21",
+   "entry": 15081.000000000002,
+   "hit20": false,
+   "max_up_pct": 1.1,
+   "hit20_date": null,
+   "last_close": 13640.0,
+   "target_price": 18097,
+   "rules": [
+    "breakout_conf",
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -10.1
+  },
+  {
+   "name": "케이앤에스아이앤씨",
+   "code": "KOSDAQ:487400",
+   "entry_date": "2026-12-21",
+   "entry": 5570.0,
+   "hit20": false,
+   "max_up_pct": 0.5,
+   "hit20_date": null,
+   "last_close": 4990.0,
+   "target_price": 6684,
+   "rules": [
+    "breakout_conf"
+   ],
+   "result_pct": -10.9
+  },
+  {
+   "name": "아우토크립트",
+   "code": "KOSDAQ:331740",
+   "entry_date": "2026-12-21",
+   "entry": 10400.0,
+   "hit20": false,
+   "max_up_pct": 1.1,
+   "hit20_date": null,
+   "last_close": 8350.0,
+   "target_price": 12480,
+   "rules": [
+    "w21_cross20",
+    "w21_cross21"
+   ],
+   "result_pct": -20.2
+  },
   {
    "name": "큐로홀딩스",
    "code": "KOSDAQ:051780",
@@ -478,7 +4141,8 @@
    "rules": [
     "breakout_conf",
     "breakout_small_calm",
-    "breakout_small_near"
+    "breakout_small_near",
+    "rise_settle_reignite"
    ],
    "result_pct": 19.5
   },
@@ -508,7 +4172,8 @@
    "last_close": 7660.0,
    "target_price": 8400,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 8.9
   },
@@ -572,7 +4237,8 @@
    "last_close": 9480.0,
    "target_price": 11062,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 2.3
   },
@@ -587,7 +4253,12 @@
    "last_close": 2255.0,
    "target_price": 2676,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "owner_pick",
+    "researcher_theme_list",
+    "rise_settle_reignite",
+    "w21_cross20",
+    "w21_cross21"
    ],
    "result_pct": 0.6
   },
@@ -696,7 +4367,8 @@
    "last_close": 23550.0,
    "target_price": 29460,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -4.6
   },
@@ -711,7 +4383,8 @@
    "last_close": 10400.0,
    "target_price": 13116,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -5.3
   },
@@ -726,7 +4399,8 @@
    "last_close": 23800.0,
    "target_price": 30060,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -5.5
   },
@@ -851,7 +4525,8 @@
    "last_close": 1802.0,
    "target_price": 1650,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 19.5
   },
@@ -883,7 +4558,8 @@
    "rules": [
     "breakout_conf",
     "breakout_small_calm",
-    "breakout_small_near"
+    "breakout_small_near",
+    "rise_settle_reignite"
    ],
    "result_pct": 6.3
   },
@@ -898,7 +4574,8 @@
    "last_close": 1325.0,
    "target_price": 1548,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 2.2
   },
@@ -945,7 +4622,8 @@
    "last_close": 17900.0,
    "target_price": 21450,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -0.4
   },
@@ -1020,7 +4698,8 @@
    "last_close": 2295.0,
    "target_price": 2864,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -4.4
   },
@@ -1052,7 +4731,8 @@
    "rules": [
     "breakout_conf",
     "breakout_small_calm",
-    "breakout_small_near"
+    "breakout_small_near",
+    "rise_settle_reignite"
    ],
    "result_pct": -4.7
   },
@@ -1084,7 +4764,8 @@
    "target_price": 3720,
    "rules": [
     "breakout_small_calm",
-    "breakout_small_near"
+    "breakout_small_near",
+    "quiet_after_rise"
    ],
    "result_pct": -5.3
   },
@@ -1130,7 +4811,8 @@
    "last_close": 3970.0,
    "target_price": 5148,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -8.0
   },
@@ -1145,7 +4827,8 @@
    "last_close": 5400.0,
    "target_price": 7062,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -8.7
   },
@@ -1160,7 +4843,8 @@
    "last_close": 1806.0,
    "target_price": 2378,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -9.4
   },
@@ -1175,7 +4859,8 @@
    "last_close": 1309.0,
    "target_price": 1728,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -9.6
   },
@@ -1190,7 +4875,8 @@
    "last_close": 6290.0,
    "target_price": 8580,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -12.5
   },
@@ -1235,7 +4921,9 @@
    "last_close": 7550.0,
    "target_price": 7440,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "w21_cross20",
+    "w21_cross21"
    ],
    "result_pct": 19.5
   },
@@ -1250,7 +4938,8 @@
    "last_close": 3230.0,
    "target_price": 3696,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 4.4
   },
@@ -1310,7 +4999,9 @@
    "last_close": 5070.0,
    "target_price": 6164,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "w21_cross20",
+    "w21_cross21"
    ],
    "result_pct": -1.8
   },
@@ -1340,7 +5031,8 @@
    "last_close": 4905.0,
    "target_price": 6132,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -4.5
   },
@@ -1370,7 +5062,8 @@
    "last_close": 2925.0,
    "target_price": 3742,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -6.7
   },
@@ -1400,7 +5093,9 @@
    "last_close": 16750.0,
    "target_price": 22056,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "w21_cross20",
+    "w21_cross21"
    ],
    "result_pct": -9.4
   },
@@ -1430,7 +5125,8 @@
    "last_close": 5410.0,
    "target_price": 7313,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": -11.7
   },
@@ -1550,7 +5246,8 @@
    "last_close": 23800.0,
    "target_price": 23712,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 19.5
   },
@@ -1565,7 +5262,8 @@
    "last_close": 31750.0,
    "target_price": 34518,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 19.5
   },
@@ -1580,7 +5278,8 @@
    "last_close": 1380.0,
    "target_price": 1497,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "rise_settle_reignite"
    ],
    "result_pct": 10.1
   },
@@ -1730,7 +5429,8 @@
    "last_close": 2810.0,
    "target_price": 3798,
    "rules": [
-    "breakout_conf"
+    "breakout_conf",
+    "researcher_theme_list"
    ],
    "result_pct": -11.7
   },
@@ -1824,6 +5524,8 @@
    "last_close": 15320.0,
    "target_price": 14388,
    "rules": [
+    "owner_reject",
+    "researcher_theme_list",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -1841,6 +5543,7 @@
    "target_price": 3846,
    "rules": [
     "breakout_conf",
+    "rise_settle_reignite",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -2109,6 +5812,7 @@
    "last_close": 26150.0,
    "target_price": 28800,
    "rules": [
+    "quiet_after_rise",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -2203,7 +5907,8 @@
    "last_close": 1928.0,
    "target_price": 2194,
    "rules": [
-    "w21_cross20"
+    "w21_cross20",
+    "w21_cross21"
    ],
    "result_pct": 5.0
   },
@@ -2218,6 +5923,7 @@
    "last_close": 20900.0,
    "target_price": 23784,
    "rules": [
+    "w21_cross20",
     "w21_cross21"
    ],
    "result_pct": 4.9
@@ -2281,6 +5987,7 @@
    "last_close": 2425.0,
    "target_price": 2802,
    "rules": [
+    "w21_cross20",
     "w21_cross21"
    ],
    "result_pct": 3.4
@@ -2423,6 +6130,7 @@
    "last_close": 4780.0,
    "target_price": 5628,
    "rules": [
+    "quiet_after_rise",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -2596,6 +6304,7 @@
    "last_close": 4980.0,
    "target_price": 5988,
    "rules": [
+    "w21_cross20",
     "w21_cross21"
    ],
    "result_pct": -0.7
@@ -2611,7 +6320,9 @@
    "last_close": 7750.0,
    "target_price": 9324,
    "rules": [
-    "w21_cross20"
+    "quiet_after_rise",
+    "w21_cross20",
+    "w21_cross21"
    ],
    "result_pct": -0.8
   },
@@ -2672,6 +6383,7 @@
    "last_close": 7180.0,
    "target_price": 8712,
    "rules": [
+    "quiet_after_rise",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -2703,6 +6415,7 @@
    "last_close": 7260.0,
    "target_price": 8940,
    "rules": [
+    "quiet_after_rise",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -2751,6 +6464,7 @@
    "last_close": 7620.0,
    "target_price": 9396,
    "rules": [
+    "quiet_after_rise",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -2814,6 +6528,7 @@
    "last_close": 6120.0,
    "target_price": 7620,
    "rules": [
+    "quiet_after_rise",
     "w21_cross20",
     "w21_cross21"
    ],
@@ -3195,5 +6910,39 @@
    "result_pct": -24.3
   }
  ],
+ "exit_compare": {
+  "hw520": {
+   "house_20_10_30": {
+    "n": 0,
+    "closed": 0,
+    "mean_pct": null,
+    "win_rate": null,
+    "detail": []
+   },
+   "alt_5_15_30": {
+    "n": 0,
+    "closed": 0,
+    "mean_pct": null,
+    "win_rate": null,
+    "detail": []
+   }
+  },
+  "minervini_breakout": {
+   "house_20_10_30": {
+    "n": 0,
+    "closed": 0,
+    "mean_pct": null,
+    "win_rate": null,
+    "detail": []
+   },
+   "alt_5_15_30": {
+    "n": 0,
+    "closed": 0,
+    "mean_pct": null,
+    "win_rate": null,
+    "detail": []
+   }
+  }
+ },
  "warning": "Mark-to-market, raw prices, weekly stop not applied, entries only since 2026-12; early weeks favour winners. Not proof."
 }

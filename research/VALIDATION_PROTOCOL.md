@@ -742,3 +742,4 @@ Result (2026-12-22, run 50963826840): ALL 3 FAIL both standards (win >= 60% held
 - TT_BO chose +10% / -15% / 30: win 63% | 64%, net +0.8% | +0.2% (p .29). W21 chose +7% / none / 30: win 65% | 64%, net +0.1% | -1.1%.
 - Win 70-80% is reachable (+5% target, wide or no stop) but mean net ~0: average gain +6%, average loss -16..-23%, worst -80%+.
 - Days to +20% (house exits, hits only): HW520 median 6 sessions, ~46% within 5 sessions, ~8% in sessions 21-30.
+2026-12-22: owner "응" — forward_mark.exit_compare reports, for hw520 and minervini_breakout entries, house exits (+20/-10/30) vs +5/-15/30 side by side. Comparison only; house exits unchanged.

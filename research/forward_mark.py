@@ -23,6 +23,46 @@ def mark(entry,bars):
 def hit_date(entry,bars):
     return next((b["date"] for b in bars if b["high"]>=entry*1.20),None)
 
+def exit_path(entry,bars,target,stop,hold):
+    """House-style exits on daily bars from the entry day (bought at its open): a weekly close <= entry*(1-stop) sells at
+    the next open; +target sells at the target (or the open if it gaps over); after `hold` sessions sell at the close.
+    bars need open/high/low/close/week_last. Returns (result, closed, reason); open trades are marked to the last close."""
+    if not bars:return None
+    tp=entry*(1+target)/(1-COST);net=lambda p:p/entry*(1-COST)-1
+    pending=bars[0]["week_last"] and bars[0]["close"]<=entry*(1-stop)
+    for j,b in enumerate(bars[1:hold+1],1):
+        if pending:return (net(b["open"]),True,"target" if b["open"]>=tp else "stop")
+        if b["open"]>=tp:return (net(b["open"]),True,"target")
+        if b["high"]>=tp:return (net(tp),True,"target")
+        if j==hold:return (net(b["close"]),True,"time")
+        pending=b["week_last"] and b["close"]<=entry*(1-stop)
+    return (net(bars[-1]["close"]),False,"open")
+
+# Owner 2026-12-22 "응": compare the house exits with +5% / weekly -15% / 30 (debated after exploratory_win60) on the same
+# HW520 and Minervini-breakout entries. Comparison only; the house exits stay the rule.
+EXITS={"house_20_10_30":(.20,.10,30),"alt_5_15_30":(.05,.15,30)};EXIT_RULES=("hw520","minervini_breakout")
+
+def exit_compare(log,by):
+    out={}
+    for rule in EXIT_RULES:
+        seen={}
+        for e in log.values():
+            if e["rule"]!=rule or not e.get("entry") or not e.get("entry_date"):continue
+            if e["code"] in seen and seen[e["code"]]["entry_date"]<=e["entry_date"]:continue
+            bars=[b for b in by.get(e["code"],[]) if b["date"]>=e["entry_date"]]
+            if bars:seen[e["code"]]=dict(e,bars=bars)
+        res={}
+        for k,(t,st,h) in EXITS.items():
+            v=[]
+            for e in seen.values():
+                r=exit_path(e["entry"],e["bars"],t,st,h)
+                v.append(dict(name=e["name"],entry_date=e["entry_date"],result_pct=round(r[0]*100,1),closed=r[1],reason=r[2]))
+            rs=[x["result_pct"] for x in v]
+            res[k]=dict(n=len(v),closed=sum(x["closed"] for x in v),mean_pct=round(mean(rs),2) if rs else None,
+                win_rate=round(sum(x>0 for x in rs)/len(rs)*100,1) if rs else None,detail=sorted(v,key=lambda x:x["entry_date"],reverse=True))
+        out[rule]=res
+    return out
+
 def summarize(xs):
     if not xs:return dict(n=0)
     r=[x["result"] for x in xs]
@@ -40,8 +80,11 @@ def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=10)
     by=defaultdict(list)
     for x in rows:
-        by[x["code"]].append(dict(date=str(x["date"]),high=float(x["high"]),close=float(x["close"])))
-    for s in by.values():s.sort(key=lambda x:x["date"])
+        by[x["code"]].append(dict(date=str(x["date"]),open=float(x["open"]),high=float(x["high"]),low=float(x["low"]),close=float(x["close"])))
+    cal=sorted(calendar);last_of_week={str(d) for i,d in enumerate(cal) if i+1==len(cal) or cal[i+1].isocalendar()[:2]!=d.isocalendar()[:2]}
+    for s in by.values():
+        s.sort(key=lambda x:x["date"])
+        for b in s:b["week_last"]=b["date"] in last_of_week
     groups=defaultdict(dict);detail={}
     for e in log.values():
         if not e.get("entry") or not e.get("entry_date"):continue
@@ -64,7 +107,7 @@ def main():
         groups={t:summarize(list(v.values())) for t,v in sorted(groups.items())},all_stocks=summarize(list(allx.values())),
         shown_detail=sorted([dict(x,result_pct=round(x["result"]*100,1)) for x in groups["shown"].values()],key=lambda x:-x["result"]),
         owner_detail={t:sorted([dict(x,result_pct=round(x["result"]*100,1)) for x in groups[t].values()],key=lambda x:-x["result"]) for t in ("owner_pick","owner_reject")},
-        stock_detail=stock_table(detail),
+        stock_detail=stock_table(detail),exit_compare=exit_compare(log,by),
         warning="Mark-to-market, raw prices, weekly stop not applied, entries only since 2026-12; early weeks favour winners. Not proof.")
     Path("research/status/forward_mark.json").write_text(json.dumps(out,ensure_ascii=False,indent=1,default=str)+"\n")
     print(json.dumps(out["groups"],ensure_ascii=False));print(out["all_stocks"])

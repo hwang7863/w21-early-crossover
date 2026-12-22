@@ -15,6 +15,7 @@ from .exploratory_breakout import simulate,COST
 def mark(s,calendar,entry_date):
     """Return (entry, latest close, result %, +20% date, exit) from the next-open entry, using the house exits."""
     pos={d:i for i,d in enumerate(calendar)}
+    s=[dict(x,open=float(x["open"]),high=float(x["high"]),low=float(x["low"]),close=float(x["close"])) for x in s]
     k=next((i for i,x in enumerate(s) if x["date"]>=entry_date),None)
     if k is None:return None
     e=float(s[k]["open"]);o=simulate(s,k,e,("weekly",.10),pos,calendar)

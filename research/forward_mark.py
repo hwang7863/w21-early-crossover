@@ -20,11 +20,20 @@ def mark(entry,bars):
     hi=max(b["high"] for b in bars);hit=hi>=entry*1.20
     return (.20-COST if hit else bars[-1]["close"]/entry-1-COST),hit,hi/entry-1
 
+def hit_date(entry,bars):
+    return next((b["date"] for b in bars if b["high"]>=entry*1.20),None)
+
 def summarize(xs):
     if not xs:return dict(n=0)
     r=[x["result"] for x in xs]
     return dict(n=len(xs),mean_pct=round(mean(r)*100,2),median_pct=round(median(r)*100,2),win_rate=round(sum(v>0 for v in r)/len(r)*100,1),
         hit20=sum(x["hit20"] for x in xs),worst=min(xs,key=lambda x:x["result"])["name"],worst_pct=round(min(r)*100,1))
+
+def stock_table(detail):
+    """One line per stock (earliest entry), newest entries first: the owner's per-stock report card."""
+    out=[dict(x,rules=sorted(x["rules"]),result_pct=round(x["result"]*100,1)) for x in detail.values()]
+    for x in out:x.pop("result",None)
+    return sorted(out,key=lambda x:(x["entry_date"],x["result_pct"]),reverse=True)
 
 def main():
     log=json.loads(Path("research/status/forward_log.json").read_text())["entries"]
@@ -33,12 +42,16 @@ def main():
     for x in rows:
         by[x["code"]].append(dict(date=str(x["date"]),high=float(x["high"]),close=float(x["close"])))
     for s in by.values():s.sort(key=lambda x:x["date"])
-    groups=defaultdict(dict)
+    groups=defaultdict(dict);detail={}
     for e in log.values():
         if not e.get("entry") or not e.get("entry_date"):continue
         m=mark(e["entry"],[b for b in by.get(e["code"],[]) if b["date"]>=e["entry_date"]])
         if not m:continue
-        x=dict(name=e["name"],code=e["code"],entry_date=e["entry_date"],entry=e["entry"],result=m[0],hit20=m[1],max_up_pct=round(m[2]*100,1))
+        bars=[b for b in by.get(e["code"],[]) if b["date"]>=e["entry_date"]]
+        x=dict(name=e["name"],code=e["code"],entry_date=e["entry_date"],entry=e["entry"],result=m[0],hit20=m[1],max_up_pct=round(m[2]*100,1),
+            hit20_date=hit_date(e["entry"],bars),last_close=bars[-1]["close"],target_price=round(e["entry"]*1.20))
+        detail.setdefault(e["code"],dict(x,rules=set()))["rules"].add(e["rule"])
+        if x["entry_date"]<detail[e["code"]]["entry_date"]:detail[e["code"]].update(x)
         tags=[e["rule"]]+(["shown"] if e["rule"] in SHOWN else [])
         for t in tags:
             old=groups[t].get(e["code"])
@@ -51,6 +64,7 @@ def main():
         groups={t:summarize(list(v.values())) for t,v in sorted(groups.items())},all_stocks=summarize(list(allx.values())),
         shown_detail=sorted([dict(x,result_pct=round(x["result"]*100,1)) for x in groups["shown"].values()],key=lambda x:-x["result"]),
         owner_detail={t:sorted([dict(x,result_pct=round(x["result"]*100,1)) for x in groups[t].values()],key=lambda x:-x["result"]) for t in ("owner_pick","owner_reject")},
+        stock_detail=stock_table(detail),
         warning="Mark-to-market, raw prices, weekly stop not applied, entries only since 2026-12; early weeks favour winners. Not proof.")
     Path("research/status/forward_mark.json").write_text(json.dumps(out,ensure_ascii=False,indent=1,default=str)+"\n")
     print(json.dumps(out["groups"],ensure_ascii=False));print(out["all_stocks"])

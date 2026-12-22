@@ -730,3 +730,10 @@ Result (2026-12-22, run 50954318467), 2022-26 (2020-22 similar): HW520 n 512 —
 deepest low while held median -13.1% (all -11.0%); only 11% of stopped trades later reached +20% (all 6%). TT_BO similar; W21 alone
 net -1.2%, stop 43%. Reading: HW520 swings wider both ways (bigger, more frequent wins and deeper losses); the stop is rarely wrong.
 2026-12-22: owner "hw520은 내가널 만들기시작한날부터해" — research/hw520_backfill.py re-runs HW520 on weeks 2026-12-11 and 2026-12-18 as a separate 소급 기록 (named after those weeks), not merged into the official log/scorecard.
+
+## 2026-12-22 — 승률 60% 찾기 (pre-registered, exploratory; research only, house exits unchanged)
+Owner: "승리할 확률이 60-70프로는 되야 너가 추천하는걸 믿고 내가투자할수있지", then "웅 시험해".
+Exit grid on the same entries: target +5/7/10/15/20%, weekly-close stop -5/7/10/15% or none (next open), hold 10/20/30 sessions; win = net > 0.
+Groups HW520, TT_BO, W21. Choose on 2020-22 only: among combos with win >= 60% (n >= 100), highest mean net; test once on 2022-26.
+PASS: win >= 60% and mean net > 0 both periods; 2022-26 block-bootstrap P(mean <= 0) < 0.0167 (연구 기준) / <= 0.019 (사장님 기준).
+Module research/exploratory_win60.py. Result: (pending)

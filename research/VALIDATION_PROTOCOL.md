@@ -694,7 +694,12 @@ Start TT_BO. ADD: W21 (5w>20w, crossed within 4 weeks), EARN, LEADER, THEME (pee
 VOL3 (turnover >= 3x), QUIET (peak 3+ weeks old). REMOVE: noRS, noHIGH, noVOL, noSTACK.
 Selection on 2020-22 only: greedy <= 3 steps, best mean excess with n >= 300, kept only if +0.2%p. Frozen rule tested once on 2022-26.
 Pass: net > 0 and excess > 0 both periods, 2022-26 p < 0.01, 2022-26 excess above TT_BO's. Singles in 2022-26: reading only.
-Module: research/exploratory_owner_mix.py. Result: (pending)
+Module: research/exploratory_owner_mix.py.
+Result (2026-12-22, run 50939004745, re-run after a transient D1 401): frozen = TT_BO + W21 (step 1 W21 +1.20%p excess; step 2 best noHIGH +1.04%p < +0.2%p gain, not kept).
+- TT_BO+W21: 2020-22 n 371, +1.72% / +1.20%p (p .084); 2022-26 n 501, +1.00% / +1.26%p (p .063), hit20 42%; beats TT_BO's 2022-26 excess (+0.91%p).
+- 연구 기준 (p < .01): FAIL. 사장님 기준 (p <= .019): FAIL — only the luck check fails (small n).
+- Singles, 2020-22 | 2022-26 excess (2022-26 reading only): EARN +0.20 | +1.29; LEADER -0.38 | +1.27; THEME +0.38 | +1.83; GIVEBACK +0.01 | +0.58;
+  VOL3 -0.16 | +1.51; QUIET -0.12 | +0.66; noRS +0.25 | +0.88; noHIGH +0.10 | +0.94; noVOL +0.06 | +1.17; noSTACK +0.05 | +0.94.
 
 ## 2026-12-22 — 사장님 판정 기준 (owner standard, set AFTER seeing results)
 Owner, asked about raising the chance-of-luck limit to 3%: "그래 1.5에서 1.9프로로 고정". Read as: owner standard p <= 0.019 (1.9%).

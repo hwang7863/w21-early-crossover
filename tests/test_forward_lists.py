@@ -29,8 +29,8 @@ class T(unittest.TestCase):
         daily=lambda c0:[dict(date=d,open=c0,high=c0,low=c0,close=c0*(1+.001*(k%3)),turnover=5e9,listed_shares=1e8) for k,d in enumerate(days)]
         b={"KOSPI:A0":bars(2),"KOSPI:B0":bars(.1)}
         by={"KOSPI:A0":daily(5000),"KOSPI:B0":daily(5000)}
-        s=f.minervini_signals(b,by,{"KOSPI:A0":"가","KOSPI:B0":"나"},lw,lambda w:{})
+        s=f.minervini_signals(b,by,{"KOSPI:A0":"가","KOSPI:B0":"나"},lw,lambda c,w:{})
         self.assertEqual([x["name"] for x in s if x["rule"]=="minervini_breakout"],["가"])
         self.assertEqual([x["rule"] for x in s],["minervini_breakout"]+(["hw520"] if s[0]["w21_cross4"] else []))
-        self.assertEqual(f.minervini_signals(b,by,{},date(2026,12,18),lambda w:{}),[])
+        self.assertEqual(f.minervini_signals(b,by,{},date(2026,12,18),lambda c,w:{}),[])
 if __name__=="__main__":unittest.main()

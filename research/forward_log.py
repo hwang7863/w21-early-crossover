@@ -108,7 +108,7 @@ def minervini_signals(bars,by,names,last_week,ctx):
         sh=last.get("listed_shares")
         if not match("TT_BO",f) or float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
         e=dict(code=code,name=names.get(code),signal_date=str(last_week),rs_week=round(f["rs"],1),w21_cross4=bool(f["w21"]),
-            rebreak_volume=f["rebreak_volume"],high6=f["high6"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week))
+            rebreak_volume=f["rebreak_volume"],high6=f["high6"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(code,last_week))
         out.append(dict(rule="minervini_breakout",**e))
         # HW520 (owner named it 2026-12-22 "HW520으로 하자"): Minervini breakout + 5w line crossed above the 20w line within
         # the last 4 weeks (exploratory_owner_mix frozen rule TT_BO + W21; not passed, tracked forward).
@@ -202,7 +202,9 @@ def new_signals(rows,calendar,names,membership,start=START,look=None):
         if not f or f["weeks_since_peak"]<QP_WEEKS or float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
         out.append(dict(rule="quiet_peak_calm",code=code,name=names.get(code),signal_date=str(last_week),volatility60=fl["vol"],
             weeks_since_peak=f["weeks_since_peak"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week)))
-    out+=minervini_signals(bars,by,names,last_week,ctx)
+    ctx_of=lambda code,w:dict(kind=info(code,w)["kind"],attention=recently_attended(attention.get(code,[]),calendar,w),
+        volume_rebound=volume_rebound(bars[code],w),**trend_at(trend,code.split(":")[0],w))
+    out+=minervini_signals(bars,by,names,last_week,ctx_of)
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
         for trig in triggers(series,first=start):

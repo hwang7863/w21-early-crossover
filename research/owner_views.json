@@ -6,9 +6,46 @@
    "data_through": "2026-12-11",
    "view_korean": "더 떨어지고 횡보장으로 갈 것 같다",
    "view": "further decline, then a sideways market",
-   "system_state_then": {"KOSPI": {"M3": false, "M5": true, "caution": "yellow"}, "KOSDAQ": {"M3": false, "M5": true, "caution": "yellow"}},
-   "score_on": ["2027-01-14", "2027-03-15"],
+   "system_state_then": {
+    "KOSPI": {
+     "M3": false,
+     "M5": true,
+     "caution": "yellow"
+    },
+    "KOSDAQ": {
+     "M3": false,
+     "M5": true,
+     "caution": "yellow"
+    }
+   },
+   "score_on": [
+    "2027-01-14",
+    "2027-03-15"
+   ],
    "scoring": "decline = index below its 2026-12-11 level at the score date; sideways = 1-month and 3-month change within +-5% after any decline; reported as matched / partly / not matched, with the numbers"
+  },
+  {
+   "recorded_on": "2026-12-22",
+   "data_through": "2026-12-21",
+   "view_korean": "내년에 집값 하락이 엄청 오고 금리를 올리면서 패닉이 올 거야. 그러면 주식도 여파가 있겠지?",
+   "view": "in 2027 a large house-price fall and rate hikes cause a panic, which also hits stocks",
+   "system_state_then": {
+    "KOSPI": {
+     "M3": false,
+     "M5": true,
+     "caution": "yellow"
+    },
+    "KOSDAQ": {
+     "M3": false,
+     "M5": true,
+     "caution": "yellow"
+    }
+   },
+   "score_on": [
+    "2027-06-30",
+    "2027-12-31"
+   ],
+   "scoring": "stock part (scored with our data): panic = KOSPI or KOSDAQ proxy index at some point before the score date at least 20% below its 2026-12-21 level; hit = also lower at the score date; reported as matched / partly (fell 10-20%) / not matched, with the numbers. House prices and interest rates are not in our data: reported as not scored by us unless a free public source is added; never guessed."
   }
  ]
 }

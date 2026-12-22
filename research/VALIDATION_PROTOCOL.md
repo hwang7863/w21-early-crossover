@@ -695,3 +695,9 @@ VOL3 (turnover >= 3x), QUIET (peak 3+ weeks old). REMOVE: noRS, noHIGH, noVOL, n
 Selection on 2020-22 only: greedy <= 3 steps, best mean excess with n >= 300, kept only if +0.2%p. Frozen rule tested once on 2022-26.
 Pass: net > 0 and excess > 0 both periods, 2022-26 p < 0.01, 2022-26 excess above TT_BO's. Singles in 2022-26: reading only.
 Module: research/exploratory_owner_mix.py. Result: (pending)
+
+## 2026-12-22 — 사장님 판정 기준 (owner standard, set AFTER seeing results)
+Owner, asked about raising the chance-of-luck limit to 3%: "그래 1.5에서 1.9프로로 고정". Read as: owner standard p <= 0.019 (1.9%).
+Two labels from now on: 연구 기준 (pre-registered alpha, unchanged) and 사장님 기준 (p <= 0.019, set after the known-algorithm results).
+- exploratory_known_algos TT_BO (2022-26 p .019, both periods net and excess > 0): 연구 기준 미통과 / 사장님 기준 통과 (사후).
+Caveat recorded: with 5 rules tested, a per-rule limit near 2% lets about 1 in 10 such batches pass one rule by luck; 2020-22 alone p .36.

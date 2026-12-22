@@ -682,4 +682,8 @@ turnover (21억 vs 10억). One-week sample: not evidence.
 Rules tested (weekly approximations of public screeners: Minervini Trend Template TT, TT + breakout TT_BO, Qullamaggie breakout QM,
 Weinstein stage-2 ST2, and the Dec-2026 winners' profile WIN26) — exact definitions in research/exploratory_known_algos.py docstring.
 Same sample/exits as discovery + owner price rule. Pass: mean net > 0 and excess > 0 in both 2020-22 and 2022-26, 2022-26 p < 0.01.
-Result: (pending)
+Result (2026-12-22, run 50934418448): ALL 5 FAIL. Mean net / excess, 2020-22 | 2022-26:
+- TT n 12,480 | 15,671: +0.33% / -0.24%p | +0.51% / +0.91%p (p .0005) — fails on 2020-22 excess.
+- TT_BO n 2,369 | 3,167: +0.62% / +0.13%p | +0.54% / +0.91%p (p .019) — closest; fails only on p (< .01 needed).
+- QM n 137 | 215: +0.47% / +0.83%p | +0.09% / -0.29%p.  ST2: -1.19% | -1.54%.
+- WIN26 n 2,528 | 3,627: +0.56% / -1.27%p | -1.77% / -0.66%p — reaches +20% more often (40% vs 26-28% base) but loses more; the Dec-2026 winners' profile does not generalize.

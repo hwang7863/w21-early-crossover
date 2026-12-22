@@ -25,6 +25,8 @@ def mark(s,calendar,entry_date):
              max_pct=round((max(x["high"] for x in s[k:])/e-1)*100,1),min_pct=round((min(x["low"] for x in s[k:])/e-1)*100,1),hit20_date=hit)
     if o["status"]=="measured":res.update(closed=True,result_pct=round(o["net"]*100,1),exit_reason=o["reason"])
     else:res.update(closed=False,result_pct=res["open_pct"])
+    a=simulate(s,k,e,("weekly",.15),pos,calendar,target=.05)   # comparison exits +5% / weekly -15% / 30 (owner 2026-12-22)
+    res["alt_5_15_30"]=dict(closed=True,result_pct=round(a["net"]*100,1),exit_reason=a["reason"]) if a["status"]=="measured" else dict(closed=False,result_pct=res["open_pct"])
     return res
 
 def main():
@@ -49,7 +51,9 @@ def main():
     summ={}
     for rule in ("hw520","minervini_breakout","hw_cross_bo"):
         v=[x for x in out if x["rule"]==rule and x.get("entry_date")]
-        summ[rule]=dict(n=len(v),mean_pct=round(sum(x["result_pct"] for x in v)/len(v),2) if v else None,hit20=sum(bool(x["hit20_date"]) for x in v))
+        summ[rule]=dict(n=len(v),mean_pct=round(sum(x["result_pct"] for x in v)/len(v),2) if v else None,hit20=sum(bool(x["hit20_date"]) for x in v),
+            alt_5_15_30_mean_pct=round(sum(x["alt_5_15_30"]["result_pct"] for x in v)/len(v),2) if v else None,
+            alt_5_15_30_wins=sum(x["alt_5_15_30"]["result_pct"]>0 for x in v))
     Path("research/status/hw520_backfill.json").write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
         data_through=str(asof),weeks=[str(w) for w in weeks],summary=summ,signals=out,
         note="소급 기록: rule named 2026-12-22 after these weeks; not part of the official forward log or scorecard."),ensure_ascii=False,indent=1,default=str)+"\n")

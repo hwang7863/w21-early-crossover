@@ -80,6 +80,34 @@ def owner_pick_signals(names):
 
 THEME_PICK=Path("research/status/owner_theme_pick.json")
 QUIET_PEAK_START="2026-12-21";QP_VOL=0.022981147348793876;QP_WEEKS=3  # exploratory_reasons frozen cuts
+MINERVINI_START="2026-12-21"   # owner 2026-12-22 "응 미너비니 돌파 기록에 넣어줘"; first signals from the week of 2026-12-25
+
+def minervini_signals(bars,by,names,last_week,ctx):
+    """exploratory_known_algos TT_BO, unchanged (closest to passing on 2026-12-22, not proven): weekly Minervini trend
+    template + close above the previous 6-week high on >= 1.5x turnover, RS >= 70 = 26-week-return percentile within that
+    week's liquid common-share universe; owner price rule. Raw (unadjusted) prices, as the rest of the live log."""
+    from .exploratory_known_algos import week_features,match
+    from .exploratory_fair import common_share,features as daily_features,LIQ
+    if str(last_week)<MINERVINI_START:return []
+    pool=[]
+    for code,b in bars.items():
+        if not b or b[-1]["week"]!=last_week or not common_share(code,names.get(code)):continue
+        i=len(b)-1
+        if i<64 or any((b[k]["week"]-b[k-1]["week"]).days!=7 for k in range(i-63,i+1)):continue
+        s=sorted((x for x in by[code] if x["date"]<=last_week),key=lambda x:x["date"])
+        fl=daily_features(s,len(s))
+        if not fl or fl["turn"]<LIQ:continue
+        f=week_features(b,i)
+        if not f:continue
+        f["volatility"]=fl["vol"];pool.append((code,s[-1],f))
+    v=sorted(pool,key=lambda t:t[2]["r26"]);n=len(v);out=[]
+    for k,(code,last,f) in enumerate(v):
+        f["rs"]=100*k/(n-1) if n>1 else 50
+        sh=last.get("listed_shares")
+        if not match("TT_BO",f) or float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
+        out.append(dict(rule="minervini_breakout",code=code,name=names.get(code),signal_date=str(last_week),rs_week=round(f["rs"],1),
+            rebreak_volume=f["rebreak_volume"],high6=f["high6"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week)))
+    return out
 
 def owner_reject_signals(names):
     """Stocks the owner turned down (owner_picks.json rejections), logged like picks: entry next session's open after the
@@ -168,6 +196,7 @@ def new_signals(rows,calendar,names,membership,start=START,look=None):
         if not f or f["weeks_since_peak"]<QP_WEEKS or float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
         out.append(dict(rule="quiet_peak_calm",code=code,name=names.get(code),signal_date=str(last_week),volatility60=fl["vol"],
             weeks_since_peak=f["weeks_since_peak"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week)))
+    out+=minervini_signals(bars,by,names,last_week,ctx)
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
         for trig in triggers(series,first=start):

@@ -16,4 +16,20 @@ class T(unittest.TestCase):
             try:s=f.owner_reject_signals({"KOSPI:1":"가"})
             finally:f.OWNER_PICKS=old
         self.assertEqual((s[0]["rule"],s[0]["code"],s[0]["signal_date"]),("owner_reject","KOSPI:1","2026-12-19"))
+    def test_minervini(self):
+        from datetime import date,timedelta
+        lw=date(2026,12,25);weeks=[lw-timedelta(days=7*(70-k)) for k in range(71)]
+        def bars(up):
+            out=[]
+            for k,w in enumerate(weeks):
+                c=(100+k*up) if k<70 else (100+69*up)*1.08
+                out.append(dict(week=w,open=c,high=c*1.01,low=c*.99,close=c,turnover=1e10*(3 if k==70 else 1)))
+            return out
+        days=[lw-timedelta(days=k) for k in range(80,-1,-1)]
+        daily=lambda c0:[dict(date=d,open=c0,high=c0,low=c0,close=c0*(1+.001*(k%3)),turnover=5e9,listed_shares=1e8) for k,d in enumerate(days)]
+        b={"KOSPI:A0":bars(2),"KOSPI:B0":bars(.1)}
+        by={"KOSPI:A0":daily(5000),"KOSPI:B0":daily(5000)}
+        s=f.minervini_signals(b,by,{"KOSPI:A0":"가","KOSPI:B0":"나"},lw,lambda w:{})
+        self.assertEqual([x["name"] for x in s],["가"]);self.assertEqual(s[0]["rule"],"minervini_breakout")
+        self.assertEqual(f.minervini_signals(b,by,{},date(2026,12,18),lambda w:{}),[])
 if __name__=="__main__":unittest.main()

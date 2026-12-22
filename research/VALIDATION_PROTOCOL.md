@@ -725,3 +725,4 @@ Result (2026-12-22, run 50944858989): ALL 4 FAIL both standards. Net / excess, 2
 Owner: "응 HW520 떨어질때 얼마나 떨어지는지 재봐". Module research/exploratory_hw520_downside.py: per group (all, W21, XA_BO, TT_BO, HW520),
 loss rate, stop rate, mean loss, net 10/5/1% worst, worst trade, deepest low while held, and share of weekly stops that later reached +20%.
 Same sample/exits/price rule. Result: (pending)
+2026-12-22: owner "hw520은 내가널 만들기시작한날부터해" — research/hw520_backfill.py re-runs HW520 on weeks 2026-12-11 and 2026-12-18 as a separate 소급 기록 (named after those weeks), not merged into the official log/scorecard.

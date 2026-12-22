@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-22T02:37:59.842208+00:00",
+ "checked_at_utc": "2026-12-22T04:02:03.958982+00:00",
  "data_through": "2026-12-21",
  "weeks": [
   "2026-12-11",
@@ -9,17 +9,23 @@
   "hw520": {
    "n": 3,
    "mean_pct": 1.2,
-   "hit20": 0
+   "hit20": 0,
+   "alt_5_15_30_mean_pct": 1.33,
+   "alt_5_15_30_wins": 1
   },
   "minervini_breakout": {
    "n": 11,
    "mean_pct": 0.15,
-   "hit20": 1
+   "hit20": 1,
+   "alt_5_15_30_mean_pct": 2.83,
+   "alt_5_15_30_wins": 5
   },
   "hw_cross_bo": {
    "n": 4,
    "mean_pct": -5.88,
-   "hit20": 0
+   "hit20": 0,
+   "alt_5_15_30_mean_pct": 0.83,
+   "alt_5_15_30_wins": 2
   }
  },
  "signals": [
@@ -39,7 +45,11 @@
    "min_pct": -8.9,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -7.6
+   "result_pct": -7.6,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -7.6
+   }
   },
   {
    "rule": "hw_cross_bo",
@@ -57,7 +67,12 @@
    "min_pct": -5.9,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -5.0
+   "result_pct": -5.0,
+   "alt_5_15_30": {
+    "closed": true,
+    "result_pct": 6.0,
+    "exit_reason": "target_gap"
+   }
   },
   {
    "rule": "hw_cross_bo",
@@ -75,7 +90,12 @@
    "min_pct": -11.4,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -8.4
+   "result_pct": -8.4,
+   "alt_5_15_30": {
+    "closed": true,
+    "result_pct": 7.4,
+    "exit_reason": "target_gap"
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -95,7 +115,12 @@
    "min_pct": -6.2,
    "hit20_date": null,
    "closed": false,
-   "result_pct": 5.9
+   "result_pct": 5.9,
+   "alt_5_15_30": {
+    "closed": true,
+    "result_pct": 6.3,
+    "exit_reason": "target_gap"
+   }
   },
   {
    "rule": "hw520",
@@ -115,7 +140,12 @@
    "min_pct": -6.2,
    "hit20_date": null,
    "closed": false,
-   "result_pct": 5.9
+   "result_pct": 5.9,
+   "alt_5_15_30": {
+    "closed": true,
+    "result_pct": 6.3,
+    "exit_reason": "target_gap"
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -135,7 +165,12 @@
    "min_pct": -7.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -6.5
+   "result_pct": -6.5,
+   "alt_5_15_30": {
+    "closed": true,
+    "result_pct": 5.0,
+    "exit_reason": "target"
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -156,7 +191,12 @@
    "hit20_date": "2026-12-14",
    "closed": true,
    "result_pct": 22.9,
-   "exit_reason": "target_gap"
+   "exit_reason": "target_gap",
+   "alt_5_15_30": {
+    "closed": true,
+    "result_pct": 22.9,
+    "exit_reason": "target_gap"
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -176,7 +216,12 @@
    "min_pct": -16.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -11.1
+   "result_pct": -11.1,
+   "alt_5_15_30": {
+    "closed": true,
+    "result_pct": 6.5,
+    "exit_reason": "target_gap"
+   }
   },
   {
    "rule": "hw_cross_bo",
@@ -194,7 +239,11 @@
    "min_pct": -4.6,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -2.5
+   "result_pct": -2.5,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -2.5
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -214,7 +263,11 @@
    "min_pct": -5.4,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -5.3
+   "result_pct": -5.3,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -5.3
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -234,7 +287,11 @@
    "min_pct": -1.7,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -1.8
+   "result_pct": -1.8,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -1.8
+   }
   },
   {
    "rule": "hw520",
@@ -254,7 +311,11 @@
    "min_pct": -1.7,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -1.8
+   "result_pct": -1.8,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -1.8
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -274,7 +335,11 @@
    "min_pct": -6.3,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -2.1
+   "result_pct": -2.1,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -2.1
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -294,7 +359,11 @@
    "min_pct": -4.3,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -3.8
+   "result_pct": -3.8,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -3.8
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -314,7 +383,11 @@
    "min_pct": 0.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -0.5
+   "result_pct": -0.5,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -0.5
+   }
   },
   {
    "rule": "hw520",
@@ -334,7 +407,11 @@
    "min_pct": 0.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -0.5
+   "result_pct": -0.5,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -0.5
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -354,7 +431,11 @@
    "min_pct": 0.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": 12.6
+   "result_pct": 12.6,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": 12.6
+   }
   },
   {
    "rule": "minervini_breakout",
@@ -374,7 +455,11 @@
    "min_pct": -9.3,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -8.7
+   "result_pct": -8.7,
+   "alt_5_15_30": {
+    "closed": false,
+    "result_pct": -8.7
+   }
   }
  ],
  "note": "소급 기록: rule named 2026-12-22 after these weeks; not part of the official forward log or scorecard."

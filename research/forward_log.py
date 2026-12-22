@@ -89,6 +89,7 @@ def minervini_signals(bars,by,names,last_week,ctx):
     week's liquid common-share universe; owner price rule. Raw (unadjusted) prices, as the rest of the live log."""
     from .exploratory_known_algos import match
     from .exploratory_owner_mix import week_features
+    from .exploratory_hw_cross import week_features as cross_features,match as cross_match
     from .exploratory_fair import common_share,features as daily_features,LIQ
     if str(last_week)<MINERVINI_START:return []
     pool=[]
@@ -101,12 +102,19 @@ def minervini_signals(bars,by,names,last_week,ctx):
         if not fl or fl["turn"]<LIQ:continue
         f=week_features(b,i)
         if not f:continue
-        f["volatility"]=fl["vol"];pool.append((code,s[-1],f))
+        f["volatility"]=fl["vol"];x=cross_features(b,i);f["xa"]=x.get("xa") if x else None
+        pool.append((code,s[-1],f))
     v=sorted(pool,key=lambda t:t[2]["r26"]);n=len(v);out=[]
     for k,(code,last,f) in enumerate(v):
         f["rs"]=100*k/(n-1) if n>1 else 50
         sh=last.get("listed_shares")
-        if not match("TT_BO",f) or float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
+        if float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
+        if cross_match("XA_BO",f):
+            # Owner 2026-12-22 "응 비교용으로 기록에 넣어줘": exploratory_hw_cross XA_BO (5w through max(10w,20w,120w) this week +
+            # 6-week-high breakout on >= 1.5x turnover). Failed both standards; logged for comparison with HW520.
+            out.append(dict(rule="hw_cross_bo",code=code,name=names.get(code),signal_date=str(last_week),rebreak_volume=f["rebreak_volume"],
+                high6=f["high6"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(code,last_week)))
+        if not match("TT_BO",f):continue
         e=dict(code=code,name=names.get(code),signal_date=str(last_week),rs_week=round(f["rs"],1),w21_cross4=bool(f["w21"]),
             rebreak_volume=f["rebreak_volume"],high6=f["high6"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(code,last_week))
         out.append(dict(rule="minervini_breakout",**e))
@@ -242,7 +250,7 @@ def update_outcome(e,series,calendar,pos):
 
 def main():
     log=json.loads(PATH.read_text()) if PATH.exists() else dict(started=START,definitions_frozen="2026-12-11",entries={})
-    rows,calendar,names,asof,counts,quality=load_recent(weeks=80)
+    rows,calendar,names,asof,counts,quality=load_recent(weeks=130)   # 130: the hw_cross_bo rule needs a 120-week average
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
     membership=json.loads(Path("research/status/industry_mapping.json").read_text())["membership"]

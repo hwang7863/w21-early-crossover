@@ -1,6 +1,6 @@
 {
- "checked_at_utc": "2026-12-21T21:10:55.360250+00:00",
- "data_through": "2026-12-18",
+ "checked_at_utc": "2026-12-22T00:38:37.646162+00:00",
+ "data_through": "2026-12-21",
  "holdings": [],
  "candidates_this_week": [
   {
@@ -18,27 +18,27 @@
  ],
  "market_now": {
   "KOSDAQ": {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "M3": false,
    "M5": true,
    "caution": true
   },
   "KOSPI": {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "M3": false,
    "M5": true,
    "caution": true
   }
  },
  "freshness": {
-  "data_through": "2026-12-18",
-  "missing_weekdays": 1,
-  "ok": false
+  "data_through": "2026-12-21",
+  "missing_weekdays": 0,
+  "ok": true
  },
  "scorecard": {
   "rule": "uptrend_rebreak",
   "policy": "t20_w10",
-  "closed": 0,
+  "closed": 1,
   "minimum": 30
  },
  "warning": "Decision support from the owner's unproven rules; raw prices through the last close; no orders are placed."

@@ -720,3 +720,8 @@ Result (2026-12-22, run 50944858989): ALL 4 FAIL both standards. Net / excess, 2
 - XA_BO n 459 | 1,121: -1.96% / +0.49%p | +0.37% / +1.08%p (p .016, hit20 37%) — fails on 2020-22 net < 0 (that window's base -2.3%).
 - XA_UP: -2.91% | -0.51%. The exact cross week is weaker than HW520 (TT_BO + 5w/20w cross within 4 weeks: +1.72% | +1.00%).
 2026-12-22: owner "응 비교용으로 기록에 넣어줘" — forward-log rule hw_cross_bo = exploratory_hw_cross XA_BO, unchanged, from the week of 2026-12-25 (comparison with HW520; failed both standards). forward_log now loads 130 weeks.
+
+## 2026-12-22 — HW520 하락 폭 (descriptive, no pass/fail)
+Owner: "응 HW520 떨어질때 얼마나 떨어지는지 재봐". Module research/exploratory_hw520_downside.py: per group (all, W21, XA_BO, TT_BO, HW520),
+loss rate, stop rate, mean loss, net 10/5/1% worst, worst trade, deepest low while held, and share of weekly stops that later reached +20%.
+Same sample/exits/price rule. Result: (pending)

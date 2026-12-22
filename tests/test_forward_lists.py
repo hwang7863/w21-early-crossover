@@ -30,6 +30,7 @@ class T(unittest.TestCase):
         b={"KOSPI:A0":bars(2),"KOSPI:B0":bars(.1)}
         by={"KOSPI:A0":daily(5000),"KOSPI:B0":daily(5000)}
         s=f.minervini_signals(b,by,{"KOSPI:A0":"가","KOSPI:B0":"나"},lw,lambda w:{})
-        self.assertEqual([x["name"] for x in s],["가"]);self.assertEqual(s[0]["rule"],"minervini_breakout")
+        self.assertEqual([x["name"] for x in s if x["rule"]=="minervini_breakout"],["가"])
+        self.assertEqual([x["rule"] for x in s],["minervini_breakout"]+(["hw520"] if s[0]["w21_cross4"] else []))
         self.assertEqual(f.minervini_signals(b,by,{},date(2026,12,18),lambda w:{}),[])
 if __name__=="__main__":unittest.main()

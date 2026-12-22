@@ -706,3 +706,5 @@ Owner, asked about raising the chance-of-luck limit to 3%: "그래 1.5에서 1.9
 Two labels from now on: 연구 기준 (pre-registered alpha, unchanged) and 사장님 기준 (p <= 0.019, set after the known-algorithm results).
 - exploratory_known_algos TT_BO (2022-26 p .019, both periods net and excess > 0): 연구 기준 미통과 / 사장님 기준 통과 (사후).
 Caveat recorded: with 5 rules tested, a per-rule limit near 2% lets about 1 in 10 such batches pass one rule by luck; 2020-22 alone p .36.
+
+2026-12-22: owner named TT_BO + W21 "HW520" ("HW520으로 하자"). Forward-log rule hw520 (subset of minervini_breakout) from the week of 2026-12-25; definition unchanged.

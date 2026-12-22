@@ -83,10 +83,12 @@ QUIET_PEAK_START="2026-12-21";QP_VOL=0.022981147348793876;QP_WEEKS=3  # explorat
 MINERVINI_START="2026-12-21"   # owner 2026-12-22 "응 미너비니 돌파 기록에 넣어줘"; first signals from the week of 2026-12-25
 
 def minervini_signals(bars,by,names,last_week,ctx):
+    """Also emits rule 'hw520' for the subset whose 5w line crossed above the 20w line within the last 4 weeks."""
     """exploratory_known_algos TT_BO, unchanged (closest to passing on 2026-12-22, not proven): weekly Minervini trend
     template + close above the previous 6-week high on >= 1.5x turnover, RS >= 70 = 26-week-return percentile within that
     week's liquid common-share universe; owner price rule. Raw (unadjusted) prices, as the rest of the live log."""
-    from .exploratory_known_algos import week_features,match
+    from .exploratory_known_algos import match
+    from .exploratory_owner_mix import week_features
     from .exploratory_fair import common_share,features as daily_features,LIQ
     if str(last_week)<MINERVINI_START:return []
     pool=[]
@@ -105,8 +107,12 @@ def minervini_signals(bars,by,names,last_week,ctx):
         f["rs"]=100*k/(n-1) if n>1 else 50
         sh=last.get("listed_shares")
         if not match("TT_BO",f) or float(last["close"])<3000 or not sh or float(last["close"])*float(sh)<1e11:continue
-        out.append(dict(rule="minervini_breakout",code=code,name=names.get(code),signal_date=str(last_week),rs_week=round(f["rs"],1),
-            rebreak_volume=f["rebreak_volume"],high6=f["high6"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week)))
+        e=dict(code=code,name=names.get(code),signal_date=str(last_week),rs_week=round(f["rs"],1),w21_cross4=bool(f["w21"]),
+            rebreak_volume=f["rebreak_volume"],high6=f["high6"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week))
+        out.append(dict(rule="minervini_breakout",**e))
+        # HW520 (owner named it 2026-12-22 "HW520으로 하자"): Minervini breakout + 5w line crossed above the 20w line within
+        # the last 4 weeks (exploratory_owner_mix frozen rule TT_BO + W21; not passed, tracked forward).
+        if f["w21"]:out.append(dict(rule="hw520",**e))
     return out
 
 def owner_reject_signals(names):

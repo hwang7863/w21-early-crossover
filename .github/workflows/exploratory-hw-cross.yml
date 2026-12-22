@@ -1,0 +1,32 @@
+name: W21 owner cross week (pre-registered)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install numpy
+        run: python3 -m pip install -q numpy
+      - name: Run
+        timeout-minutes: 110
+        run: python3 -u -m research.exploratory_hw_cross
+      - name: Publish
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/status/exploratory_hw_cross.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish owner cross week [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep $((i*15)); done; exit 1

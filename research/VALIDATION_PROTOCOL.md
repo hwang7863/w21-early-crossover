@@ -708,3 +708,10 @@ Two labels from now on: 연구 기준 (pre-registered alpha, unchanged) and 사�
 Caveat recorded: with 5 rules tested, a per-rule limit near 2% lets about 1 in 10 such batches pass one rule by luck; 2020-22 alone p .36.
 
 2026-12-22: owner named TT_BO + W21 "HW520" ("HW520으로 하자"). Forward-log rule hw520 (subset of minervini_breakout) from the week of 2026-12-25; definition unchanged.
+
+## 2026-12-22 — 사장님 골든크로스 "탁 뚫을 때" (pre-registered, exploratory)
+Owner: "이런것들은 이미 골든크로스가 지나간도아냐? 내기준은 5호선이 10, 20, 120 이런 거 이렇게 탁 뚫을 때를 얘기하는 건데".
+Rules: XA = the week 5w goes from <= to > max(10w, 20w, 120w); XB = same incl. 60w; XA_BO = XA + 6-week-high breakout on >= 1.5x turnover;
+XA_UP = XA + 40w rising. Same sample/exits/price rule as known_algos; 120 weeks of history needed (signals from ~mid-2021).
+Pass 연구 기준: net > 0 and excess > 0 both periods, 2022-26 p < 0.0125. 사장님 기준: same with p <= 0.019.
+Module: research/exploratory_hw_cross.py. Result: (pending)

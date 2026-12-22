@@ -749,4 +749,9 @@ Owner: "확상승 하고 거리라인이 좀 있으면서 살짝 그 다음날 �
 Event day: close >= +8% vs previous close, turnover >= 3x prior 20-session average, prior average >= 30억, common share, price rule; one per stock per 20 sessions.
 Cohorts ALL and TREND (close > 150d avg, 150d avg rising over 20 sessions, 50d > 150d). Entries: OPEN (next open) vs DIP_k limit buy at
 close x (1-k), k = 2/3/5%, within 3 sessions (missed = cash 0%). House exits from the fill day. PASS per cohort and k: per-signal mean
-above OPEN in both periods and 2022-26 paired block p < 0.0167 (연구 기준) / <= 0.019 (사장님 기준). Module research/exploratory_dip_entry.py. Result: (pending)
+above OPEN in both periods and 2022-26 paired block p < 0.0167 (연구 기준) / <= 0.019 (사장님 기준). Module research/exploratory_dip_entry.py.
+Result (2026-12-22, run 50989215988): ALL 6 FAIL both standards. Events 4,454 | 6,569 (TREND 2,767 | 3,396).
+- OPEN: ALL -0.28% | -1.16%, TREND -0.20% | -0.49% (hit20 34-38%).
+- DIP per signal: ALL dip2 +0.27% | -0.93% (p .058), dip3 +0.27% | -0.89%, dip5 0.00% | -0.76%; TREND dip2 +0.48% | -0.52%, dip3 +0.53% | -0.66%, dip5 -0.13% | -0.94%.
+  2020-22 better than OPEN, 2022-26 TREND worse; per filled trade no better.
+- Signals that never dipped (missed) were the strongest: their OPEN result +5..+10%, hit20 47-64% vs ~35% overall.

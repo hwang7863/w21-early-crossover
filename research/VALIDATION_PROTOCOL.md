@@ -743,3 +743,10 @@ Result (2026-12-22, run 50963826840): ALL 3 FAIL both standards (win >= 60% held
 - Win 70-80% is reachable (+5% target, wide or no stop) but mean net ~0: average gain +6%, average loss -16..-23%, worst -80%+.
 - Days to +20% (house exits, hits only): HW520 median 6 sessions, ~46% within 5 sessions, ~8% in sessions 21-30.
 2026-12-22: owner "응" — forward_mark.exit_compare reports, for hw520 and minervini_breakout entries, house exits (+20/-10/30) vs +5/-15/30 side by side. Comparison only; house exits unchanged.
+
+## 2026-12-22 — 크게 오른 다음 날 눌림 매수 (pre-registered, exploratory)
+Owner: "확상승 하고 거리라인이 좀 있으면서 살짝 그 다음날 좀 떨어지고 있으면 그때 들어가는 방식", 거리라인 = "2" (거래량 터짐).
+Event day: close >= +8% vs previous close, turnover >= 3x prior 20-session average, prior average >= 30억, common share, price rule; one per stock per 20 sessions.
+Cohorts ALL and TREND (close > 150d avg, 150d avg rising over 20 sessions, 50d > 150d). Entries: OPEN (next open) vs DIP_k limit buy at
+close x (1-k), k = 2/3/5%, within 3 sessions (missed = cash 0%). House exits from the fill day. PASS per cohort and k: per-signal mean
+above OPEN in both periods and 2022-26 paired block p < 0.0167 (연구 기준) / <= 0.019 (사장님 기준). Module research/exploratory_dip_entry.py. Result: (pending)

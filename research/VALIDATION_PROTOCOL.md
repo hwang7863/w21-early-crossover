@@ -714,4 +714,8 @@ Owner: "이런것들은 이미 골든크로스가 지나간도아냐? 내기준�
 Rules: XA = the week 5w goes from <= to > max(10w, 20w, 120w); XB = same incl. 60w; XA_BO = XA + 6-week-high breakout on >= 1.5x turnover;
 XA_UP = XA + 40w rising. Same sample/exits/price rule as known_algos; 120 weeks of history needed (signals from ~mid-2021).
 Pass 연구 기준: net > 0 and excess > 0 both periods, 2022-26 p < 0.0125. 사장님 기준: same with p <= 0.019.
-Module: research/exploratory_hw_cross.py. Result: (pending)
+Module: research/exploratory_hw_cross.py.
+Result (2026-12-22, run 50944858989): ALL 4 FAIL both standards. Net / excess, 2020-22 (signals 2021-22 only) | 2022-26:
+- XA n 1,640 | 3,989: -2.83% / -0.43%p | -0.57% / +0.38%p (p .074). XB: -2.76% / -0.30%p | -0.34% / +0.50%p (p .046).
+- XA_BO n 459 | 1,121: -1.96% / +0.49%p | +0.37% / +1.08%p (p .016, hit20 37%) — fails on 2020-22 net < 0 (that window's base -2.3%).
+- XA_UP: -2.91% | -0.51%. The exact cross week is weaker than HW520 (TT_BO + 5w/20w cross within 4 weeks: +1.72% | +1.00%).

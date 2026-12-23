@@ -35824,7 +35824,7 @@
    "status": "pending",
    "market_m3": false,
    "market_m5": true,
-   "rs_pct": 82.4,
+   "rs_pct": 82.5,
    "liquidity20": 207042352.25,
    "earnings_accel": false,
    "market_cap_eok": 1862,
@@ -35845,7 +35845,7 @@
    "status": "pending",
    "market_m3": false,
    "market_m5": true,
-   "rs_pct": 82.4,
+   "rs_pct": 82.5,
    "liquidity20": 207042352.25,
    "earnings_accel": false,
    "market_cap_eok": 1862,
@@ -36134,7 +36134,7 @@
    ]
   }
  },
- "checked_at_utc": "2026-12-23T12:52:56.741808+00:00",
+ "checked_at_utc": "2026-12-23T19:08:11.130445+00:00",
  "data_through": "2026-12-22",
  "entry_count": 765,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",

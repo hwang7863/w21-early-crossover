@@ -1,8 +1,8 @@
 {
- "checked_at_utc": "2026-12-23T00:04:22.735319+00:00",
+ "checked_at_utc": "2026-12-23T00:33:48.515508+00:00",
  "calls": 108,
  "errors": 0,
- "batches_remaining": 108,
+ "batches_remaining": 0,
  "daily_limit_hit": false,
  "records": 134733,
  "companies": 2627,
@@ -45,8 +45,8 @@
   "2026Q4": 15
  },
  "three_month_vs_cumulative": {
-  "disagree": 2859,
-  "agree": 132312
+  "agree": 132312,
+  "disagree": 2859
  },
  "verified": false,
  "warning": "Exploratory; availability from each value's own receipt date; current companies only (survivorship gap)."

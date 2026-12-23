@@ -1,6 +1,6 @@
 {
- "checked_at_utc": "2026-12-22T12:58:26.148074+00:00",
- "data_through": "2026-12-21",
+ "checked_at_utc": "2026-12-23T12:58:25.471906+00:00",
+ "data_through": "2026-12-22",
  "weeks": [
   "2026-12-11",
   "2026-12-18"
@@ -8,23 +8,23 @@
  "summary": {
   "hw520": {
    "n": 3,
-   "mean_pct": 1.2,
+   "mean_pct": 1.7,
    "hit20": 0,
-   "alt_5_15_30_mean_pct": 1.33,
+   "alt_5_15_30_mean_pct": 1.6,
    "alt_5_15_30_wins": 1
   },
   "minervini_breakout": {
    "n": 11,
-   "mean_pct": 0.15,
+   "mean_pct": -0.0,
    "hit20": 1,
-   "alt_5_15_30_mean_pct": 2.83,
-   "alt_5_15_30_wins": 5
+   "alt_5_15_30_mean_pct": 3.39,
+   "alt_5_15_30_wins": 6
   },
   "hw_cross_bo": {
    "n": 4,
-   "mean_pct": -5.88,
+   "mean_pct": -2.85,
    "hit20": 0,
-   "alt_5_15_30_mean_pct": 0.83,
+   "alt_5_15_30_mean_pct": 1.8,
    "alt_5_15_30_wins": 2
   }
  },
@@ -39,16 +39,16 @@
    "market_cap_eok": 3328,
    "entry_date": "2026-12-14",
    "entry_price": 51700.0,
-   "last_close": 48000.0,
-   "open_pct": -7.6,
+   "last_close": 49750.0,
+   "open_pct": -4.3,
    "max_pct": 3.3,
-   "min_pct": -8.9,
+   "min_pct": -9.1,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -7.6,
+   "result_pct": -4.3,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -7.6
+    "result_pct": -4.3
    }
   },
   {
@@ -61,13 +61,13 @@
    "market_cap_eok": 1956,
    "entry_date": "2026-12-14",
    "entry_price": 14460.0,
-   "last_close": 13810.0,
-   "open_pct": -5.0,
+   "last_close": 15170.0,
+   "open_pct": 4.4,
    "max_pct": 9.8,
    "min_pct": -5.9,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -5.0,
+   "result_pct": 4.4,
    "alt_5_15_30": {
     "closed": true,
     "result_pct": 6.0,
@@ -84,13 +84,13 @@
    "market_cap_eok": 4209,
    "entry_date": "2026-12-14",
    "entry_price": 11350.0,
-   "last_close": 10450.0,
-   "open_pct": -8.4,
+   "last_close": 10310.0,
+   "open_pct": -9.6,
    "max_pct": 13.4,
    "min_pct": -11.4,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -8.4,
+   "result_pct": -9.6,
    "alt_5_15_30": {
     "closed": true,
     "result_pct": 7.4,
@@ -109,13 +109,13 @@
    "market_cap_eok": 4478,
    "entry_date": "2026-12-14",
    "entry_price": 64200.0,
-   "last_close": 68300.0,
-   "open_pct": 5.9,
+   "last_close": 68800.0,
+   "open_pct": 6.6,
    "max_pct": 12.5,
    "min_pct": -6.2,
    "hit20_date": null,
    "closed": false,
-   "result_pct": 5.9,
+   "result_pct": 6.6,
    "alt_5_15_30": {
     "closed": true,
     "result_pct": 6.3,
@@ -134,13 +134,13 @@
    "market_cap_eok": 4478,
    "entry_date": "2026-12-14",
    "entry_price": 64200.0,
-   "last_close": 68300.0,
-   "open_pct": 5.9,
+   "last_close": 68800.0,
+   "open_pct": 6.6,
    "max_pct": 12.5,
    "min_pct": -6.2,
    "hit20_date": null,
    "closed": false,
-   "result_pct": 5.9,
+   "result_pct": 6.6,
    "alt_5_15_30": {
     "closed": true,
     "result_pct": 6.3,
@@ -159,13 +159,13 @@
    "market_cap_eok": 7895,
    "entry_date": "2026-12-14",
    "entry_price": 10480.0,
-   "last_close": 9850.0,
-   "open_pct": -6.5,
+   "last_close": 9520.0,
+   "open_pct": -9.6,
    "max_pct": 11.2,
-   "min_pct": -7.0,
+   "min_pct": -10.5,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -6.5,
+   "result_pct": -9.6,
    "alt_5_15_30": {
     "closed": true,
     "result_pct": 5.0,
@@ -184,8 +184,8 @@
    "market_cap_eok": 23922,
    "entry_date": "2026-12-14",
    "entry_price": 216500.0,
-   "last_close": 330000.0,
-   "open_pct": 51.7,
+   "last_close": 342500.0,
+   "open_pct": 57.4,
    "max_pct": 82.4,
    "min_pct": -0.2,
    "hit20_date": "2026-12-14",
@@ -210,13 +210,13 @@
    "market_cap_eok": 6183,
    "entry_date": "2026-12-14",
    "entry_price": 69300.0,
-   "last_close": 61900.0,
-   "open_pct": -11.1,
+   "last_close": 62600.0,
+   "open_pct": -10.1,
    "max_pct": 12.1,
    "min_pct": -16.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -11.1,
+   "result_pct": -10.1,
    "alt_5_15_30": {
     "closed": true,
     "result_pct": 6.5,
@@ -233,16 +233,16 @@
    "market_cap_eok": 10360,
    "entry_date": "2026-12-21",
    "entry_price": 96700.0,
-   "last_close": 94800.0,
-   "open_pct": -2.5,
-   "max_pct": 2.4,
+   "last_close": 95300.0,
+   "open_pct": -1.9,
+   "max_pct": 3.0,
    "min_pct": -4.6,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -2.5,
+   "result_pct": -1.9,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -2.5
+    "result_pct": -1.9
    }
   },
   {
@@ -257,16 +257,16 @@
    "market_cap_eok": 8454,
    "entry_date": "2026-12-21",
    "entry_price": 25000.0,
-   "last_close": 23800.0,
-   "open_pct": -5.3,
+   "last_close": 22800.0,
+   "open_pct": -9.3,
    "max_pct": 1.2,
-   "min_pct": -5.4,
+   "min_pct": -12.8,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -5.3,
+   "result_pct": -9.3,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -5.3
+    "result_pct": -9.3
    }
   },
   {
@@ -281,16 +281,16 @@
    "market_cap_eok": 4854,
    "entry_date": "2026-12-21",
    "entry_price": 69200.0,
-   "last_close": 68300.0,
-   "open_pct": -1.8,
+   "last_close": 68800.0,
+   "open_pct": -1.1,
    "max_pct": 4.3,
-   "min_pct": -1.7,
+   "min_pct": -2.9,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -1.8,
+   "result_pct": -1.1,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -1.8
+    "result_pct": -1.1
    }
   },
   {
@@ -305,16 +305,16 @@
    "market_cap_eok": 4854,
    "entry_date": "2026-12-21",
    "entry_price": 69200.0,
-   "last_close": 68300.0,
-   "open_pct": -1.8,
+   "last_close": 68800.0,
+   "open_pct": -1.1,
    "max_pct": 4.3,
-   "min_pct": -1.7,
+   "min_pct": -2.9,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -1.8,
+   "result_pct": -1.1,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -1.8
+    "result_pct": -1.1
    }
   },
   {
@@ -329,16 +329,16 @@
    "market_cap_eok": 12869,
    "entry_date": "2026-12-21",
    "entry_price": 74700.0,
-   "last_close": 73500.0,
-   "open_pct": -2.1,
-   "max_pct": 0.3,
+   "last_close": 76700.0,
+   "open_pct": 2.2,
+   "max_pct": 3.7,
    "min_pct": -6.3,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -2.1,
+   "result_pct": 2.2,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -2.1
+    "result_pct": 2.2
    }
   },
   {
@@ -353,16 +353,16 @@
    "market_cap_eok": 8290,
    "entry_date": "2026-12-21",
    "entry_price": 10190.0,
-   "last_close": 9850.0,
-   "open_pct": -3.8,
+   "last_close": 9520.0,
+   "open_pct": -7.0,
    "max_pct": 1.6,
-   "min_pct": -4.3,
+   "min_pct": -7.9,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -3.8,
+   "result_pct": -7.0,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -3.8
+    "result_pct": -7.0
    }
   },
   {
@@ -377,16 +377,16 @@
    "market_cap_eok": 3344,
    "entry_date": "2026-12-21",
    "entry_price": 12840.0,
-   "last_close": 12840.0,
-   "open_pct": -0.5,
+   "last_close": 12850.0,
+   "open_pct": -0.4,
    "max_pct": 0.1,
    "min_pct": 0.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -0.5,
+   "result_pct": -0.4,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -0.5
+    "result_pct": -0.4
    }
   },
   {
@@ -401,16 +401,16 @@
    "market_cap_eok": 3344,
    "entry_date": "2026-12-21",
    "entry_price": 12840.0,
-   "last_close": 12840.0,
-   "open_pct": -0.5,
+   "last_close": 12850.0,
+   "open_pct": -0.4,
    "max_pct": 0.1,
    "min_pct": 0.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -0.5,
+   "result_pct": -0.4,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -0.5
+    "result_pct": -0.4
    }
   },
   {
@@ -425,16 +425,17 @@
    "market_cap_eok": 1607,
    "entry_date": "2026-12-21",
    "entry_price": 7600.0,
-   "last_close": 8600.0,
-   "open_pct": 12.6,
-   "max_pct": 16.8,
+   "last_close": 8480.0,
+   "open_pct": 11.0,
+   "max_pct": 19.2,
    "min_pct": 0.0,
    "hit20_date": null,
    "closed": false,
-   "result_pct": 12.6,
+   "result_pct": 11.0,
    "alt_5_15_30": {
-    "closed": false,
-    "result_pct": 12.6
+    "closed": true,
+    "result_pct": 17.4,
+    "exit_reason": "target_gap"
    }
   },
   {
@@ -449,16 +450,16 @@
    "market_cap_eok": 36161,
    "entry_date": "2026-12-21",
    "entry_price": 359500.0,
-   "last_close": 330000.0,
-   "open_pct": -8.7,
+   "last_close": 342500.0,
+   "open_pct": -5.2,
    "max_pct": 9.9,
-   "min_pct": -9.3,
+   "min_pct": -13.1,
    "hit20_date": null,
    "closed": false,
-   "result_pct": -8.7,
+   "result_pct": -5.2,
    "alt_5_15_30": {
     "closed": false,
-    "result_pct": -8.7
+    "result_pct": -5.2
    }
   }
  ],

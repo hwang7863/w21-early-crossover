@@ -1,20 +1,20 @@
 {
- "checked_at_utc": "2026-12-23T19:21:41.461677+00:00",
+ "checked_at_utc": "2026-12-24T01:47:08.511005+00:00",
  "inventory_checked_at": "2026-12-13T15:06:22.234917+00:00",
  "inventory_complete": true,
  "eligible": 88556,
- "processed": 25606,
- "remaining": 62950,
- "attempted_this_run": 834,
+ "processed": 25804,
+ "remaining": 62752,
+ "attempted_this_run": 198,
  "status_counts": {
-  "facts_extracted": 24199,
-  "api_no_archive": 1395,
+  "facts_extracted": 24389,
+  "api_no_archive": 1403,
   "no_supported_facts": 12
  },
  "facts_by_receipt_year": {
   "2018": 6826,
   "2019": 7119,
-  "2020": 7050,
+  "2020": 7240,
   "2021": 3204
  },
  "verified": false,

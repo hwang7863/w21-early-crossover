@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-24T09:33:59.065488+00:00",
+ "checked_at_utc": "2026-12-24T12:53:45.580053+00:00",
  "data_through": "2026-12-23",
  "holdings": [],
  "candidates_this_week": [
@@ -32,8 +32,8 @@
  },
  "freshness": {
   "data_through": "2026-12-23",
-  "missing_weekdays": 0,
-  "ok": true
+  "missing_weekdays": 1,
+  "ok": false
  },
  "scorecard": {
   "rule": "uptrend_rebreak",

@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-25T13:02:20.329112+00:00",
+ "checked_at_utc": "2026-12-25T15:08:02.998233+00:00",
  "data_through": "2026-12-24",
  "week": "2026-12-25",
  "pool": 484,
@@ -53,6 +53,30 @@
    "high6": 337500.0,
    "market_cap_eok": 39833,
    "close": 358000.0
+  }
+ ],
+ "calm_cross": [
+  {
+   "rule": "calm_cross",
+   "code": "KOSPI:001040",
+   "name": "CJ",
+   "signal_date": "2026-12-25",
+   "volatility60": "0.02775134407557332956476315426",
+   "slope_20w": -0.014993095285066094,
+   "rs_week": 29.6,
+   "market_cap_eok": 36296,
+   "close": 124400.0
+  },
+  {
+   "rule": "calm_cross",
+   "code": "KOSPI:138040",
+   "name": "메리츠금융지주",
+   "signal_date": "2026-12-25",
+   "volatility60": "0.02805317287517670214970884602",
+   "slope_20w": 0.00967741935483879,
+   "rs_week": 73.9,
+   "market_cap_eok": 223409,
+   "close": 133500.0
   }
  ],
  "waiting_hw520": [

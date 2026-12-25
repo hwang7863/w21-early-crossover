@@ -772,3 +772,8 @@ Result (2026-12-25, run 51802474234): CG passes both standards; HWC, MBC, RANK F
 ## 2026-12-25 — 실제로 살 수 있나 (descriptive, registered before the run)
 Friday's prices usually reach us on Monday, so a weekly signal is often seen after the Monday open that every study uses as the entry price. Module research/exploratory_practical.py:
 entry one session later, and the spread of 10-slot accounts over 500 random buying orders of the rule's own signals. For C, CG, HW520, TT_BO. No pass/fail; no rule is chosen from it.
+Result (2026-12-25, run 51804333947), 2022-26 (2020-22 in the json). Net at the Monday open -> one session later; 10-slot account over 500 own-signal orders, median (5th-95th), on time -> late:
+- CG +1.19% -> +1.19% (late excess +1.39%p, p .001); account x1.28 (0.93-1.64) -> x1.34 (0.99-1.81); at 1.0% cost x1.08; random stocks x0.87. The x0.98 above came from taking high-RS signals first.
+- HW520 +1.00% -> +0.17% (late excess +0.09%p, p .47); account x1.10 -> x0.79, 0 of 500 orders above 1 when late. Same direction in 2020-22 (x1.35 -> x1.07).
+- TT_BO +0.54% -> -0.01%; account x0.51 -> x0.35. C +0.92% -> +0.89%; account x1.21 -> x1.19.
+Reading: HW520's edge depends on buying at the first open after the signal; CG's does not. Descriptive, exposed periods, booked equity only.

@@ -1,6 +1,6 @@
 {
- "checked_at_utc": "2026-12-24T18:56:07.349839+00:00",
- "data_through": "2026-12-23",
+ "checked_at_utc": "2026-12-25T12:54:10.856736+00:00",
+ "data_through": "2026-12-24",
  "holdings": [],
  "candidates_this_week": [
   {
@@ -18,20 +18,20 @@
  ],
  "market_now": {
   "KOSDAQ": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "M3": false,
    "M5": true,
    "caution": true
   },
   "KOSPI": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "M3": false,
    "M5": true,
    "caution": true
   }
  },
  "freshness": {
-  "data_through": "2026-12-23",
+  "data_through": "2026-12-24",
   "missing_weekdays": 1,
   "ok": false
  },

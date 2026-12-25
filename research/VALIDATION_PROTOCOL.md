@@ -755,3 +755,10 @@ Result (2026-12-22, run 50989215988): ALL 6 FAIL both standards. Events 4,454 | 
 - DIP per signal: ALL dip2 +0.27% | -0.93% (p .058), dip3 +0.27% | -0.89%, dip5 0.00% | -0.76%; TREND dip2 +0.48% | -0.52%, dip3 +0.53% | -0.66%, dip5 -0.13% | -0.94%.
   2020-22 better than OPEN, 2022-26 TREND worse; per filled trade no better.
 - Signals that never dipped (missed) were the strongest: their OPEN result +5..+10%, hit20 47-64% vs ~35% overall.
+
+## 2026-12-25 — 더 좋은 법칙 찾기 (pre-registered, exploratory)
+Owner: "생각없이 답하지말고 더좋은가설과 법칙을찾아봐 성공해야해". Written before any run. Module research/exploratory_next_rule.py (exact definitions in its docstring).
+Judged 4: CG = calm trend + owner's golden cross week (noticed after the fact on 2026-12-20, so robustness only); HWC = HW520 + 60-session volatility <= 3.07%;
+MBC = Minervini breakout + the same calm cut; RANK = weekly top 5 of a walk-forward model (ridge + boosted trees, past data only, refit half-yearly, 49-day purge).
+Pass: signs in both periods as in the docstring, 2022-26 excess above the plain parent, and 2022-26 p < 0.0125 (연구 기준) / <= 0.019 (사장님 기준).
+Stricter luck check than before: 8-week blocks, because trades overlap for up to 6 weeks. House exits and owner price rule unchanged. A pass only earns a forward-log rule.

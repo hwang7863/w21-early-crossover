@@ -1,6 +1,11 @@
 name: W21 HW520 preview
 on:
   workflow_dispatch:
+    inputs:
+      week_end:
+        description: 'Holiday week only: the Friday date of the week of the latest session (YYYY-MM-DD)'
+        required: false
+        default: ''
 permissions:
   contents: read
 concurrency:
@@ -20,6 +25,7 @@ jobs:
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_D1_READ_TOKEN: ${{ secrets.CF_D1_READ_TOKEN }}
+          W21_WEEK_END: ${{ inputs.week_end }}
         run: python3 -m research.hw520_scan
       - name: Publish private status report
         run: |

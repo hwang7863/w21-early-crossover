@@ -2,7 +2,7 @@
 breakout rules exactly as in forward_log.minervini_signals, run on the latest COMPLETED week, plus a waiting list (HW520 shape
 except the breakout: trend template true, 5w/20w cross within 4 weeks, close within 5% below the previous 6-week high).
 Preview only: official forward-log signals start with the week ending 2026-12-25. Raw prices, owner price rule."""
-import json
+import json,os
 from collections import defaultdict
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
@@ -13,6 +13,14 @@ from .weekly import weekly,week_end
 def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=80)
     last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    # Holiday week (e.g. Friday 2026-12-25 closed): the owner may name the week as complete. Allowed only for the week
+    # that contains the latest session, so no later data can enter; the observed calendar then holds the whole week.
+    named=os.environ.get("W21_WEEK_END","").strip()
+    if named:
+        from datetime import date
+        named=date.fromisoformat(named)
+        if week_end(asof)!=named:raise SystemExit(f"W21_WEEK_END {named} is not the week of the latest session {asof}")
+        last_week=named
     bars=weekly(rows,calendar,last_week);by=defaultdict(list)
     for x in rows:by[x["code"]].append(x)
     fl.MINERVINI_START="0000"

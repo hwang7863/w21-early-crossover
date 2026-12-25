@@ -1,96 +1,88 @@
 {
- "checked_at_utc": "2026-12-22T01:23:32.077732+00:00",
- "data_through": "2026-12-21",
- "week": "2026-12-18",
- "pool": 464,
+ "checked_at_utc": "2026-12-25T13:02:20.329112+00:00",
+ "data_through": "2026-12-24",
+ "week": "2026-12-25",
+ "pool": 484,
  "hw520": [
   {
    "rule": "hw520",
-   "code": "KOSDAQ:236200",
-   "name": "슈프리마",
-   "signal_date": "2026-12-18",
-   "rs_week": 90.7,
+   "code": "KOSPI:018260",
+   "name": "삼성에스디에스",
+   "signal_date": "2026-12-25",
+   "rs_week": 87.0,
    "w21_cross4": true,
-   "rebreak_volume": 2.307880943426271,
-   "high6": 66900.0,
-   "market_cap_eok": 4854,
-   "close": 68300.0
+   "rebreak_volume": 1.7403668866485813,
+   "high6": 299000.0,
+   "market_cap_eok": 236692,
+   "close": 306000.0
   },
   {
    "rule": "hw520",
-   "code": "KOSPI:000700",
-   "name": "유수홀딩스",
-   "signal_date": "2026-12-18",
-   "rs_week": 97.4,
+   "code": "KOSDAQ:212560",
+   "name": "네오오토",
+   "signal_date": "2026-12-25",
+   "rs_week": 93.2,
    "w21_cross4": true,
-   "rebreak_volume": 77.12109752673872,
-   "high6": 6900.0,
-   "market_cap_eok": 3344,
-   "close": 12840.0
+   "rebreak_volume": 1.882745960323624,
+   "high6": 15870.0,
+   "market_cap_eok": 2219,
+   "close": 16450.0
   }
  ],
  "minervini_only": [
   {
    "rule": "minervini_breakout",
-   "code": "KOSDAQ:059090",
-   "name": "미코",
-   "signal_date": "2026-12-18",
-   "rs_week": 79.3,
-   "w21_cross4": false,
-   "rebreak_volume": 2.4629879494721,
-   "high6": 23750.0,
-   "market_cap_eok": 8454,
-   "close": 23800.0
-  },
-  {
-   "rule": "minervini_breakout",
    "code": "KOSPI:006120",
    "name": "SK디스커버리",
-   "signal_date": "2026-12-18",
-   "rs_week": 92.0,
+   "signal_date": "2026-12-25",
+   "rs_week": 84.9,
    "w21_cross4": false,
-   "rebreak_volume": 2.9214253190897312,
-   "high6": 72700.0,
-   "market_cap_eok": 12869,
-   "close": 73500.0
-  },
-  {
-   "rule": "minervini_breakout",
-   "code": "KOSPI:089590",
-   "name": "제주항공",
-   "signal_date": "2026-12-18",
-   "rs_week": 96.8,
-   "w21_cross4": false,
-   "rebreak_volume": 1.9715578294396952,
-   "high6": 9990.0,
-   "market_cap_eok": 8290,
-   "close": 9850.0
-  },
-  {
-   "rule": "minervini_breakout",
-   "code": "KOSPI:051630",
-   "name": "진양화학",
-   "signal_date": "2026-12-18",
-   "rs_week": 99.6,
-   "w21_cross4": false,
-   "rebreak_volume": 1.641743339341066,
-   "high6": 5920.0,
-   "market_cap_eok": 1607,
-   "close": 8600.0
+   "rebreak_volume": 1.986124020294263,
+   "high6": 75200.0,
+   "market_cap_eok": 13652,
+   "close": 78400.0
   },
   {
    "rule": "minervini_breakout",
    "code": "KOSDAQ:053800",
    "name": "안랩",
-   "signal_date": "2026-12-18",
+   "signal_date": "2026-12-25",
    "rs_week": 100.0,
    "w21_cross4": false,
-   "rebreak_volume": 3.6388910118264772,
-   "high6": 228500.0,
-   "market_cap_eok": 36161,
-   "close": 330000.0
+   "rebreak_volume": 2.0395944854176933,
+   "high6": 337500.0,
+   "market_cap_eok": 39833,
+   "close": 358000.0
   }
  ],
- "waiting_hw520": [],
+ "waiting_hw520": [
+  {
+   "code": "KOSPI:000700",
+   "name": "유수홀딩스",
+   "close": 12850.0,
+   "high6": 12850.0,
+   "gap_to_high6_pct": 0.0,
+   "rs_week": 97.5,
+   "market_cap_eok": 3346
+  },
+  {
+   "code": "KOSPI:138040",
+   "name": "메리츠금융지주",
+   "close": 133500.0,
+   "high6": 137000.0,
+   "gap_to_high6_pct": 2.6,
+   "rs_week": 73.9,
+   "market_cap_eok": 223409
+  },
+  {
+   "code": "KOSPI:281820",
+   "name": "케이씨텍",
+   "close": 115000.0,
+   "high6": 120800.0,
+   "gap_to_high6_pct": 5.0,
+   "rs_week": 77.8,
+   "market_cap_eok": 22768
+  }
+ ],
  "note": "Preview; not logged. Not a recommendation."
 }

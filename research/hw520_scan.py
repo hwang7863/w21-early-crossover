@@ -39,7 +39,7 @@ def main():
         f=week_features(b,i)
         if f:f["volatility"]=d["vol"];pool.append((code,s[-1],f))
     pool.sort(key=lambda t:t[2]["r26"]);n=len(pool);wait=[]
-    hit={x["code"] for x in sig}
+    hit={x["code"] for x in sig if x["rule"]!="calm_cross"}
     for k,(code,last,f) in enumerate(pool):
         f["rs"]=100*k/(n-1) if n>1 else 50;sh=last.get("listed_shares")
         if code in hit or not f["w21"] or not tt(f) or not (f["high6"]*.95<=f["close"]<=f["high6"]):continue
@@ -50,7 +50,7 @@ def main():
     for x in sig:x["close"]=close.get(x["code"])
     out=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),data_through=str(asof),week=str(last_week),pool=n,
         hw520=[x for x in sig if x["rule"]=="hw520"],minervini_only=[x for x in sig if x["rule"]=="minervini_breakout" and not x["w21_cross4"]],
-        waiting_hw520=sorted(wait,key=lambda x:x["gap_to_high6_pct"]),note="Preview; not logged. Not a recommendation.")
+        calm_cross=[x for x in sig if x["rule"]=="calm_cross"],waiting_hw520=sorted(wait,key=lambda x:x["gap_to_high6_pct"]),note="Preview; not logged. Not a recommendation.")
     Path("research/status/hw520_preview.json").write_text(json.dumps(out,ensure_ascii=False,indent=1,default=str)+"\n")
     print(len(out["hw520"]),len(out["minervini_only"]),len(out["waiting_hw520"]))
 if __name__=="__main__":main()

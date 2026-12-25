@@ -762,3 +762,13 @@ Judged 4: CG = calm trend + owner's golden cross week (noticed after the fact on
 MBC = Minervini breakout + the same calm cut; RANK = weekly top 5 of a walk-forward model (ridge + boosted trees, past data only, refit half-yearly, 49-day purge).
 Pass: signs in both periods as in the docstring, 2022-26 excess above the plain parent, and 2022-26 p < 0.0125 (연구 기준) / <= 0.019 (사장님 기준).
 Stricter luck check than before: 8-week blocks, because trades overlap for up to 6 weeks. House exits and owner price rule unchanged. A pass only earns a forward-log rule.
+Result (2026-12-25, run 51802474234): CG passes both standards; HWC, MBC, RANK FAIL. Net / excess, 2020-22 | 2022-26 (p = 8-week blocks):
+- CG n 1,491 | 1,676: +0.94% / +1.10%p | +1.19% / +1.50%p (p .0005); win 46%, hit20 23%, mean loss -9.1% (HW520 -14.8%); parent C +0.99%p. Excess > 0 every year 2020-26 except 2022H1;
+  net < 0 in 2022 and 2024. NOT fresh proof (noticed after the fact 2026-12-20). 10-slot account, RS order, 2022-26: x0.98, beats 76% of random accounts only.
+- HWC n 85 | 65: +1.22% / +1.92%p | +1.36% / +1.61%p (p .26), too few. MBC: +1.62% / +2.22%p | +0.17% / +0.47%p (p .30), below TT_BO. RANK: 2022-26 +0.25% / +0.64%p (p .17).
+- With the stricter 8-week check, TT_BO's 2022-26 p moves from .019 to .074 (it would no longer meet the owner standard) and HW520's from .064 to .102.
+- CG added to the forward log as calm_cross (definition unchanged) from the week ending 2026-12-25.
+
+## 2026-12-25 — 실제로 살 수 있나 (descriptive, registered before the run)
+Friday's prices usually reach us on Monday, so a weekly signal is often seen after the Monday open that every study uses as the entry price. Module research/exploratory_practical.py:
+entry one session later, and the spread of 10-slot accounts over 500 random buying orders of the rule's own signals. For C, CG, HW520, TT_BO. No pass/fail; no rule is chosen from it.

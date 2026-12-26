@@ -797,3 +797,9 @@ holding time, for CG, C, HW520, TT_BO, both periods; per trade and as a 10-slot 
 ## 2026-12-26 — 한 종목씩 갈아타기 (descriptive, registered before the run)
 Owner: sell at 15-20% and move straight to the next recommendation, "나는 한 종목만 살 거거든". Module research/exploratory_rotation.py: 2,000 random
 histories holding 1 / 2 / 3 / 5 stocks at a time, targets 15 and 20%, for CG, HW520, TT_BO and any stock. Choice among signals is random. No pass/fail.
+
+## 2026-12-26 — 모든 규칙을 한 종목 계좌로 다시 (pre-registered, exploratory; written before any result)
+Owner: "여태까지 시험하고 평가했던 모든 것들이 다시 다 뒤집어서 한 종목으로 다시 시작해봐", compounding, and "6천만 원 넣고 4천만 원은 이제 물탈 준비를
+하거나". Module research/exploratory_one_stock.py; rules, money plans and the PASS rule are in its docstring (16 rules judged, research p < .05/16 = .003,
+owner p <= .019). House exits unchanged. NOT covered: rules needing earnings, themes, news, sector leaders or minute data, and RANK.
+The one-off scaling test of 2026-12-14 (add at -5%, one pattern) already found averaging down no better; this repeats it at 60/40 for every rule.

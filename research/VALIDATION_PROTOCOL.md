@@ -789,3 +789,7 @@ Result (2026-12-26, run 51924159380; read 2022-08..2026-08 first, 417 listings, 
 - New high after 20+ sessions on 1.5x turnover: +1.1%, win 45%, n 73 (2019-22 +4.6%, win 55%, n 76). Not significance-tested, n small: a lead only.
 CAUTION: 2019-22 is contaminated. Its names include old companies whose long trading halt ended (e.g. 경남제약, 피앤텔, UCI), which the filter reads as new listings; do not quote that window as clean.
 2022-26 can hold a few such cases too (halts longer than about 14 months). No price rule or liquidity filter was applied.
+
+## 2026-12-26 — 목표 15%로 낮추면 (descriptive, registered before the run)
+Owner: "그럼 15프로로 낮출까? 한종목 그럼성공률이높아질까?". Module research/exploratory_target.py: targets 10/15/20/30% on the same entries, stop and
+holding time, for CG, C, HW520, TT_BO, both periods; per trade and as a 10-slot account. No pass/fail. House exits unchanged unless the owner decides.

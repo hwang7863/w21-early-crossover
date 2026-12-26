@@ -803,3 +803,12 @@ Owner: "여태까지 시험하고 평가했던 모든 것들이 다시 다 뒤�
 하거나". Module research/exploratory_one_stock.py; rules, money plans and the PASS rule are in its docstring (16 rules judged, research p < .05/16 = .003,
 owner p <= .019). House exits unchanged. NOT covered: rules needing earnings, themes, news, sector leaders or minute data, and RANK.
 The one-off scaling test of 2026-12-14 (add at -5%, one pattern) already found averaging down no better; this repeats it at 60/40 for every rule.
+Results 2026-12-26 (all 2020-22 | 2022-26):
+- Target check (run 51945159987), CG 10-slot median: +10% 1.19 | 1.21, +15% 1.24 | 1.27, +20% 1.21 | 1.28, +30% 1.25 | 1.20. HW520 at +15%: 1.49 | 0.88 (+20%: 1.33 | 1.09).
+- Rotation (run 51945682776), one stock, +20%, median final: CG 0.99 | 1.07 (5-95%: 0.33-3.47, below start 46%), HW520 0.80 | 0.15, TT_BO 0.95 | 0.18, any stock 1.00 | 0.43. CG with 5 stocks 1.27 | 1.19, below start 13% | 25%, fall 31% | 26%.
+- One-stock retest (run 51946591995): 0 of 16 rules PASS. No rule keeps losing histories at <= 25% in either window. Only C has a median above 1 and above ALL in both windows
+  (1.11 | 1.09; below start 42% | 44%). CG 0.99 | 0.96 (differs from the rotation run only by same-morning reinvestment and random picks: read it as about flat).
+  HW520 0.89 | 0.10, TT_BO 0.85 | 0.08, W21 0.94 | 0.41, REBREAK 0.63 | 0.75, BOTTOM 0.91 | 0.23. Per-trade luck check still passes for C, QPC, CG (p .0002).
+- Money plans, 2022-26 median (5% worst): CG full 0.96 (0.31), p60 1.07 (0.53), add_stop 1.15 (0.46), add_nostop 1.17 (0.44); C 1.09 (0.32), 1.14 (0.55), 1.11 (0.40), 1.37 (0.47).
+  2020-22: CG 0.99, 1.04, 1.00, 1.03; C 1.11, 1.11, 1.11, 1.12. Putting in less helps mainly by losing less; averaging down adds little over leaving the 40% in cash.
+  add_nostop had single trades down to -67% (CG) and -86% (C) of the whole account.

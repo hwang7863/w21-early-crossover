@@ -1,9 +1,9 @@
 {
- "receipts": 29023,
- "records": 98330,
- "companies": 1997,
+ "receipts": 29224,
+ "records": 99036,
+ "companies": 1998,
  "by_derivation": {
-  "three_month_context": 72884,
+  "three_month_context": 73590,
   "cumulative_earlier_receipt": 25446
  },
  "cfs_records_by_quarter": {
@@ -22,11 +22,11 @@
   "2019Q4": 2964,
   "2020Q1": 3115,
   "2020Q2": 3120,
-  "2020Q3": 1664,
+  "2020Q3": 1822,
   "2020Q4": 1518,
   "2021Q1": 1606,
   "2021Q2": 1607,
-  "2021Q3": 104
+  "2021Q3": 262
  },
  "verified": false,
  "warning": "Exploratory XBRL quarters; not verified. Use fundamentals.features(require_verified=False) only for labelled exploratory studies."

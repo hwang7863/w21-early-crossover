@@ -777,3 +777,8 @@ Result (2026-12-25, run 51804333947), 2022-26 (2020-22 in the json). Net at the 
 - HW520 +1.00% -> +0.17% (late excess +0.09%p, p .47); account x1.10 -> x0.79, 0 of 500 orders above 1 when late. Same direction in 2020-22 (x1.35 -> x1.07).
 - TT_BO +0.54% -> -0.01%; account x0.51 -> x0.35. C +0.92% -> +0.89%; account x1.21 -> x1.19.
 Reading: HW520's edge depends on buying at the first open after the signal; CG's does not. Descriptive, exposed periods, booked equity only.
+
+## 2026-12-26 — 신규 상장주 (descriptive, registered before the run)
+Owner: "신규주인데 이걸로돈은많이잃었엇어 하면안되는게맞긴해", then "하지만 큰돈을벌수있어 100%이상갈때도있지 물론그반대도되고". Module research/exploratory_new_listing.py:
+buying new listings at the day-1 close, or the open of day 2 / 6 / 21 / 61; house exits and plain 20/60-session holds; how often the price doubles or halves. No pass/fail, no rule chosen.
+Follow-up "어떤건 가고 안가고는 어껗게 알까?" added before the run: split by holding the day-1 close, and a first new high after 20+ sessions on 1.5x turnover.

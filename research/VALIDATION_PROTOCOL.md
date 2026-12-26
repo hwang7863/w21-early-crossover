@@ -793,3 +793,7 @@ CAUTION: 2019-22 is contaminated. Its names include old companies whose long tra
 ## 2026-12-26 — 목표 15%로 낮추면 (descriptive, registered before the run)
 Owner: "그럼 15프로로 낮출까? 한종목 그럼성공률이높아질까?". Module research/exploratory_target.py: targets 10/15/20/30% on the same entries, stop and
 holding time, for CG, C, HW520, TT_BO, both periods; per trade and as a 10-slot account. No pass/fail. House exits unchanged unless the owner decides.
+
+## 2026-12-26 — 한 종목씩 갈아타기 (descriptive, registered before the run)
+Owner: sell at 15-20% and move straight to the next recommendation, "나는 한 종목만 살 거거든". Module research/exploratory_rotation.py: 2,000 random
+histories holding 1 / 2 / 3 / 5 stocks at a time, targets 15 and 20%, for CG, HW520, TT_BO and any stock. Choice among signals is random. No pass/fail.

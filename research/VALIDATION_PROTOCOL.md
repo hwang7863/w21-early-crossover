@@ -782,3 +782,10 @@ Reading: HW520's edge depends on buying at the first open after the signal; CG's
 Owner: "신규주인데 이걸로돈은많이잃었엇어 하면안되는게맞긴해", then "하지만 큰돈을벌수있어 100%이상갈때도있지 물론그반대도되고". Module research/exploratory_new_listing.py:
 buying new listings at the day-1 close, or the open of day 2 / 6 / 21 / 61; house exits and plain 20/60-session holds; how often the price doubles or halves. No pass/fail, no rule chosen.
 Follow-up "어떤건 가고 안가고는 어껗게 알까?" added before the run: split by holding the day-1 close, and a first new high after 20+ sessions on 1.5x turnover.
+Result (2026-12-26, run 51924159380; read 2022-08..2026-08 first, 417 listings, 400 measured). House exits net mean / win, then share reaching 2x / falling to half within 60 sessions:
+- day-1 close -3.8% / 41%, 10% / 32%; day-2 open -6.7% / 32%, 10% / 33%; day-6 -6.6% / 29%, 5% / 20%; day-21 -3.0% / 35%, 7% / 9%; day-61 -1.0% / 40%, 8% / 8%.
+- 60-session hold from the day-2 open: mean -19.8%, median -29.6%; 1.5% ended at +100% or more, 50% ended at -30% or worse.
+- Holding the day-1 close does not separate winners: day 6 -4.0% (strong) vs -7.9% (weak); day 21 -2.5% vs -3.2%; all negative.
+- New high after 20+ sessions on 1.5x turnover: +1.1%, win 45%, n 73 (2019-22 +4.6%, win 55%, n 76). Not significance-tested, n small: a lead only.
+CAUTION: 2019-22 is contaminated. Its names include old companies whose long trading halt ended (e.g. 경남제약, 피앤텔, UCI), which the filter reads as new listings; do not quote that window as clean.
+2022-26 can hold a few such cases too (halts longer than about 14 months). No price rule or liquidity filter was applied.

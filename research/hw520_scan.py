@@ -10,6 +10,16 @@ from . import forward_log as fl
 from .live_scan import load_recent
 from .weekly import weekly,week_end
 
+def attach_earnings(items,asof,look):
+    """Owner 2026-12-27 ("실적은 찾아보고 알려줘야되는거이냐? 그게제일중요한디"): every listed candidate carries its latest DART quarter
+    known at asof. Information only; no rule uses it. None = no usable report (e.g. insurers without a comparable account)."""
+    from .exploratory_earnings import classify
+    for x in items:
+        f=look(x["code"].split(":")[1],asof.strftime("%Y%m%d"))
+        x["earnings"]=classify(f)
+        x["earnings_quarter"]=f and f"{f['year']}Q{f['quarter']}"
+        x["operating_growth_yoy"]=f and f.get("operating_growth_yoy");x["revenue_growth_yoy"]=f and f.get("revenue_growth_yoy")
+
 def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=80)
     last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
@@ -48,6 +58,9 @@ def main():
             rs_week=round(f["rs"],1),market_cap_eok=round(float(last["close"])*float(sh)/1e8)))
     close={c:float(sorted(v,key=lambda x:x["date"])[-1]["close"]) for c,v in by.items()}
     for x in sig:x["close"]=close.get(x["code"])
+    from . import dart_multi
+    from .exploratory_earnings import earnings_lookup
+    attach_earnings(sig+wait,asof,earnings_lookup(dart_multi.build(dart_multi.load())[0]))
     out=dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),data_through=str(asof),week=str(last_week),pool=n,
         hw520=[x for x in sig if x["rule"]=="hw520"],minervini_only=[x for x in sig if x["rule"]=="minervini_breakout" and not x["w21_cross4"]],
         calm_cross=[x for x in sig if x["rule"]=="calm_cross"],waiting_hw520=sorted(wait,key=lambda x:x["gap_to_high6_pct"]),note="Preview; not logged. Not a recommendation.")

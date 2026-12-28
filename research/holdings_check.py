@@ -15,7 +15,7 @@ from datetime import datetime,timezone,date,timedelta
 from pathlib import Path
 from collections import defaultdict
 from .exploratory_breakout import simulate,COST,HOLD
-from .weekly import week_end,last_completed
+from .weekly import week_end,last_completed,CLOSED
 
 HOLDINGS=Path("research/holdings.json");OUT=Path("research/status/holdings_check.json")
 STOPS={"w7":.07,"w10":.10}
@@ -71,11 +71,11 @@ def candidates(log,asof):
     return out
 
 def freshness(asof,now_kst):
-    """Weekdays whose close should be in the data (after 19:30 KST) but is not. Holidays are not known, so >0 means 'check'."""
+    """Weekdays whose close should be in the data (after 19:30 KST) but is not. Announced closing days (weekly.CLOSED) are skipped; others are not known, so >0 means 'check'."""
     d=now_kst.date() if (now_kst.hour,now_kst.minute)>=(19,30) else now_kst.date()-timedelta(days=1)
     missing=0
     while d>asof:
-        if d.weekday()<5:missing+=1
+        if d.weekday()<5 and str(d) not in CLOSED:missing+=1
         d-=timedelta(days=1)
     return dict(data_through=str(asof),missing_weekdays=missing,ok=missing==0)
 

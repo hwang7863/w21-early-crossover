@@ -145,5 +145,17 @@
    "seen_before": "forward_mark 2026-12-21 (data through 12-18): 이브이첨단소재 -16.0%, 피엔티엠에스 -8.5%",
    "received_utc": "2026-12-21T12:22:08Z"
   }
+ ],
+ "watch_about": "Stocks the owner keeps as candidates without choosing them as a buy. Not logged as picks or rejections, not scored.",
+ "watch": [
+  {
+   "name": "케이씨텍",
+   "noted_on": "2026-12-28",
+   "shown_as": "waiting_hw520, earnings improving (researcher's first watch)",
+   "owner_words": [
+    "사실 많이오른자리이긴함.",
+    "탈락보다는 후보군"
+   ]
+  }
  ]
 }

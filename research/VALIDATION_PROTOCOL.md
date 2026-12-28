@@ -817,3 +817,7 @@ Results 2026-12-26 (all 2020-22 | 2022-26):
 Owner: Kiwoom real-time inquiry ranking plus a volume burst, "우리가, 뽑아놓은 순위중에 이런거에 포착되면 나에게 알려줄수있어?" Program live/w21_alert.py (read-only, on the
 owner's computer); definitions in its docstring. No history of the ranking exists, so there is no backtest. Read only after 100 ALERT events:
 useful if the mean net return (0.5% cost) at +30 min or the close is > 0 AND above RANK, BURST and CONTROL. Until then unverified.
+
+## 2026-12-28 — 이미 많이 오른 종목 빼기 (pre-registered, not extended)
+Owner: "사실 많이오른자리이긴함", "점점 좁혀갈수있다는 희망이보이는데?". Parents G and CG; cuts W10, M20, E15; definitions and pass rule in
+research/exploratory_not_extended.py, fixed before any run.

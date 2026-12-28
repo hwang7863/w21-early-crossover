@@ -58263,11 +58263,43 @@
    "named_theme": [
     "로봇/자동차 등"
    ]
+  },
+  "owner_pick|KOSPI:272210|2026-12-28": {
+   "rule": "owner_pick",
+   "code": "KOSPI:272210",
+   "name": "한화시스템",
+   "signal_date": "2026-12-28",
+   "strength": "good",
+   "note": "Owner, 2026-12-28 (Monday, after the close), asked how the researcher's first overlap stock looks to his eye: '오 잘잡았네 한화시스템, 맞아'; then: the defence sector or news coming back is what matters to him. Entry by rule: next session's open (2026-12-29).",
+   "logged_at_utc": "2026-12-28T10:07:45.277805+00:00",
+   "data_through": "2026-12-24",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 64.2,
+   "extension": 0.6201372997711669,
+   "rest_depth": 0.383638928067701,
+   "tight3": 0.0875576036866359,
+   "dryup": 0.8578642783211878,
+   "rebreak_volume": 0.6515420031880393,
+   "pop": 0.6224256292906178,
+   "pullback": 0.21861777150916784,
+   "above_settle": 0.27797833935018046,
+   "from_base": 0.6201372997711669,
+   "volatility60": 0.054424696574289805,
+   "slope_20w": -0.0011038745998455113,
+   "calm_trend": false,
+   "liquidity20": 37040166720.0,
+   "earnings_accel": true,
+   "market_cap_eok": 133755,
+   "named_theme": [
+    "방산주"
+   ]
   }
  },
- "checked_at_utc": "2026-12-28T10:03:30.521358+00:00",
+ "checked_at_utc": "2026-12-28T10:07:45.277805+00:00",
  "data_through": "2026-12-24",
- "entry_count": 1341,
+ "entry_count": 1342,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",
  "market_now": {
   "KOSDAQ": {

@@ -1,19 +1,43 @@
 {
- "checked_at_utc": "2026-12-28T07:57:05.572406+00:00",
+ "checked_at_utc": "2026-12-28T09:44:17.457737+00:00",
  "data_through": "2026-12-24",
  "holdings": [],
  "candidates_this_week": [
   {
-   "name": "SFA반도체",
-   "code": "KOSDAQ:036540",
-   "signal_week": "2026-12-18",
+   "name": "메리츠금융지주",
+   "code": "KOSPI:138040",
+   "signal_week": "2026-12-25",
    "kind": "middle",
-   "attention": true,
+   "attention": false,
+   "earnings": null,
+   "leader_attention": false,
+   "liquidity20": 27199367405.0,
+   "calm_trend": true,
+   "priority": 1
+  },
+  {
+   "name": "정원엔시스",
+   "code": "KOSDAQ:045510",
+   "signal_week": "2026-12-25",
+   "kind": "middle",
+   "attention": false,
+   "earnings": "improving",
+   "leader_attention": false,
+   "liquidity20": 66981920.5,
+   "calm_trend": false,
+   "priority": 2
+  },
+  {
+   "name": "한국알콜",
+   "code": "KOSDAQ:017890",
+   "signal_week": "2026-12-25",
+   "kind": "leader",
+   "attention": false,
    "earnings": "not_improving",
    "leader_attention": false,
-   "liquidity20": 37469247523.0,
+   "liquidity20": 1527586743.0,
    "calm_trend": false,
-   "priority": 1
+   "priority": 2
   }
  ],
  "market_now": {

@@ -17,7 +17,7 @@ from datetime import datetime,timezone,timedelta,date
 from pathlib import Path
 from collections import defaultdict
 from .live_scan import load_recent
-from .weekly import weekly,signal,week_end
+from .weekly import weekly,signal,week_end,last_completed
 from .exploratory_ma_stack import stack_signals
 from .exploratory_leaders import volume_rebound,peer_kinds,attention_days,recently_attended
 from .exploratory_breakout import triggers,fill,simulate,LIMIT,WINDOW
@@ -165,7 +165,7 @@ def key(e):return f'{e["rule"]}|{e["code"]}|{e["signal_date"]}'
 
 def new_signals(rows,calendar,names,membership,start=START,look=None):
     asof=calendar[-1]
-    last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    last_week=last_completed(asof)
     bars=weekly(rows,calendar,last_week)
     info=peer_kinds(rows,calendar,last_week,membership,bars)
     attention=attention_days(rows);trend=index_trend(rows,calendar)
@@ -273,7 +273,7 @@ def main():
     # Extra attribute recorded before any entry (rule definitions unchanged): the owner's weekly picture
     # at the last completed week before a breakout, so the frozen breakout+picture+attention combination can be tracked.
     from .exploratory_breakout import shape_at,bottom_shape_at
-    wb=weekly(rows,calendar,week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7)))
+    wb=weekly(rows,calendar,last_completed(asof))
     for e in log["entries"].values():
         if e["rule"]=="breakout_conf" and "weekly_shape" not in e and e.get("status")=="pending":
             d=date.fromisoformat(e["signal_date"])

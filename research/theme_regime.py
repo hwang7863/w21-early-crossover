@@ -11,7 +11,7 @@ from datetime import datetime,timedelta,timezone
 from pathlib import Path
 from statistics import mean
 from .live_scan import load_recent
-from .weekly import weekly,week_end
+from .weekly import weekly,week_end,last_completed
 
 MERGE={"정보보안 / 양자암호":"정보보안","반도체 관련주":"반도체(소형)","반도체":"반도체(소형)"}
 SKIP={"개별 이슈"}
@@ -46,7 +46,7 @@ def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=60)
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
-    lw=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    lw=last_completed(asof)
     bars=weekly(rows,calendar,lw);code_of={v:k for k,v in names.items()}
     weeks=sorted({x["week"] for b in bars.values() for x in b if x["week"]<=lw})[-53:]
     res=[]

@@ -72,3 +72,12 @@ def scan(rows, calendar, asof, medium=20):
         s=signal(bars,medium)
         if s and s['phase']!='none': result.append(dict(code=code,medium=medium,**s))
     return result
+
+# KRX closing days announced in advance; add new ones here. Needed because a week whose last days are closed is complete before Friday.
+CLOSED={"2026-12-25","2026-12-31","2027-01-01"}
+def last_completed(asof):
+    """Last week whose every session is already in the data (asof = latest session). Uses only the calendar, never later prices."""
+    from datetime import timedelta
+    end=week_end(asof);d=asof+timedelta(days=1)
+    while d<=end and str(d) in CLOSED:d+=timedelta(days=1)
+    return end if d>end or asof.weekday()>=4 else end-timedelta(days=7)

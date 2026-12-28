@@ -6,7 +6,7 @@ from collections import defaultdict
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
 from .live_scan import load_recent
-from .weekly import weekly,week_end
+from .weekly import weekly,week_end,last_completed
 from .exploratory_owner_mix import week_features
 from .exploratory_hw_cross import week_features as cross_features
 from .exploratory_fair import common_share,features as daily_features,LIQ
@@ -22,7 +22,7 @@ def conditions(f):
 
 def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=130)
-    last=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    last=last_completed(asof)
     by=defaultdict(list)
     for x in rows:by[x["code"]].append(x)
     byname={v:k for k,v in names.items()};out={}

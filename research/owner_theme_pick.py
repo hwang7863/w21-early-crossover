@@ -17,7 +17,7 @@ from datetime import datetime,timedelta,timezone
 from pathlib import Path
 from statistics import mean,median
 from .live_scan import load_recent
-from .weekly import weekly,week_end
+from .weekly import weekly,week_end,last_completed
 from .theme_regime import baskets
 
 MIN_PRICE=3000  # owner 2026-12-21: "3000원정도 기준부터" (OWNER_HYPOTHESIS 6-라)
@@ -50,13 +50,30 @@ def check(b,i):
     out["owner_points"]=sum(bool(out[k]) for k in ("rise_settle","strong_rise","quiet","tide_ok"))
     return out
 
+def reappear(days,upto):
+    """name -> dates it rose in the owner's theme screenshots, up to the data date."""
+    out={}
+    for d in days:
+        if d["date"]<=upto:
+            for n in {n for t in d["themes"] for n,x in t["stocks"] if x and x>0}:out.setdefault(n,[]).append(d["date"])
+    return out
+
+def overlap(rows,log,asof,entries):
+    """Owner 2026-12-28: theme stocks that rested and turn again AND fit the hypothesis. Watch list, unproven: named in a screenshot, tide_ok,
+    5w line just crossed or about to, close within 15% of the 5-week line, price rule. ours = rules that logged it before (forward log)."""
+    seen=reappear(log,str(asof));out={}
+    for r in rows:
+        if r["name"] in seen and r["close"]>=MIN_PRICE and (r["market_cap_eok"] or 0)*1e8>=MIN_CAP and r["tide_ok"] and r["cross"] in ("crossed","about") and r["gap5_pct"]<=15:
+            out.setdefault(r["code"],dict(r,theme_dates=seen[r["name"]],ours=sorted({e["rule"] for e in entries if e["code"]==r["code"] and e["rule"] not in ("owner_pick","owner_reject")})))
+    return sorted(out.values(),key=lambda r:(-r["owner_points"],r["gap5_pct"]))
+
 def main():
     board=json.loads(Path("research/status/theme_regime.json").read_text())
     live={r["theme"]:r["stage"] for r in board["themes"] if r["stage"] in ("뜨는 중","반등 중")}
     rows,calendar,names,asof,counts,quality=load_recent(weeks=90)
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
-    lw=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    lw=last_completed(asof)
     cap={}
     for x in sorted(rows,key=lambda x:x["date"]):
         if x.get("listed_shares"):cap[x["code"]]=x["close"]*float(x["listed_shares"])
@@ -72,8 +89,17 @@ def main():
     seen=set();short=[]
     for r in sorted(res,key=lambda r:r["gap5_pct"]):
         if r["close"]>=MIN_PRICE and (r["market_cap_eok"] or 0)*1e8>=MIN_CAP and r["strong_rise"] and r["tide_ok"] and r["cross"] in ("crossed","about") and r["code"] not in seen:seen.add(r["code"]);short.append(r)
+    log=json.loads(Path("research/theme_log.json").read_text())["days"];ent=json.loads(Path("research/status/forward_log.json").read_text())["entries"].values()
+    every=[dict(name=n,code=code_of[n],market_cap_eok=round(cap[code_of[n]]/1e8),**check(bars[code_of[n]],len(bars[code_of[n]])-1)) for n in reappear(log,str(asof))
+        if code_of.get(n) in bars and code_of[n] in cap and len(bars[code_of[n]])>=70 and bars[code_of[n]][-1]["week"]==lw]
+    over=overlap(every,log,asof,ent)
+    from . import dart_multi
+    from .exploratory_earnings import earnings_lookup
+    from .hw520_scan import attach_earnings
+    attach_earnings(over+short,asof,earnings_lookup(dart_multi.build(dart_multi.load())[0]))
+    print("OVERLAP",len(every),len(over))
     Path("research/status/owner_theme_pick.json").write_text(json.dumps(dict(checked_at_utc=datetime.now(timezone.utc).isoformat(),
-        data_through=str(asof),week=str(lw),live_themes=live,short_list=short,stocks=res,
+        data_through=str(asof),week=str(lw),live_themes=live,short_list=short,overlap=over,stocks=res,
         warning="Researcher's reading of the owner's points; unproven; raw prices; not a recommendation."),ensure_ascii=False,indent=1)+"\n")
     for r in res:print(r)
 if __name__=="__main__":main()

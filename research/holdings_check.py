@@ -15,7 +15,7 @@ from datetime import datetime,timezone,date,timedelta
 from pathlib import Path
 from collections import defaultdict
 from .exploratory_breakout import simulate,COST,HOLD
-from .weekly import week_end
+from .weekly import week_end,last_completed
 
 HOLDINGS=Path("research/holdings.json");OUT=Path("research/status/holdings_check.json")
 STOPS={"w7":.07,"w10":.10}
@@ -59,7 +59,7 @@ def check(h,series,calendar,pos,asof,earnings=None,switch_candidates=(),halfway=
 
 def candidates(log,asof):
     """This week's uptrend_rebreak forward-log signals, best cohort first."""
-    wk=str(week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7)))
+    wk=str(last_completed(asof))
     rows=[e for e in log.get("entries",{}).values() if e["rule"]=="uptrend_rebreak" and e["signal_date"]==wk]
     def rank(e):return (-(e["kind"]=="leader" and bool(e["attention"]) and e.get("earnings")=="improving"),
         -(e["kind"]=="leader" and bool(e["attention"])),-(e["kind"]=="leader" and e.get("earnings")=="improving"),-(e.get("earnings")=="improving"))

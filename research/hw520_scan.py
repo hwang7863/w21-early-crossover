@@ -8,7 +8,7 @@ from datetime import datetime,timezone,timedelta
 from pathlib import Path
 from . import forward_log as fl
 from .live_scan import load_recent
-from .weekly import weekly,week_end
+from .weekly import weekly,week_end,last_completed
 
 def attach_earnings(items,asof,look):
     """Owner 2026-12-27 ("실적은 찾아보고 알려줘야되는거이냐? 그게제일중요한디"): every listed candidate carries its latest DART quarter
@@ -22,7 +22,7 @@ def attach_earnings(items,asof,look):
 
 def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=80)
-    last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    last_week=last_completed(asof)
     # Holiday week (e.g. Friday 2026-12-25 closed): the owner may name the week as complete. Allowed only for the week
     # that contains the latest session, so no later data can enter; the observed calendar then holds the whole week.
     named=os.environ.get("W21_WEEK_END","").strip()

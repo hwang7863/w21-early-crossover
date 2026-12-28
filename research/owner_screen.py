@@ -11,7 +11,7 @@ import json,os
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
 from .live_scan import load_recent
-from .weekly import weekly,signal,week_end
+from .weekly import weekly,signal,week_end,last_completed
 from .exploratory_ma_stack import stack_signals
 from .exploratory_leaders import attention_days,recently_attended,volume_rebound,peer_kinds
 from .exploratory_user_exits import index_trend,trend_at
@@ -50,7 +50,7 @@ def main():
     rows,calendar,names,asof,counts,quality=load_recent(weeks=70)
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
-    last_week=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    last_week=last_completed(asof)
     bars=weekly(rows,calendar,last_week)
     mapping=json.loads(Path("research/status/industry_mapping.json").read_text())
     info=peer_kinds(rows,calendar,last_week,mapping["membership"],bars)

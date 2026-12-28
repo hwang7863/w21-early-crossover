@@ -1,6 +1,6 @@
 """Current-membership sector proxy only; never point-in-time backtest evidence."""
 from datetime import timedelta
-from .weekly import weekly,week_end
+from .weekly import weekly,week_end,last_completed
 from .sector import sector_history
 from .revival import revival_features
 from .laggards import classify
@@ -25,7 +25,7 @@ def analyze(rows,calendar,asof,mapping):
             records.append(dict(week=b["week"],code=code,sector=m["industry_code"],ret=b["close"]/a["close"]-1,turnover=b["turnover"]))
     history=sector_history(records,asof)
     lookup={(x["week"],x["sector"]):x for x in history}
-    latest=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    latest=last_completed(asof)
     sectors={x["sector"]:dict(**x,revival=revival_features(latest,x["sector"],lookup)) for x in history if x["week"]==latest}
     peers={x["code"]:x for x in classify(records,asof) if x["week"]==latest}
     report["sectors"]=list(sectors.values())

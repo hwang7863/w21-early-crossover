@@ -4,7 +4,7 @@ import json,os
 from datetime import timedelta
 from pathlib import Path
 from .live_scan import load_recent
-from .weekly import weekly,week_end
+from .weekly import weekly,week_end,last_completed
 from .exploratory_pullback import patterns,ma
 from .signal_fields import weekly_fields
 
@@ -23,7 +23,7 @@ def main():
     for x in rows:
         for k in ("open","high","low","close","turnover"):x[k]=float(x[k])
     code=next(k for k,v in names.items() if v==name)
-    wb=weekly([x for x in rows if x["code"]==code],calendar,week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7)))[code]
+    wb=weekly([x for x in rows if x["code"]==code],calendar,last_completed(asof))[code]
     fired={i:p for i,p,_ in patterns(wb)}
     out=[]
     for i,x in enumerate(wb):

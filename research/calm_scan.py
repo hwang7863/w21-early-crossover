@@ -7,7 +7,7 @@ from collections import defaultdict
 from datetime import datetime,timedelta,timezone
 from pathlib import Path
 from .live_scan import load_recent
-from .weekly import weekly,week_end
+from .weekly import weekly,week_end,last_completed
 from .exploratory_fair import common_share
 from .signal_fields import calm_trend,liquidity20,pop_settle
 
@@ -18,7 +18,7 @@ def main():
     by=defaultdict(list)
     for x in rows:by[x["code"]].append(x)
     for s in by.values():s.sort(key=lambda x:x["date"])
-    lw=week_end(asof if asof.weekday()>=4 else asof-timedelta(days=7))
+    lw=last_completed(asof)
     bars=weekly(rows,calendar,lw);out=[]
     for code,b in bars.items():
         if not common_share(code,names.get(code)) or not b or b[-1]["week"]!=lw:continue

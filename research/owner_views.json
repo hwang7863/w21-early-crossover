@@ -46,6 +46,19 @@
     "2027-12-31"
    ],
    "scoring": "stock part (scored with our data): panic = KOSPI or KOSDAQ proxy index at some point before the score date at least 20% below its 2026-12-21 level; hit = also lower at the score date; reported as matched / partly (fell 10-20%) / not matched, with the numbers. House prices and interest rates are not in our data: reported as not scored by us unless a free public source is added; never guessed."
+  },
+  {
+   "recorded_on": "2026-12-28",
+   "data_through": "2026-12-24",
+   "kind": "single stock",
+   "stock": "인터엑스",
+   "view_korean": "16,040은 넘을거라예상 / 이번주?",
+   "view": "the price goes above 16,040 won this week",
+   "context": "stated during Monday's session (about 11:28 KST), price then roughly 11,840 won (derived from the owner's message, not our data); listed 2026-12-21",
+   "score_on": [
+    "2026-12-30"
+   ],
+   "scoring": "hit = any session high above 16,040 won from 2026-12-28 through 2026-12-30, the last session of the week and year (12-31 closing day and 01-01 are closed); else not hit, with the highest high and the last close. One view proves nothing either way."
   }
  ]
 }

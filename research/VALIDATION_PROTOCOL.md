@@ -812,3 +812,8 @@ Results 2026-12-26 (all 2020-22 | 2022-26):
 - Money plans, 2022-26 median (5% worst): CG full 0.96 (0.31), p60 1.07 (0.53), add_stop 1.15 (0.46), add_nostop 1.17 (0.44); C 1.09 (0.32), 1.14 (0.55), 1.11 (0.40), 1.37 (0.47).
   2020-22: CG 0.99, 1.04, 1.00, 1.03; C 1.11, 1.11, 1.11, 1.12. Putting in less helps mainly by losing less; averaging down adds little over leaving the 40% in cash.
   add_nostop had single trades down to -67% (CG) and -86% (C) of the whole account.
+
+## 2026-12-28 — 장중 알림: 조회순위 + 거래량 (forward record only, frozen before any record)
+Owner: Kiwoom real-time inquiry ranking plus a volume burst, "우리가, 뽑아놓은 순위중에 이런거에 포착되면 나에게 알려줄수있어?" Program live/w21_alert.py (read-only, on the
+owner's computer); definitions in its docstring. No history of the ranking exists, so there is no backtest. Read only after 100 ALERT events:
+useful if the mean net return (0.5% cost) at +30 min or the close is > 0 AND above RANK, BURST and CONTROL. Until then unverified.

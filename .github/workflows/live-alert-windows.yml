@@ -1,0 +1,16 @@
+name: W21 live alert on Windows (tests only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests
+        run: python -m unittest tests.test_live_alert
+      - name: Batch file starts the program
+        shell: cmd
+        run: call live\3_results.bat < nul

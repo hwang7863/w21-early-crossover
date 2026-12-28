@@ -16,6 +16,8 @@ from collections import defaultdict,deque
 from datetime import datetime,timedelta,timezone
 from pathlib import Path
 
+for _s in (sys.stdout,sys.stderr):                       # Windows consoles may default to a code page without Korean
+    if hasattr(_s,"reconfigure"):_s.reconfigure(encoding="utf-8",errors="replace")
 KST=timezone(timedelta(hours=9));BASE=os.environ.get("W21_BASE","https://api.kiwoom.com");NTFY=os.environ.get("W21_NTFY","https://ntfy.sh")
 LIST_URL=os.environ.get("W21_LIST","https://raw.githubusercontent.com/hwang7863/w21-early-crossover/main/research/status/hw520_preview.json")
 ALLOWED={"au10001":"/oauth2/token","ka00198":"/api/dostk/stkinfo","ka10095":"/api/dostk/stkinfo"}

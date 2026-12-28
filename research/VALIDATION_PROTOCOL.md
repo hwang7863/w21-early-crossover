@@ -821,3 +821,9 @@ useful if the mean net return (0.5% cost) at +30 min or the close is > 0 AND abo
 ## 2026-12-28 — 이미 많이 오른 종목 빼기 (pre-registered, not extended)
 Owner: "사실 많이오른자리이긴함", "점점 좁혀갈수있다는 희망이보이는데?". Parents G and CG; cuts W10, M20, E15; definitions and pass rule in
 research/exploratory_not_extended.py, fixed before any run.
+Result (2026-12-28, run 52267957869): ALL 6 FAIL. No rule change.
+- G (2020-22 / 2022-26 mean net): parent +0.31% / -0.72%; W10 kept +0.37% / -0.64%; M20 kept +0.63% / -0.46%; E15 kept +0.48% / -0.54%. Kept > dropped in
+  both windows for all three cuts, but every kept mean is negative in 2022-26 (diff p .34 / .15 / .22).
+- CG: parent +0.94% / +1.19%; W10 kept +0.90% / +1.28%, M20 +0.94% / +1.11%, E15 +0.69% / +1.23%; no cut is better in both windows (diff p .25 / .67 / .41).
+- Already-risen G stocks (M20 dropped) reach +20% more often (33% / 34% vs 25% / 25%) but lose more when wrong (-12.7% / -14.3% vs -10.2% / -11.2%).
+- One-stock account median (shown only): G .86 / .46 -> M20 .99 / .69; CG .99 / .96 -> M20 .99 / .92.

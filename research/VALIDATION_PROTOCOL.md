@@ -833,3 +833,9 @@ Owner: "20% 넘었는데도 불구하고 이거를 더 홀드하냐 안 하냐 �
 research/exploratory_exit_lines.py; the four policies, fills and the PASS rule are in its docstring (8 judged: 4 policies x CG and G; research p < .05/8,
 owner p <= .019; both windows must beat the house exit per trade and in the one-stock account median). HW520 and ALL are shown only.
 Related earlier result: half / full trailing after +20% on uptrend_rebreak changed the mean by 0.1-0.2%p (2026-12-13). The house exit changes only by owner decision.
+Result (2026-12-29, run 52441928286): **all 8 FAIL; the house exit stays.** House path matched the shared simulation on every trade. Mean difference against house, 2020-22 | 2022-26 (p for 2022-26):
+- CG (n 1,491 | 1,676; house +0.94% | +1.19%, account median 0.99 | 0.96): be10 -0.39 | -0.26%p (.97); be10_trail -0.39 | +0.05 (.43); ride20 +0.25 | +0.30 (.079), account 0.97 | 0.97; half20 +0.13 | +0.15 (.079), account 0.94 | 1.00.
+- G (n 3,879 | 5,546; house +0.28% | -0.76%, account 0.88 | 0.38): be10 -0.24 | -0.01; be10_trail -0.30 | +0.13 (.27); ride20 -0.07 | -0.09; half20 -0.04 | -0.04. No account median above house in both windows.
+- Of the trades that touched +20%, riding ended better than selling in about 40-43% (CG) and 36% (G). A 10% trail beats +20% only after a high above about +33%.
+- The entry-price stop lowers the win rate (CG 45% -> 37%, 47% -> 39%) and the mean loss (-9.4% -> -7.4%), but sells about as many later winners as it saves losers.
+- Shown only: HW520 one-stock account 2022-26 stays 0.05-0.09 under every policy; the 2020-22 gain of be10 (0.85 -> 1.30) does not repeat.

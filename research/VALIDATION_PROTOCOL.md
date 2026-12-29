@@ -859,3 +859,8 @@ Result (2026-12-29, run 52485749346): **all 3 judged cells FAIL** (FREE, n 1,105
 Owner: "나는 한 종목만 살 거거든", "다음, 1등 뽑기 시험 시작해". Module research/exploratory_pick_one.py: seven fixed rankings inside each week's golden cross (G) and calm golden
 cross (CG) signals against a random pick of the same week. Definitions, PASS (14 judged; research p < .05/14, owner p <= .019) and USABLE (one-stock account above
 its start in both windows) are in its docstring. Different from RANK (2026-12-25), which ranked the whole market with a fitted model and failed.
+
+## 2026-12-29 — 1~3월에 두세 배 가는 종목 (DESCRIPTIVE, definitions written before the run)
+Owner: "11월이나 12월에 찾아야 돼 ... 1월부터 3월까지 ... 200-300% 그런 종목도 한번 유심히 찾아봐" (example 한라캐스트). Module research/exploratory_big_winners.py. Counts per quarter how many
+stocks doubled or tripled at their best, whether January-March is special, and which traits visible the day before the quarter were more common, always next to the losses of the
+same group. No pass/fail: any trait that looks useful must be registered as its own rule and tested before use.

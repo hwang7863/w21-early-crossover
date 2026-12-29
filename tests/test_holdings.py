@@ -59,4 +59,5 @@ class OwnerPicks(unittest.TestCase):
         from research.forward_log import named_theme
         self.assertIn("퓨리오사AI / 창투사",named_theme("미래에셋벤처투자","2026-12-20"))
         self.assertEqual(named_theme("미래에셋벤처투자","2027-02-01"),[])
-        self.assertEqual(named_theme("미래에셋벤처투자","2026-12-10"),[])
+        self.assertNotIn("퓨리오사AI / 창투사",named_theme("미래에셋벤처투자","2026-12-10"))  # listed 2026-12-14: must not be seen earlier
+        self.assertEqual(named_theme("미래에셋벤처투자","2026-11-23"),[])  # before the first table (2026-11-24)

@@ -874,3 +874,8 @@ Result (2026-12-29, big winners, run 52523896210), descriptive. Share of stocks 
 By quarter Q1/Q2/Q3/Q4: 2.2/4.4/3.5/2.6 | 6.0/5.3/1.9/2.1, so January-March is not special in both windows. Same direction in both (Q1): high over the 120-session low (3.6 v 0.9 | 10.5 v 4.2)
 and high volatility (3.9 v 1.0 | 10.6 v 1.3), but the same groups' median end was worse (-13.6 v -4.8 | -3.3 v +0.7; -16.2 v -1.3 | -3.0 v +0.6).
 OWNER shape Q1: 4.0% of 101 | 6.0% of 201 (all: 2.2 | 6.0), median end -9.2 | -7.2. HALLA traits Q1: 4.5% of 22 | 14.3% of 56, median end -13.3 | -8.1. Nothing is adopted.
+
+## 2026-12-29 — 테마가 돌아오는 간격 (DESCRIPTIVE)
+research/theme_returns.py on 25 consecutive sessions of the owner's theme tables (2026-11-24..12-29; 14 of them received 2026-12-29). Rising themes listed again after dropping off: within 5 sessions 54% (33/61),
+10: 67%, 15: 77%; the same days in random order give 56 / 79 / 90%, so no timing beyond how often a theme is listed. Stocks first listed 15+ sessions ago (205): 29% listed again 5-15 sessions later, 55% never again within 15.
+One month, one author's choice, "listed again" is not a return on money. No rule adopted.

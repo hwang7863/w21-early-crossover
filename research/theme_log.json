@@ -2,6 +2,492 @@
  "about": "Named daily themes the owner supplies (screenshots), transcribed as given. Used only as recorded attributes: to check the automatic co-movement theme groups against named themes and, going forward, to mark forward-log signals whose stock was in a named theme within the previous month. No rule uses it yet.",
  "days": [
   {
+   "date": "2026-11-09",
+   "source": "owner screenshot of the same blog's multi-day theme table (small print, misreads possible); the table gives no reasons and leaves out falling themes, received 2026-12-29 (screen clock 23:15).",
+   "themes": [
+    {
+     "theme": "광통신/통신장비",
+     "reason": "",
+     "stocks": [
+      [
+       "머큐리",
+       29.99
+      ],
+      [
+       "큐에스아이",
+       16.72
+      ],
+      [
+       "RFHIC",
+       14.11
+      ],
+      [
+       "한국첨단소재",
+       13.62
+      ],
+      [
+       "케이엠더블유",
+       9.3
+      ]
+     ]
+    },
+    {
+     "theme": "보안주(정보)",
+     "reason": "",
+     "stocks": [
+      [
+       "한싹",
+       29.87
+      ],
+      [
+       "에스피소프트",
+       21.18
+      ],
+      [
+       "아이씨티케이",
+       12.52
+      ],
+      [
+       "엑스게이트",
+       9.97
+      ],
+      [
+       "안랩",
+       7.16
+      ]
+     ]
+    },
+    {
+     "theme": "반도체 관련주",
+     "reason": "",
+     "stocks": [
+      [
+       "SFA반도체",
+       14.59
+      ],
+      [
+       "티에프이",
+       11.36
+      ],
+      [
+       "엑시콘",
+       10.7
+      ],
+      [
+       "심텍",
+       6.84
+      ],
+      [
+       "주성엔지니어링",
+       6.7
+      ]
+     ]
+    },
+    {
+     "theme": "항공/경영권",
+     "reason": "",
+     "stocks": [
+      [
+       "한진칼우",
+       29.9
+      ],
+      [
+       "아시아나IDT",
+       29.99
+      ],
+      [
+       "트리니티항공",
+       8.76
+      ],
+      [
+       "제주항공",
+       7.05
+      ],
+      [
+       "한진칼",
+       5.81
+      ]
+     ]
+    },
+    {
+     "theme": "양자암호/양자컴퓨팅",
+     "reason": "",
+     "stocks": [
+      [
+       "큐에스아이",
+       16.72
+      ],
+      [
+       "한국첨단소재",
+       13.62
+      ],
+      [
+       "아이씨티케이",
+       12.52
+      ],
+      [
+       "쏘닉스",
+       11.33
+      ],
+      [
+       "엑스게이트",
+       9.97
+      ]
+     ]
+    },
+    {
+     "theme": "우주항공",
+     "reason": "",
+     "stocks": [
+      [
+       "이노스페이스",
+       15.96
+      ],
+      [
+       "티앤이코리아",
+       12.95
+      ],
+      [
+       "쎄트렉아이",
+       10.16
+      ],
+      [
+       "한양디지텍",
+       7.39
+      ],
+      [
+       "컨텍",
+       6.54
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "source": "owner screenshot of the same blog's multi-day theme table (small print, misreads possible); the table gives no reasons and leaves out falling themes, received 2026-12-29 (screen clock 23:15).",
+   "themes": [
+    {
+     "theme": "반도체 관련주",
+     "reason": "",
+     "stocks": [
+      [
+       "사피엔반도체",
+       17.22
+      ],
+      [
+       "이오테크닉스",
+       14.48
+      ],
+      [
+       "SFA반도체",
+       13.17
+      ],
+      [
+       "엑시콘",
+       13.14
+      ],
+      [
+       "SK하이닉스",
+       6.69
+      ]
+     ]
+    },
+    {
+     "theme": "항공주",
+     "reason": "",
+     "stocks": [
+      [
+       "진에어",
+       29.92
+      ],
+      [
+       "아시아나IDT",
+       26.47
+      ],
+      [
+       "에어부산",
+       17.19
+      ],
+      [
+       "한진칼",
+       15.18
+      ],
+      [
+       "대한항공",
+       11.51
+      ]
+     ]
+    },
+    {
+     "theme": "전력설비/광통신",
+     "reason": "",
+     "stocks": [
+      [
+       "RFHIC",
+       19.2
+      ],
+      [
+       "가온전선",
+       16.48
+      ],
+      [
+       "RF머트리얼즈",
+       13.55
+      ],
+      [
+       "효성중공업",
+       12.72
+      ],
+      [
+       "HD현대일렉트릭",
+       10.67
+      ]
+     ]
+    },
+    {
+     "theme": "제약/바이오/탈모",
+     "reason": "",
+     "stocks": [
+      [
+       "삼익제약",
+       29.95
+      ],
+      [
+       "한올바이오파마",
+       25.88
+      ],
+      [
+       "JW신약",
+       16.35
+      ],
+      [
+       "아이엠바이오",
+       14.79
+      ],
+      [
+       "지투지바이오",
+       13.04
+      ]
+     ]
+    },
+    {
+     "theme": "재건주",
+     "reason": "",
+     "stocks": [
+      [
+       "디케이락",
+       24.44
+      ],
+      [
+       "전진건설로봇",
+       16.62
+      ],
+      [
+       "디알텍",
+       15.81
+      ],
+      [
+       "대동기어",
+       13.34
+      ],
+      [
+       "HD건설기계",
+       12.3
+      ]
+     ]
+    },
+    {
+     "theme": "2차전지 등",
+     "reason": "",
+     "stocks": [
+      [
+       "코세스",
+       16.46
+      ],
+      [
+       "엘앤에프",
+       10.98
+      ],
+      [
+       "에코프로",
+       10.23
+      ],
+      [
+       "포스코퓨처엠",
+       9.95
+      ],
+      [
+       "삼성SDI",
+       9.88
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "source": "owner screenshot of the same blog's multi-day theme table (small print, misreads possible); the table gives no reasons and leaves out falling themes, received 2026-12-29 (screen clock 23:15).",
+   "themes": [
+    {
+     "theme": "반도체 관련주",
+     "reason": "",
+     "stocks": [
+      [
+       "심텍홀딩스",
+       29.82
+      ],
+      [
+       "티엘비",
+       29.88
+      ],
+      [
+       "코리아써키트",
+       25.58
+      ],
+      [
+       "이수페타시스",
+       19.36
+      ],
+      [
+       "주성엔지니어링",
+       17.14
+      ]
+     ]
+    },
+    {
+     "theme": "로봇 관련주",
+     "reason": "",
+     "stocks": [
+      [
+       "삼현",
+       19.64
+      ],
+      [
+       "디케이티",
+       19.44
+      ],
+      [
+       "피앤에스로보틱스",
+       13.32
+      ],
+      [
+       "라온로보틱스",
+       10.63
+      ],
+      [
+       "로보티즈",
+       9.52
+      ]
+     ]
+    },
+    {
+     "theme": "2차전지 등",
+     "reason": "",
+     "stocks": [
+      [
+       "메가터치",
+       18.62
+      ],
+      [
+       "나노신소재",
+       17.39
+      ],
+      [
+       "대주전자재료",
+       15.59
+      ],
+      [
+       "에코프로비엠",
+       11.39
+      ],
+      [
+       "에코프로",
+       10.03
+      ]
+     ]
+    },
+    {
+     "theme": "제약/바이오",
+     "reason": "",
+     "stocks": [
+      [
+       "메드팩토",
+       29.99
+      ],
+      [
+       "엔젠바이오",
+       14.67
+      ],
+      [
+       "에이비엘바이오",
+       13.48
+      ],
+      [
+       "리가켐바이오",
+       10.79
+      ],
+      [
+       "디앤디파마텍",
+       6.57
+      ]
+     ]
+    },
+    {
+     "theme": "우주항공",
+     "reason": "",
+     "stocks": [
+      [
+       "에이치브이엠",
+       13.34
+      ],
+      [
+       "알멕",
+       13.22
+      ],
+      [
+       "쎄트렉아이",
+       12.39
+      ],
+      [
+       "이노스페이스",
+       11.72
+      ],
+      [
+       "LIG D&A",
+       9.73
+      ]
+     ]
+    },
+    {
+     "theme": "보안주(정보)",
+     "reason": "",
+     "stocks": [
+      [
+       "에스투더블유",
+       9.11
+      ],
+      [
+       "안랩",
+       8.78
+      ],
+      [
+       "라온시큐어",
+       8.5
+      ],
+      [
+       "이스트소프트",
+       7.94
+      ],
+      [
+       "지니언스",
+       3.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-12",
    "source": "owner screenshot of the same blog's multi-day theme table (small print, misreads possible); the table gives no reasons and leaves out falling themes, received 2026-12-29 (screen clock 23:12-23:14).",
    "themes": [
@@ -437,11 +923,11 @@
   },
   {
    "date": "2026-11-17",
-   "source": "owner screenshot of the same blog's multi-day theme table (small print, misreads possible); the table gives no reasons and leaves out falling themes, received 2026-12-29 (screen clock 23:12-23:14).",
+   "source": "owner screenshot of a Naver blog daily hot-theme post (KRX close basis), checked against the multi-day table, received 2026-12-29 (screen clock 23:15). Falls are stored negative.",
    "themes": [
     {
      "theme": "남북경협",
-     "reason": "",
+     "reason": "트럼프, '중국서 김정은과 만날 수도' 발언 속 북미 정상회담 개최 기대",
      "stocks": [
       [
        "인디에프",
@@ -467,7 +953,7 @@
     },
     {
      "theme": "일부 반도체 소부장",
-     "reason": "",
+     "reason": "SK하이닉스, 협력사에 1조4000억원 투자 소식에 일부 소부장 관련주 상승",
      "stocks": [
       [
        "세미파이브",
@@ -493,7 +979,7 @@
     },
     {
      "theme": "백화점/호텔/여행",
-     "reason": "",
+     "reason": "내년 삼성전자·SK하이닉스 성과급 기대감 등에 상승",
      "stocks": [
       [
        "현대백화점",
@@ -514,6 +1000,58 @@
       [
        "제주항공",
        3.04
+      ]
+     ]
+    },
+    {
+     "theme": "반도체 관련주",
+     "reason": "젠슨 황 사임 여파 지속, 美 상무부의 AI칩 중국 수출 규제 강화",
+     "stocks": [
+      [
+       "사피엔반도체",
+       -22.99
+      ],
+      [
+       "아모텍",
+       -18.48
+      ],
+      [
+       "티에스이",
+       -17.47
+      ],
+      [
+       "오킨스전자",
+       -16.9
+      ],
+      [
+       "솔브레인",
+       -12.19
+      ]
+     ]
+    },
+    {
+     "theme": "우주항공",
+     "reason": "스페이스X 이벤트 소멸 및 증시하락에 우주항공주 하락",
+     "stocks": [
+      [
+       "에이치브이엠",
+       -14.74
+      ],
+      [
+       "한양디지텍",
+       -11.73
+      ],
+      [
+       "AP위성",
+       -10.2
+      ],
+      [
+       "컨텍",
+       -10.04
+      ],
+      [
+       "OCI홀딩스",
+       -8.24
       ]
      ]
     },
@@ -547,11 +1085,11 @@
   },
   {
    "date": "2026-11-18",
-   "source": "owner screenshot of the same blog's multi-day theme table (small print, misreads possible); the table gives no reasons and leaves out falling themes, received 2026-12-29 (screen clock 23:12-23:14).",
+   "source": "owner screenshot of a Naver blog daily hot-theme post (KRX close basis), checked against the multi-day table, received 2026-12-29 (screen clock 23:15).",
    "themes": [
     {
      "theme": "로봇 관련주",
-     "reason": "",
+     "reason": "삼성·LG전자 등 CES 로봇 공개 기대감 및 아틀라스 공장 첫 투입 소식",
      "stocks": [
       [
        "빅웨이브로보틱스",
@@ -577,7 +1115,7 @@
     },
     {
      "theme": "반도체 관련주",
-     "reason": "",
+     "reason": "엔비디아, 3분기 호실적 등에 상승",
      "stocks": [
       [
        "다원넥스뷰",
@@ -603,7 +1141,7 @@
     },
     {
      "theme": "보안주(정보)",
-     "reason": "",
+     "reason": "자바보안 취약점 발견 소식 및 美 연이은 시스템 장애 등에 상승",
      "stocks": [
       [
        "파수AI",
@@ -629,7 +1167,7 @@
     },
     {
      "theme": "광통신/통신장비",
-     "reason": "",
+     "reason": "엔비디아 3분기 호실적 속 트럼프 행정부, 中 광트랜시버 수입 금지",
      "stocks": [
       [
        "성호전자",
@@ -655,7 +1193,7 @@
     },
     {
      "theme": "우주항공",
-     "reason": "",
+     "reason": "한국, 나토 우주발사 협력체계 합류 소식에 상승",
      "stocks": [
       [
        "에이치브이엠",
@@ -681,7 +1219,7 @@
     },
     {
      "theme": "엔터테인먼트",
-     "reason": "",
+     "reason": "美-中 정상회담 종료 속 '문화콘텐츠 교류 등 협력 의견 교환' 기대감",
      "stocks": [
       [
        "에스엠",

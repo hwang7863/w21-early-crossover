@@ -839,3 +839,9 @@ Result (2026-12-29, run 52441928286): **all 8 FAIL; the house exit stays.** Hous
 - Of the trades that touched +20%, riding ended better than selling in about 40-43% (CG) and 36% (G). A 10% trail beats +20% only after a high above about +33%.
 - The entry-price stop lowers the win rate (CG 45% -> 37%, 47% -> 39%) and the mean loss (-9.4% -> -7.4%), but sells about as many later winners as it saves losers.
 - Shown only: HW520 one-stock account 2022-26 stays 0.05-0.09 under every policy; the 2020-22 gain of be10 (0.85 -> 1.30) does not repeat.
+
+## 2026-12-29 — 미국 주식에서 가설만 시험 (PRE-REGISTERED, written before any US price was read)
+Owner: "이런것을 미국주식에도 대입가능해? 너가? 추천가능해?" then "가설만해봐". Module research/us_hypothesis.py: frozen Korean rules CG, G, HW520 on US common shares,
+2014-2019 and 2020-2026; sample, windows, PASS rule and limits are in its docstring (3 judged; research p < .05/3, owner p <= .019, both windows positive).
+First market this project has never looked at, so a pass or a fail weighs more than another Korean re-test. No US recommendation follows from it.
+Free data, personal use: raw prices stay outside the repository; only the result summary is published.

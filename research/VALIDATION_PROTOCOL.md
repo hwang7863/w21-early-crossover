@@ -850,3 +850,7 @@ Free data, personal use: raw prices stay outside the repository; only the result
 Owner: "내일 10%또 오를거같아서", "종가베팅이구나 그게", "웅". Module research/exploratory_close_bet.py: buy the close of a day that rose 20-30%, sell next session at the
 open / close / +10% target. Definitions, the three judged cells and the PASS rule are in its docstring (research p < .05/3, owner p <= .019, both windows > 0).
 Upper-limit closes are shown apart because they can hardly be bought. The general close bet (2026-12-22) already failed.
+Result (2026-12-29, run 52485749346): **all 3 judged cells FAIL** (FREE, n 1,105 | 2,693). Mean net 2020-22 | 2022-26: open -0.62% | -0.29%, close -1.48% | -0.89%, +10% target -0.36% | +0.06%.
+- Next session's high reached +10% in 31% | 28%, the close was +10% or more in 9% | 9%, the low reached -10% in 21% | 16%. New listings (n 23 | 94) also negative at the open; +10% target +0.7% in 2022-26, not significant.
+- The 25-30% risers were worse than the 20-25% ones. One 2022-26 trade shows +271%, a price-basis break that flatters the FREE and 20-25% means slightly.
+- Shown only: closes at the upper limit gained +5.2% | +5.1% at the next open (win 74% | 72%), but a limit close has a queue of unfilled buyers, so this is not a tradable result; buying during the day and missing the limit lands in FREE.

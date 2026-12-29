@@ -854,3 +854,8 @@ Result (2026-12-29, run 52485749346): **all 3 judged cells FAIL** (FREE, n 1,105
 - Next session's high reached +10% in 31% | 28%, the close was +10% or more in 9% | 9%, the low reached -10% in 21% | 16%. New listings (n 23 | 94) also negative at the open; +10% target +0.7% in 2022-26, not significant.
 - The 25-30% risers were worse than the 20-25% ones. One 2022-26 trade shows +271%, a price-basis break that flatters the FREE and 20-25% means slightly.
 - Shown only: closes at the upper limit gained +5.2% | +5.1% at the next open (win 74% | 72%), but a limit close has a queue of unfilled buyers, so this is not a tradable result; buying during the day and missing the limit lands in FREE.
+
+## 2026-12-29 — 후보 중 1등 뽑기 (PRE-REGISTERED, written before the run)
+Owner: "나는 한 종목만 살 거거든", "다음, 1등 뽑기 시험 시작해". Module research/exploratory_pick_one.py: seven fixed rankings inside each week's golden cross (G) and calm golden
+cross (CG) signals against a random pick of the same week. Definitions, PASS (14 judged; research p < .05/14, owner p <= .019) and USABLE (one-stock account above
+its start in both windows) are in its docstring. Different from RANK (2026-12-25), which ranked the whole market with a fitted model and failed.

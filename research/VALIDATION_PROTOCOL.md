@@ -845,3 +845,8 @@ Owner: "이런것을 미국주식에도 대입가능해? 너가? 추천가능해
 2014-2019 and 2020-2026; sample, windows, PASS rule and limits are in its docstring (3 judged; research p < .05/3, owner p <= .019, both windows positive).
 First market this project has never looked at, so a pass or a fail weighs more than another Korean re-test. No US recommendation follows from it.
 Free data, personal use: raw prices stay outside the repository; only the result summary is published.
+
+## 2026-12-29 — 급등주 종가베팅 (PRE-REGISTERED, written before the run)
+Owner: "내일 10%또 오를거같아서", "종가베팅이구나 그게", "웅". Module research/exploratory_close_bet.py: buy the close of a day that rose 20-30%, sell next session at the
+open / close / +10% target. Definitions, the three judged cells and the PASS rule are in its docstring (research p < .05/3, owner p <= .019, both windows > 0).
+Upper-limit closes are shown apart because they can hardly be bought. The general close bet (2026-12-22) already failed.

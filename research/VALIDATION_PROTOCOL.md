@@ -827,3 +827,9 @@ Result (2026-12-28, run 52267957869): ALL 6 FAIL. No rule change.
 - CG: parent +0.94% / +1.19%; W10 kept +0.90% / +1.28%, M20 +0.94% / +1.11%, E15 +0.69% / +1.23%; no cut is better in both windows (diff p .25 / .67 / .41).
 - Already-risen G stocks (M20 dropped) reach +20% more often (33% / 34% vs 25% / 25%) but lose more when wrong (-12.7% / -14.3% vs -10.2% / -11.2%).
 - One-stock account median (shown only): G .86 / .46 -> M20 .99 / .69; CG .99 / .96 -> M20 .99 / .92.
+
+## 2026-12-29 — 파는 방법: 손절선 올리기 (PRE-REGISTERED, written before the run)
+Owner: "20% 넘었는데도 불구하고 이거를 더 홀드하냐 안 하냐 항상 이런 딜레마", "항상 가게되면 더 가게되더라고", "파는방법시험 고고". Module
+research/exploratory_exit_lines.py; the four policies, fills and the PASS rule are in its docstring (8 judged: 4 policies x CG and G; research p < .05/8,
+owner p <= .019; both windows must beat the house exit per trade and in the one-stock account median). HW520 and ALL are shown only.
+Related earlier result: half / full trailing after +20% on uptrend_rebreak changed the mean by 0.1-0.2%p (2026-12-13). The house exit changes only by owner decision.

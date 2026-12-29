@@ -864,3 +864,13 @@ its start in both windows) are in its docstring. Different from RANK (2026-12-25
 Owner: "11월이나 12월에 찾아야 돼 ... 1월부터 3월까지 ... 200-300% 그런 종목도 한번 유심히 찾아봐" (example 한라캐스트). Module research/exploratory_big_winners.py. Counts per quarter how many
 stocks doubled or tripled at their best, whether January-March is special, and which traits visible the day before the quarter were more common, always next to the losses of the
 same group. No pass/fail: any trait that looks useful must be registered as its own rule and tested before use.
+
+Result (2026-12-29, pick one, run 52523230048): 14 judged, ALL FAIL both standards. First pick's skill over the same week's pool (%p), 2020-22 | 2022-26 (p):
+G: CALM +0.99 | +1.22 (.060, nearest); STRONG -0.98 | -0.55; VOLUME +2.59 | -1.73 (reversed); NOTRUN -0.02 | -0.17; POP -5.15 | -0.11; EARN +0.34 | +0.30 (.23); OWNER -0.45 | +0.16.
+CG: CALM +0.39 | +0.05; STRONG -0.32 | +0.30; VOLUME +0.75 | +0.23 (.40); NOTRUN -0.81 | +0.01; POP +1.83 | -1.04; EARN -0.68 | +0.62 (.14); OWNER +0.02 | +0.84 (.15).
+One-stock account: no ranking above its start in both windows with a pass. No ranking is adopted.
+
+Result (2026-12-29, big winners, run 52523896210), descriptive. Share of stocks at least doubling at their best inside a quarter: 2019-22 3.2%, 2022-26 3.7% (tripling 0.6% each).
+By quarter Q1/Q2/Q3/Q4: 2.2/4.4/3.5/2.6 | 6.0/5.3/1.9/2.1, so January-March is not special in both windows. Same direction in both (Q1): high over the 120-session low (3.6 v 0.9 | 10.5 v 4.2)
+and high volatility (3.9 v 1.0 | 10.6 v 1.3), but the same groups' median end was worse (-13.6 v -4.8 | -3.3 v +0.7; -16.2 v -1.3 | -3.0 v +0.6).
+OWNER shape Q1: 4.0% of 101 | 6.0% of 201 (all: 2.2 | 6.0), median end -9.2 | -7.2. HALLA traits Q1: 4.5% of 22 | 14.3% of 56, median end -13.3 | -8.1. Nothing is adopted.

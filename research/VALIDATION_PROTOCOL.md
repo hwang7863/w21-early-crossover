@@ -879,3 +879,8 @@ OWNER shape Q1: 4.0% of 101 | 6.0% of 201 (all: 2.2 | 6.0), median end -9.2 | -7
 research/theme_returns.py on 25 consecutive sessions of the owner's theme tables (2026-11-24..12-29; 14 of them received 2026-12-29). Rising themes listed again after dropping off: within 5 sessions 54% (33/61),
 10: 67%, 15: 77%; the same days in random order give 56 / 79 / 90%, so no timing beyond how often a theme is listed. Stocks first listed 15+ sessions ago (205): 29% listed again 5-15 sessions later, 55% never again within 15.
 One month, one author's choice, "listed again" is not a return on money. No rule adopted.
+
+Update (2026-12-29, 33 sessions 2026-11-12..12-29 after 8 more tables): themes back within 5/10/15 sessions 52/65/76% (random order 53/74/86%); stocks first listed 15+ sessions ago (323): 25% listed again
+5-15 sessions later, 60% never within 15. Same reading: no timing effect.
+Watch list fixed before its outcome is known (theme off the owner's tables for 5+ sessions counting the stock itself, golden cross in the week of 2026-12-25, latest quarter improving, owner's price rule, 20-day turnover >= 3bn won):
+한국콜마, 파이버프로, 엘티씨, 솔트룩스, 오이솔루션. Closes 2026-12-28: 124,300 / 12,090 / 39,850 / 16,450 / 28,500. Comparison group: the other golden crosses of that week in the forward log. Not a rule.

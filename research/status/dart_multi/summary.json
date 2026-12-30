@@ -1,10 +1,10 @@
 {
- "checked_at_utc": "2026-12-27T23:18:18.389001+00:00",
- "calls": 108,
- "errors": 0,
+ "checked_at_utc": "2026-12-30T00:12:52.782436+00:00",
+ "calls": 215,
+ "errors": 1,
  "batches_remaining": 0,
  "daily_limit_hit": false,
- "records": 134733,
+ "records": 134737,
  "companies": 2627,
  "cfs_records_by_quarter": {
   "2018Q1": 1382,
@@ -40,13 +40,13 @@
   "2025Q3": 2031,
   "2025Q4": 2017,
   "2026Q1": 2056,
-  "2026Q2": 2069,
+  "2026Q2": 2070,
   "2026Q3": 2078,
-  "2026Q4": 15
+  "2026Q4": 16
  },
  "three_month_vs_cumulative": {
-  "agree": 132312,
-  "disagree": 2859
+  "agree": 132317,
+  "disagree": 2862
  },
  "verified": false,
  "warning": "Exploratory; availability from each value's own receipt date; current companies only (survivorship gap)."

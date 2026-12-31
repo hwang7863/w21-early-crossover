@@ -1,63 +1,39 @@
 {
- "checked_at_utc": "2026-12-30T19:43:25.732356+00:00",
- "data_through": "2026-12-29",
+ "checked_at_utc": "2026-12-31T01:25:16.457332+00:00",
+ "data_through": "2026-12-30",
  "holdings": [],
  "candidates_this_week": [
   {
-   "name": "메리츠금융지주",
-   "code": "KOSPI:138040",
-   "signal_week": "2026-12-25",
+   "name": "디티씨",
+   "code": "KOSDAQ:066670",
+   "signal_week": "2027-01-01",
    "kind": "middle",
-   "attention": false,
-   "earnings": null,
-   "leader_attention": false,
-   "liquidity20": 27199367405.0,
-   "calm_trend": true,
-   "priority": 1
-  },
-  {
-   "name": "정원엔시스",
-   "code": "KOSDAQ:045510",
-   "signal_week": "2026-12-25",
-   "kind": "middle",
-   "attention": false,
-   "earnings": "improving",
-   "leader_attention": false,
-   "liquidity20": 66981920.5,
-   "calm_trend": false,
-   "priority": 2
-  },
-  {
-   "name": "한국알콜",
-   "code": "KOSDAQ:017890",
-   "signal_week": "2026-12-25",
-   "kind": "leader",
    "attention": false,
    "earnings": "not_improving",
    "leader_attention": false,
-   "liquidity20": 1527586743.0,
-   "calm_trend": false,
+   "liquidity20": 42212306.95,
+   "calm_trend": true,
    "priority": 2
   }
  ],
  "market_now": {
   "KOSDAQ": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "M3": false,
    "M5": true,
    "caution": true
   },
   "KOSPI": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "M3": false,
    "M5": true,
    "caution": true
   }
  },
  "freshness": {
-  "data_through": "2026-12-29",
-  "missing_weekdays": 1,
-  "ok": false
+  "data_through": "2026-12-30",
+  "missing_weekdays": 0,
+  "ok": true
  },
  "scorecard": {
   "rule": "uptrend_rebreak",

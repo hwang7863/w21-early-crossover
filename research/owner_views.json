@@ -58,7 +58,17 @@
    "score_on": [
     "2026-12-30"
    ],
-   "scoring": "hit = any session high above 16,040 won from 2026-12-28 through 2026-12-30, the last session of the week and year (12-31 closing day and 01-01 are closed); else not hit, with the highest high and the last close. One view proves nothing either way."
+   "scoring": "hit = any session high above 16,040 won from 2026-12-28 through 2026-12-30, the last session of the week and year (12-31 closing day and 01-01 are closed); else not hit, with the highest high and the last close. One view proves nothing either way.",
+   "score": {
+    "scored_on": "2026-12-31",
+    "result": "hit",
+    "highest_high": 19200,
+    "lowest_low": 10810,
+    "last_close": 18200,
+    "window": "2026-12-28..2026-12-30",
+    "source": "KRX daily prices in our database (weekly bar, data through 2026-12-30)",
+    "note": "one view, a stock listed 2026-12-21, on a day when newly listed stocks rose together; proves nothing about skill"
+   }
   },
   {
    "recorded_on": "2026-12-29",

@@ -886,3 +886,8 @@ Watch list fixed before its outcome is known (theme off the owner's tables for 5
 한국콜마, 파이버프로, 엘티씨, 솔트룩스, 오이솔루션. Closes 2026-12-28: 124,300 / 12,090 / 39,850 / 16,450 / 28,500. Comparison group: the other golden crosses of that week in the forward log. Not a rule.
 Update (2026-12-29, 36 sessions 2026-11-09..12-29): themes back within 5/10/15 sessions 52/68/80% (random order 55/75/86%); of 343 stocks first listed 15+ sessions ago 29% again 5-15 sessions later, 59% never within 15.
 Update (2026-12-30, 37 sessions): themes back within 5/10/15 sessions 52/69/81% (random order 55/76/86%). Entertainment came back after 28 sessions off, inter-Korean after 16. Watch only from here, noted after its 2026-12-30 rise: JYP Ent. (in the log since 2026-12-18 as quiet_after_rise).
+
+## 2027-01-01 — 이익 따라잡기 (PRE-REGISTERED, written before the run)
+Owner: "너가 제시할수있어? 새로운 이론을 만들기". A researcher's theory, kept apart from the owner's hypothesis, which is unchanged. Module research/exploratory_profit_gap.py:
+the last four quarters' operating profit is up 20% or more, the 52-week price change is at most half of that, the market cap is at most 10 times that profit, and the latest quarter is
+still above a year before. Judged 3: alone, with the owner's golden cross, with the calm trend. PASS and USABLE (one-stock account) are in its docstring. No earlier study compared profit with price.

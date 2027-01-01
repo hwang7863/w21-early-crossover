@@ -891,3 +891,7 @@ Update (2026-12-30, 37 sessions): themes back within 5/10/15 sessions 52/69/81% 
 Owner: "너가 제시할수있어? 새로운 이론을 만들기". A researcher's theory, kept apart from the owner's hypothesis, which is unchanged. Module research/exploratory_profit_gap.py:
 the last four quarters' operating profit is up 20% or more, the 52-week price change is at most half of that, the market cap is at most 10 times that profit, and the latest quarter is
 still above a year before. Judged 3: alone, with the owner's golden cross, with the calm trend. PASS and USABLE (one-stock account) are in its docstring. No earlier study compared profit with price.
+Result (run 53155852829): ALL 3 FAIL. Net / excess, 2020-22 | 2022-26 (8-week-block p of 2022-26); profit history unknown for 20% | 17% of rows:
+- GAP n 3,821 | 5,643: +0.04% / +0.52%p | -0.56% / +0.34%p (p .21), below its parent VALID (+0.42%p). GAP_C n 1,595 | 2,160: -0.69% / +0.82%p | -0.41% / -0.04%p (p .55).
+- GAP_G n 174 | 315: +1.06% / +0.97%p | +0.15% / +1.34%p (p .035): signs right and above the plain golden cross (+0.16%p), but misses both luck standards. One stock, random choice:
+  median 1.02 | 0.92, below start 49% | 56%; largest gap first 0.82 | 1.34. Not usable. No forward-log rule; no cut is retuned on these periods.

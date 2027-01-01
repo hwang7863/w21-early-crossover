@@ -33,4 +33,16 @@ class T(unittest.TestCase):
         self.assertEqual([x["name"] for x in s if x["rule"]=="minervini_breakout"],["가"])
         self.assertEqual([x["rule"] for x in s],["minervini_breakout"]+(["hw520"] if s[0]["w21_cross4"] else []))
         self.assertEqual(f.minervini_signals(b,by,{},date(2026,12,18),lambda c,w:{}),[])
+    def test_profit_gap_cross(self):
+        from datetime import date,timedelta
+        from unittest import mock
+        lw=date(2027,1,1);weeks=[lw-timedelta(days=7*(70-k)) for k in range(71)]
+        bars=[dict(week=w,open=c,high=c*1.01,low=c*.99,close=c,turnover=1e10) for k,w in enumerate(weeks) for c in [120-.5*max(0,k-40) if k<70 else 190]]
+        days=[lw-timedelta(days=k) for k in range(80,-1,-1)];daily=[dict(date=d,open=5000,high=5000,low=5000,close=5000*(1+.001*(k%3)),turnover=5e9,listed_shares=1e8) for k,d in enumerate(days)]
+        q=dict(ttm=1e11,ttm0=2e10,q=3e10,q0=1e10);C="KOSPI:A0";n={C:"가나전자"}
+        run=lambda profit,d=daily,w=lw,names=n:[x for x in f.minervini_signals({C:bars},{C:d},names,w,lambda c,ww:{},profit) if x["rule"]=="profit_gap_cross"]
+        s=run(lambda c,w:q if (c,w)==("A0","2027-01-01") else None);self.assertEqual(len(s),1);self.assertAlmostEqual(s[0]["profit_growth"],4);self.assertAlmostEqual(s[0]["cap_to_profit"],5.01,1)
+        self.assertEqual(run(None),[]);self.assertEqual(run(lambda c,w:None),[]);self.assertEqual(run(lambda c,w:dict(q,ttm=2.1e10)),[]);self.assertEqual(run(lambda c,w:q,names={C:"가나증권"}),[])
+        split=[dict(x,close=x["close"]*5) if k<40 else x for k,x in enumerate(daily)];self.assertEqual(run(lambda c,w:q,split),[])
+        with mock.patch.object(f,"PROFIT_GAP_START","2027-01-08"):self.assertEqual(run(lambda c,w:q),[])
 if __name__=="__main__":unittest.main()

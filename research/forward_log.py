@@ -82,7 +82,15 @@ THEME_PICK=Path("research/status/owner_theme_pick.json")
 QUIET_PEAK_START="2026-12-21";QP_VOL=0.022981147348793876;QP_WEEKS=3  # exploratory_reasons frozen cuts
 MINERVINI_START="2026-12-21"   # owner 2026-12-22 "응 미너비니 돌파 기록에 넣어줘"; first signals from the week of 2026-12-25
 
-def minervini_signals(bars,by,names,last_week,ctx):
+PROFIT_GAP_START="2027-01-01"  # owner 2027-01-01 "응 비교용으로 기록에 넣어줘"; first entries at the open of 2027-01-04
+
+def price_break(s,sessions=253):
+    """True if a close moved by more than the 30% daily limit allows in the last year (split, merger, long halt): the raw
+    52-week change cannot be trusted then."""
+    c=[float(x["close"]) for x in s[-sessions:]]
+    return any(a<=0 or not .65<=b/a<=1.35 for a,b in zip(c,c[1:]))
+
+def minervini_signals(bars,by,names,last_week,ctx,profit=None):
     """Also emits rule 'hw520' for the subset whose 5w line crossed above the 20w line within the last 4 weeks."""
     """exploratory_known_algos TT_BO, unchanged (closest to passing on 2026-12-22, not proven): weekly Minervini trend
     template + close above the previous 6-week high on >= 1.5x turnover, RS >= 70 = 26-week-return percentile within that
@@ -116,6 +124,15 @@ def minervini_signals(bars,by,names,last_week,ctx):
             # per-trade check on exposed data only; first noticed after the fact, so this forward record is its real test.
             out.append(dict(rule="calm_cross",code=code,name=names.get(code),signal_date=str(last_week),volatility60=f["volatility"],
                 slope_20w=f["slope_20w"],rs_week=round(f["rs"],1),market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(code,last_week)))
+        if profit and str(last_week)>=PROFIT_GAP_START and f["golden"] and not price_break(by[code]):
+            # exploratory_profit_gap GAP_G, unchanged (researcher's "이익 따라잡기" + the owner's golden cross week). FAILED its test
+            # (2022-26 p .035); logged for comparison only, never shown as a candidate.
+            from .exploratory_profit_gap import tag
+            b=bars[code];cap=float(last["close"])*float(sh);q=profit(code.split(":")[1],str(last_week))
+            x=tag(dict(name=names.get(code),r52=b[-1]["close"]/b[-53]["close"]-1),q,cap)
+            if x["gap"]:
+                out.append(dict(rule="profit_gap_cross",code=code,name=names.get(code),signal_date=str(last_week),profit_growth=x["growth"],
+                    price_change_52w=x["r52"],gap_size=x["lag"],cap_to_profit=cap/q["ttm"],market_cap_eok=round(cap/1e8),**ctx(code,last_week)))
         if cross_match("XA_BO",f):
             # Owner 2026-12-22 "응 비교용으로 기록에 넣어줘": exploratory_hw_cross XA_BO (5w through max(10w,20w,120w) this week +
             # 6-week-high breakout on >= 1.5x turnover). Failed both standards; logged for comparison with HW520.
@@ -163,7 +180,7 @@ def named_theme(name,day,days=30):
 
 def key(e):return f'{e["rule"]}|{e["code"]}|{e["signal_date"]}'
 
-def new_signals(rows,calendar,names,membership,start=START,look=None):
+def new_signals(rows,calendar,names,membership,start=START,look=None,profit=None):
     asof=calendar[-1]
     last_week=last_completed(asof)
     bars=weekly(rows,calendar,last_week)
@@ -219,7 +236,7 @@ def new_signals(rows,calendar,names,membership,start=START,look=None):
             weeks_since_peak=f["weeks_since_peak"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week)))
     ctx_of=lambda code,w:dict(kind=info(code,w)["kind"],attention=recently_attended(attention.get(code,[]),calendar,w),
         volume_rebound=volume_rebound(bars[code],w),**trend_at(trend,code.split(":")[0],w))
-    out+=minervini_signals(bars,by,names,last_week,ctx_of)
+    out+=minervini_signals(bars,by,names,last_week,ctx_of,profit)
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
         for trig in triggers(series,first=start):
@@ -266,7 +283,8 @@ def main():
     from .exploratory_earnings import earnings_lookup
     records=dart_multi.build(dart_multi.load())[0]
     look=earnings_lookup(records)
-    for e in new_signals(rows,calendar,names,membership,look=look)+owner_pick_signals(names)+owner_reject_signals(names)+theme_list_signals(names):
+    from .exploratory_profit_gap import ttm_lookup
+    for e in new_signals(rows,calendar,names,membership,look=look,profit=ttm_lookup(records))+owner_pick_signals(names)+owner_reject_signals(names)+theme_list_signals(names):
         k=key(e)
         if k not in log["entries"]:
             e.update(logged_at_utc=now,data_through=str(asof),status="pending");log["entries"][k]=e;added+=1

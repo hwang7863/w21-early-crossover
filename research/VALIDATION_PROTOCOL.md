@@ -895,3 +895,6 @@ Result (run 53155852829): ALL 3 FAIL. Net / excess, 2020-22 | 2022-26 (8-week-bl
 - GAP n 3,821 | 5,643: +0.04% / +0.52%p | -0.56% / +0.34%p (p .21), below its parent VALID (+0.42%p). GAP_C n 1,595 | 2,160: -0.69% / +0.82%p | -0.41% / -0.04%p (p .55).
 - GAP_G n 174 | 315: +1.06% / +0.97%p | +0.15% / +1.34%p (p .035): signs right and above the plain golden cross (+0.16%p), but misses both luck standards. One stock, random choice:
   median 1.02 | 0.92, below start 49% | 56%; largest gap first 0.82 | 1.34. Not usable. No forward-log rule; no cut is retuned on these periods.
+Owner, after seeing the failure: "응 비교용으로 기록에 넣어줘" (2027-01-01). GAP_G goes into the forward log unchanged as profit_gap_cross from the week ending 2027-01-01 (first entry at the open of
+2027-01-04, unknown when added). Comparison only: not in SHOWN, never a candidate, judged with the other rules after 30 closed trades. The live log uses raw prices, so a stock whose close broke the
+daily limit within a year (split, merger, long halt) is skipped; this guard is the only difference from the test.

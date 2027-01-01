@@ -108,6 +108,7 @@ def main():
         shown_detail=sorted([dict(x,result_pct=round(x["result"]*100,1)) for x in groups["shown"].values()],key=lambda x:-x["result"]),
         owner_detail={t:sorted([dict(x,result_pct=round(x["result"]*100,1)) for x in groups[t].values()],key=lambda x:-x["result"]) for t in ("owner_pick","owner_reject")},
         stock_detail=stock_table(detail),exit_compare=exit_compare(log,by),
+        comparison_only={"profit_gap_cross":"이익 따라잡기+골든크로스 (시험 불합격, 비교용, 추천 아님)","hw_cross_bo":"뚫는 주+돌파 (비교용)"},
         warning="Mark-to-market, raw prices, weekly stop not applied, entries only since 2026-12; early weeks favour winners. Not proof.")
     Path("research/status/forward_mark.json").write_text(json.dumps(out,ensure_ascii=False,indent=1,default=str)+"\n")
     print(json.dumps(out["groups"],ensure_ascii=False));print(out["all_stocks"])

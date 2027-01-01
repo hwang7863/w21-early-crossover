@@ -1,9 +1,9 @@
 {
- "receipts": 42298,
- "records": 150900,
- "companies": 2131,
+ "receipts": 42508,
+ "records": 151634,
+ "companies": 2137,
  "by_derivation": {
-  "three_month_context": 103785,
+  "three_month_context": 104519,
   "cumulative_earlier_receipt": 47115
  },
  "cfs_records_by_quarter": {
@@ -28,11 +28,11 @@
   "2021Q2": 3308,
   "2021Q3": 3377,
   "2021Q4": 3325,
-  "2022Q1": 2001,
-  "2022Q2": 1708,
+  "2022Q1": 2165,
+  "2022Q2": 1709,
   "2022Q3": 1737,
   "2022Q4": 1718,
-  "2023Q1": 310
+  "2023Q1": 476
  },
  "verified": false,
  "warning": "Exploratory XBRL quarters; not verified. Use fundamentals.features(require_verified=False) only for labelled exploratory studies."

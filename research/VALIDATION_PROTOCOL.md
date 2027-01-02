@@ -916,3 +916,11 @@ As registered, SHRINK enters the forward log as share_shrink from the week endin
 Owner: "새로운 이론이랑 해서 경우의 수 둔 다음에 한번 시험해봐. 여러 가지를 섞어서 해봐야지 무엇이 맞는지 모르잖아". Module research/exploratory_all_mix.py: all 1,470 combinations of 1-4 out of 14 conditions
 (9 owner's, calm trend, 4 researcher's). Chosen on 2020-04..2024-07, top 5 frozen, confirmed once on 2024-08..2026-11; then the luck of the best of all combinations, and whether the past ranking
 predicts the later one. CHOOSE, CONFIRM, luck_all and USABLE are in its docstring. Known beforehand: GOLD+CALM and SHRINK already looked good on all of these years, so the confirming period is not fresh for them.
+Result (2027-01-02, run 53289347004, 176,537 stock-weeks, 1,470 combinations, 180 eligible): NONE USABLE for a one-stock owner. Confirm period 2024-08..2026-11, net / excess:
+- RECENT+THEME+QUIET+GAP: n 51, +1.18% / +4.04%p, p .0117, luck_all .001: owner standard PASS, research FAIL (.01). One-stock median 1.34 (choosing) | 1.04 (confirm), 47% of histories below the start.
+- QUIET+CALM: n 6,534, +2.58% / +1.22%p, p .0022, luck_all .001: both standards PASS. One-stock median 0.91 | 1.20, 54% | 36% below the start.
+- GOLD+EARN+THEME+CALM: n 136, +2.71% / +1.83%p, p .0635: FAIL. One-stock median 1.46 | 1.82, 24% | 2% below the start (best account, but the rule did not pass, and picking it by account is after the fact).
+- RECENT+EARN+QUIET+CALM p .35 FAIL; GOLD+QUIET+CALM p .12 FAIL.
+- Search skill: rank correlation .28 over 723 combinations. Of the 10 highest-net combinations of the choosing period, 8 lost money afterwards. 57% of all combinations were above zero net afterwards.
+- CALM alone: luck_all .004; nine of the ten best in hindsight contain CALM. GOLD, RECENT, VOL, THEME, LEAD, SETTLE, QUIET alone: luck_all 1.0.
+- Caveat: GOLD+CALM, CALM and SHRINK had been seen on these years before, so this is not fresh evidence. No rule or recommendation changes.

@@ -898,3 +898,8 @@ Result (run 53155852829): ALL 3 FAIL. Net / excess, 2020-22 | 2022-26 (8-week-bl
 Owner, after seeing the failure: "응 비교용으로 기록에 넣어줘" (2027-01-01). GAP_G goes into the forward log unchanged as profit_gap_cross from the week ending 2027-01-01 (first entry at the open of
 2027-01-04, unknown when added). Comparison only: not in SHOWN, never a candidate, judged with the other rules after 30 closed trades. The live log uses raw prices, so a stock whose close broke the
 daily limit within a year (split, merger, long halt) is skipped; this guard is the only difference from the test.
+
+## 2027-01-02 — 새 이론 세 가지 (PRE-REGISTERED, written before the run)
+Owner: "다른 새로운 이론도 만들어서 시험해봐". Researcher's theories, kept apart from the owner's hypothesis. Module research/exploratory_three_ideas.py: REACT (a good quarterly report that the
+market answered with price and turnover), ACCUM (money on rising days while the price stays flat), SHRINK (fewer listed shares than half a year ago). Each alone and with the owner's golden cross:
+6 judged, research p < .05/6, owner p <= .019. Definitions, PASS and USABLE are in its docstring. None of the three was tested before.

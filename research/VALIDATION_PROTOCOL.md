@@ -911,3 +911,8 @@ Result (run 53253105219; the other groups are identical to the first run). Net /
 - SHRINK_G n 32 | 322: -0.55% / +0.15%p | +1.11% / +1.97%p (p .018): too few in 2020-22, no verdict. REACT +2.67% / +0.11%p | -0.57% / +0.22%p (p .40) FAIL; REACT_G n 74 | 79 too few.
 - ACCUM -0.51% / -0.56%p | -1.40% / -0.60%p FAIL (worse than average in both windows); ACCUM_G +0.51% / -0.03%p | -1.00% / +0.18%p FAIL.
 As registered, SHRINK enters the forward log as share_shrink from the week ending 2027-01-01 (first entry 2027-01-04 open). Not shown as a candidate until it has its own forward record.
+
+## 2027-01-02 — 전부 섞어 보기 (PRE-REGISTERED, written before the run)
+Owner: "새로운 이론이랑 해서 경우의 수 둔 다음에 한번 시험해봐. 여러 가지를 섞어서 해봐야지 무엇이 맞는지 모르잖아". Module research/exploratory_all_mix.py: all 1,470 combinations of 1-4 out of 14 conditions
+(9 owner's, calm trend, 4 researcher's). Chosen on 2020-04..2024-07, top 5 frozen, confirmed once on 2024-08..2026-11; then the luck of the best of all combinations, and whether the past ranking
+predicts the later one. CHOOSE, CONFIRM, luck_all and USABLE are in its docstring. Known beforehand: GOLD+CALM and SHRINK already looked good on all of these years, so the confirming period is not fresh for them.

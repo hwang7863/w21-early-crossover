@@ -45,4 +45,15 @@ class T(unittest.TestCase):
         self.assertEqual(run(None),[]);self.assertEqual(run(lambda c,w:None),[]);self.assertEqual(run(lambda c,w:dict(q,ttm=2.1e10)),[]);self.assertEqual(run(lambda c,w:q,names={C:"가나증권"}),[])
         split=[dict(x,close=x["close"]*5) if k<40 else x for k,x in enumerate(daily)];self.assertEqual(run(lambda c,w:q,split),[])
         with mock.patch.object(f,"PROFIT_GAP_START","2027-01-08"):self.assertEqual(run(lambda c,w:q),[])
+    def test_share_shrink(self):
+        from datetime import date,timedelta
+        lw=date(2027,1,1);weeks=[lw-timedelta(days=7*(70-k)) for k in range(71)];C="KOSPI:A0"
+        bars=[dict(week=w,open=100,high=101,low=99,close=100,turnover=1e10) for w in weeks]
+        def run(now,w=lw,profit=lambda c,w:None,after=0):
+            n=140;d=[dict(date=lw-timedelta(days=n-1-k),open=5000,high=5000,low=5000,close=5000*(1+.001*(k%3)),turnover=5e9,listed_shares=1e8 if k<60 else 1e8*now) for k in range(n)]
+            d+=[dict(d[-1],date=lw+timedelta(days=3),listed_shares=1)]*after
+            return [x for x in f.minervini_signals({C:bars},{C:d},{C:"가"},w,lambda c,ww:{},profit) if x["rule"]=="share_shrink"]
+        s=run(.97);self.assertEqual(len(s),1);self.assertAlmostEqual(s[0]["share_change"],-.03);self.assertEqual(run(.97,after=1),s)
+        self.assertEqual(run(1),[]);self.assertEqual(run(.998),[]);self.assertEqual(run(.5),[]);self.assertEqual(run(.97,profit=None),[])
+        self.assertIsNone(f.share_change([dict(listed_shares=1)]*125))
 if __name__=="__main__":unittest.main()

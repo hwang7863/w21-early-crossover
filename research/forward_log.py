@@ -84,6 +84,13 @@ MINERVINI_START="2026-12-21"   # owner 2026-12-22 "응 미너비니 돌파 기�
 
 PROFIT_GAP_START="2027-01-01"  # owner 2027-01-01 "응 비교용으로 기록에 넣어줘"; first entries at the open of 2027-01-04
 
+SHARE_SHRINK_START="2027-01-01"  # exploratory_three_ideas SHRINK, passed 2027-01-02; first entries at the open of 2027-01-04
+
+def share_change(s):
+    """Listed shares at the last session over those 125 sessions earlier (exploratory_three_ideas.shrink), or None."""
+    if len(s)<126:return None
+    a,b=s[-126].get("listed_shares"),s[-1].get("listed_shares");return float(b)/float(a) if a and b else None
+
 def price_break(s,sessions=253):
     """True if a close moved by more than the 30% daily limit allows in the last year (split, merger, long halt): the raw
     52-week change cannot be trusted then."""
@@ -124,6 +131,11 @@ def minervini_signals(bars,by,names,last_week,ctx,profit=None):
             # per-trade check on exposed data only; first noticed after the fact, so this forward record is its real test.
             out.append(dict(rule="calm_cross",code=code,name=names.get(code),signal_date=str(last_week),volatility60=f["volatility"],
                 slope_20w=f["slope_20w"],rs_week=round(f["rs"],1),market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(code,last_week)))
+        if profit and str(last_week)>=SHARE_SHRINK_START:  # profit is given only by the live log, so previews and backfills stay as they were
+            h=share_change(sorted((x for x in by[code] if x["date"]<=last_week),key=lambda x:x["date"]))
+            if h and .85<=h<=.995:
+                out.append(dict(rule="share_shrink",code=code,name=names.get(code),signal_date=str(last_week),share_change=h-1,golden=bool(f["golden"]),
+                    market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(code,last_week)))
         if profit and str(last_week)>=PROFIT_GAP_START and f["golden"] and not price_break(by[code]):
             # exploratory_profit_gap GAP_G, unchanged (researcher's "이익 따라잡기" + the owner's golden cross week). FAILED its test
             # (2022-26 p .035); logged for comparison only, never shown as a candidate.

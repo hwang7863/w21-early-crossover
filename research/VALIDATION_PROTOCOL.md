@@ -905,3 +905,9 @@ market answered with price and turnover), ACCUM (money on rising days while the 
 6 judged, research p < .05/6, owner p <= .019. Definitions, PASS and USABLE are in its docstring. None of the three was tested before.
 First run 53252220960: BUG, SHRINK had 0 signals in 2020-22 because unseen_test.window_loader drops listed_shares after the price adjustment, so that window was never tested for it. 2022-26 was seen
 (SHRINK n 6,056, +1.13% / +1.81%p, p .0002; SHRINK_G n 322, +1.11% / +1.97%p, p .018). The share counts are now saved before the drop; no definition, threshold or pass rule changed. Written before the re-run.
+Result (run 53253105219; the other groups are identical to the first run). Net / excess, 2020-22 | 2022-26, p = 8-week blocks in 2022-26:
+- SHRINK n 684 | 6,056: +0.47% / +0.44%p | +1.13% / +1.81%p (p .0002): PASSES both standards, NOT usable (one stock, random choice: median 1.86 | 1.00, below start 13% | 50%). Excess > 0 every year except 2022H1.
+  Weak spots: 2020-22 alone is not significant (p .27), net < 0 in 2026 (-1.3%, excess +1.0%p), worst trade -69%, and the fall may come from spin-offs or mergers, not only cancelled treasury shares.
+- SHRINK_G n 32 | 322: -0.55% / +0.15%p | +1.11% / +1.97%p (p .018): too few in 2020-22, no verdict. REACT +2.67% / +0.11%p | -0.57% / +0.22%p (p .40) FAIL; REACT_G n 74 | 79 too few.
+- ACCUM -0.51% / -0.56%p | -1.40% / -0.60%p FAIL (worse than average in both windows); ACCUM_G +0.51% / -0.03%p | -1.00% / +0.18%p FAIL.
+As registered, SHRINK enters the forward log as share_shrink from the week ending 2027-01-01 (first entry 2027-01-04 open). Not shown as a candidate until it has its own forward record.

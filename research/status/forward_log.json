@@ -98539,11 +98539,43 @@
     "희토류 (하락)",
     "희토류"
    ]
+  },
+  "owner_pick|KOSDAQ:368770|2027-01-02": {
+   "rule": "owner_pick",
+   "code": "KOSDAQ:368770",
+   "name": "파이버프로",
+   "signal_date": "2027-01-02",
+   "strength": "good",
+   "note": "Owner, 2027-01-02 (Saturday, market closed), after '파이버프로가 뜨겟는데?' and the researcher's review of its moves in the 2026 Iran war: '여튼 나쁘지않은 종목임 내기준'. Entry by rule: next session's open (2027-01-04). This is the record's entry, not the owner's own plan, which is an evening check first.",
+   "logged_at_utc": "2027-01-02T14:31:16.874779+00:00",
+   "data_through": "2026-12-30",
+   "status": "pending",
+   "market_m3": false,
+   "market_m5": true,
+   "rs_pct": 66.2,
+   "extension": 0.6283524904214559,
+   "rest_depth": 0.4419101924447612,
+   "tight3": 0.055463576158940375,
+   "dryup": 1.7995224936393046,
+   "rebreak_volume": 0.40423901723496464,
+   "pop": 0.7918263090676885,
+   "pullback": 0.22024233784746972,
+   "above_settle": 0.1654478976234004,
+   "from_base": 0.6283524904214559,
+   "volatility60": 0.05031838990715818,
+   "slope_20w": -0.0004667939741141991,
+   "calm_trend": false,
+   "liquidity20": 4278994838.75,
+   "earnings_accel": true,
+   "market_cap_eok": 4189,
+   "named_theme": [
+    "우주항공"
+   ]
   }
  },
- "checked_at_utc": "2027-01-02T13:42:24.549618+00:00",
+ "checked_at_utc": "2027-01-02T14:31:16.874779+00:00",
  "data_through": "2026-12-30",
- "entry_count": 2187,
+ "entry_count": 2188,
  "warning": "Prospective log: entries are recorded before outcomes. Raw prices. Not a recommendation.",
  "market_now": {
   "KOSDAQ": {

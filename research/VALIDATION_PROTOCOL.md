@@ -924,3 +924,6 @@ Result (2027-01-02, run 53289347004, 176,537 stock-weeks, 1,470 combinations, 18
 - Search skill: rank correlation .28 over 723 combinations. Of the 10 highest-net combinations of the choosing period, 8 lost money afterwards. 57% of all combinations were above zero net afterwards.
 - CALM alone: luck_all .004; nine of the ten best in hindsight contain CALM. GOLD, RECENT, VOL, THEME, LEAD, SETTLE, QUIET alone: luck_all 1.0.
 - Caveat: GOLD+CALM, CALM and SHRINK had been seen on these years before, so this is not fresh evidence. No rule or recommendation changes.
+2027-01-02: owner "웅" to logging two combinations for comparison, not as recommendations. Forward-log rules mix_recent_theme_gap (RECENT+THEME+QUIET+GAP) and mix_cross_earn_theme_calm
+(GOLD+EARN+THEME+CALM), definitions unchanged, from the week ending 2027-01-01 (first entries at the open of 2027-01-04). Differences from the study: raw prices (the gap rule skips stocks with a price break
+within a year) and a peer-group refresh counted from the first loaded week. Neither is shown as a candidate.

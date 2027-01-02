@@ -86,6 +86,21 @@ PROFIT_GAP_START="2027-01-01"  # owner 2027-01-01 "응 비교용으로 기록에
 
 SHARE_SHRINK_START="2027-01-01"  # exploratory_three_ideas SHRINK, passed 2027-01-02; first entries at the open of 2027-01-04
 
+ALL_MIX_START="2027-01-01"  # owner 2027-01-02 "웅" (two exploratory_all_mix combinations, comparison only); first entries at the open of 2027-01-04
+
+def theme_flow(bars,week):
+    """code -> median 8-week return of its ten most co-moving stocks at `week`, 0.0 when unknown: peers8 of exploratory_reasons.enrich.
+    One difference from the study: the 13-week group refresh is counted from the first loaded week, so the groups can differ slightly."""
+    from .exploratory_theme_wave2 import peer_groups
+    from statistics import median
+    groups,weeks,close=peer_groups(bars);k=weeks.index(week) if week in weeks else -1
+    def flow(code):
+        g=groups.get((code,week))
+        if not g or k<8:return 0.0
+        v=[close[p][week]/close[p][weeks[k-8]]-1 for p in g[1:] if week in close[p] and weeks[k-8] in close[p]]
+        return median(v) if len(v)>=5 else 0.0
+    return flow
+
 def share_change(s):
     """Listed shares at the last session over those 125 sessions earlier (exploratory_three_ideas.shrink), or None."""
     if len(s)<126:return None
@@ -97,7 +112,7 @@ def price_break(s,sessions=253):
     c=[float(x["close"]) for x in s[-sessions:]]
     return any(a<=0 or not .65<=b/a<=1.35 for a,b in zip(c,c[1:]))
 
-def minervini_signals(bars,by,names,last_week,ctx,profit=None):
+def minervini_signals(bars,by,names,last_week,ctx,profit=None,look=None):
     """Also emits rule 'hw520' for the subset whose 5w line crossed above the 20w line within the last 4 weeks."""
     """exploratory_known_algos TT_BO, unchanged (closest to passing on 2026-12-22, not proven): weekly Minervini trend
     template + close above the previous 6-week high on >= 1.5x turnover, RS >= 70 = 26-week-return percentile within that
@@ -122,6 +137,7 @@ def minervini_signals(bars,by,names,last_week,ctx,profit=None):
         f["golden"]=golden(b,i);f["volatility"]=fl["vol"];x=cross_features(b,i);f["xa"]=x.get("xa") if x else None
         pool.append((code,s[-1],f))
     v=sorted(pool,key=lambda t:t[2]["r26"]);n=len(v);out=[]
+    mix=bool(profit and look and pool and str(last_week)>=ALL_MIX_START);flow=theme_flow(bars,last_week) if mix else None
     for k,(code,last,f) in enumerate(v):
         f["rs"]=100*k/(n-1) if n>1 else 50
         sh=last.get("listed_shares")
@@ -145,6 +161,18 @@ def minervini_signals(bars,by,names,last_week,ctx,profit=None):
             if x["gap"]:
                 out.append(dict(rule="profit_gap_cross",code=code,name=names.get(code),signal_date=str(last_week),profit_growth=x["growth"],
                     price_change_52w=x["r52"],gap_size=x["lag"],cap_to_profit=cap/q["ttm"],market_cap_eok=round(cap/1e8),**ctx(code,last_week)))
+        if mix and flow(code)>0:
+            # exploratory_all_mix (2027-01-02), definitions unchanged, both for comparison only. mix_recent_theme_gap = RECENT+THEME+QUIET+GAP
+            # (owner standard passed, research standard failed, n 51); mix_cross_earn_theme_calm = GOLD+EARN+THEME+CALM (failed, p .0635).
+            from .exploratory_profit_gap import tag
+            from .exploratory_owner_earn import improving
+            b=bars[code];cap=float(last["close"])*float(sh);e=dict(code=code,name=names.get(code),signal_date=str(last_week),peers8=flow(code),market_cap_eok=round(cap/1e8))
+            if f["w21"] and f["weeks_since_peak"]>=3 and not price_break(by[code]):
+                q=profit(code.split(":")[1],str(last_week));x=tag(dict(name=names.get(code),r52=b[-1]["close"]/b[-53]["close"]-1),q,cap)
+                if x["gap"]:out.append(dict(rule="mix_recent_theme_gap",**e,weeks_since_peak=f["weeks_since_peak"],profit_growth=x["growth"],
+                    price_change_52w=x["r52"],cap_to_profit=cap/q["ttm"],**ctx(code,last_week)))
+            if f["golden"] and f["volatility"]<=LOWVOL_CUT and f["slope_20w"]>=SLOPE_CUT and improving(look(code.split(":")[1],last_week.strftime("%Y%m%d"))):
+                out.append(dict(rule="mix_cross_earn_theme_calm",**e,volatility60=f["volatility"],slope_20w=f["slope_20w"],**ctx(code,last_week)))
         if cross_match("XA_BO",f):
             # Owner 2026-12-22 "응 비교용으로 기록에 넣어줘": exploratory_hw_cross XA_BO (5w through max(10w,20w,120w) this week +
             # 6-week-high breakout on >= 1.5x turnover). Failed both standards; logged for comparison with HW520.
@@ -248,7 +276,7 @@ def new_signals(rows,calendar,names,membership,start=START,look=None,profit=None
             weeks_since_peak=f["weeks_since_peak"],market_cap_eok=round(float(last["close"])*float(sh)/1e8),**ctx(last_week)))
     ctx_of=lambda code,w:dict(kind=info(code,w)["kind"],attention=recently_attended(attention.get(code,[]),calendar,w),
         volume_rebound=volume_rebound(bars[code],w),**trend_at(trend,code.split(":")[0],w))
-    out+=minervini_signals(bars,by,names,last_week,ctx_of,profit)
+    out+=minervini_signals(bars,by,names,last_week,ctx_of,profit,look)
     for code,series in by.items():
         series.sort(key=lambda x:x["date"])
         for trig in triggers(series,first=start):

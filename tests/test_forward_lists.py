@@ -56,4 +56,28 @@ class T(unittest.TestCase):
         s=run(.97);self.assertEqual(len(s),1);self.assertAlmostEqual(s[0]["share_change"],-.03);self.assertEqual(run(.97,after=1),s)
         self.assertEqual(run(1),[]);self.assertEqual(run(.998),[]);self.assertEqual(run(.5),[]);self.assertEqual(run(.97,profit=None),[])
         self.assertIsNone(f.share_change([dict(listed_shares=1)]*125))
+class Mix(unittest.TestCase):
+    def test_the_two_mixed_rules(self):
+        from datetime import date,timedelta
+        from unittest import mock
+        lw=date(2027,1,1);C="KOSPI:A0";weeks=[lw-timedelta(days=7*(70-k)) for k in range(71)]
+        mk=lambda f:[dict(week=w,open=c,high=c*1.01,low=c*.99,close=c,turnover=1e10) for k,w in enumerate(weeks) for c in [f(k)]]
+        rest=mk(lambda k:120 if k<=40 else 95 if k<=50 else 135-1.5*(k-51) if k<70 else 190)   # base, peak in week 51, settles, then crosses
+        falling=mk(lambda k:120-.5*max(0,k-40) if k<70 else 190)                               # no rest after a peak
+        daily=[dict(date=lw-timedelta(days=80-k),open=5000,high=5000,low=5000,close=5000*(1+.001*(k%3)),turnover=5e9,listed_shares=1e8) for k in range(81)]
+        q=dict(ttm=1e11,ttm0=2e10,q=3e10,q0=1e10);good=dict(operating_growth_yoy=.5)
+        def run(peers=.1,e=good,profit=q,w=lw,look=True,bars=rest):
+            with mock.patch.object(f,"theme_flow",lambda b,wk:(lambda c:peers)):
+                return {x["rule"] for x in f.minervini_signals({C:bars},{C:daily},{C:"가"},w,lambda c,ww:{},lambda c,d:profit,(lambda c,d:e) if look else None) if x["rule"].startswith("mix_")}
+        a,b="mix_recent_theme_gap","mix_cross_earn_theme_calm"
+        self.assertEqual(run(),{a,b});self.assertEqual(run(peers=0),set());self.assertEqual(run(e=None),{a});self.assertEqual(run(profit=None),{b});self.assertEqual(run(look=False),set());self.assertEqual(run(bars=falling),{b})
+        with mock.patch.object(f,"ALL_MIX_START","2027-01-08"):self.assertEqual(run(),set())
+    def test_theme_flow_is_the_median_of_the_peers(self):
+        from datetime import date,timedelta
+        import random
+        rng=random.Random(1);weeks=[date(2027,1,1)-timedelta(days=7*(59-k)) for k in range(60)];bars={}
+        for n in range(24):
+            c=100;bars[f"K:{n}"]=[]
+            for w in weeks:c*=1.01+rng.gauss(0,.002);bars[f"K:{n}"].append(dict(week=w,close=c,turnover=1e11))
+        g=f.theme_flow(bars,weeks[-1]);self.assertAlmostEqual(g("K:3"),1.01**8-1,2);self.assertEqual(g("K:99"),0.0);self.assertEqual(f.theme_flow(bars,date(2027,1,8))("K:3"),0.0)
 if __name__=="__main__":unittest.main()

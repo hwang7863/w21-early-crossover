@@ -26,7 +26,15 @@ from . import exploratory_pick_one as po
 from .weekly import week_end
 
 IDEAS=("REACT","ACCUM","SHRINK");JUDGED={**{x:"ALL" for x in IDEAS},**{x+"_G":"G" for x in IDEAS}};GROUPS=("ALL","G")+tuple(JUDGED);MIN_N=100
-TAGS={};LOOK=None
+TAGS={};SHARES={};LOOK=None
+
+def build_gate(rows):
+    """Price-rule gate, and the listed shares saved before unseen_test.window_loader drops that field (fix 2027-01-02)."""
+    from . import exploratory_filtered as flt
+    for x in rows:
+        k=(x["code"],str(x["date"]))
+        if x.get("listed_shares"):SHARES[k]=float(x["listed_shares"])
+        if flt.ok(x):flt.GATE.add(k)
 
 def report_lookup(records):
     """look(code, week) -> filing day of a good quarter filed in the 14 days up to week, or None. First filed version only."""
@@ -69,7 +77,7 @@ def accum(s,k):
 
 def shrink(s,k):
     if k<126:return None
-    a,b=s[k-126].get("listed_shares"),s[k-1].get("listed_shares");return float(b)/float(a) if a and b else None
+    a,b=(SHARES.get((s[j]["code"],str(s[j]["date"]))) for j in(k-126,k-1));return b/a if a and b else None
 
 def tags(s,k,look):
     """{idea: strength} for the ideas that hold just before session k."""
@@ -127,10 +135,11 @@ def main():
     from . import price_adjustment as pa
     from .unseen_test import window_loader,SIGNAL_END
     LOOK=report_lookup(dart_multi.build(dart_multi.load())[0])
+    flt.build_gate=build_gate
     pa.apply_factors=flt.apply_factors;ev.load=flt.load;dsc.week_features=nr.week_features;dsc.simulate=simulate
     if os.environ.get("PERIOD")!="2":
         a=window_loader()();save("2020-22",flt.sample(a[0],a[1],a[2],"2020-04-01",SIGNAL_END));del a
     if os.environ.get("PERIOD")!="1":
-        flt.GATE.clear();TAGS.clear();ev.START,ev.END,ev.LAST=date(2021,6,1),date(2026,11,30),date(2026,11,30)
+        flt.GATE.clear();TAGS.clear();SHARES.clear();ev.START,ev.END,ev.LAST=date(2021,6,1),date(2026,11,30),date(2026,11,30)
         b=ev.load();save("2022-26",flt.sample(b[0],b[1],b[2],"2022-08-01","2026-11-30"))
 if __name__=="__main__":main()

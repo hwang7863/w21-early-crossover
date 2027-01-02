@@ -903,3 +903,5 @@ daily limit within a year (split, merger, long halt) is skipped; this guard is t
 Owner: "다른 새로운 이론도 만들어서 시험해봐". Researcher's theories, kept apart from the owner's hypothesis. Module research/exploratory_three_ideas.py: REACT (a good quarterly report that the
 market answered with price and turnover), ACCUM (money on rising days while the price stays flat), SHRINK (fewer listed shares than half a year ago). Each alone and with the owner's golden cross:
 6 judged, research p < .05/6, owner p <= .019. Definitions, PASS and USABLE are in its docstring. None of the three was tested before.
+First run 53252220960: BUG, SHRINK had 0 signals in 2020-22 because unseen_test.window_loader drops listed_shares after the price adjustment, so that window was never tested for it. 2022-26 was seen
+(SHRINK n 6,056, +1.13% / +1.81%p, p .0002; SHRINK_G n 322, +1.11% / +1.97%p, p .018). The share counts are now saved before the drop; no definition, threshold or pass rule changed. Written before the re-run.

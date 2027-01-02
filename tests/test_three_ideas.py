@@ -8,7 +8,10 @@ def S(n,close=lambda j:100.,turn=lambda j:1e9,sh=lambda j:1e6):
     while len(d)<n:
         if x.weekday()<5:d.append(x)
         x+=timedelta(days=1)
-    return [dict(code="KOSPI:000001",date=y,open=close(j),close=close(j),high=close(j),low=close(j),turnover=turn(j),listed_shares=sh(j)) for j,y in enumerate(d)]
+    out=[dict(code="KOSPI:000001",date=y,open=close(j),close=close(j),high=close(j),low=close(j),turnover=turn(j),listed_shares=sh(j)) for j,y in enumerate(d)]
+    m.SHARES.clear();m.build_gate(out)
+    for x in out:x.pop("listed_shares")  # as unseen_test.window_loader does
+    return out
 class T(unittest.TestCase):
     def test_report_window_and_versions(self):
         R=[Q(2022,3,10,"20221114","20221115"),Q(2023,3,14,"20231114","20231115")];L=m.report_lookup(R)
@@ -26,8 +29,13 @@ class T(unittest.TestCase):
     def test_no_look_ahead(self):
         rng=random.Random(4);s=S(160,close=lambda j:100+rng.random()*9,turn=lambda j:1e9*(1+rng.random()),sh=lambda j:1e6-j*100);f=lambda c,w:s[135]["date"];a=m.tags(s,140,f)
         t=[dict(x) for x in s]
-        for x in t[140:]:x.update(open=1,close=1,turnover=9e12,listed_shares=1)
+        for x in t[140:]:x.update(open=1,close=1,turnover=9e12);m.SHARES[(x["code"],str(x["date"]))]=1
         self.assertEqual(a,m.tags(t,140,f))
+    def test_gate_is_wired_through_both_loading_paths(self):
+        from research import exploratory_filtered as flt
+        x=[dict(code="KOSPI:9",date=date(2023,1,2),open=5000.,high=5000.,low=5000.,close=5000.,turnover=1.,listed_shares=1e8)]
+        with mock.patch.object(flt,"build_gate",m.build_gate),mock.patch.object(flt,"GATE",set()):
+            m.SHARES.clear();flt.apply_factors(x,[]);self.assertEqual(m.SHARES,{("KOSPI:9","2023-01-02"):1e8});self.assertEqual(len(flt.GATE),1)
     def test_planted_edge_passes_and_noise_fails(self):
         def rows(edge,seed):
             rng=random.Random(seed);out=[]

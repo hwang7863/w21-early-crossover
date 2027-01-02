@@ -927,3 +927,8 @@ Result (2027-01-02, run 53289347004, 176,537 stock-weeks, 1,470 combinations, 18
 2027-01-02: owner "웅" to logging two combinations for comparison, not as recommendations. Forward-log rules mix_recent_theme_gap (RECENT+THEME+QUIET+GAP) and mix_cross_earn_theme_calm
 (GOLD+EARN+THEME+CALM), definitions unchanged, from the week ending 2027-01-01 (first entries at the open of 2027-01-04). Differences from the study: raw prices (the gap rule skips stocks with a price break
 within a year) and a peer-group refresh counted from the first loaded week. Neither is shown as a candidate.
+
+## 2027-01-02 — What rose after the 2026 Iran war outbreaks (DESCRIPTIVE, no pass/fail; run 53309057705)
+Owner asked which stocks rose last time. research/war_check.py, last close before the news -> after. 2026-02-28 outbreak: median liquid stock -13% in 5 sessions, -12% in 20. Oil distributors opened +30% (limit),
++49% at 5 sessions, but -13% at 20 sessions measured from the first open; defence +21% at 5, -10% from the open at 20. July clash (from 07-07 and 07-10 closes): defence fell (-9% / -8% at 5), refiners +1% / +11% at 5,
++5% / +21% at 20. The 30 biggest first-outbreak winners did no better than the market's fall the second time (-5% / -8% at 5). Only 흥구석유 among the oil distributors rose clearly every time. Three overlapping events: no rule.
